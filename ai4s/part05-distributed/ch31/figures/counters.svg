@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="298" viewBox="0 0 960 298" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="298" fill="#ffffff"/><title>一次字段不能代替发送区</title><desc>一次字段不能代替发送区</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="31" y="45" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">显式变长</text>
+<text x="31" y="81" fill="#096764" text-anchor="start" font-size="18" font-weight="600">总数 16C</text>
+<rect x="192" y="23" width="57" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="220.5" y="53.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">4</text>
+<rect x="252" y="23" width="132" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="318.0" y="53.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">9</text>
+<rect x="387" y="23" width="42" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="408.0" y="53.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<text x="448" y="52" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">0</text>
+<text x="194" y="101" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">记录 1,048,576 项，发送区 16C</text>
+<text x="31" y="155" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">定长补齐</text>
+<text x="31" y="191" fill="#315C83" text-anchor="start" font-size="18" font-weight="600">每段 12C</text>
+<rect x="192" y="133" width="177" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="280.5" y="163.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">12</text>
+<rect x="372" y="133" width="177" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="460.5" y="163.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">12</text>
+<rect x="552" y="133" width="177" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="640.5" y="163.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">12</text>
+<rect x="732" y="133" width="177" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="820.5" y="163.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">12</text>
+<text x="194" y="211" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">记录 786,432 项，发送区 48C</text>
+<path d="M28 244 L932 244" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="276" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">一格 C 等于 65 536 项。第二行的记录更小，却要为 0 号准备三倍大的发送区。</text></svg>

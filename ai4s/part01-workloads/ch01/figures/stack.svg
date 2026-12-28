@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="297" viewBox="0 0 960 297" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="297" fill="#ffffff"/><title>在同一项职责上对齐程序</title><desc>在同一项职责上对齐程序</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="51" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">课堂复现</text>
+<rect x="184.0" y="16" width="173.5" height="57" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="270.75" y="50.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">节点表与边</text>
+<rect x="376.5" y="16" width="173.5" height="57" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="463.25" y="50.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">两端作差</text>
+<path d="M361.5 44.5 L371.5 44.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="569.0" y="16" width="173.5" height="57" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="655.75" y="50.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">目的行相加</text>
+<path d="M554.0 44.5 L564.0 44.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="761.5" y="16" width="173.5" height="57" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="848.25" y="50.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">节点输出</text>
+<path d="M746.5 44.5 L756.5 44.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="24" y="183" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">所查框架分支</text>
+<rect x="184.0" y="148" width="173.5" height="57" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="270.75" y="182.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">节点与边编码</text>
+<rect x="376.5" y="148" width="173.5" height="57" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="463.25" y="182.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">边更新与残差</text>
+<path d="M361.5 176.5 L371.5 176.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="569.0" y="148" width="173.5" height="57" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="655.75" y="182.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">按目的端聚合</text>
+<path d="M554.0 176.5 L564.0 176.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="761.5" y="148" width="173.5" height="57" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="848.25" y="182.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">节点更新与残差</text>
+<path d="M746.5 176.5 L756.5 176.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M271 82 L271 141" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M464 82 L464 141" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M657 82 L657 141" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M850 82 L850 141" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M28 241 L932 241" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="276" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">框架还会多次更新并最终解码。虚线说明读写职责相近，不表示两份程序走相同的后端。</text></svg>

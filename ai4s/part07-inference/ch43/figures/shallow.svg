@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="282" viewBox="0 0 960 282" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="282" fill="#ffffff"/><title>列表与对象的归属</title><desc>列表与对象的归属</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="30" y="26" width="210" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="135.0" y="56.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">当前列表 [B,A]</text>
+<rect x="30" y="148" width="210" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="135.0" y="178.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">发出快照 [A,B]</text>
+<rect x="452" y="26" width="212" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="558.0" y="56.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">对象 A   版本 1</text>
+<rect x="452" y="148" width="212" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="558.0" y="178.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">对象 B   版本 0</text>
+<path d="M246 46 L446 46" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M246 56 L446 168" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M246 168 L446 56" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M246 178 L446 178" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="735" y="87" width="191" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="830.5" y="117.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">租约 A   起点 0</text>
+<text x="828" y="172" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">冻结的是事实</text>
+<path d="M28 228 L932 228" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="260" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两列箭头指向同一批对象。切片固定名单，不能冻结对象中的全部字段。</text></svg>

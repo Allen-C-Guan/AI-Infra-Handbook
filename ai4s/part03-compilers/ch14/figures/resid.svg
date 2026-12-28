@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="328" viewBox="0 0 960 328" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="328" fill="#ffffff"/><title>两层空间导数与参数反向</title><desc>两层空间导数与参数反向</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="24.0" y="30" width="199.0" height="53" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="123.5" y="63.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">坐标 z</text>
+<rect x="259.0" y="30" width="199.0" height="53" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="358.5" y="63.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">u(z)</text>
+<path d="M227.0 56.5 L254.0 56.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="494.0" y="30" width="199.0" height="53" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="593.5" y="63.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">一阶导数</text>
+<path d="M462.0 56.5 L489.0 56.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="729.0" y="30" width="199.0" height="53" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="828.5" y="63.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">二阶导数</text>
+<path d="M697.0 56.5 L724.0 56.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="25" y="154" width="193" height="56" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="121.5" y="188.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">参数梯度</text>
+<rect x="367" y="154" width="214" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="474.0" y="188.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">平均平方</text>
+<rect x="717" y="154" width="209" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="821.5" y="188.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">残差</text>
+<path d="M828 85 L828 151" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M354 85 L354 122 L761 122 L761 151" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M714 181 L585 181" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M365 181 L222 181" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="124" y="249" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">(318.5, 33.5)</text>
+<text x="472" y="249" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">113.125</text>
+<text x="822" y="249" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">−5.5　14</text>
+<path d="M28 274 L932 274" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="306" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">输入点为 −1 和 2。上排先沿坐标求导，下排按目标损失确定返回哪些参数响应。</text></svg>

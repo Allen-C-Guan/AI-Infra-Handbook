@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="209" viewBox="0 0 960 209" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="209" fill="#ffffff"/><title>容量评审</title><desc>容量评审</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="22" y="54" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">整批保存</text>
+<rect x="179" y="22" width="221" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="289.5" y="52.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">590,088 B</text>
+<path d="M411 47 L523 81" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="538" y="55" width="235" height="51" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="655.5" y="87.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">预算  200,000 B</text>
+<text x="22" y="120" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">包住残差</text>
+<rect x="179" y="88" width="221" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="289.5" y="118.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">3,840 B</text>
+<path d="M411 113 L523 81" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="538" y="55" width="235" height="51" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="655.5" y="87.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">预算  200,000 B</text>
+<path d="M780 81 L832 81" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<circle cx="881" cy="81" r="29" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="881" y="87" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">?</text>
+<path d="M28 155 L932 155" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="187" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两份程序的一步更新都正确。左边是外层保存探针，预算限制的是更新期间的增量。</text></svg>

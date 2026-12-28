@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="292" viewBox="0 0 960 292" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="292" fill="#ffffff"/><title>名字、登记、任务和交付</title><desc>名字、登记、任务和交付</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="24.0" y="21" width="163.2" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="105.6" y="55.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">Python 名字</text>
+<rect x="209.2" y="21" width="163.2" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="290.79999999999995" y="55.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">分派表</text>
+<path d="M191.2 49.0 L204.2 49.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="394.4" y="21" width="163.2" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="55.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">主机提交</text>
+<path d="M376.4 49.0 L389.4 49.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="579.5999999999999" y="21" width="163.2" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="661.1999999999999" y="55.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">设备任务</text>
+<path d="M561.5999999999999 49.0 L574.5999999999999 49.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="764.8" y="21" width="163.2" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="846.4" y="55.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">结果与梯度</text>
+<path d="M746.8 49.0 L759.8 49.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="106" y="109" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">请求什么</text>
+<text x="291" y="109" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">谁来处理</text>
+<text x="476" y="109" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">提交给谁</text>
+<text x="661" y="109" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">在哪里算</text>
+<text x="846" y="109" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">是否交全</text>
+<rect x="278" y="172" width="161" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="358.5" y="201.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">退回警告</text>
+<rect x="460" y="172" width="161" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="540.5" y="201.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">跨设备复制</text>
+<rect x="642" y="172" width="161" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="722.5" y="201.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">计算任务缺席</text>
+<path d="M294 122 L359 165" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M479 122 L541 165" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M664 122 L723 165" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 238 L932 238" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="270" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">三个下方证据指向同一次请求时，才能排除采集漏项等竞争解释。</text></svg>

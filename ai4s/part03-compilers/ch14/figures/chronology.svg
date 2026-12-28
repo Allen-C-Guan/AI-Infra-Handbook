@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="297" viewBox="0 0 960 297" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="297" fill="#ffffff"/><title>反向出图、接单和运行</title><desc>反向出图、接单和运行</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="30" y="22" width="502" height="197" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="281.0" y="56" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">前向请求</text>
+<rect x="540" y="22" width="391" height="197" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="735.5" y="56" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">反向请求</text>
+<rect x="51" y="82" width="117" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="109.5" y="112.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">分区</text>
+<rect x="199" y="82" width="137" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="267.5" y="112.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">编译前向</text>
+<path d="M171 106 L195 106" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="367" y="82" width="139" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="436.5" y="112.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">运行前向</text>
+<path d="M339 106 L363 106" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="557" y="82" width="156" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="635.0" y="112.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">编译反向</text>
+<path d="M509 106 L553 106" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="755" y="82" width="151" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="830.5" y="112.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">运行反向</text>
+<path d="M716 106 L751 106" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M108 133 L108 182 L638 182 L638 132" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="377" y="168" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">此时已经可以查反向图</text>
+<path d="M28 243 L932 243" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="275" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">本次记录编译器在第一次真实求导时才收到反向程序。下一份请求直接执行已编译的版本。</text></svg>

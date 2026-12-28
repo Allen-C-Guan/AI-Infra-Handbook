@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="358" viewBox="0 0 960 358" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="358" fill="#ffffff"/><title>32 与 35 的两种切法</title><desc>32 与 35 的两种切法</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="239" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">每段至多 32</text>
+<text x="42" y="85" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">0</text>
+<rect x="71" y="62" width="274.5" height="37" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="208.6" y="86.5" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="500">32</text>
+<rect x="346.2" y="62" width="42.3" height="37" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="367.7" y="86.5" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="500">5</text>
+<text x="429" y="86" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">共 37</text>
+<text x="42" y="143" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">1</text>
+<rect x="71" y="120" width="274.5" height="37" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="208.6" y="144.5" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="500">32</text>
+<rect x="346.2" y="120" width="16.5" height="37" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="363.4" y="120" width="7.8999999999999995" height="37" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="429" y="144" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">共 35</text>
+<text x="42" y="201" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">2</text>
+<rect x="71" y="178" width="274.5" height="37" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="208.6" y="202.5" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="500">32</text>
+<rect x="346.2" y="178" width="16.5" height="37" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="429" y="202" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">共 34</text>
+<text x="42" y="259" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">3</text>
+<rect x="71" y="236" width="274.5" height="37" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="208.6" y="260.5" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="500">32</text>
+<rect x="346.2" y="236" width="7.8999999999999995" height="37" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="354.8" y="236" width="7.8999999999999995" height="37" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="429" y="260" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">共 34</text>
+<text x="711" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">每段至多 35</text>
+<text x="514" y="85" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">0</text>
+<rect x="543" y="62" width="300.3" height="37" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="693.5" y="86.5" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="500">35</text>
+<text x="901" y="86" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">共 35</text>
+<text x="514" y="143" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">1</text>
+<rect x="543" y="120" width="300.3" height="37" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="693.5" y="144.5" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="500">35</text>
+<text x="901" y="144" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">共 35</text>
+<text x="514" y="201" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">2</text>
+<rect x="543" y="178" width="274.5" height="37" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="680.6" y="202.5" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="500">32</text>
+<rect x="818.2" y="178" width="16.5" height="37" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="835.4000000000001" y="178" width="7.8999999999999995" height="37" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="901" y="202" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">共 35</text>
+<text x="514" y="259" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">3</text>
+<rect x="543" y="236" width="231.5" height="37" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="659.1" y="260.5" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="500">27</text>
+<rect x="775.2" y="236" width="42.3" height="37" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="796.7" y="260.5" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="500">5</text>
+<rect x="818.2" y="236" width="16.5" height="37" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="835.4000000000001" y="236" width="7.8999999999999995" height="37" rx="1" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="901" y="260" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">共 35</text>
+<path d="M28 304 L932 304" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="336" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">色块表示一条工作项。上限 32 时，四个大段各占一块，另外的 5 仍须完整放进其中一块。</text></svg>

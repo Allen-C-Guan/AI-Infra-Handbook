@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="356" viewBox="0 0 960 356" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="356" fill="#ffffff"/><title>六条边按源编号重新排队</title><desc>六条边按源编号重新排队</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="23" y="57" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">原边号</text>
+<rect x="164" y="27" width="110" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="219.0" y="56.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="291" y="27" width="110" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="346.0" y="56.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="418" y="27" width="110" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="473.0" y="56.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="545" y="27" width="110" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="600.0" y="56.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<rect x="672" y="27" width="110" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="727.0" y="56.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">4</text>
+<rect x="799" y="27" width="110" height="46" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="854.0" y="56.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<text x="23" y="131" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">源点</text>
+<rect x="164" y="101" width="110" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="219.0" y="130.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="291" y="101" width="110" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="346.0" y="130.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="418" y="101" width="110" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="473.0" y="130.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="545" y="101" width="110" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="600.0" y="130.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="672" y="101" width="110" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="727.0" y="130.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<rect x="799" y="101" width="110" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="854.0" y="130.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<text x="23" y="263" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">按源取边</text>
+<rect x="164" y="233" width="110" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="219.0" y="262.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<rect x="291" y="233" width="110" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="346.0" y="262.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="418" y="233" width="110" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="473.0" y="262.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="545" y="233" width="110" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="600.0" y="262.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="672" y="233" width="110" height="46" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="727.0" y="262.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<rect x="799" y="233" width="110" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="854.0" y="262.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">4</text>
+<path d="M600 151 L219 229" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M346 151 L346 229" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M219 151 L473 229" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M473 151 L600 229" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M854 151 L727 229" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M727 151 L854 229" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M28 302 L932 302" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="334" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">源点 0 仍在节点表第 0 行。先处理边 3，它的消息仍应交还给边 3。</text></svg>

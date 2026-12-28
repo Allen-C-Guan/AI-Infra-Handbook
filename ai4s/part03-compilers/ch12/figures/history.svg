@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="387" viewBox="0 0 960 387" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="387" fill="#ffffff"/><title>沿末帧位置 2 倒着追</title><desc>沿末帧位置 2 倒着追</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="157" y="31" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">第 1 步</text>
+<text x="34" y="72" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<rect x="73" y="47" width="163" height="38" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="154.5" y="71.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">3</text>
+<text x="34" y="120" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">1</text>
+<rect x="73" y="95" width="163" height="38" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="154.5" y="119.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">1</text>
+<text x="34" y="168" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">2</text>
+<rect x="73" y="143" width="163" height="38" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="154.5" y="167.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">0</text>
+<text x="34" y="216" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">3</text>
+<rect x="73" y="191" width="163" height="38" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="154.5" y="215.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">0</text>
+<path d="M154 242 L154 267" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="73" y="272" width="163" height="39" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="154.5" y="297.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">历史行 0</text>
+<text x="387" y="31" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">第 2 步</text>
+<rect x="303" y="47" width="163" height="38" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="384.5" y="71.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">2.25</text>
+<path d="M297 66 L242 66" fill="none" stroke="#096764" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M297 66 L242 210" fill="none" stroke="#096764" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="303" y="95" width="163" height="38" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="384.5" y="119.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">1.5</text>
+<path d="M297 114 L242 114" fill="none" stroke="#096764" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M297 114 L242 66" fill="none" stroke="#096764" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="303" y="143" width="163" height="38" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="384.5" y="167.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">0.25</text>
+<path d="M297 162 L242 162" fill="none" stroke="#096764" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M297 162 L242 114" fill="none" stroke="#096764" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="303" y="191" width="163" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="384.5" y="215.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">0</text>
+<path d="M384 242 L384 267" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="303" y="272" width="163" height="39" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="384.5" y="297.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">历史行 1</text>
+<text x="617" y="31" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">第 3 步</text>
+<rect x="533" y="47" width="163" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="614.5" y="71.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">1.6875</text>
+<rect x="533" y="95" width="163" height="38" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="614.5" y="119.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">1.6875</text>
+<path d="M527 114 L472 114" fill="none" stroke="#096764" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M527 114 L472 66" fill="none" stroke="#096764" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="533" y="143" width="163" height="38" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="614.5" y="167.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">0.5625</text>
+<path d="M527 162 L472 162" fill="none" stroke="#096764" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M527 162 L472 114" fill="none" stroke="#096764" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="533" y="191" width="163" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="614.5" y="215.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">0.0625</text>
+<path d="M614 242 L614 267" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="533" y="272" width="163" height="39" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="614.5" y="297.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">历史行 2</text>
+<text x="847" y="31" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">第 4 步</text>
+<rect x="763" y="47" width="163" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="844.5" y="71.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">1.28125</text>
+<rect x="763" y="95" width="163" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="844.5" y="119.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">1.6875</text>
+<rect x="763" y="143" width="163" height="38" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="844.5" y="167.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">0.84375</text>
+<path d="M757 162 L702 162" fill="none" stroke="#096764" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M757 162 L702 114" fill="none" stroke="#096764" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="763" y="191" width="163" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="844.5" y="215.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">0.1875</text>
+<path d="M844 242 L844 267" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="763" y="272" width="163" height="39" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="844.5" y="297.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">历史行 3</text>
+<path d="M28 333 L932 333" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="365" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">绿色按递推关系标出需要的值。即使不输出历史行，也要先得到前几步对末帧的贡献。</text></svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="235" viewBox="0 0 960 235" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="235" fill="#ffffff"/><title>橙色代表在反向中重新发起的前向交换。条宽不表示用时。</title><desc>橙色代表在反向中重新发起的前向交换。条宽不表示用时。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="69" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">普通</text>
+<path d="M154 62 L909 62" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="154" y="40" width="246.15" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="277.075" y="67.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">前向交换 8</text>
+<rect x="403.15" y="40" width="502.85" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="654.575" y="67.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">反向交换 8</text>
+<text x="24" y="134" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">按步重算</text>
+<path d="M154 127 L909 127" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="154" y="105" width="246.15" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="277.075" y="132.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">前向交换 8</text>
+<rect x="403.15" y="105" width="28.558999999999997" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="417.42949999999996" y="132.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">前</text>
+<rect x="434.709" y="105" width="28.558999999999997" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="448.9885" y="132.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">反</text>
+<rect x="466.26800000000003" y="105" width="28.558999999999997" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="480.5475" y="132.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">前</text>
+<rect x="497.827" y="105" width="28.558999999999997" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="512.1065" y="132.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">反</text>
+<rect x="529.386" y="105" width="28.558999999999997" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="543.6655" y="132.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">前</text>
+<rect x="560.945" y="105" width="28.558999999999997" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="575.2245" y="132.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">反</text>
+<rect x="592.5039999999999" y="105" width="28.558999999999997" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="606.7834999999999" y="132.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">前</text>
+<rect x="624.0630000000001" y="105" width="28.558999999999997" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="638.3425000000001" y="132.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">反</text>
+<rect x="655.6220000000001" y="105" width="28.558999999999997" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="669.9015" y="132.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">前</text>
+<rect x="687.1809999999999" y="105" width="28.558999999999997" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="701.4604999999999" y="132.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">反</text>
+<rect x="718.74" y="105" width="28.558999999999997" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="733.0195" y="132.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">前</text>
+<rect x="750.2990000000001" y="105" width="28.558999999999997" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="764.5785000000001" y="132.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">反</text>
+<rect x="781.858" y="105" width="28.558999999999997" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="796.1374999999999" y="132.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">前</text>
+<rect x="813.4169999999999" y="105" width="28.558999999999997" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="827.6964999999999" y="132.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">反</text>
+<rect x="844.976" y="105" width="28.558999999999997" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="859.2555" y="132.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">前</text>
+<rect x="876.5350000000001" y="105" width="28.558999999999997" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="890.8145000000001" y="132.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">反</text>
+<path d="M28 181 L932 181" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="213" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">橙色代表在反向中重新发起的前向交换。条宽不表示用时。</text></svg>

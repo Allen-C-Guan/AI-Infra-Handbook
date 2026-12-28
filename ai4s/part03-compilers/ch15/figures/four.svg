@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="353" viewBox="0 0 960 353" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="353" fill="#ffffff"/><title>七次请求，四条路线</title><desc>七次请求，四条路线</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="242" y="29" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">请求 0</text>
+<text x="348" y="29" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">请求 1</text>
+<text x="454" y="29" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">请求 2</text>
+<text x="560" y="29" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">请求 3</text>
+<text x="666" y="29" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">请求 4</text>
+<text x="772" y="29" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">请求 5</text>
+<text x="878" y="29" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">请求 6</text>
+<text x="22" y="75" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">固定</text>
+<rect x="194" y="46" width="98" height="45" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="243.0" y="74.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">图 0</text>
+<rect x="300" y="46" width="98" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="349.0" y="74.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">图 0</text>
+<rect x="406" y="46" width="98" height="45" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="455.0" y="74.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">图 1</text>
+<rect x="512" y="46" width="98" height="45" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="561.0" y="74.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">图 2</text>
+<rect x="618" y="46" width="98" height="45" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="667.0" y="74.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">图 3</text>
+<rect x="724" y="46" width="98" height="45" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="773.0" y="74.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">图 4</text>
+<rect x="830" y="46" width="98" height="45" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="879.0" y="74.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">图 5</text>
+<text x="22" y="135" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">自动</text>
+<rect x="194" y="106" width="98" height="45" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="243.0" y="134.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">图 0</text>
+<rect x="300" y="106" width="98" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="349.0" y="134.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">图 0</text>
+<rect x="406" y="106" width="98" height="45" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="455.0" y="134.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">图 1</text>
+<rect x="512" y="106" width="98" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="561.0" y="134.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">图 1</text>
+<rect x="618" y="106" width="98" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="667.0" y="134.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">图 1</text>
+<rect x="724" y="106" width="98" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="773.0" y="134.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">图 1</text>
+<rect x="830" y="106" width="98" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="879.0" y="134.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">图 1</text>
+<text x="22" y="195" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">全动态</text>
+<rect x="194" y="166" width="98" height="45" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="243.0" y="194.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">图 0</text>
+<rect x="300" y="166" width="98" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="349.0" y="194.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">图 0</text>
+<rect x="406" y="166" width="98" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="455.0" y="194.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">图 0</text>
+<rect x="512" y="166" width="98" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="561.0" y="194.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">图 0</text>
+<rect x="618" y="166" width="98" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="667.0" y="194.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">图 0</text>
+<rect x="724" y="166" width="98" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="773.0" y="194.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">图 0</text>
+<rect x="830" y="166" width="98" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="879.0" y="194.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">图 0</text>
+<text x="22" y="255" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">只标变化轴</text>
+<rect x="194" y="226" width="98" height="45" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="243.0" y="254.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">图 0</text>
+<rect x="300" y="226" width="98" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="349.0" y="254.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">图 0</text>
+<rect x="406" y="226" width="98" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="455.0" y="254.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">图 0</text>
+<rect x="512" y="226" width="98" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="561.0" y="254.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">图 0</text>
+<rect x="618" y="226" width="98" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="667.0" y="254.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">图 0</text>
+<rect x="724" y="226" width="98" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="773.0" y="254.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">图 0</text>
+<rect x="830" y="226" width="98" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="879.0" y="254.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">图 0</text>
+<path d="M28 299 L932 299" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="331" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">绿色表示第一次出现的图，浅蓝为复用。图号只在各自实验内有效。</text></svg>

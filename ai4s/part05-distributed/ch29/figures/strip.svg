@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="364" viewBox="0 0 960 364" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="364" fill="#ffffff"/><title>十个位置，只有一条人为切缝</title><desc>十个位置，只有一条人为切缝</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="149.0" y="87" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<text x="231.0" y="87" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<text x="313.0" y="87" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<text x="395.0" y="87" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<text x="477.0" y="87" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">4</text>
+<text x="559.0" y="87" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<text x="641.0" y="87" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">6</text>
+<text x="723.0" y="87" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">7</text>
+<text x="805.0" y="87" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">8</text>
+<text x="887.0" y="87" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">9</text>
+<text x="22" y="87" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">位置</text>
+<rect x="110" y="109" width="77" height="55" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="148.5" y="143.85" fill="#096764" text-anchor="middle" font-size="21" font-weight="600">8</text>
+<rect x="192" y="109" width="77" height="55" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="230.5" y="143.85" fill="#096764" text-anchor="middle" font-size="21" font-weight="600">8</text>
+<rect x="274" y="109" width="77" height="55" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="312.5" y="143.85" fill="#096764" text-anchor="middle" font-size="21" font-weight="600">8</text>
+<rect x="356" y="109" width="77" height="55" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="394.5" y="143.85" fill="#096764" text-anchor="middle" font-size="21" font-weight="600">8</text>
+<rect x="438" y="109" width="77" height="55" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="476.5" y="143.85" fill="#096764" text-anchor="middle" font-size="21" font-weight="600">80</text>
+<rect x="520" y="109" width="77" height="55" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="558.5" y="143.85" fill="#315C83" text-anchor="middle" font-size="21" font-weight="600">16</text>
+<rect x="602" y="109" width="77" height="55" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="640.5" y="143.85" fill="#315C83" text-anchor="middle" font-size="21" font-weight="600">16</text>
+<rect x="684" y="109" width="77" height="55" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="722.5" y="143.85" fill="#315C83" text-anchor="middle" font-size="21" font-weight="600">16</text>
+<rect x="766" y="109" width="77" height="55" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="804.5" y="143.85" fill="#315C83" text-anchor="middle" font-size="21" font-weight="600">16</text>
+<rect x="848" y="109" width="77" height="55" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="886.5" y="143.85" fill="#315C83" text-anchor="middle" font-size="21" font-weight="600">16</text>
+<text x="22" y="143" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">初始</text>
+<rect x="110" y="15" width="405" height="42" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="312.5" y="42.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">0 号</text>
+<rect x="520" y="15" width="405" height="42" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="722.5" y="42.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">1 号</text>
+<path d="M106 95 L106 175" fill="none" stroke="#142F40" stroke-width="4" stroke-linejoin="round"/>
+<path d="M930 95 L930 175" fill="none" stroke="#142F40" stroke-width="4" stroke-linejoin="round"/>
+<path d="M517 8 L517 293" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M477 169 L477 208" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round"/>
+<path d="M477 208 L559 208 L559 170" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="422" y="213" fill="#096764" text-anchor="end" font-size="18" font-weight="600">4 给 5 送 80</text>
+<path d="M584 171 L584 264 L448 264 L448 174" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="604" y="269" fill="#315C83" text-anchor="start" font-size="19" font-weight="600">5 给 4 送 16</text>
+<path d="M28 310 L932 310" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="342" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两端实线是实际边界。中间虚线只改变存放位置。</text></svg>

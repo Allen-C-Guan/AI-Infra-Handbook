@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="340" fill="#ffffff"/><title>两份请求，每块存储有各自的期限</title><desc>两份请求，每块存储有各自的期限</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="238" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">发起请求</text>
+<text x="468" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">确认完成</text>
+<text x="711" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">边界计算结束</text>
+<path d="M172 53 L172 264" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M466 53 L466 264" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M721 53 L721 264" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="29" y="112" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">发送区</text>
+<rect x="177" y="80" width="284" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="319.0" y="110.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">通信仍可读</text>
+<rect x="471" y="80" width="245" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="593.5" y="110.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">允许重写</text>
+<rect x="726" y="80" width="203" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="827.5" y="110.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">允许重写</text>
+<text x="29" y="216" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">接收区</text>
+<rect x="177" y="184" width="284" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="319.0" y="214.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">不能提前读</text>
+<rect x="471" y="184" width="245" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="593.5" y="214.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">供边界读取</text>
+<rect x="726" y="184" width="203" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="827.5" y="214.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">可再次接收</text>
+<path d="M28 286 L932 286" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="318" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">保守地一起完成两个请求。接收完成只意味着可以读，不能保证最后一个读者已用完。</text></svg>

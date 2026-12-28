@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="292" viewBox="0 0 960 292" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="292" fill="#ffffff"/><title>副本载荷</title><desc>副本载荷</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="27" y="65" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">单步</text>
+<rect x="144" y="35" width="24" height="43" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="170" y="35" width="24" height="43" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="196" y="35" width="24" height="43" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="227" y="35" width="24" height="43" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="253" y="35" width="24" height="43" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="279" y="35" width="24" height="43" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="310" y="35" width="24" height="43" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="336" y="35" width="24" height="43" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="362" y="35" width="24" height="43" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="393" y="35" width="24" height="43" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="419" y="35" width="24" height="43" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="445" y="35" width="24" height="43" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="476" y="35" width="24" height="43" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="502" y="35" width="24" height="43" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="528" y="35" width="24" height="43" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="559" y="35" width="24" height="43" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="585" y="35" width="24" height="43" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="611" y="35" width="24" height="43" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="642" y="35" width="24" height="43" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="668" y="35" width="24" height="43" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="694" y="35" width="24" height="43" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="725" y="35" width="24" height="43" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="751" y="35" width="24" height="43" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="777" y="35" width="24" height="43" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="818" y="63" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">192 MiB</text>
+<text x="27" y="149" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">整段</text>
+<rect x="144" y="119" width="24" height="43" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="170" y="119" width="24" height="43" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="196" y="119" width="24" height="43" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="237" y="147" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">24 MiB</text>
+<rect x="146" y="200" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="174" y="215" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">位置拷入</text>
+<rect x="368" y="200" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="396" y="215" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">增量拷入</text>
+<rect x="590" y="200" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="618" y="215" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">输出克隆</text>
+<path d="M28 238 L932 238" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="270" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">一小格 8 MiB。按有效复制载荷计，未把读取和写入相加。</text></svg>

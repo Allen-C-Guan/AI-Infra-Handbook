@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="303" viewBox="0 0 960 303" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="303" fill="#ffffff"/><title>同样的 160 个点，两套权重</title><desc>同样的 160 个点，两套权重</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="25" y="92" fill="#142F40" text-anchor="start" font-size="21" font-weight="400">按点</text>
+<rect x="122" y="60" width="183.0" height="55" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="213.5" y="93.45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">23.125%</text>
+<rect x="307.0" y="60" width="183.0" height="55" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="398.5" y="93.45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">23.125%</text>
+<rect x="492.0" y="60" width="183.0" height="55" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="583.5" y="93.45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">23.125%</text>
+<rect x="677.0" y="60" width="183.0" height="55" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="768.5" y="93.45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">23.125%</text>
+<rect x="862.0" y="60" width="58.0" height="55" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="891.0" y="93.45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">7.5%</text>
+<text x="888" y="45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="500">尾块 12 点</text>
+<text x="25" y="199" fill="#142F40" text-anchor="start" font-size="21" font-weight="400">按块</text>
+<rect x="122" y="167" width="158.0" height="55" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="201.0" y="200.45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">20%</text>
+<rect x="282.0" y="167" width="158.0" height="55" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="361.0" y="200.45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">20%</text>
+<rect x="442.0" y="167" width="158.0" height="55" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="521.0" y="200.45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">20%</text>
+<rect x="602.0" y="167" width="158.0" height="55" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="681.0" y="200.45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">20%</text>
+<rect x="762.0" y="167" width="158.0" height="55" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="841.0" y="200.45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">20%</text>
+<text x="842" y="152" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="500">同一尾块</text>
+<text x="30" y="283" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每格表示一个块取得的总权重。下面一行每个尾块点的权重变为其他点的约 3.08 倍。</text></svg>

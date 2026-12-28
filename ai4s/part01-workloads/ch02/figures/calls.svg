@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="358" viewBox="0 0 960 358" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="358" fill="#ffffff"/><title>每个方格表示一次批量调用</title><desc>每个方格表示一次批量调用</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="321" y="46" fill="#142F40" text-anchor="middle" font-size="20" font-weight="500">区间 1</text>
+<text x="39" y="108" fill="#142F40" text-anchor="start" font-size="20" font-weight="400">外层步 1</text>
+<rect x="235" y="80" width="85" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="277.5" y="107.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">第一次</text>
+<rect x="327" y="80" width="85" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="369.5" y="107.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">第二次</text>
+<text x="39" y="179" fill="#142F40" text-anchor="start" font-size="20" font-weight="400">外层步 2</text>
+<rect x="235" y="151" width="85" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="277.5" y="178.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">第一次</text>
+<rect x="327" y="151" width="85" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="369.5" y="178.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">第二次</text>
+<text x="39" y="250" fill="#142F40" text-anchor="start" font-size="20" font-weight="400">外层步 3</text>
+<rect x="235" y="222" width="85" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="277.5" y="249.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">第一次</text>
+<rect x="327" y="222" width="85" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="369.5" y="249.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">第二次</text>
+<text x="549" y="46" fill="#142F40" text-anchor="middle" font-size="20" font-weight="500">区间 2</text>
+<rect x="463" y="80" width="85" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="505.5" y="107.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">第一次</text>
+<rect x="555" y="80" width="85" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="597.5" y="107.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">第二次</text>
+<rect x="463" y="151" width="85" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="505.5" y="178.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">第一次</text>
+<rect x="555" y="151" width="85" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="597.5" y="178.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">第二次</text>
+<rect x="463" y="222" width="85" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="505.5" y="249.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">第一次</text>
+<rect x="555" y="222" width="85" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="597.5" y="249.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">第二次</text>
+<text x="777" y="46" fill="#142F40" text-anchor="middle" font-size="20" font-weight="500">区间 3</text>
+<rect x="691" y="80" width="85" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="733.5" y="107.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">第一次</text>
+<rect x="783" y="80" width="85" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="825.5" y="107.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">第二次</text>
+<path d="M791 118 L861 87" fill="none" stroke="#B04A21" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="691" y="151" width="85" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="733.5" y="178.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">第一次</text>
+<rect x="783" y="151" width="85" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="825.5" y="178.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">第二次</text>
+<path d="M791 189 L861 158" fill="none" stroke="#B04A21" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="691" y="222" width="85" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="733.5" y="249.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">第一次</text>
+<rect x="783" y="222" width="85" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="825.5" y="249.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">第二次</text>
+<path d="M791 260 L861 229" fill="none" stroke="#B04A21" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M28 304 L932 304" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="336" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每格处理两个成员。九个内部区间共调用 18 次。特意去掉末区间第二次调用后还剩 15 次。</text></svg>

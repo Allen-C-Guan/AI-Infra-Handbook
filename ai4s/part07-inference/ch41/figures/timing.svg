@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="316" viewBox="0 0 960 316" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="316" fill="#ffffff"/><title>同轮构造和交付</title><desc>同轮构造和交付</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="48" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">direct</text>
+<rect x="134" y="18" width="130" height="40" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="199.0" y="44.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">12 次</text>
+<rect x="289" y="26" width="271.00288" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="570.00288" y="45" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">423.442</text>
+<text x="24" y="105" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">one</text>
+<rect x="134" y="75" width="130" height="40" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="199.0" y="101.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">3 次</text>
+<rect x="289" y="83" width="495.00352" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="794.00352" y="102" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">773.443</text>
+<text x="24" y="162" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">two</text>
+<rect x="134" y="132" width="130" height="40" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="199.0" y="158.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">2 次</text>
+<rect x="289" y="140" width="440.57792" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="739.57792" y="159" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">688.403</text>
+<text x="24" y="219" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">hold</text>
+<rect x="134" y="189" width="130" height="40" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="199.0" y="215.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">2 次</text>
+<rect x="289" y="197" width="184.53824" height="24" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="483.53824" y="216" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">288.341</text>
+<path d="M28 262 L932 262" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="294" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第一批首轮，单位微秒。最后两条构造一样多，却花了不同的时间。</text></svg>

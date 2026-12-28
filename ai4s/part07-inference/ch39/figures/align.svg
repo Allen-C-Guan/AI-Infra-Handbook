@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="324" viewBox="0 0 960 324" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="324" fill="#ffffff"/><title>按地址对齐</title><desc>按地址对齐</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="20" y="70" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">连续</text>
+<rect x="97" y="38" width="88" height="45" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="141.0" y="66.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">A0/1</text>
+<rect x="190" y="38" width="88" height="45" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="234.0" y="66.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">A1/1</text>
+<rect x="283" y="38" width="88" height="45" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="327.0" y="66.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">A0/2</text>
+<rect x="376" y="38" width="88" height="45" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="420.0" y="66.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">A1/2</text>
+<rect x="469" y="38" width="88" height="45" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="513.0" y="66.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">A0/3</text>
+<rect x="562" y="38" width="88" height="45" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="606.0" y="66.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">A1/3</text>
+<rect x="655" y="38" width="88" height="45" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="699.0" y="66.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">A0/4</text>
+<rect x="748" y="38" width="88" height="45" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="792.0" y="66.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">A1/4</text>
+<rect x="841" y="38" width="88" height="45" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="885.0" y="66.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">B0/1</text>
+<text x="20" y="231" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">换槽</text>
+<rect x="97" y="199" width="88" height="45" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="141.0" y="227.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">A0/1</text>
+<path d="M141 87 L141 194" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="190" y="199" width="88" height="45" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="234.0" y="227.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">A1/1</text>
+<path d="M234 87 L234 194" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="283" y="199" width="88" height="45" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="327.0" y="227.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">B0/1</text>
+<path d="M885 87 L327 194" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="376" y="199" width="88" height="45" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="420.0" y="227.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">A0/2</text>
+<path d="M327 87 L420 194" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="469" y="199" width="88" height="45" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="513.0" y="227.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">A1/2</text>
+<path d="M420 87 L513 194" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="562" y="199" width="88" height="45" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="606.0" y="227.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">A0/3</text>
+<path d="M513 87 L606 194" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="655" y="199" width="88" height="45" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="699.0" y="227.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">A1/3</text>
+<path d="M606 87 L699 194" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="748" y="199" width="88" height="45" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="792.0" y="227.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">A0/4</text>
+<path d="M699 87 L792 194" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="841" y="199" width="88" height="45" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="885.0" y="227.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">A1/4</text>
+<path d="M792 87 L885 194" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M28 270 L932 270" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="302" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">连线两端都应该是同一成员、同一帧。第三个输出位置的两项属于不同收件人。</text></svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="363" viewBox="0 0 960 363" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="363" fill="#ffffff"/><title>保存钩子与底层存储</title><desc>保存钩子与底层存储</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="31" y="30" width="139" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="100.5" y="60.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">W</text>
+<path d="M100 83 L100 146" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="182" y="30" width="139" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="251.5" y="60.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">X</text>
+<path d="M251 83 L251 146" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="333" y="30" width="139" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="402.5" y="60.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">转置 U</text>
+<path d="M402 83 L478 146" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="484" y="30" width="139" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="553.5" y="60.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">U</text>
+<path d="M553 83 L478 146" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="635" y="30" width="139" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="704.5" y="60.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">正部</text>
+<path d="M704 83 L780 146" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="786" y="30" width="139" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="855.5" y="60.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">正部</text>
+<path d="M855 83 L780 146" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="31" y="154" width="139" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="100.5" y="184.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">4 KiB</text>
+<rect x="182" y="154" width="139" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="251.5" y="184.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">256 KiB</text>
+<rect x="333" y="154" width="290" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="478.0" y="184.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">256 KiB</text>
+<rect x="635" y="154" width="290" height="48" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="780.0" y="184.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">16 MiB</text>
+<rect x="34" y="237" width="587" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="327.5" y="267.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">重放入口仍用到这些输入与投影</text>
+<rect x="635" y="237" width="290" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="780.0" y="267.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">这份可以不跨前向保存</text>
+<path d="M28 309 L932 309" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="341" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">2048 行整表前向。转置和原表指向相同存储，最后两次保存也重合。</text></svg>

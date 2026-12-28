@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="510" viewBox="0 0 960 510" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="510" fill="#ffffff"/><title>阶段等齐的代价与逻辑载荷</title><desc>阶段等齐的代价与逻辑载荷</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M157 343.1525423728814 L873 343.1525423728814" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="148" y="349.1525423728814" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">2,500,000</text>
+<path d="M157 213.91525423728814 L873 213.91525423728814" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="148" y="219.91525423728814" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">2,750,000</text>
+<path d="M157 84.67796610169489 L873 84.67796610169489" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="148" y="90.67796610169489" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">3,000,000</text>
+<path d="M157.0 369 L157.0 375" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="157.0" y="395" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">40,000</text>
+<path d="M336.0 369 L336.0 375" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="336.0" y="395" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">46,000</text>
+<path d="M515.0 369 L515.0 375" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="515.0" y="395" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">52,000</text>
+<path d="M694.0 369 L694.0 375" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="694.0" y="395" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">58,000</text>
+<path d="M873.0 369 L873.0 375" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="873.0" y="395" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">64,000</text>
+<path d="M157 64 L157 369 L873 369" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="50" y="31" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">每段最大入边数之和，含 16 次中间层</text>
+<circle cx="614.7626666666667" cy="106.25077118644066" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="549.7626666666667" y="89.25077118644066" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">weighted</text>
+<circle cx="816.9431666666667" cy="337.08097457627116" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="773.9431666666667" y="318.08097457627116" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">longitude</text>
+<circle cx="251.78050000000002" cy="207.6084745762712" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="239.78050000000002" y="184.6084745762712" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">costcut</text>
+<circle cx="296.3813333333334" cy="307.750313559322" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="295.3813333333334" y="288.750313559322" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">three</text>
+<circle cx="416.6395" cy="340.1878389830508" r="7" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="471.6395" y="347.1878389830508" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">tight</text>
+<text x="504" y="432" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">整轮需要的远端行数</text>
+<path d="M28 456 L932 456" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="488" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两个量都希望小。按总权重切得几乎一样多，逐段等待时却落在图的上方。</text></svg>

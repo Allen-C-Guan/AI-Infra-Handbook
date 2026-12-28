@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="303" viewBox="0 0 960 303" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="303" fill="#ffffff"/><title>固定两端，隔离归约</title><desc>固定两端，隔离归约</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="240" y="21" width="481" height="210" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="480" y="50" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">保留待查的操作</text>
+<rect x="24.0" y="68" width="199.0" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="123.5" y="100.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">特征 × 边权</text>
+<rect x="259.0" y="68" width="199.0" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="358.5" y="100.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">给定消息 X</text>
+<path d="M227.0 94.0 L254.0 94.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="494.0" y="68" width="199.0" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="593.5" y="100.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">行求和</text>
+<path d="M462.0 94.0 L489.0 94.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="729.0" y="68" width="199.0" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="828.5" y="100.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">构造损失</text>
+<path d="M697.0 94.0 L724.0 94.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="24" y="154" width="187" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="117.5" y="186.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">边权梯度</text>
+<rect x="259" y="154" width="187" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="352.5" y="186.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">取回的梯度</text>
+<path d="M254 180 L216 180" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="494" y="154" width="187" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="587.5" y="186.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">给定上游 G</text>
+<path d="M489 180 L451 180" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="729" y="154" width="187" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="822.5" y="186.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">损失的反向</text>
+<path d="M724 180 L686 180" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 249 L932 249" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="281" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">先断开两端。若中间的 X 和 G 已固定，收回的差异就无法归因于损失的平均方式。</text></svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="308" viewBox="0 0 960 308" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="308" fill="#ffffff"/><title>看 NetOutput 的实参</title><desc>看 NetOutput 的实参</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="16" y="75" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">implicit</text>
+<rect x="162" y="11" width="122" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="223.0" y="39.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">Mul</text>
+<path d="M291 33 L329 33" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="335" y="11" width="140" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="405.0" y="39.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">Cast:0</text>
+<path d="M484 32 L511 32 L511 91 L536 91" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="543" y="69" width="185" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="635.5" y="96.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">InplaceIndexAdd</text>
+<path d="M734 91 L775 91" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="781" y="69" width="151" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="856.5" y="96.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">NetOutput</text>
+<text x="856" y="50" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">24 项</text>
+<path d="M28 126 L932 126" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="16" y="202" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">deliver</text>
+<rect x="162" y="138" width="122" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="223.0" y="166.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">Mul</text>
+<path d="M291 160 L329 160" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="335" y="138" width="140" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="405.0" y="166.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">Cast:0</text>
+<path d="M484 159 L511 159 L511 218 L536 218" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="543" y="196" width="185" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="635.5" y="223.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">InplaceIndexAdd</text>
+<path d="M734 218 L775 218" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="781" y="196" width="151" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="856.5" y="223.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">NetOutput</text>
+<path d="M485 159 L853 159 L853 190" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="856" y="145" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">24 项</text>
+<path d="M28 254 L932 254" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="286" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">只画消息的去向，省略归约内部准备。第二份图多一条对外交付边，读的是乘法后那份值。</text></svg>

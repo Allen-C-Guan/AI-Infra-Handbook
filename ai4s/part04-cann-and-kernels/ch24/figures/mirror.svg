@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="306" viewBox="0 0 960 306" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="306" fill="#ffffff"/><title>镜像改变基向量的手性</title><desc>镜像改变基向量的手性</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="231" y="31" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">原来的坐标</text>
+<path d="M231 173 L355 173" fill="none" stroke="#096764" stroke-width="4" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M231 173 L231 72" fill="none" stroke="#315C83" stroke-width="4" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="373" y="179" fill="#096764" text-anchor="middle" font-size="20" font-weight="500">x</text>
+<text x="231" y="62" fill="#315C83" text-anchor="middle" font-size="20" font-weight="500">y</text>
+<circle cx="231" cy="173" r="16" fill="#FFFFFF" stroke="#B04A21" stroke-width="2"/>
+<circle cx="231" cy="173" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="231" y="224" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">x × y 指向纸外</text>
+<text x="714" y="31" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">将 x 取反</text>
+<path d="M714 173 L590 173" fill="none" stroke="#096764" stroke-width="4" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M714 173 L714 72" fill="none" stroke="#315C83" stroke-width="4" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="572" y="179" fill="#096764" text-anchor="middle" font-size="20" font-weight="500">−x</text>
+<text x="714" y="62" fill="#315C83" text-anchor="middle" font-size="20" font-weight="500">y</text>
+<circle cx="714" cy="173" r="16" fill="#FFFFFF" stroke="#B04A21" stroke-width="2"/>
+<path d="M705 182 L723 164" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round"/>
+<path d="M705 164 L723 182" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round"/>
+<text x="714" y="224" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">(−x) × y 指进纸内</text>
+<path d="M480 29 L480 230" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M28 252 L932 252" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="284" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">把单独的 z 极向量拿去照镜子，它仍指向纸外。叉积却反向，还要乘上 −1。</text></svg>

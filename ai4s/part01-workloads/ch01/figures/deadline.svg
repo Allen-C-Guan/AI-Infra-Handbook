@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="451" viewBox="0 0 960 451" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="451" fill="#ffffff"/><title>相同总时长的两个站点</title><desc>相同总时长的两个站点</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="29" y="84" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">甲　原始</text>
+<rect x="190" y="58" width="372.5" height="38" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="376.25" y="82.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">70</text>
+<rect x="564.5" y="58" width="51.5" height="38" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="590.25" y="82.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">10</text>
+<rect x="618.0" y="58" width="158.5" height="38" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="697.25" y="82.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">30</text>
+<rect x="778.5" y="58" width="51.5" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="804.25" y="82.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">10</text>
+<text x="850" y="85" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">120 ms</text>
+<text x="29" y="141" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">甲　模型减半</text>
+<rect x="190" y="115" width="372.5" height="38" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="376.25" y="139.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">70</text>
+<rect x="564.5" y="115" width="51.5" height="38" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="590.25" y="139.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">10</text>
+<rect x="618.0" y="115" width="78.25" height="38" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="657.125" y="139.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">15</text>
+<rect x="698.25" y="115" width="51.5" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="724.0" y="139.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">10</text>
+<text x="850" y="142" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">105 ms</text>
+<text x="29" y="198" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">甲　改善输入</text>
+<rect x="190" y="172" width="238.74999999999997" height="38" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="309.375" y="196.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">45</text>
+<rect x="430.75" y="172" width="51.5" height="38" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="456.5" y="196.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">10</text>
+<rect x="484.25" y="172" width="158.5" height="38" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="563.5" y="196.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">30</text>
+<rect x="644.75" y="172" width="51.5" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="670.5" y="196.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">10</text>
+<text x="850" y="199" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">95 ms</text>
+<text x="29" y="255" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">乙　原始</text>
+<rect x="190" y="229" width="105.0" height="38" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="242.5" y="253.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">20</text>
+<rect x="297.0" y="229" width="51.5" height="38" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="322.75" y="253.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">10</text>
+<rect x="350.5" y="229" width="426.0" height="38" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="563.5" y="253.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">80</text>
+<rect x="778.5" y="229" width="51.5" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="804.25" y="253.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">10</text>
+<text x="850" y="256" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">120 ms</text>
+<text x="29" y="312" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">乙　模型减半</text>
+<rect x="190" y="286" width="105.0" height="38" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="242.5" y="310.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">20</text>
+<rect x="297.0" y="286" width="51.5" height="38" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="322.75" y="310.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">10</text>
+<rect x="350.5" y="286" width="212.0" height="38" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="456.5" y="310.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">40</text>
+<rect x="564.5" y="286" width="51.5" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="590.25" y="310.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">10</text>
+<text x="850" y="313" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">80 ms</text>
+<path d="M725 40 L725 338" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="725" y="30" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">期限 100 ms</text>
+<rect x="146" y="355" width="20" height="15" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="174" y="370" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">输入</text>
+<rect x="324" y="355" width="20" height="15" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="352" y="370" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">构造</text>
+<rect x="502" y="355" width="20" height="15" rx="2" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="530" y="370" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">模型</text>
+<rect x="680" y="355" width="20" height="15" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="708" y="370" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">回送</text>
+<path d="M28 395 L932 395" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="430" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">纸面串行情形。两个站点的原始时间同为 120 ms，模型时间减半只让其中一个按时完成。</text></svg>

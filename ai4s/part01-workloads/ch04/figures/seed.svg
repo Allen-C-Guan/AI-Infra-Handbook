@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="283" viewBox="0 0 960 283" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="283" fill="#ffffff"/><title>成员号和组首</title><desc>成员号和组首</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="27" y="22" width="139" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="96.5" y="52.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">成员 7</text>
+<rect x="215" y="22" width="190" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="310.0" y="52.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">所在组 [7]</text>
+<rect x="447" y="22" width="102" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="498.0" y="52.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">取 7</text>
+<rect x="596" y="22" width="335" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="763.5" y="52.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1099535458949508503</text>
+<path d="M173 46 L206 46" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M413 46 L439 46" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M555 46 L588 46" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="27" y="139" width="139" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="96.5" y="169.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">成员 7</text>
+<rect x="215" y="139" width="190" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="310.0" y="169.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">所在组 [3, 7]</text>
+<rect x="447" y="139" width="102" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="498.0" y="169.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">取 3</text>
+<rect x="596" y="139" width="335" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="763.5" y="169.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">1099531060902995659</text>
+<path d="M173 163 L206 163" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M413 163 L439 163" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M555 163 L588 163" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="766" y="110" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">传给模型随机流设置的候选种子</text>
+<path d="M28 229 L932 229" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="261" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">用成员 7 直接取种子时两次相同。按本版 Runner 的组首规则取，传给函数的输入不同。</text></svg>

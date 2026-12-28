@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="310" viewBox="0 0 960 310" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="310" fill="#ffffff"/><title>拆开二十六条后端事件</title><desc>拆开二十六条后端事件</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="160" y="30" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">last</text>
+<rect x="25" y="40" width="53" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="51.5" y="63.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">分母</text>
+<rect x="83" y="40" width="53" height="36" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="109.5" y="63.25" fill="#FFFFFF" text-anchor="middle" font-size="15" font-weight="600">梯度</text>
+<text x="468" y="30" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">all</text>
+<rect x="333" y="40" width="53" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="359.5" y="63.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">分母</text>
+<rect x="391" y="40" width="53" height="36" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="417.5" y="63.25" fill="#B04A21" text-anchor="middle" font-size="15" font-weight="600">广播</text>
+<rect x="449" y="40" width="53" height="36" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="475.5" y="63.25" fill="#B04A21" text-anchor="middle" font-size="15" font-weight="600">广播</text>
+<rect x="507" y="40" width="53" height="36" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="533.5" y="63.25" fill="#FFFFFF" text-anchor="middle" font-size="15" font-weight="600">梯度</text>
+<rect x="565" y="40" width="53" height="36" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="591.5" y="63.25" fill="#FFFFFF" text-anchor="middle" font-size="15" font-weight="600">梯度</text>
+<text x="776" y="30" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">back_only</text>
+<rect x="641" y="40" width="53" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="667.5" y="63.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">分母</text>
+<rect x="699" y="40" width="53" height="36" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="725.5" y="63.25" fill="#FFFFFF" text-anchor="middle" font-size="15" font-weight="600">梯度</text>
+<rect x="757" y="40" width="53" height="36" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="783.5" y="63.25" fill="#FFFFFF" text-anchor="middle" font-size="15" font-weight="600">梯度</text>
+<text x="160" y="106" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">all</text>
+<rect x="25" y="116" width="53" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="51.5" y="139.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">分母</text>
+<rect x="83" y="116" width="53" height="36" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="109.5" y="139.25" fill="#FFFFFF" text-anchor="middle" font-size="15" font-weight="600">梯度</text>
+<rect x="141" y="116" width="53" height="36" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="167.5" y="139.25" fill="#FFFFFF" text-anchor="middle" font-size="15" font-weight="600">梯度</text>
+<text x="468" y="106" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">back_only</text>
+<rect x="333" y="116" width="53" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="359.5" y="139.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">分母</text>
+<rect x="391" y="116" width="53" height="36" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="417.5" y="139.25" fill="#FFFFFF" text-anchor="middle" font-size="15" font-weight="600">梯度</text>
+<rect x="449" y="116" width="53" height="36" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="475.5" y="139.25" fill="#FFFFFF" text-anchor="middle" font-size="15" font-weight="600">梯度</text>
+<text x="776" y="106" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">last</text>
+<rect x="641" y="116" width="53" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="667.5" y="139.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">分母</text>
+<rect x="699" y="116" width="53" height="36" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="725.5" y="139.25" fill="#FFFFFF" text-anchor="middle" font-size="15" font-weight="600">梯度</text>
+<text x="160" y="182" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">back_only</text>
+<rect x="25" y="192" width="53" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="51.5" y="215.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">分母</text>
+<rect x="83" y="192" width="53" height="36" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="109.5" y="215.25" fill="#FFFFFF" text-anchor="middle" font-size="15" font-weight="600">梯度</text>
+<rect x="141" y="192" width="53" height="36" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="167.5" y="215.25" fill="#FFFFFF" text-anchor="middle" font-size="15" font-weight="600">梯度</text>
+<text x="468" y="182" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">all</text>
+<rect x="333" y="192" width="53" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="359.5" y="215.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">分母</text>
+<rect x="391" y="192" width="53" height="36" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="417.5" y="215.25" fill="#FFFFFF" text-anchor="middle" font-size="15" font-weight="600">梯度</text>
+<rect x="449" y="192" width="53" height="36" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="475.5" y="215.25" fill="#FFFFFF" text-anchor="middle" font-size="15" font-weight="600">梯度</text>
+<text x="776" y="182" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">last</text>
+<rect x="641" y="192" width="53" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="667.5" y="215.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">分母</text>
+<rect x="699" y="192" width="53" height="36" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="725.5" y="215.25" fill="#FFFFFF" text-anchor="middle" font-size="15" font-weight="600">梯度</text>
+<path d="M28 256 L932 256" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="288" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第一套，按从左到右、从上到下读。分母 9 次，梯度 15 次，广播 2 次。</text></svg>

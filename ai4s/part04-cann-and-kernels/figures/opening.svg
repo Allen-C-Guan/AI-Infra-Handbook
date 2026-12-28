@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="297" viewBox="0 0 960 297" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="297" fill="#ffffff"/><title>从一个 4 字节的数到一个完整请求</title><desc>从一个 4 字节的数到一个完整请求</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="84" y="58" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">看地址</text>
+<rect x="172.0" y="26" width="171.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="257.5" y="57.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">4 B</text>
+<rect x="367.0" y="26" width="171.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="452.5" y="57.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">37 个数</text>
+<path d="M347.0 50.0 L362.0 50.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="562.0" y="26" width="171.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="647.5" y="57.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">紧排 148 B</text>
+<path d="M542.0 50.0 L557.0 50.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="757.0" y="26" width="171.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="842.5" y="57.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">本地 160 B</text>
+<path d="M737.0 50.0 L752.0 50.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="84" y="130" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">看工作</text>
+<rect x="172.0" y="98" width="171.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="257.5" y="129.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">传感器</text>
+<rect x="367.0" y="98" width="171.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="452.5" y="129.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">两份贡献</text>
+<path d="M347.0 122.0 L362.0 122.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="562.0" y="98" width="171.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="647.5" y="129.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">格点处理</text>
+<path d="M542.0 122.0 L557.0 122.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="757.0" y="98" width="171.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="842.5" y="129.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">原序读回</text>
+<path d="M737.0 122.0 L752.0 122.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="84" y="202" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">看时间</text>
+<rect x="172.0" y="170" width="171.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="257.5" y="201.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">提交</text>
+<rect x="367.0" y="170" width="171.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="452.5" y="201.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">设备执行</text>
+<path d="M347.0 194.0 L362.0 194.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="562.0" y="170" width="171.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="647.5" y="201.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">消费者读取</text>
+<path d="M542.0 194.0 L557.0 194.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="757.0" y="170" width="171.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="842.5" y="201.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">允许交还</text>
+<path d="M737.0 194.0 L752.0 194.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 246 L932 246" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="480" y="278" fill="#445E6B" text-anchor="middle" font-size="20" font-weight="500">同一条消息画三次。改动一处，沿另外两条线检查遗漏的代价。</text></svg>

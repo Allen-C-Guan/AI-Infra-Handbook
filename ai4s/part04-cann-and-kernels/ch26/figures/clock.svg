@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="421" viewBox="0 0 960 421" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="421" fill="#ffffff"/><title>先换对手，再加梯度</title><desc>先换对手，再加梯度</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="26" y="15" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="54" y="30" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">只交输出</text>
+<rect x="238" y="15" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="266" y="30" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">再交输入梯度</text>
+<text x="932" y="30" fill="#445E6B" text-anchor="end" font-size="18" font-weight="400">完成时间 · μs</text>
+<text x="25" y="98" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">按行加回</text>
+<rect x="201" y="49" width="465.60267219534666" height="27" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="678.6026721953467" y="69" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">340.84</text>
+<rect x="201" y="93" width="593.0" height="27" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="806.0" y="113" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">434.10</text>
+<text x="25" y="203" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">整图独占</text>
+<rect x="201" y="154" width="94.91278507256393" height="27" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="307.9127850725639" y="174" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">69.48</text>
+<rect x="201" y="198" width="354.9667127390003" height="27" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="567.9667127390003" y="218" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">259.85</text>
+<text x="25" y="308" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">共享矩阵</text>
+<rect x="201" y="259" width="104.76196728864316" height="27" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="317.7619672886432" y="279" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">76.69</text>
+<rect x="201" y="303" width="217.66556093066114" height="27" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="430.6655609306612" y="323" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">159.34</text>
+<path d="M28 367 L932 367" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="399" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">2048 份偏斜输入。加上反向后，后三个数字要在相同交付条件下比较。</text></svg>

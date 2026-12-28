@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="249" viewBox="0 0 960 249" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="249" fill="#ffffff"/><title>显式公式更快的轮数</title><desc>显式公式更快的轮数</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="15" y="39" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">进程一　FX</text>
+<rect x="195" y="13" width="612" height="34" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="195" y="13" width="600" height="34" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="883" y="38" fill="#142F40" text-anchor="middle" font-size="21" font-weight="600">50 / 51</text>
+<text x="15" y="94" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">进程一　编译后</text>
+<rect x="195" y="68" width="612" height="34" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="195" y="68" width="348" height="34" rx="4" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="883" y="93" fill="#142F40" text-anchor="middle" font-size="21" font-weight="600">29 / 51</text>
+<text x="15" y="158" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">进程二　FX</text>
+<rect x="195" y="132" width="612" height="34" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="195" y="132" width="612" height="34" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="883" y="157" fill="#142F40" text-anchor="middle" font-size="21" font-weight="600">51 / 51</text>
+<text x="15" y="213" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">进程二　编译后</text>
+<rect x="195" y="187" width="612" height="34" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="195" y="187" width="276" height="34" rx="4" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="883" y="212" fill="#142F40" text-anchor="middle" font-size="21" font-weight="600">23 / 51</text>
+<path d="M501.0 1 L501.0 234" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/></svg>

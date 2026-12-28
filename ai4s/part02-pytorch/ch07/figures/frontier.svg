@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="484" viewBox="0 0 960 484" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="484" fill="#ffffff"/><title>交叉实验的时间与存储</title><desc>交叉实验的时间与存储</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M116 325.0 L871 325.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="107" y="331.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">2</text>
+<path d="M116 260.0 L871 260.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="107" y="266.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">3</text>
+<path d="M116 195.0 L871 195.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="107" y="201.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">4</text>
+<path d="M116 130.0 L871 130.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="107" y="136.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">5</text>
+<path d="M116 65.0 L871 65.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="107" y="71.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">6</text>
+<path d="M143.96296296296296 338 L143.96296296296296 344" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="143.96296296296296" y="364" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">100</text>
+<path d="M283.77777777777777 338 L283.77777777777777 344" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="283.77777777777777" y="364" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">150</text>
+<path d="M423.5925925925926 338 L423.5925925925926 344" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="423.5925925925926" y="364" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">200</text>
+<path d="M580.1851851851852 338 L580.1851851851852 344" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="580.1851851851852" y="364" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">256</text>
+<path d="M703.2222222222222 338 L703.2222222222222 344" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="703.2222222222222" y="364" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">300</text>
+<path d="M843.0370370370371 338 L843.0370370370371 344" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="843.0370370370371" y="364" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">350</text>
+<path d="M116 52 L116 338 L871 338" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M580.1851851851852 46 L580.1851851851852 345" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<circle cx="267.19661458333337" cy="83.16273333333336" r="7" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="267.19661458333337" y="69.16273333333336" fill="#315C83" text-anchor="middle" font-size="17" font-weight="500">40</text>
+<circle cx="408.19111689814815" cy="173.31383333333335" r="7" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="408.19111689814815" y="159.31383333333335" fill="#315C83" text-anchor="middle" font-size="17" font-weight="500">54</text>
+<circle cx="508.90147569444446" cy="173.08741666666666" r="7" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="508.90147569444446" y="159.08741666666666" fill="#315C83" text-anchor="middle" font-size="17" font-weight="500">64</text>
+<circle cx="301.2546296296296" cy="257.1339333333333" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="301.2546296296296" y="282.1339333333333" fill="#096764" text-anchor="middle" font-size="17" font-weight="500">40</text>
+<circle cx="451.7303240740741" cy="295.5890166666667" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="451.7303240740741" y="320.5890166666667" fill="#096764" text-anchor="middle" font-size="17" font-weight="500">54</text>
+<circle cx="559.212962962963" cy="296.7982333333333" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="559.212962962963" y="321.7982333333333" fill="#096764" text-anchor="middle" font-size="17" font-weight="500">64</text>
+<circle cx="427.96180555555554" cy="263.2318" r="7" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="427.96180555555554" y="249.23180000000002" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="500">40</text>
+<circle cx="622.7850115740741" cy="299.4329" r="7" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="622.7850115740741" y="285.4329" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="500">54</text>
+<circle cx="761.9444444444445" cy="300.73918333333336" r="7" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="761.9444444444445" y="286.73918333333336" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="500">64</text>
+<text x="580.1851851851852" y="31" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">256 KiB</text>
+<rect x="116" y="397" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="144" y="412" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">原始反向</text>
+<rect x="398" y="397" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="426" y="412" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">分别投影</text>
+<rect x="680" y="397" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="708" y="412" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">打包投影</text>
+<text x="30" y="461" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">横轴为保留量 KiB，纵轴为 ms，数字是块宽。整批超出横轴范围。JVP 无可比容量。</text></svg>

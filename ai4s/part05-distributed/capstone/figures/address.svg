@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="329" viewBox="0 0 960 329" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="329" fill="#ffffff"/><title>从 2 号出发，交给 1 号</title><desc>从 2 号出发，交给 1 号</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="22" y="44" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">旧主人 · 2 号</text>
+<text x="22" y="107" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">发方的四个包</text>
+<text x="22" y="170" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">收方的四个包</text>
+<text x="22" y="233" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">新主人 · 1 号</text>
+<rect x="185.0" y="13" width="88.33333333333333" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="229.16666666666666" y="42.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">行 0</text>
+<rect x="278.3333333333333" y="13" width="88.33333333333333" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="322.5" y="42.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">行 1</text>
+<rect x="371.66666666666663" y="13" width="88.33333333333333" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="415.8333333333333" y="42.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">行 2</text>
+<rect x="465.0" y="13" width="88.33333333333333" height="47" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="509.1666666666667" y="42.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">行 3</text>
+<rect x="558.3333333333333" y="13" width="88.33333333333333" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="602.4999999999999" y="42.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">行 4</text>
+<rect x="651.6666666666666" y="13" width="88.33333333333333" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="695.8333333333333" y="42.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">其余行</text>
+<text x="762" y="44" fill="#B04A21" text-anchor="start" font-size="19" font-weight="600">偏移 10</text>
+<rect x="185.0" y="76" width="135.0" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="252.5" y="105.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">给 0 号 · 27</text>
+<rect x="325.0" y="76" width="135.0" height="47" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="392.5" y="105.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">给 1 号 · 18</text>
+<rect x="465.0" y="76" width="135.0" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="532.5" y="105.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">给 2 号 · 18</text>
+<rect x="605.0" y="76" width="135.0" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="672.5" y="105.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">给 3 号 · 18</text>
+<text x="762" y="107" fill="#B04A21" text-anchor="start" font-size="19" font-weight="600">偏移 28</text>
+<rect x="185.0" y="139" width="135.0" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="252.5" y="168.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">来自 0 号</text>
+<rect x="325.0" y="139" width="135.0" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="392.5" y="168.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">来自 1 号</text>
+<rect x="465.0" y="139" width="135.0" height="47" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="532.5" y="168.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">来自 2 号</text>
+<rect x="605.0" y="139" width="135.0" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="672.5" y="168.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">来自 3 号</text>
+<text x="762" y="170" fill="#B04A21" text-anchor="start" font-size="19" font-weight="600">偏移 37</text>
+<rect x="185.0" y="202" width="135.0" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="252.5" y="231.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">列 0–2</text>
+<rect x="325.0" y="202" width="135.0" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="392.5" y="231.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">列 3–5</text>
+<rect x="465.0" y="202" width="135.0" height="47" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="532.5" y="231.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">列 6–8</text>
+<rect x="605.0" y="202" width="135.0" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="672.5" y="231.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">列 9–11</text>
+<text x="762" y="233" fill="#B04A21" text-anchor="start" font-size="19" font-weight="600">偏移 7</text>
+<path d="M28 277 L932 277" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="307" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">通道 0，行 3，列 7。按包画出顺序，宽度不表示长度。偏移按元素计。</text></svg>

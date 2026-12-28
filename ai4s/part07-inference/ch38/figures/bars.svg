@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="359" viewBox="0 0 960 359" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="359" fill="#ffffff"/><title>单卡 32 列八步</title><desc>单卡 32 列八步</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="36" y="42" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">direct</text>
+<rect x="187" y="22" width="174.58961" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="371.58961" y="41" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">172.861</text>
+<text x="36" y="86" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">adapt</text>
+<rect x="187" y="66" width="178.81141" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="375.81141" y="85" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">177.041</text>
+<text x="36" y="130" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">copy</text>
+<rect x="187" y="110" width="481.63062" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="678.63062" y="129" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">476.862</text>
+<text x="36" y="174" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">split</text>
+<rect x="187" y="154" width="615.26473" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="812.26473" y="173" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">609.173</text>
+<text x="36" y="218" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">whole</text>
+<rect x="187" y="198" width="118.5134" height="24" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="315.5134" y="217" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">117.340</text>
+<text x="36" y="262" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">runner</text>
+<rect x="187" y="242" width="115.1804" height="24" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="312.1804" y="261" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">114.040</text>
+<path d="M28 305 L932 305" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="337" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">同步完成用时中位数，单位微秒。橙色两条使用同一份录制计划。</text></svg>

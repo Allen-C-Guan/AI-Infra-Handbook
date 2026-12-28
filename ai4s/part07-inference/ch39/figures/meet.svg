@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="303" viewBox="0 0 960 303" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="303" fill="#ffffff"/><title>同一点两份历史</title><desc>同一点两份历史</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<circle cx="130" cy="207" r="21" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="130" y="213" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="500">6</text>
+<circle cx="818" cy="54" r="21" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="818" y="60" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="500">9</text>
+<path d="M158 207 L438 130" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M520 130 L786 54" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<circle cx="130" cy="54" r="21" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="130" y="60" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="500">10</text>
+<circle cx="818" cy="207" r="21" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="818" y="213" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="500">7</text>
+<path d="M158 54 L438 130" fill="none" stroke="#315C83" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M520 130 L786 207" fill="none" stroke="#315C83" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<circle cx="480" cy="130" r="29" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="480" y="137" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="500">8</text>
+<text x="265" y="211" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">v = 2</text>
+<text x="265" y="55" fill="#315C83" text-anchor="middle" font-size="19" font-weight="500">v = −2</text>
+<path d="M28 249 L932 249" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="281" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">下一步只保留原有趋势的一半。位于同一点的两份工作仍会走到不同位置。</text></svg>

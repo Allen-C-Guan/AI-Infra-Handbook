@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="338" viewBox="0 0 960 338" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="338" fill="#ffffff"/><title>两种工作划分</title><desc>两种工作划分</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="22" y="88" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">按标量</text>
+<rect x="156" y="60" width="69" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="190.5" y="86.6" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">0</text>
+<rect x="230" y="60" width="69" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="264.5" y="86.6" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">4</text>
+<rect x="304" y="60" width="69" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="338.5" y="86.6" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">8</text>
+<rect x="378" y="60" width="69" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="412.5" y="86.6" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">12</text>
+<rect x="452" y="60" width="69" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="486.5" y="86.6" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">16</text>
+<rect x="526" y="60" width="69" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="560.5" y="86.6" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">20</text>
+<rect x="600" y="60" width="69" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="634.5" y="86.6" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">24</text>
+<rect x="674" y="60" width="69" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="708.5" y="86.6" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">28</text>
+<rect x="748" y="60" width="69" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="782.5" y="86.6" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">32</text>
+<rect x="822" y="60" width="69" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="856.5" y="86.6" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">36</text>
+<text x="510" y="134" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">相邻位置相差 4 B</text>
+<text x="22" y="202" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">固定列</text>
+<rect x="156" y="174" width="69" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="190.5" y="200.6" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">0</text>
+<rect x="230" y="174" width="69" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="264.5" y="200.6" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">148</text>
+<rect x="304" y="174" width="69" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="338.5" y="200.6" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">296</text>
+<rect x="378" y="174" width="69" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="412.5" y="200.6" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">444</text>
+<rect x="452" y="174" width="69" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="486.5" y="200.6" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">592</text>
+<rect x="526" y="174" width="69" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="560.5" y="200.6" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">740</text>
+<rect x="600" y="174" width="69" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="634.5" y="200.6" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">888</text>
+<rect x="674" y="174" width="69" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="708.5" y="200.6" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">1036</text>
+<rect x="748" y="174" width="69" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="782.5" y="200.6" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">1184</text>
+<rect x="822" y="174" width="69" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="856.5" y="200.6" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">1332</text>
+<text x="510" y="248" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">相邻位置相差 148 B</text>
+<text x="514" y="31" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">每位工作者的输入字节偏移，取前十人</text>
+<path d="M28 284 L932 284" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="316" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">把同时访问的方向从列换到消息，就有了按目标合并的机会，也改变了读地址。</text></svg>

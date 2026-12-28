@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="297" viewBox="0 0 960 297" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="297" fill="#ffffff"/><title>成对试探</title><desc>成对试探</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="27" y="88" width="139" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="96.5" y="118.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">出发点 y</text>
+<rect x="221.0" y="16" width="202.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="322.0" y="46.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">求 k1</text>
+<rect x="459.0" y="16" width="202.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="560.0" y="46.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">初估位置</text>
+<path d="M427.0 40.0 L454.0 40.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="697.0" y="16" width="202.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="798.0" y="46.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">求 k2</text>
+<path d="M665.0 40.0 L692.0 40.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="221.0" y="149" width="202.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="322.0" y="179.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">取平均速度</text>
+<rect x="459.0" y="149" width="202.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="560.0" y="179.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">从原 y 出发</text>
+<path d="M427.0 173.0 L454.0 173.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="697.0" y="149" width="202.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="798.0" y="179.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">第二份估计</text>
+<path d="M665.0 173.0 L692.0 173.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M171 110 L192 110 L192 39 L215 39" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M800 69 L800 109 L320 109 L320 144" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M102 141 L102 222 L560 222 L560 200" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M28 243 L932 243" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="275" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第二次求变化率用第一份估计。第二份估计的原点没有变。</text></svg>

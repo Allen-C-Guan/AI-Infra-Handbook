@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="346" viewBox="0 0 960 346" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="346" fill="#ffffff"/><title>一次申请与分九次申请</title><desc>一次申请与分九次申请</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="19" y="103" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">显式连续化</text>
+<rect x="180" y="100" width="723" height="41" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="541.5" y="127.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">输出　8064 B</text>
+<rect x="180" y="56" width="723" height="39" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="541.5" y="82.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">一次 13824 B</text>
+<text x="19" y="223" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">直接传视图</text>
+<rect x="180" y="220" width="723" height="41" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="541.5" y="247.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">输出　8064 B</text>
+<rect x="180" y="176" width="74" height="39" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="217.0" y="201.1" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">1536</text>
+<rect x="261" y="176" width="74" height="39" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="298.0" y="201.1" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">1536</text>
+<rect x="342" y="176" width="74" height="39" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="379.0" y="201.1" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">1536</text>
+<rect x="423" y="176" width="74" height="39" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="460.0" y="201.1" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">1536</text>
+<rect x="504" y="176" width="74" height="39" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="541.0" y="201.1" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">1536</text>
+<rect x="585" y="176" width="74" height="39" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="622.0" y="201.1" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">1536</text>
+<rect x="666" y="176" width="74" height="39" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="703.0" y="201.1" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">1536</text>
+<rect x="747" y="176" width="74" height="39" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="784.0" y="201.1" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">1536</text>
+<rect x="828" y="176" width="74" height="39" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="865.0" y="201.1" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">1536</text>
+<text x="537" y="30" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">从左至右看同一轮的重叠关系，横向并非时长</text>
+<path d="M28 292 L932 292" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="324" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">下排每份输入使用后立即释放。峰值只需叠加一份 1536 B。</text></svg>

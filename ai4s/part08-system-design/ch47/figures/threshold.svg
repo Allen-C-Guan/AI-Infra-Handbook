@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="320" fill="#ffffff"/><title>主试验与副本分开</title><desc>主试验与副本分开</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="27" y="77" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">第一组</text>
+<rect x="187" y="57" width="534.7801530866956" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="731.7801530866956" y="76" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">5.09 %</text>
+<text x="27" y="140" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">第二组</text>
+<rect x="187" y="120" width="304.2174146785445" height="24" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="501.2174146785445" y="139" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">2.90 %</text>
+<text x="27" y="203" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">另起副本</text>
+<rect x="187" y="183" width="570.1285565338104" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="767.1285565338104" y="202" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">5.43 %</text>
+<path d="M712 34 L712 245" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="712" y="26" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">5 % 线</text>
+<path d="M28 266 L932 266" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="298" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">图重放相对相同调度的缩短。不能把第二组和副本互换。</text></svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="402" viewBox="0 0 960 402" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="402" fill="#ffffff"/><title>建表时间除以原版时间</title><desc>建表时间除以原版时间</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="102.0" y="25" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="130.0" y="40" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">只换分组</text>
+<rect x="368.6666666666667" y="25" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="396.6666666666667" y="40" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">只换行边界</text>
+<rect x="635.3333333333334" y="25" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="663.3333333333334" y="40" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">同时换</text>
+<path d="M95 291.0 L907 291.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="86" y="297.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M95 234.5 L907 234.5" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="86" y="240.5" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0.4</text>
+<path d="M95 178.0 L907 178.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="86" y="184.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0.8</text>
+<path d="M95 149.75 L907 149.75" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="86" y="155.75" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">1</text>
+<path d="M95 121.50000000000003 L907 121.50000000000003" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="86" y="127.50000000000003" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">1.2</text>
+<path d="M95 65.0 L907 65.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="86" y="71.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">1.6</text>
+<path d="M95 65 L95 291 L907 291" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M95 149.75 L907 149.75" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="95.0" y="322" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">128</text>
+<text x="365.6666666666667" y="322" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">1024</text>
+<text x="636.3333333333334" y="322" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">16384</text>
+<text x="907.0" y="322" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">65536</text>
+<path d="M95.0 117.56405711000383 L365.6666666666667 157.19614197530865 L636.3333333333334 245.5443953265163 L907.0 259.1418548807067" fill="none" stroke="#315C83" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="95.0" cy="117.56405711000383" r="5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="365.6666666666667" cy="157.19614197530865" r="5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="636.3333333333334" cy="245.5443953265163" r="5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="907.0" cy="259.1418548807067" r="5" fill="#315C83" stroke="none" stroke-width="2"/>
+<path d="M95.0 113.77429091605978 L365.6666666666667 128.52413580246915 L636.3333333333334 161.32442827346892 L907.0 168.84396397091442" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="95.0" cy="113.77429091605978" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="365.6666666666667" cy="128.52413580246915" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="636.3333333333334" cy="161.32442827346892" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="907.0" cy="168.84396397091442" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<path d="M95.0 84.37202152804394 L365.6666666666667 135.4820061728395 L636.3333333333334 256.65084074716674 L907.0 275.12841147993134" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="95.0" cy="84.37202152804394" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="365.6666666666667" cy="135.4820061728395" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="636.3333333333334" cy="256.65084074716674" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="907.0" cy="275.12841147993134" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<path d="M28 348 L932 348" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="380" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">横轴为点数，按四档排开。纵轴是同档时间比。虚线为 1，低于虚线才有节省。</text></svg>

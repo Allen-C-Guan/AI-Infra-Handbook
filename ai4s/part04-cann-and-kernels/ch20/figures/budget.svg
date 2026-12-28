@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="304" viewBox="0 0 960 304" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="304" fill="#ffffff"/><title>留给交接的成本上限</title><desc>留给交接的成本上限</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="27" y="60" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">整行原序</text>
+<rect x="166" y="32" width="750.6800000000001" height="45" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="541.34" y="61.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">98 格</text>
+<text x="27" y="133" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">按 32 切</text>
+<rect x="166" y="105" width="283.42" height="45" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="307.71000000000004" y="134.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">37 格</text>
+<rect x="449.42" y="105" width="467.26" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="683.05" y="134.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">最多再用 61 格</text>
+<text x="27" y="206" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">按 35 切</text>
+<rect x="166" y="178" width="268.1" height="45" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="300.05" y="207.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">35 格</text>
+<rect x="434.1" y="178" width="482.58" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="675.39" y="207.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">最多再用 63 格</text>
+<path d="M28 250 L932 250" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="282" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">只要第一阶段本身比预计的贵，能留给最后一次归并的时间就会减少。</text></svg>

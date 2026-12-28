@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="395" viewBox="0 0 960 395" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="395" fill="#ffffff"/><title>排序后合并</title><desc>排序后合并</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="182" y="27" width="98" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="231.0" y="56.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">71</text>
+<rect x="182" y="142" width="98" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="231.0" y="171.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">71</text>
+<path d="M231 77 L231 136" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M231 191 L262 258" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="306" y="27" width="98" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="355.0" y="56.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">73</text>
+<rect x="306" y="142" width="98" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="355.0" y="171.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">79</text>
+<path d="M479 77 L355 136" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M355 191 L262 258" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="430" y="27" width="98" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="479.0" y="56.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">79</text>
+<rect x="430" y="142" width="98" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="479.0" y="171.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">83</text>
+<path d="M603 77 L479 136" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M479 191 L403 258" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="554" y="27" width="98" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="603.0" y="56.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">83</text>
+<rect x="554" y="142" width="98" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="603.0" y="171.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">89</text>
+<path d="M727 77 L603 136" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M603 191 L544 258" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="678" y="27" width="98" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="727.0" y="56.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">89</text>
+<rect x="678" y="142" width="98" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="727.0" y="171.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">97</text>
+<path d="M851 77 L727 136" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M727 191 L685 258" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="802" y="27" width="98" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="851.0" y="56.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">97</text>
+<rect x="802" y="142" width="98" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="851.0" y="171.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">73</text>
+<path d="M355 77 L851 136" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M851 191 L826 258" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="204" y="264" width="116" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="262.0" y="294.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">槽 0　1</text>
+<rect x="345" y="264" width="116" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="403.0" y="294.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">槽 1　4</text>
+<rect x="486" y="264" width="116" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="544.0" y="294.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">槽 2　0</text>
+<rect x="627" y="264" width="116" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="685.0" y="294.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">槽 3　3</text>
+<rect x="768" y="264" width="116" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="826.0" y="294.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">槽 4　−2</text>
+<text x="23" y="55" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">原边标识</text>
+<text x="23" y="171" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">排序后标识</text>
+<text x="23" y="296" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">合成槽值</text>
+<path d="M28 341 L932 341" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="373" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">71 和 79 都指向槽 0。排序可以用逆置换还原，合并还要知道各条边属于哪个槽。</text></svg>

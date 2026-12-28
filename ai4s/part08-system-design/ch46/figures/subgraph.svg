@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="318" viewBox="0 0 960 318" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="318" fill="#ffffff"/><title>直接调用领先的那一项，换成交付入口便会落后。</title><desc>直接调用领先的那一项，换成交付入口便会落后。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="174.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">512 份偏斜</text>
+<text x="476.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">前向微秒</text>
+<text x="778.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">前反向微秒</text>
+<rect x="26" y="72" width="296.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="174.0" y="102.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">直接整行</text>
+<rect x="328.0" y="72" width="296.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="102.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">98.261</text>
+<rect x="630.0" y="72" width="296.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="778.0" y="102.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">463.383</text>
+<rect x="26" y="132" width="296.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="174.0" y="162.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">库与适配</text>
+<rect x="328.0" y="132" width="296.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">113.890</text>
+<rect x="630.0" y="132" width="296.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="778.0" y="162.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">354.251</text>
+<rect x="26" y="192" width="296.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="174.0" y="222.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">路由后</text>
+<rect x="328.0" y="192" width="296.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="222.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">143.990</text>
+<rect x="630.0" y="192" width="296.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="778.0" y="222.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">592.353</text>
+<path d="M28 264 L932 264" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="296" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">直接调用领先的那一项，换成交付入口便会落后。</text></svg>

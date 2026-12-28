@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="299" viewBox="0 0 960 299" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="299" fill="#ffffff"/><title>把终点交给消费者决定</title><desc>把终点交给消费者决定</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="150.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">交付次序</text>
+<rect x="23" y="57" width="256" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="151.0" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">只交原输出</text>
+<rect x="23" y="116" width="256" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="151.0" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">bko 连续</text>
+<rect x="23" y="175" width="256" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="151.0" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">obk 连续</text>
+<text x="389.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">固定 L，μs</text>
+<rect x="286" y="57" width="208" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="390.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">81.24</text>
+<rect x="286" y="116" width="208" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="390.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">87.32</text>
+<rect x="286" y="175" width="208" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="390.0" y="204.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">80.54</text>
+<text x="604.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">固定 R，μs</text>
+<rect x="501" y="57" width="208" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="605.0" y="86.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">78.31</text>
+<rect x="501" y="116" width="208" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="605.0" y="145.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">79.18</text>
+<rect x="501" y="175" width="208" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="605.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">90.75</text>
+<text x="822.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">额外转置</text>
+<rect x="716" y="57" width="214" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="823.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">未追加</text>
+<rect x="716" y="116" width="214" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="823.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">L 追加</text>
+<rect x="716" y="175" width="214" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="823.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">R 追加</text>
+<path d="M28 245 L932 245" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="277" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">950DT 第一份 main。深绿为同一行中时间中位数更低的候选。</text></svg>

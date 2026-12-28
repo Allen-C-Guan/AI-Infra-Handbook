@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="382" viewBox="0 0 960 382" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="382" fill="#ffffff"/><title>同样的图，三个请求</title><desc>同样的图，三个请求</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="25" y="70" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">backward()</text>
+<rect x="202" y="38" width="151" height="54" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="277.5" y="71.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">sum</text>
+<path d="M358 65 L387 65" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="391" y="38" width="151" height="54" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="466.5" y="71.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">left + right</text>
+<path d="M547 65 L576 65" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="580" y="38" width="151" height="54" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="655.5" y="71.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">shared</text>
+<path d="M736 65 L765 65" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="769" y="38" width="151" height="54" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="844.5" y="71.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">leaf</text>
+<text x="25" y="170" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">grad(L, x)</text>
+<rect x="202" y="138" width="151" height="54" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="277.5" y="171.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">sum</text>
+<path d="M358 165 L387 165" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="391" y="138" width="151" height="54" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="466.5" y="171.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">left + right</text>
+<path d="M547 165 L576 165" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="580" y="138" width="151" height="54" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="655.5" y="171.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">shared</text>
+<path d="M736 165 L765 165" fill="none" stroke="#B04A21" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="769" y="138" width="151" height="54" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="844.5" y="171.3" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="600">leaf</text>
+<circle cx="751" cy="165" r="21" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="751" y="171" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="500">44</text>
+<text x="25" y="270" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">grad(L, h)</text>
+<rect x="202" y="238" width="151" height="54" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="277.5" y="271.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">sum</text>
+<path d="M358 265 L387 265" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="391" y="238" width="151" height="54" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="466.5" y="271.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">left + right</text>
+<path d="M547 265 L576 265" fill="none" stroke="#B04A21" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="580" y="238" width="151" height="54" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="655.5" y="271.3" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="600">shared</text>
+<circle cx="562" cy="265" r="21" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="562" y="271" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="500">11</text>
+<path d="M736 265 L765 265" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="769" y="238" width="151" height="54" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="844.5" y="271.3" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="600">leaf</text>
+<rect x="83" y="337" width="20" height="15" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="111" y="352" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">执行反向规则</text>
+<rect x="366" y="337" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="394" y="352" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">请求在入口取得结果</text>
+<rect x="715" y="337" width="20" height="15" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="743" y="352" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">不再执行</text></svg>

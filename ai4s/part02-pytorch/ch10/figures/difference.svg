@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="319" viewBox="0 0 960 319" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="319" fill="#ffffff"/><title>固定上游，扰动消息 1 的第一项</title><desc>固定上游，扰动消息 1 的第一项</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="24" y="21" width="140" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="94.0" y="50.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">3 − h</text>
+<path d="M171 44 L217 44" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="224" y="21" width="184" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="316.0" y="50.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">30 + 3h</text>
+<path d="M413 44 L451 44 L451 87 L488 87" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="24" y="107" width="140" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="94.0" y="136.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">3 + h</text>
+<path d="M171 130 L217 130" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="224" y="107" width="184" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="316.0" y="136.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">30 − 3h</text>
+<path d="M413 130 L451 130 L451 87 L488 87" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="497" y="63" width="204" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="599.0" y="93.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">差值除以 2h</text>
+<path d="M707 87 L766 87" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="774" y="63" width="149" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="848.5" y="95.05" fill="#FFFFFF" text-anchor="middle" font-size="23" font-weight="600">−3</text>
+<rect x="24.0" y="195" width="199.0" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="123.5" y="226.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">原消息与 G</text>
+<rect x="259.0" y="195" width="199.0" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="358.5" y="226.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">已登记的反向</text>
+<path d="M227.0 220.0 L254.0 220.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="494.0" y="195" width="199.0" height="50" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="593.5" y="226.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">第二行第一项</text>
+<path d="M462.0 220.0 L489.0 220.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="729.0" y="195" width="199.0" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="828.5" y="226.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">−6</text>
+<path d="M697.0 220.0 L724.0 220.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 265 L932 265" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="297" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">上面只调用两次前向。下面没有扰动真实输入。二者针对的是同一个局部斜率。</text></svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="411" viewBox="0 0 960 411" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="411" fill="#ffffff"/><title>重复使用同一组 worker</title><desc>重复使用同一组 worker</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M94 309.0 L880 309.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="85" y="315.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M94 246.5 L880 246.5" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="85" y="252.5" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">6</text>
+<path d="M94 184.0 L880 184.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="85" y="190.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">12</text>
+<path d="M94 121.5 L880 121.5" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="85" y="127.5" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">18</text>
+<path d="M94 59.0 L880 59.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="85" y="65.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">24</text>
+<path d="M95.965 309 L95.965 315" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="95.965" y="335" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">1</text>
+<path d="M290.5 309 L290.5 315" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="290.5" y="335" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">100</text>
+<path d="M487.0 309 L487.0 315" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="487.0" y="335" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">200</text>
+<path d="M683.5 309 L683.5 315" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="683.5" y="335" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">300</text>
+<path d="M880.0 309 L880.0 315" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="880.0" y="335" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">400</text>
+<path d="M94 59 L94 309 L880 309" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M95.965 308.43726744791667 L880.0 84.33116604166665" fill="none" stroke="#096764" stroke-width="3.5" stroke-linejoin="round"/>
+<rect x="181" y="13" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="209" y="28" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">主进程读取</text>
+<path d="M95.965 270.5503860416667 L880.0 102.19484226041666" fill="none" stroke="#B04A21" stroke-width="3.5" stroke-linejoin="round"/>
+<rect x="490" y="13" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="518" y="28" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">两人保留进程</text>
+<path d="M628.7783444539555 60 L628.7783444539555 310" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M28 357 L932 357" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="389" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">横轴轮数，纵轴总秒数。按第一批首轮和后续中位数推算，不代表真实跑了 400 轮。</text></svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="307" viewBox="0 0 960 307" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="307" fill="#ffffff"/><title>先固定计时起点</title><desc>先固定计时起点</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="52" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">wide</text>
+<rect x="153.0" y="21" width="241.66666666666666" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="273.8333333333333" y="51.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">已有 int64</text>
+<rect x="419.66666666666663" y="21" width="241.66666666666666" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="540.5" y="51.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">图内转换</text>
+<path d="M398.66666666666663 45.5 L414.66666666666663 45.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="686.3333333333333" y="21" width="241.66666666666666" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="807.1666666666666" y="51.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">更新并等待</text>
+<path d="M665.3333333333333 45.5 L681.3333333333333 45.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="24" y="131" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">early</text>
+<rect x="153.0" y="100" width="241.66666666666666" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="273.8333333333333" y="130.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">已有 int32</text>
+<rect x="419.66666666666663" y="100" width="241.66666666666666" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="540.5" y="130.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">直接更新</text>
+<path d="M398.66666666666663 124.5 L414.66666666666663 124.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="686.3333333333333" y="100" width="241.66666666666666" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="807.1666666666666" y="130.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">等待完成</text>
+<path d="M665.3333333333333 124.5 L681.3333333333333 124.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="24" y="210" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">late</text>
+<rect x="153.0" y="179" width="241.66666666666666" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="273.8333333333333" y="209.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">已有 int64</text>
+<rect x="419.66666666666663" y="179" width="241.66666666666666" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="540.5" y="209.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">先做 i.int()</text>
+<path d="M398.66666666666663 203.5 L414.66666666666663 203.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="686.3333333333333" y="179" width="241.66666666666666" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="807.1666666666666" y="209.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">图执行并等待</text>
+<path d="M665.3333333333333 203.5 L681.3333333333333 203.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 253 L932 253" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="285" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">常驻输入的准备不在窗口内。late 的类型转换位于调用前、计时内。</text></svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="317" viewBox="0 0 960 317" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="317" fill="#ffffff"/><title>假设每次更新后都置空梯度</title><desc>假设每次更新后都置空梯度</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="175.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M175.0 40 L175.0 254" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="266.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">1</text>
+<path d="M266.0 40 L266.0 254" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="357.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">2</text>
+<path d="M357.0 40 L357.0 254" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="448.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">3</text>
+<path d="M448.0 40 L448.0 254" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="539.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">4</text>
+<path d="M539.0 40 L539.0 254" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="630.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">5</text>
+<path d="M630.0 40 L630.0 254" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="721.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">6</text>
+<path d="M721.0 40 L721.0 254" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="812.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">7</text>
+<path d="M812.0 40 L812.0 254" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="903.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">8</text>
+<path d="M903.0 40 L903.0 254" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="30" y="29" fill="#445E6B" text-anchor="start" font-size="16" font-weight="600">阶段</text>
+<text x="26" y="73" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">权重</text>
+<rect x="175.0" y="50" width="728.0" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="539.0" y="73" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">全程</text>
+<text x="26" y="125" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">保留激活</text>
+<rect x="266.0" y="102" width="154.70000000000005" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="343.35" y="125" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">首轮</text>
+<rect x="630.0" y="102" width="154.70000000000005" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="707.35" y="125" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">次轮</text>
+<text x="26" y="177" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">梯度</text>
+<rect x="357.0" y="154" width="182.0" height="34" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="448.0" y="177" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">首轮</text>
+<rect x="721.0" y="154" width="182.0" height="34" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="812.0" y="177" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">次轮</text>
+<text x="26" y="229" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">两个矩</text>
+<rect x="448.0" y="206" width="455.0" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="675.5" y="229" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">首轮更新创建，以后常驻</text>
+<path d="M28 263 L932 263" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="295" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">1 与 5 开始前向，2 与 6 开始反向，3 与 7 进入更新。横轴只表示先后。</text></svg>

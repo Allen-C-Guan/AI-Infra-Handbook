@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="338" viewBox="0 0 960 338" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="338" fill="#ffffff"/><title>同一端两位读者，三次远端读</title><desc>同一端两位读者，三次远端读</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="148" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0 号的目标</text>
+<text x="416" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0 号的借用区</text>
+<text x="783" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">1 号的自有行</text>
+<rect x="60" y="71" width="176" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="148.0" y="101.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">目标 3</text>
+<rect x="328" y="71" width="176" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="416.0" y="101.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">副本 5</text>
+<rect x="663" y="71" width="229" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="777.5" y="101.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">源 5　值 16</text>
+<path d="M653 95 L511 95" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M321 95 L243 95" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="60" y="195" width="176" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="148.0" y="225.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">目标 4</text>
+<rect x="328" y="195" width="176" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="416.0" y="225.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">副本 6</text>
+<rect x="663" y="195" width="229" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="777.5" y="225.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">源 6　值 32</text>
+<path d="M653 219 L511 219" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M321 219 L243 219" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M355 125 L202 187" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M588 24 L588 274" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M28 284 L932 284" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="316" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">跨过切线只送两行。副本 5 在本地分出两支，接给目标 3 与目标 4。</text></svg>

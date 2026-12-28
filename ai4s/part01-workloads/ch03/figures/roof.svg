@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="479" viewBox="0 0 960 479" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="479" fill="#ffffff"/><title>一台假想设备上的 Roofline</title><desc>一台假想设备上的 Roofline</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M100 348.0 L862 348.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="91" y="354.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M100 286.07142857142856 L862 286.07142857142856" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="91" y="292.07142857142856" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">3</text>
+<path d="M100 224.14285714285714 L862 224.14285714285714" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="91" y="230.14285714285714" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">6</text>
+<path d="M100 162.21428571428572 L862 162.21428571428572" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="91" y="168.21428571428572" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">9</text>
+<path d="M100 100.28571428571428 L862 100.28571428571428" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="91" y="106.28571428571428" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">12</text>
+<path d="M100.0 348 L100.0 354" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="100.0" y="374" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M195.25 348 L195.25 354" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="195.25" y="374" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">5</text>
+<path d="M290.5 348 L290.5 354" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="290.5" y="374" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">10</text>
+<path d="M385.75 348 L385.75 354" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="385.75" y="374" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">15</text>
+<path d="M481.0 348 L481.0 354" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="481.0" y="374" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">20</text>
+<path d="M576.25 348 L576.25 354" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="576.25" y="374" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">25</text>
+<path d="M671.5 348 L671.5 354" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="671.5" y="374" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">30</text>
+<path d="M766.75 348 L766.75 354" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="766.75" y="374" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">35</text>
+<path d="M862.0 348 L862.0 354" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="862.0" y="374" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">40</text>
+<path d="M100 59 L100 348 L862 348" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M100.0 348.0 L481.0 100.28571428571428 L862.0 100.28571428571428" fill="none" stroke="#096764" stroke-width="4" stroke-linejoin="round"/>
+<path d="M481.0 348.0 L481.0 100.28571428571428" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<circle cx="481.0" cy="100.28571428571428" r="7" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="26" y="33" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">速率上限 / TFLOP/s</text>
+<text x="652.45" y="86.28571428571428" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">计算上限 12</text>
+<text x="290.5" y="178.14285714285714" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">带宽斜率</text>
+<text x="595.3" y="224.14285714285714" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">交点强度为 20</text>
+<text x="705" y="402" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">强度 / FLOP/B</text>
+<path d="M28 424 L932 424" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="457" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">线下的点未必都能达到。右段水平也不表示实现已达到峰值。</text></svg>

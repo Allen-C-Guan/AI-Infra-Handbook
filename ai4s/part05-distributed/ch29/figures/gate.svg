@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="400" fill="#ffffff"/><title>容量先筛掉候选，剩下的再看时间</title><desc>容量先筛掉候选，剩下的再看时间</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="100" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">all1</text>
+<rect x="134" y="78" width="471.20302734375" height="24" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="614.20302734375" y="97" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">79,692,288 B</text>
+<text x="24" y="183" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">all2</text>
+<rect x="134" y="161" width="570.4030273437501" height="24" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="713.4030273437501" y="180" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">96,469,504 B</text>
+<path d="M630 51 L630 72" fill="none" stroke="#142F40" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M630 109 L630 153" fill="none" stroke="#142F40" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M630 192 L630 219" fill="none" stroke="#142F40" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="630" y="38" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">80 MiB</text>
+<rect x="24.0" y="257" width="277.3333333333333" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="162.66666666666666" y="291.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">放宽到 128 MiB</text>
+<rect x="337.3333333333333" y="257" width="277.3333333333333" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="291.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">两份计划都能执行</text>
+<path d="M305.3333333333333 285.0 L332.3333333333333 285.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="650.6666666666666" y="257" width="277.3333333333333" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="789.3333333333333" y="291.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">再按同轮差判断</text>
+<path d="M618.6666666666666 285.0 L645.6666666666666 285.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 346 L932 346" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="378" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">4 行宽输入，额外峰值。额度放宽以后，仍要用时间证据判断是否值得。</text></svg>

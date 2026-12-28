@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="358" viewBox="0 0 960 358" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="358" fill="#ffffff"/><title>只问一个进程负责的份额</title><desc>只问一个进程负责的份额</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="124.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">同时保留</text>
+<rect x="23" y="57" width="204" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="125.0" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">任务</text>
+<rect x="23" y="116" width="204" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="125.0" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">输入 X</text>
+<rect x="23" y="175" width="204" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="125.0" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">共享 U 和 V</text>
+<rect x="23" y="234" width="204" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="125.0" y="263.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">隐藏表 Z</text>
+<text x="340.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">两份一起</text>
+<rect x="234" y="57" width="214" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="341.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">A 和 B</text>
+<rect x="234" y="116" width="214" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="341.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">4 GiB</text>
+<rect x="234" y="175" width="214" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="341.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">32 KiB</text>
+<rect x="234" y="234" width="214" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="341.0" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">64 GiB</text>
+<text x="567.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">每端一份</text>
+<rect x="455" y="57" width="226" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="568.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">A</text>
+<rect x="455" y="116" width="226" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="568.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">2 GiB</text>
+<rect x="455" y="175" width="226" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="568.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">32 KiB</text>
+<rect x="455" y="234" width="226" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="568.0" y="263.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">32 GiB</text>
+<text x="805.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">每端半场</text>
+<rect x="688" y="57" width="236" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="806.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">A 的一个区域</text>
+<rect x="688" y="116" width="236" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="806.0" y="145.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1 GiB</text>
+<rect x="688" y="175" width="236" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="806.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">32 KiB</text>
+<rect x="688" y="234" width="236" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="806.0" y="263.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">16 GiB</text>
+<path d="M28 304 L932 304" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="336" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">只统计表中对象。最后一列尚未计入边界、输出和更新期间的其他副本。</text></svg>

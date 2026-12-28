@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="289" viewBox="0 0 960 289" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="289" fill="#ffffff"/><title>同一发送点被三条边读到</title><desc>同一发送点被三条边读到</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="241" y="31" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">先展开边表</text>
+<rect x="33" y="101" width="81" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="73.5" y="131.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">点 s</text>
+<path d="M117 125 L167 75" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="172" y="53" width="120" height="42" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="232.0" y="80.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">X 的副本</text>
+<path d="M297 75 L339 75" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="343" y="53" width="94" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="390.0" y="80.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">边 0</text>
+<path d="M117 125 L167 127" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="172" y="105" width="120" height="42" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="232.0" y="132.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">X 的副本</text>
+<path d="M297 127 L339 127" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="343" y="105" width="94" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="390.0" y="132.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">边 1</text>
+<path d="M117 125 L167 179" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="172" y="157" width="120" height="42" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="232.0" y="184.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">X 的副本</text>
+<path d="M297 179 L339 179" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="343" y="157" width="94" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="390.0" y="184.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">边 2</text>
+<text x="718" y="31" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">在核内间接读取</text>
+<rect x="510" y="101" width="81" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="550.5" y="131.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">点 s</text>
+<path d="M813 75 L596 125" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="820" y="53" width="94" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="867.0" y="80.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">边 0</text>
+<path d="M813 127 L596 125" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="820" y="105" width="94" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="867.0" y="132.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">边 1</text>
+<path d="M813 179 L596 125" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="820" y="157" width="94" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="867.0" y="184.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">边 2</text>
+<path d="M480 23 L480 221" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M28 235 L932 235" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="267" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">左边写一份逐边 X。右边保留源编号，读取时找到同一个点。两条路都还要按接收点归并。</text></svg>

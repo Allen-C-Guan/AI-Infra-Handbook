@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="344" viewBox="0 0 960 344" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="344" fill="#ffffff"/><title>函数式 gather 的 GE 依赖</title><desc>函数式 gather 的 GE 依赖</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="22" y="21" width="185" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="114.5" y="50.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">源表与源行</text>
+<path d="M215 43 L286 43" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="292" y="21" width="179" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="381.5" y="50.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">GatherV2</text>
+<path d="M475 44 L494 44 L494 78 L381 78 L381 88" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="22" y="92" width="185" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="114.5" y="121.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">权重</text>
+<path d="M215 114 L286 114" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="292" y="92" width="179" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="381.5" y="121.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">Mul</text>
+<path d="M475 114 L536 114" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="543" y="92" width="106" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="596.0" y="121.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">Cast</text>
+<path d="M657 114 L710 187" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="22" y="163" width="185" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="114.5" y="192.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">目的列</text>
+<path d="M215 185 L286 185" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="292" y="163" width="179" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="381.5" y="192.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">BroadcastTo</text>
+<path d="M477 185 L710 187" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="22" y="234" width="185" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="114.5" y="263.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">零底表</text>
+<path d="M215 256 L286 256" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="292" y="234" width="179" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="381.5" y="263.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">作为输入</text>
+<path d="M477 256 L710 187" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="718" y="161" width="219" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="827.5" y="193.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">ScatterElements</text>
+<path d="M28 290 L932 290" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="322" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">省略两项常量和输入节点的形状。箭头表示该次直接转换写出的数据关系。</text></svg>

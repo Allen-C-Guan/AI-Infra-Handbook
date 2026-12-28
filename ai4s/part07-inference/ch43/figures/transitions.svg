@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="330" fill="#ffffff"/><title>每次推进都要等到接受</title><desc>每次推进都要等到接受</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="24" y="105" width="160" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="104.0" y="135.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">就绪 n</text>
+<rect x="337" y="105" width="220" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="447.0" y="135.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">尝试活跃</text>
+<path d="M190 129 L330 129" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="260" y="112" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">批准</text>
+<rect x="691" y="13" width="229" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="805.5" y="43.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">接受   n+1</text>
+<path d="M561 129 L624 129 L624 36 L686 36" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="691" y="106" width="229" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="805.5" y="136.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">错误消息   仍活跃</text>
+<path d="M561 129 L624 129 L624 129 L686 129" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="691" y="200" width="229" height="48" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="805.5" y="230.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">取消   终止</text>
+<path d="M561 129 L624 129 L624 223 L686 223" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M441 157 L441 229 L98 229 L98 158" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="277" y="216" fill="#315C83" text-anchor="middle" font-size="19" font-weight="500">拒步、失败或撤回</text>
+<path d="M28 276 L932 276" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="308" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">错误消息没有权力清掉真正的活跃尝试。</text></svg>

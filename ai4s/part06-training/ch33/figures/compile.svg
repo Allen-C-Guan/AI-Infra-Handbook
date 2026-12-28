@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="332" viewBox="0 0 960 332" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="332" fill="#ffffff"/><title>同一组输入触发多少次后端入口</title><desc>同一组输入触发多少次后端入口</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="167" y="31" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">固定两份</text>
+<rect x="26" y="57" width="285" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="168.5" y="87.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">静态　6 / 4</text>
+<rect x="26" y="122" width="285" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="168.5" y="152.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">CPU 编译　6 / 4</text>
+<rect x="26" y="187" width="285" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="168.5" y="217.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">动态　1 / 1</text>
+<text x="476" y="31" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">按成本</text>
+<rect x="335" y="57" width="285" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="477.5" y="87.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">静态　6 / 6</text>
+<rect x="335" y="122" width="285" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="477.5" y="152.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">CPU 编译　6 / 6</text>
+<rect x="335" y="187" width="285" height="48" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="477.5" y="217.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">动态　1 / 2</text>
+<text x="785" y="31" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">分桶</text>
+<rect x="644" y="57" width="285" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="786.5" y="87.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">静态　3 / 3</text>
+<rect x="644" y="122" width="285" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="786.5" y="152.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">CPU 编译　3 / 3</text>
+<rect x="644" y="187" width="285" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="786.5" y="217.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">动态　1 / 1</text>
+<path d="M28 278 L932 278" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="310" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每个单元左边为种子 331，右边为 332。只数 Dynamo 交给后端的图，不数最终内核。</text></svg>

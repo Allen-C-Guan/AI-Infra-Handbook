@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="318" viewBox="0 0 960 318" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="318" fill="#ffffff"/><title>按目标分配九条边</title><desc>按目标分配九条边</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="26" y="70" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">0 号</text>
+<rect x="128" y="43" width="151" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="203.5" y="73.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">30 → 40</text>
+<text x="203" y="119" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">系数 2</text>
+<rect x="292" y="43" width="151" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="367.5" y="73.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">30 → 10</text>
+<text x="367" y="119" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">系数 1</text>
+<rect x="456" y="43" width="151" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="531.5" y="73.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">50 → 40</text>
+<text x="531" y="119" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">系数 −1</text>
+<rect x="620" y="43" width="151" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="695.5" y="73.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">10 → 20</text>
+<text x="695" y="119" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">系数 3</text>
+<text x="26" y="197" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">1 号</text>
+<rect x="128" y="170" width="151" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="203.5" y="200.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">10 → 50</text>
+<text x="203" y="246" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">系数 2</text>
+<rect x="292" y="170" width="151" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="367.5" y="200.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">10 → 30</text>
+<text x="367" y="246" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">系数 −1</text>
+<rect x="456" y="170" width="151" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="531.5" y="200.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">20 → 50</text>
+<text x="531" y="246" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">系数 4</text>
+<rect x="620" y="170" width="151" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="695.5" y="200.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">40 → 50</text>
+<text x="695" y="246" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">系数 1</text>
+<rect x="784" y="170" width="151" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="859.5" y="200.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">30 → 50</text>
+<text x="859" y="246" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">系数 2</text>
+<path d="M28 264 L932 264" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="296" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">橙色表示要借远端源值。相同的点 30 进入两个目标，系数不同。</text></svg>

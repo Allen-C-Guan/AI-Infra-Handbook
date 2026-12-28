@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="335" viewBox="0 0 960 335" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="335" fill="#ffffff"/><title>每个形状一个键</title><desc>每个形状一个键</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="26" y="58" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">轮转，容量二</text>
+<rect x="197" y="28" width="55" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="224.5" y="57.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">A</text>
+<rect x="258" y="28" width="55" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="285.5" y="57.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">B</text>
+<rect x="319" y="28" width="55" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="346.5" y="57.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">C</text>
+<rect x="380" y="28" width="55" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="407.5" y="57.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">A</text>
+<rect x="441" y="28" width="55" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="468.5" y="57.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">B</text>
+<rect x="502" y="28" width="55" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="529.5" y="57.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">C</text>
+<rect x="563" y="28" width="55" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="590.5" y="57.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">A</text>
+<rect x="624" y="28" width="55" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="651.5" y="57.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">B</text>
+<rect x="685" y="28" width="55" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="712.5" y="57.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">C</text>
+<rect x="746" y="28" width="55" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="773.5" y="57.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">A</text>
+<rect x="807" y="28" width="55" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="834.5" y="57.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">B</text>
+<rect x="868" y="28" width="55" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="895.5" y="57.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">C</text>
+<text x="26" y="125" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">轮转，容量三</text>
+<rect x="197" y="95" width="55" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="224.5" y="124.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">A</text>
+<rect x="258" y="95" width="55" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="285.5" y="124.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">B</text>
+<rect x="319" y="95" width="55" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="346.5" y="124.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">C</text>
+<rect x="380" y="95" width="55" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="407.5" y="124.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">A</text>
+<rect x="441" y="95" width="55" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="468.5" y="124.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">B</text>
+<rect x="502" y="95" width="55" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="529.5" y="124.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">C</text>
+<rect x="563" y="95" width="55" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="590.5" y="124.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">A</text>
+<rect x="624" y="95" width="55" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="651.5" y="124.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">B</text>
+<rect x="685" y="95" width="55" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="712.5" y="124.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">C</text>
+<rect x="746" y="95" width="55" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="773.5" y="124.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">A</text>
+<rect x="807" y="95" width="55" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="834.5" y="124.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">B</text>
+<rect x="868" y="95" width="55" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="895.5" y="124.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">C</text>
+<text x="26" y="192" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">分组，容量二</text>
+<rect x="197" y="162" width="55" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="224.5" y="191.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">A</text>
+<rect x="258" y="162" width="55" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="285.5" y="191.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">A</text>
+<rect x="319" y="162" width="55" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="346.5" y="191.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">A</text>
+<rect x="380" y="162" width="55" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="407.5" y="191.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">A</text>
+<rect x="441" y="162" width="55" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="468.5" y="191.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">B</text>
+<rect x="502" y="162" width="55" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="529.5" y="191.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">B</text>
+<rect x="563" y="162" width="55" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="590.5" y="191.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">B</text>
+<rect x="624" y="162" width="55" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="651.5" y="191.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">B</text>
+<rect x="685" y="162" width="55" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="712.5" y="191.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">C</text>
+<rect x="746" y="162" width="55" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="773.5" y="191.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">C</text>
+<rect x="807" y="162" width="55" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="834.5" y="191.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">C</text>
+<rect x="868" y="162" width="55" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="895.5" y="191.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">C</text>
+<rect x="196" y="243" width="20" height="15" rx="2" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="224" y="258" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">实际查路径</text>
+<rect x="454" y="243" width="20" height="15" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="482" y="258" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">复用已有顺序</text>
+<path d="M28 281 L932 281" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="313" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">A、B、C 各有 4、10、16 个位置。B、C 都选右路，键仍然不同。</text></svg>

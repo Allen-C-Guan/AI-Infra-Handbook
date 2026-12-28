@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="411" viewBox="0 0 960 411" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="411" fill="#ffffff"/><title>入口与出口有不同邻接关系</title><desc>入口与出口有不同邻接关系</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="235" y="36" fill="#142F40" text-anchor="middle" font-size="21" font-weight="600">进入网格 · 半径内的顶点</text>
+<circle cx="155" cy="236" r="104" fill="#D6ECE6" stroke="#096764" stroke-width="2"/>
+<path d="M222 76 L71 288 L410 288 L222 76" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="222" cy="76" r="19" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="222" y="82" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">A</text>
+<path d="M134.59363647949132 248.63251075079108 L88.8555680804451 276.9465530930578" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<circle cx="71" cy="288" r="19" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="71" y="294" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">B</text>
+<circle cx="410" cy="288" r="19" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="410" y="294" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">C</text>
+<circle cx="155" cy="236" r="22" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="155" y="242" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">格</text>
+<text x="705" y="36" fill="#142F40" text-anchor="middle" font-size="21" font-weight="600">返回格点 · 所在三角形的顶点</text>
+<path d="M692 76 L541 288 L880 288 L692 76" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round"/>
+<path d="M683.8887045570696 95.37025777416231 L634.2700519347777 213.8625625438145" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<circle cx="692" cy="76" r="19" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="692" y="82" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">A</text>
+<path d="M558.8555680804451 276.9465530930578 L604.5936364794914 248.63251075079108" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<circle cx="541" cy="288" r="19" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="541" y="294" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">B</text>
+<path d="M859.4234697284595 283.80400167011726 L648.5160345960462 240.79542666272314" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<circle cx="880" cy="288" r="19" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="880" y="294" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">C</text>
+<circle cx="625" cy="236" r="22" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="625" y="242" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">格</text>
+<path d="M28 355 L932 355" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="390" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">左边圆内只有 B，右边 A、B、C 都要发消息。这里是平面示意，实际模型在球面上构图。</text></svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="316" viewBox="0 0 960 316" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="316" fill="#ffffff"/><title>三次求和如何定位</title><desc>三次求和如何定位</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="22" y="80" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">sum</text>
+<rect x="146" y="54" width="38" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="165.0" y="81.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">T</text>
+<rect x="190" y="54" width="38" height="42" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="209.0" y="81.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">B</text>
+<rect x="234" y="54" width="38" height="42" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="253.0" y="81.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">B</text>
+<rect x="278" y="54" width="38" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="297.0" y="81.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">·</text>
+<rect x="322" y="54" width="38" height="42" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="341.0" y="81.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">Σ</text>
+<text x="341" y="42" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">损失</text>
+<rect x="366" y="54" width="38" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="385.0" y="81.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">·</text>
+<rect x="410" y="54" width="38" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="429.0" y="81.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">·</text>
+<rect x="454" y="54" width="38" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="473.0" y="81.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">·</text>
+<rect x="498" y="54" width="38" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="517.0" y="81.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">·</text>
+<rect x="542" y="54" width="38" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="561.0" y="81.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">·</text>
+<rect x="586" y="54" width="38" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="605.0" y="81.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">·</text>
+<rect x="630" y="54" width="38" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="649.0" y="81.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">T</text>
+<rect x="674" y="54" width="38" height="42" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="693.0" y="81.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">B</text>
+<rect x="718" y="54" width="38" height="42" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="737.0" y="81.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">Σ</text>
+<text x="737" y="42" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">归约</text>
+<rect x="762" y="54" width="38" height="42" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="781.0" y="81.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">B</text>
+<rect x="806" y="54" width="38" height="42" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="825.0" y="81.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">B</text>
+<rect x="850" y="54" width="38" height="42" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="869.0" y="81.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">Σ</text>
+<text x="869" y="42" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">归约</text>
+<rect x="894" y="54" width="38" height="42" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="913.0" y="81.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">B</text>
+<text x="22" y="162" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">reduce</text>
+<rect x="146" y="136" width="38" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="165.0" y="163.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">T</text>
+<rect x="190" y="136" width="38" height="42" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="209.0" y="163.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">B</text>
+<rect x="234" y="136" width="38" height="42" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="253.0" y="163.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">B</text>
+<rect x="278" y="136" width="38" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="297.0" y="163.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">·</text>
+<rect x="322" y="136" width="38" height="42" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="341.0" y="163.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">Σ</text>
+<rect x="366" y="136" width="38" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="385.0" y="163.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">·</text>
+<rect x="410" y="136" width="38" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="429.0" y="163.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">·</text>
+<rect x="454" y="136" width="38" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="473.0" y="163.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">·</text>
+<rect x="498" y="136" width="38" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="517.0" y="163.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">·</text>
+<rect x="542" y="136" width="38" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="561.0" y="163.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">·</text>
+<rect x="586" y="136" width="38" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="605.0" y="163.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">·</text>
+<rect x="630" y="136" width="38" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="649.0" y="163.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">T</text>
+<rect x="674" y="136" width="38" height="42" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="693.0" y="163.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">M</text>
+<rect x="718" y="136" width="38" height="42" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="737.0" y="163.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">M</text>
+<rect x="762" y="136" width="38" height="42" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="781.0" y="163.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">M</text>
+<rect x="806" y="136" width="38" height="42" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="825.0" y="163.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">M</text>
+<rect x="150" y="219" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="178" y="234" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">B 批乘或 M 矩阵乘</text>
+<rect x="482" y="219" width="20" height="15" rx="2" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="510" y="234" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">Σ 求和</text>
+<text x="690" y="234" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">T 转置，点为其他</text>
+<path d="M28 262 L932 262" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="294" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">绘自同一份完整训练窗口。下面一行不再为两份参数发出独立求和任务。</text></svg>

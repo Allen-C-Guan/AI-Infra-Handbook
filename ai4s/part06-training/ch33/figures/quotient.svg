@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="293" viewBox="0 0 960 293" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="293" fill="#ffffff"/><title>修正项如何改变符号</title><desc>修正项如何改变符号</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="225.0" y="37" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">-0.5</text>
+<path d="M225.0 52 L225.0 218" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="331.25" y="37" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">-0.375</text>
+<path d="M331.25 52 L331.25 218" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="437.5" y="37" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">-0.25</text>
+<path d="M437.5 52 L437.5 218" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="543.75" y="37" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">-0.125</text>
+<path d="M543.75 52 L543.75 218" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="650" y="37" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M650 52 L650 218" fill="none" stroke="#142F40" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="756.25" y="37" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0.125</text>
+<path d="M756.25 52 L756.25 218" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="862.5" y="37" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0.25</text>
+<path d="M862.5 52 L862.5 218" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="24" y="99" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">分子项</text>
+<text x="24" y="169" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">补回分母项</text>
+<path d="M650 92 L331.25 92" fill="none" stroke="#B04A21" stroke-width="4" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M331.25 159 L749.609375 159" fill="none" stroke="#096764" stroke-width="4" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="505.5" y="145" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">+0.4921875</text>
+<text x="749.609375" y="196" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">0.1171875</text>
+<path d="M28 239 L932 239" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="271" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">s 取四分之一。只保留分子的变化，第一次更新的方向就会翻转。</text></svg>

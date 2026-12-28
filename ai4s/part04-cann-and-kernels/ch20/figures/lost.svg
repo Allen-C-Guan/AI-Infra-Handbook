@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="307" viewBox="0 0 960 307" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="307" fill="#ffffff"/><title>竞争中的两个更新</title><desc>竞争中的两个更新</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="52" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">不受保护</text>
+<rect x="188.0" y="21" width="166.25" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="271.125" y="51.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">甲先读 10</text>
+<rect x="379.25" y="21" width="166.25" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="462.375" y="51.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">乙也读 10</text>
+<path d="M358.25 45.5 L374.25 45.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="570.5" y="21" width="166.25" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="653.625" y="51.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">甲写 13</text>
+<path d="M549.5 45.5 L565.5 45.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="761.75" y="21" width="166.25" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="844.875" y="51.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">乙写 15</text>
+<path d="M740.75 45.5 L756.75 45.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="24" y="131" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">先甲后乙</text>
+<rect x="188.0" y="100" width="166.25" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="271.125" y="130.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">甲读 10</text>
+<rect x="379.25" y="100" width="166.25" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="462.375" y="130.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">甲写 13</text>
+<path d="M358.25 124.5 L374.25 124.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="570.5" y="100" width="166.25" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="653.625" y="130.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">乙读 13</text>
+<path d="M549.5 124.5 L565.5 124.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="761.75" y="100" width="166.25" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="844.875" y="130.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">乙写 18</text>
+<path d="M740.75 124.5 L756.75 124.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="24" y="210" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">先乙后甲</text>
+<rect x="188.0" y="179" width="166.25" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="271.125" y="209.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">乙读 10</text>
+<rect x="379.25" y="179" width="166.25" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="462.375" y="209.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">乙写 15</text>
+<path d="M358.25 203.5 L374.25 203.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="570.5" y="179" width="166.25" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="653.625" y="209.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">甲读 15</text>
+<path d="M549.5 203.5 L565.5 203.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="761.75" y="179" width="166.25" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="844.875" y="209.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">甲写 18</text>
+<path d="M740.75 203.5 L756.75 203.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 253 L932 253" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="285" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每人都做了一次加法。第一行仍丢掉了甲的 3。</text></svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="304" viewBox="0 0 960 304" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="304" fill="#ffffff"/><title>小例里的六条按格号排序的贡献</title><desc>小例里的六条按格号排序的贡献</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="112" y="50" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">先左后右</text>
+<rect x="214" y="23" width="115" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="271.5" y="52.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">甲 → 0</text>
+<text x="271" y="94" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">× 0.75</text>
+<rect x="335" y="23" width="115" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="392.5" y="52.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">乙 → 1</text>
+<text x="392" y="94" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">× 0.5</text>
+<rect x="456" y="23" width="115" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="513.5" y="52.5" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">丙 → 3</text>
+<text x="513" y="94" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">× 0.25</text>
+<rect x="577" y="23" width="115" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="634.5" y="52.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">甲 → 1</text>
+<text x="634" y="94" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">× 0.25</text>
+<rect x="698" y="23" width="115" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="755.5" y="52.5" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">乙 → 2</text>
+<text x="755" y="94" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">× 0.5</text>
+<rect x="819" y="23" width="115" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="876.5" y="52.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">丙 → 0</text>
+<text x="876" y="94" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">× 0.75</text>
+<text x="112" y="188" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">按格号排序</text>
+<rect x="214" y="161" width="115" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="271.5" y="190.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">甲 → 0</text>
+<text x="271" y="232" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">× 0.75</text>
+<path d="M271 103 L271 156" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="335" y="161" width="115" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="392.5" y="190.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">丙 → 0</text>
+<text x="392" y="232" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">× 0.75</text>
+<path d="M876 103 L392 156" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="456" y="161" width="115" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="513.5" y="190.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">乙 → 1</text>
+<text x="513" y="232" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">× 0.5</text>
+<path d="M392 103 L513 156" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="577" y="161" width="115" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="634.5" y="190.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">甲 → 1</text>
+<text x="634" y="232" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">× 0.25</text>
+<path d="M634 103 L634 156" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="698" y="161" width="115" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="755.5" y="190.5" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">乙 → 2</text>
+<text x="755" y="232" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">× 0.5</text>
+<path d="M755 103 L755 156" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="819" y="161" width="115" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="876.5" y="190.5" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">丙 → 3</text>
+<text x="876" y="232" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">× 0.25</text>
+<path d="M513 103 L876 156" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 253 L932 253" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="480" y="285" fill="#445E6B" text-anchor="middle" font-size="20" font-weight="500">格号 0 同时收到甲的左路和丙的右路。按格号排序时要一并移动权重。</text></svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="286" viewBox="0 0 960 286" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="286" fill="#ffffff"/><title>传统系数的第一组补充试验，微秒。最短的一条依赖预先造好的整段矩阵。</title><desc>传统系数的第一组补充试验，微秒。最短的一条依赖预先造好的整段矩阵。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="37" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">已备一步</text>
+<rect x="210" y="17" width="99.80095201227292" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="319.8009520122729" y="36" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">71.761</text>
+<text x="24" y="91" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">已备整段</text>
+<rect x="210" y="71" width="36.09111503003713" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="256.09111503003714" y="90" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">25.951</text>
+<text x="24" y="145" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">现做一步再推</text>
+<rect x="210" y="125" width="193.16138328530258" height="24" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="413.1613832853026" y="144" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">138.891</text>
+<text x="24" y="199" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">现做整段再推</text>
+<rect x="210" y="179" width="582.0" height="24" rx="2" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="802.0" y="198" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">418.482</text>
+<path d="M28 232 L932 232" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="264" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">传统系数的第一组补充试验，微秒。最短的一条依赖预先造好的整段矩阵。</text></svg>

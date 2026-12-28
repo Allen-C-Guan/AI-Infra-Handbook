@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="363" viewBox="0 0 960 363" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="363" fill="#ffffff"/><title>一次连续结果的分配栈</title><desc>一次连续结果的分配栈</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="179" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">CPU 调用层次</text>
+<text x="532" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">含子调用的字节</text>
+<text x="789" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">自身字节</text>
+<rect x="38" y="52" width="205" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="140.5" y="80.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">masked_fill</text>
+<rect x="420" y="52" width="222" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="531.0" y="80.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">14,155,776</text>
+<rect x="679" y="52" width="222" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="790.0" y="80.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<path d="M57 103 L57 134 L75 134" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="80" y="113" width="205" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="182.5" y="141.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">clone</text>
+<rect x="420" y="113" width="222" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="531.0" y="141.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">14,155,776</text>
+<rect x="679" y="113" width="222" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="790.0" y="141.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<path d="M99 164 L99 195 L117 195" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="122" y="174" width="205" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="224.5" y="202.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">empty_like</text>
+<rect x="420" y="174" width="222" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="531.0" y="202.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">14,155,776</text>
+<rect x="679" y="174" width="222" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="790.0" y="202.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<path d="M141 225 L141 256 L159 256" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="164" y="235" width="205" height="44" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="266.5" y="263.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">empty</text>
+<rect x="420" y="235" width="222" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="531.0" y="263.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">14,155,776</text>
+<rect x="679" y="235" width="222" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="790.0" y="263.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">14,155,776</text>
+<path d="M28 309 L932 309" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="341" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">从最里层向外只发生一次 14,155,776 B 申请。取反布尔表的 9216 B 另计。</text></svg>

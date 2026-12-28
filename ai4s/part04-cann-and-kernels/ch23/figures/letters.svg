@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="288" viewBox="0 0 960 288" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="288" fill="#ffffff"/><title>从输出读回下标</title><desc>从输出读回下标</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="129" y="38" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">X</text>
+<rect x="45" y="65" width="51" height="51" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="70.5" y="97.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">b</text>
+<rect x="103" y="65" width="51" height="51" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="128.5" y="97.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">k</text>
+<rect x="161" y="65" width="51" height="51" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="186.5" y="97.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">i</text>
+<text x="242" y="98" fill="#142F40" text-anchor="middle" font-size="22" font-weight="600">×</text>
+<text x="367" y="38" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">A</text>
+<rect x="312" y="65" width="51" height="51" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="337.5" y="97.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">i</text>
+<rect x="370" y="65" width="51" height="51" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="395.5" y="97.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">r</text>
+<text x="480" y="98" fill="#142F40" text-anchor="middle" font-size="22" font-weight="600">×</text>
+<text x="605" y="38" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">W</text>
+<rect x="550" y="65" width="51" height="51" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="575.5" y="97.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">r</text>
+<rect x="608" y="65" width="51" height="51" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="633.5" y="97.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">o</text>
+<text x="718" y="98" fill="#142F40" text-anchor="middle" font-size="22" font-weight="600">→</text>
+<text x="843" y="38" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">Y</text>
+<rect x="759" y="65" width="51" height="51" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="784.5" y="97.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">b</text>
+<rect x="817" y="65" width="51" height="51" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="842.5" y="97.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">k</text>
+<rect x="875" y="65" width="51" height="51" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="900.5" y="97.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">o</text>
+<path d="M186 119 L186 154 L337 154 L337 119" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round"/>
+<text x="261.5" y="178" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">i 待消去</text>
+<path d="M395 119 L395 188 L575 188 L575 119" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round"/>
+<text x="485.0" y="212" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">r 待消去</text>
+<path d="M28 234 L932 234" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="266" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">绿色轴在结果中仍有自己的位置。橙色轴在当前式子里最终要被求和。</text></svg>

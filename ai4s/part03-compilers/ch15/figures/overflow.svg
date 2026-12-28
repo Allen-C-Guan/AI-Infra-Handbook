@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="240" fill="#ffffff"/><title>只看一条轴的准入</title><desc>只看一条轴的准入</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="78.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">记录</text>
+<rect x="23" y="57" width="111" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="78.5" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">60</text>
+<rect x="23" y="116" width="111" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="78.5" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">62</text>
+<text x="248.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">先检查的轴</text>
+<rect x="141" y="57" width="216" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="249.0" y="86.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">2047 ≤ 2048</text>
+<rect x="141" y="116" width="216" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="249.0" y="145.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">10200 ≤ 10240</text>
+<text x="459.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">另一轴的上限</text>
+<rect x="364" y="57" width="192" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="460.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">11712 条边</text>
+<rect x="364" y="116" width="192" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="460.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1777 个点</text>
+<text x="658.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">实际需求</text>
+<rect x="563" y="57" width="191" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="658.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">11814 条边</text>
+<rect x="563" y="116" width="191" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="658.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1778 个点</text>
+<text x="843.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">缺口</text>
+<rect x="761" y="57" width="166" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="844.0" y="86.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">102 条边</text>
+<rect x="761" y="116" width="166" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="844.0" y="145.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">1 个点</text>
+<path d="M28 186 L932 186" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="218" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">前 60 份观测到的最大值不是未来请求的硬上限。超出范围时需另外选路。</text></svg>

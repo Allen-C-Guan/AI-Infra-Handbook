@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="340" fill="#ffffff"/><title>根据实际记录把递归求导分为四组</title><desc>根据实际记录把递归求导分为四组</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="27" y="54" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">前向</text>
+<rect x="202" y="22" width="61" height="45" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="232.5" y="51.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<text x="887" y="54" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">1 次</text>
+<text x="27" y="116" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">第一次回传</text>
+<rect x="202" y="84" width="61" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="232.5" y="113.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="271" y="84" width="61" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="301.5" y="113.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="340" y="84" width="61" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="370.5" y="113.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<text x="887" y="116" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">3 次</text>
+<text x="27" y="178" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">对三项再求导</text>
+<rect x="202" y="146" width="61" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="232.5" y="175.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="271" y="146" width="61" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="301.5" y="175.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="340" y="146" width="61" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="370.5" y="175.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<rect x="409" y="146" width="61" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="439.5" y="175.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="478" y="146" width="61" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="508.5" y="175.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="547" y="146" width="61" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="577.5" y="175.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<rect x="616" y="146" width="61" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="646.5" y="175.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="685" y="146" width="61" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="715.5" y="175.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="754" y="146" width="61" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="784.5" y="175.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<text x="887" y="178" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">9 次</text>
+<text x="27" y="240" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">由读出返回</text>
+<rect x="202" y="208" width="61" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="232.5" y="237.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="271" y="208" width="61" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="301.5" y="237.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="340" y="208" width="61" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="370.5" y="237.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<text x="887" y="240" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">3 次</text>
+<path d="M28 286 L932 286" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="318" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">方格内是程序编号。第三行也要计算传给上游反馈的导数，最后一行由平方项引出。</text></svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="339" viewBox="0 0 960 339" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="339" fill="#ffffff"/><title>FP32 的间隔</title><desc>FP32 的间隔</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="176" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">3 × 8388608</text>
+<text x="518" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">3 × 8388609 的精确值</text>
+<text x="770" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">舍入后</text>
+<path d="M55 139 L912 139" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M176 121 L176 153" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<text x="176" y="185" fill="#096764" text-anchor="middle" font-size="20" font-weight="700">25165824</text>
+<path d="M372 121 L372 153" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<text x="372" y="185" fill="#096764" text-anchor="middle" font-size="20" font-weight="700">25165826</text>
+<path d="M568 121 L568 153" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<text x="568" y="185" fill="#096764" text-anchor="middle" font-size="20" font-weight="700">25165828</text>
+<circle cx="470" cy="139" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="470" y="145" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600"></text>
+<text x="469" y="105" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="400">25165827</text>
+<path d="M176 53 L176 108" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M518 53 L470 83" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M751 55 L582 123" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M478 139 L541 139" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M176 218 L470 218" fill="none" stroke="#315C83" stroke-width="5" stroke-linejoin="round"/>
+<text x="490" y="224" fill="#315C83" text-anchor="start" font-size="19" font-weight="600">精确差 3</text>
+<path d="M176 260 L568 260" fill="none" stroke="#B04A21" stroke-width="5" stroke-linejoin="round"/>
+<text x="588" y="266" fill="#B04A21" text-anchor="start" font-size="19" font-weight="600">实际差 4</text>
+<path d="M28 285 L932 285" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="317" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">小差值来自两个大数。改写在实数上相等，放大共同偏置后重新做一次容差检查。</text></svg>

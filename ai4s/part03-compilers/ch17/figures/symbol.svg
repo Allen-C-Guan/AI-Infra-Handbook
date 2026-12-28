@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="305" viewBox="0 0 960 305" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="305" fill="#ffffff"/><title>不同长度共享同一轴</title><desc>不同长度共享同一轴</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="40" y="26" width="163" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="121.5" y="57.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">32 条</text>
+<text x="122" y="107" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">新图 1</text>
+<path d="M122 115 L122 143 L472 143 L472 169" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="217" y="26" width="163" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="298.5" y="57.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">129 条</text>
+<text x="299" y="107" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">新图 0</text>
+<path d="M299 115 L299 143 L472 143 L472 169" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="394" y="26" width="163" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="475.5" y="57.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">32 条</text>
+<text x="476" y="107" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">新图 0</text>
+<path d="M476 115 L476 143 L472 143 L472 169" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="571" y="26" width="163" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="652.5" y="57.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">7 条</text>
+<text x="653" y="107" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">新图 0</text>
+<path d="M653 115 L653 143 L472 143 L472 169" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="748" y="26" width="163" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="829.5" y="57.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">512 条</text>
+<text x="830" y="107" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">新图 0</text>
+<path d="M830 115 L830 143 L472 143 L472 169" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="195" y="175" width="559" height="53" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="474.5" y="208.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">同一个边数符号　不足以决定是否达到 192</text>
+<path d="M28 251 L932 251" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="283" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">只有最后一次越过示例阈值。若每个请求在入口读真实形状，才有条件选择不同程序。</text></svg>

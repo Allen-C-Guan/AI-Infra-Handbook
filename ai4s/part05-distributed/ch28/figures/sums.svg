@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="530" viewBox="0 0 960 530" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="530" fill="#ffffff"/><title>先按进程加还是按阶段等</title><desc>先按进程加还是按阶段等</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="124" y="13" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="152" y="28" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">入口</text>
+<rect x="315" y="13" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="343" y="28" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">中间 × 16</text>
+<rect x="506" y="13" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="534" y="28" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">出口</text>
+<text x="472" y="70" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">先把每端工作相加</text>
+<text x="26" y="109" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">0 号</text>
+<rect x="116" y="87" width="114.96293778557663" height="28" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="230.96293778557663" y="87" width="257.0256322193823" height="28" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="487.98857000495894" y="87" width="222.37224201044597" height="28" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="718.3608120154049" y="108" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">2,494,013</text>
+<text x="26" y="152" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">1 号</text>
+<rect x="116" y="130" width="77.93235503600246" height="28" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="193.93235503600246" y="130" width="367.6648202039774" height="28" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="561.5971752399798" y="130" width="148.77007128155012" height="28" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="718.36724652153" y="151" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">2,494,040</text>
+<text x="26" y="195" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">2 号</text>
+<rect x="116" y="173" width="77.93164009087747" height="28" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="193.93164009087747" y="173" width="367.6648202039774" height="28" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="561.5964602948549" y="173" width="148.77007128155012" height="28" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="718.366531576405" y="194" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">2,494,037</text>
+<text x="26" y="238" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">3 号</text>
+<rect x="116" y="216" width="114.96246115549329" height="28" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="230.9624611554933" y="216" width="257.0256322193823" height="28" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="487.9880933748756" y="216" width="222.37224201044597" height="28" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="718.3603353853216" y="237" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">2,494,011</text>
+<text x="472" y="276" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">每段都等到最晚的进程</text>
+<text x="26" y="315" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">0 号</text>
+<rect x="116" y="293" width="114.96293778557663" height="28" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="230.96293778557663" y="293" width="257.0256322193823" height="28" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="487.98857000495894" y="293" width="110.63918798459508" height="28" rx="0" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="598.6277579895541" y="293" width="222.37224201044597" height="28" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="829.0" y="314" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">等齐</text>
+<text x="26" y="358" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">1 号</text>
+<rect x="116" y="336" width="77.93235503600246" height="28" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="193.93235503600246" y="336" width="37.030582749574165" height="28" rx="0" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="230.96293778557663" y="336" width="367.6648202039774" height="28" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="598.6277579895541" y="336" width="148.77007128155012" height="28" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="747.3978292711042" y="336" width="73.60217072889586" height="28" rx="0" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="829.0" y="357" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">等齐</text>
+<text x="26" y="401" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">2 号</text>
+<rect x="116" y="379" width="77.93164009087747" height="28" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="193.93164009087747" y="379" width="37.03129769469916" height="28" rx="0" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="230.96293778557663" y="379" width="367.6648202039774" height="28" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="598.6277579895541" y="379" width="148.77007128155012" height="28" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="747.3978292711042" y="379" width="73.60217072889586" height="28" rx="0" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="829.0" y="400" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">等齐</text>
+<text x="26" y="444" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">3 号</text>
+<rect x="116" y="422" width="114.96246115549329" height="28" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="230.9624611554933" y="422" width="0.00047663008334097867" height="28" rx="0" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="230.96293778557663" y="422" width="257.0256322193823" height="28" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="487.98857000495894" y="422" width="110.63918798459508" height="28" rx="0" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="598.6277579895541" y="422" width="222.37224201044597" height="28" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="829.0" y="443" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">等齐</text>
+<path d="M28 476 L932 476" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="508" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">下排浅灰部分是这个简化模型的等待。每一段最忙的人并不相同。</text></svg>

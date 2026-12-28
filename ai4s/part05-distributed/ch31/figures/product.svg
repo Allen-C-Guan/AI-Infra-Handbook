@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="262" viewBox="0 0 960 262" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="262" fill="#ffffff"/><title>同一位置的两份乘积</title><desc>同一位置的两份乘积</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="168" y="37" fill="#142F40" text-anchor="middle" font-size="20" font-weight="500">前两通道</text>
+<rect x="57" y="59" width="109" height="60" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="111.5" y="95.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">-2</text>
+<rect x="171" y="59" width="109" height="60" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="225.5" y="95.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="57" y="124" width="109" height="60" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="111.5" y="160.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">11</text>
+<rect x="171" y="124" width="109" height="60" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="225.5" y="160.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<text x="322" y="133" fill="#142F40" text-anchor="middle" font-size="28" font-weight="500">+</text>
+<text x="478" y="37" fill="#142F40" text-anchor="middle" font-size="20" font-weight="500">后两通道</text>
+<rect x="367" y="59" width="109" height="60" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="421.5" y="95.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">-1</text>
+<rect x="481" y="59" width="109" height="60" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="535.5" y="95.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="367" y="124" width="109" height="60" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="421.5" y="160.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="481" y="124" width="109" height="60" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="535.5" y="160.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">-1</text>
+<text x="632" y="133" fill="#142F40" text-anchor="middle" font-size="28" font-weight="500">=</text>
+<text x="788" y="37" fill="#142F40" text-anchor="middle" font-size="20" font-weight="500">逐位置求和</text>
+<rect x="677" y="59" width="109" height="60" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="731.5" y="95.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">-3</text>
+<rect x="791" y="59" width="109" height="60" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="845.5" y="95.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">4</text>
+<rect x="677" y="124" width="109" height="60" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="731.5" y="160.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">13</text>
+<rect x="791" y="124" width="109" height="60" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="845.5" y="160.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<path d="M28 208 L932 208" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="240" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">深橙三格都属于位置对 (0, 0)。缺一份乘积时，任何一格都还没有完成。</text></svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="318" viewBox="0 0 960 318" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="318" fill="#ffffff"/><title>CPU 图模块真正返回的项目</title><desc>CPU 图模块真正返回的项目</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="109.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">配置</text>
+<text x="286.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">交接项数</text>
+<text x="465.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">反向 mm</text>
+<text x="645.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">反向 sin</text>
+<text x="831.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">反向 tanh</text>
+<rect x="26" y="72" width="166" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="109.0" y="102.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">default</text>
+<rect x="198" y="72" width="176" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="286.0" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">11</text>
+<rect x="380" y="72" width="170" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="465.0" y="102.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">6</text>
+<rect x="556" y="72" width="178" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="645.0" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="740" y="72" width="182" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="831.0" y="102.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="26" y="132" width="166" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="109.0" y="162.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">cut</text>
+<rect x="198" y="132" width="176" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="286.0" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">11</text>
+<rect x="380" y="132" width="170" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="465.0" y="162.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">6</text>
+<rect x="556" y="132" width="178" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="645.0" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="740" y="132" width="182" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="831.0" y="162.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="26" y="192" width="166" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="109.0" y="222.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">zero</text>
+<rect x="198" y="192" width="176" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="286.0" y="222.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="380" y="192" width="170" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="465.0" y="222.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">9</text>
+<rect x="556" y="192" width="178" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="645.0" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="740" y="192" width="182" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="831.0" y="222.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<path d="M28 264 L932 264" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="296" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">按完整运算名匹配。tanh_backward 不能误计为重算前向 tanh。</text></svg>

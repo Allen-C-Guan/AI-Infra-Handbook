@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="462" viewBox="0 0 960 462" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="462" fill="#ffffff"/><title>五条消息和四个接收行</title><desc>五条消息和四个接收行</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="155" y="38" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">消息与目的行</text>
+<text x="774" y="38" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">旧值加上全部贡献</text>
+<text x="37" y="95" fill="#445E6B" text-anchor="start" font-size="17" font-weight="400">0</text>
+<rect x="72" y="67" width="140" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="142.0" y="94.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">[2, -1]</text>
+<rect x="233" y="67" width="68" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="267.0" y="95.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<path d="M310 88 L542 254" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="37" y="156" fill="#445E6B" text-anchor="start" font-size="17" font-weight="400">1</text>
+<rect x="72" y="128" width="140" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="142.0" y="155.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">[3, 4]</text>
+<rect x="233" y="128" width="68" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="267.0" y="156.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<path d="M310 149 L542 94" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="37" y="217" fill="#445E6B" text-anchor="start" font-size="17" font-weight="400">2</text>
+<rect x="72" y="189" width="140" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="142.0" y="216.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">[-2, 5]</text>
+<rect x="233" y="189" width="68" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="267.0" y="217.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<path d="M310 210 L542 254" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="37" y="278" fill="#445E6B" text-anchor="start" font-size="17" font-weight="400">3</text>
+<rect x="72" y="250" width="140" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="142.0" y="277.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">[1, 2]</text>
+<rect x="233" y="250" width="68" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="267.0" y="278.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<path d="M310 271 L542 254" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="37" y="339" fill="#445E6B" text-anchor="start" font-size="17" font-weight="400">4</text>
+<rect x="72" y="311" width="140" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="142.0" y="338.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">[4, -2]</text>
+<rect x="233" y="311" width="68" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="267.0" y="339.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<path d="M310 332 L542 94" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="552" y="101" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">0</text>
+<rect x="583" y="72" width="139" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="652.5" y="100.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">[10, 20]</text>
+<path d="M729 94 L765 94" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="773" y="72" width="154" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="850.0" y="100.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">[17, 22]</text>
+<text x="552" y="181" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">1</text>
+<rect x="583" y="152" width="139" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="652.5" y="180.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">[4, 8]</text>
+<path d="M729 174 L765 174" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="773" y="152" width="154" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="850.0" y="180.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">[4, 8]</text>
+<text x="552" y="261" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">2</text>
+<rect x="583" y="232" width="139" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="652.5" y="260.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">[1, 2]</text>
+<path d="M729 254 L765 254" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="773" y="232" width="154" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="850.0" y="260.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">[2, 8]</text>
+<text x="552" y="341" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">3</text>
+<rect x="583" y="312" width="139" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="652.5" y="340.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">[7, 6]</text>
+<path d="M729 334 L765 334" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="773" y="312" width="154" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="850.0" y="340.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">[7, 6]</text>
+<path d="M28 408 L932 408" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="440" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两份发往第 0 行，三份发往第 2 行。第 1 与 3 行没有收到消息，保留各自的旧值。</text></svg>

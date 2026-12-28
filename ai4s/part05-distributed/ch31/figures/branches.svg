@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="279" viewBox="0 0 960 279" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="279" fill="#ffffff"/><title>把两条独立分支接回加法</title><desc>把两条独立分支接回加法</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="44" y="32" width="204" height="57" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="146.0" y="67.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">本端贡献 X</text>
+<path d="M255 60 L342 60" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="350" y="32" width="211" height="57" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="455.5" y="67.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">四端和</text>
+<path d="M570 60 L652 60 L708 111" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="44" y="137" width="204" height="57" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="146.0" y="172.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">本地输入 Z</text>
+<path d="M255 165 L342 165" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="350" y="137" width="211" height="57" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="455.5" y="172.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">修正 F(Z)</text>
+<path d="M570 165 L652 165 L708 111" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="719" y="84" width="196" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="817.0" y="118.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">第一次共同读取</text>
+<path d="M28 225 L932 225" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="257" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两条路径都只向加法提供输入。若修正读取四端和，必须再从上路向下路加一条依赖。</text></svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="399" viewBox="0 0 960 399" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="399" fill="#ffffff"/><title>提前复制是否降低峰值</title><desc>提前复制是否降低峰值</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M115 248.24 L863 248.24" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="106" y="254.24" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">192</text>
+<path d="M115 212.72 L863 212.72" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="106" y="218.72" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">216</text>
+<path d="M115 147.6 L863 147.6" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="106" y="153.6" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">260</text>
+<path d="M115 100.24000000000001 L863 100.24000000000001" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="106" y="106.24000000000001" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">292</text>
+<path d="M115 58.80000000000001 L863 58.80000000000001" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="106" y="64.80000000000001" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">320</text>
+<path d="M115.0 266 L115.0 272" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="115.0" y="292" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M255.25 266 L255.25 272" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="255.25" y="292" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">24</text>
+<path d="M489.0 266 L489.0 272" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="489.0" y="292" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">64</text>
+<path d="M699.375 266 L699.375 272" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="699.375" y="292" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">100</text>
+<path d="M863.0 266 L863.0 272" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="863.0" y="292" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">128</text>
+<path d="M115 44 L115 266 L863 266" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M115.0 248.24 L863.0 58.80000000000001" fill="none" stroke="#315C83" stroke-width="3" stroke-linejoin="round"/>
+<path d="M115.0 212.72 L863.0 212.72" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<path d="M255.25 60 L255.25 266" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<rect x="120" y="11" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="148" y="26" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">视图与下一笔共存</text>
+<rect x="444" y="11" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="472" y="26" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">先复制后撤走原表</text>
+<text x="19" y="64" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">峰值 B</text>
+<text x="484" y="319" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">下一笔申请 / B</text>
+<path d="M28 345 L932 345" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="377" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">在图示范围内，复制路径最高点始终是复制瞬间。交点为 24 B。</text></svg>

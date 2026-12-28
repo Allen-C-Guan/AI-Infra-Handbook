@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="318" viewBox="0 0 960 318" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="318" fill="#ffffff"/><title>三条不同的进度线</title><desc>三条不同的进度线</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="34" y="77" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">执行</text>
+<path d="M148 70 L924 70" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<circle cx="210" cy="70" r="8" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="210" y="49" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">算</text>
+<circle cx="366" cy="70" r="8" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="366" y="49" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">算</text>
+<circle cx="522" cy="70" r="8" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="522" y="49" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">算</text>
+<circle cx="678" cy="70" r="8" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="678" y="49" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">算</text>
+<text x="34" y="157" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">状态</text>
+<path d="M148 150 L924 150" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<circle cx="366" cy="150" r="8" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="366" y="129" fill="#315C83" text-anchor="middle" font-size="18" font-weight="500">认可第一步</text>
+<circle cx="678" cy="150" r="8" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="678" y="129" fill="#315C83" text-anchor="middle" font-size="18" font-weight="500">认可第二步</text>
+<text x="34" y="237" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">交付</text>
+<path d="M148 230 L924 230" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<circle cx="522" cy="230" r="8" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="522" y="209" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">收到一份</text>
+<circle cx="834" cy="230" r="8" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="834" y="209" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">收齐结果</text>
+<path d="M28 264 L932 264" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="296" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">把三条线分开画，再问谁有权把下一个圆点涂实。</text></svg>

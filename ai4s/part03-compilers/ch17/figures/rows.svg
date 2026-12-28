@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="431" viewBox="0 0 960 431" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="431" fill="#ffffff"/><title>从编号恢复边的两端</title><desc>从编号恢复边的两端</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="112" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">节点行与值</text>
+<text x="461" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">边及两个行号</text>
+<text x="840" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">按边交出的三项</text>
+<rect x="29" y="53" width="156" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="107.0" y="83.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0 号　2</text>
+<rect x="357" y="53" width="205" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="459.5" y="83.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">边 0　　 0  →  1</text>
+<path d="M189 78 L351 66" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M189 146 L351 89" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M566 77 L734 77" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="741" y="53" width="191" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="836.5" y="83.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">(−2, 2, 1)</text>
+<rect x="29" y="121" width="156" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="107.0" y="151.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1 号　1</text>
+<rect x="357" y="121" width="205" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="459.5" y="151.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">边 1　　 0  →  2</text>
+<path d="M189 78 L351 134" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M189 214 L351 157" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M566 145 L734 145" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="741" y="121" width="191" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="836.5" y="151.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">(4, 2, −1)</text>
+<rect x="29" y="189" width="156" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="107.0" y="219.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2 号　−1</text>
+<rect x="357" y="189" width="205" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="459.5" y="219.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">边 2　　 2  →  1</text>
+<path d="M189 214 L351 202" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M189 146 L351 225" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M566 213 L734 213" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="741" y="189" width="191" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="836.5" y="219.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">(1, −1, 1)</text>
+<rect x="29" y="257" width="156" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="107.0" y="287.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">3 号　5</text>
+<rect x="357" y="257" width="205" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="459.5" y="287.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">边 3　　 1  →  2</text>
+<path d="M189 146 L351 270" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M189 214 L351 293" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M566 281 L734 281" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="741" y="257" width="191" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="836.5" y="287.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">(3, 1, −1)</text>
+<rect x="207" y="340" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="235" y="355" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">取发送点的值</text>
+<rect x="536" y="340" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="564" y="355" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">取接收点的值</text>
+<path d="M28 377 L932 377" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="409" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第一项是边自己的值。第 3 号点仍在输入里，但这四条边都用不到它。</text></svg>

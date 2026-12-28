@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="258" viewBox="0 0 960 258" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="258" fill="#ffffff"/><title>从第一步开始计时</title><desc>从第一步开始计时</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="21" y="54" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">每步重建</text>
+<rect x="200" y="26" width="726" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="200.0" y="26" width="106.89999999999999" height="43" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="253.45" y="53.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">建表</text>
+<rect x="308.9" y="26" width="128.68" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="373.24" y="53.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">第 1 步</text>
+<rect x="439.5799999999999" y="26" width="106.89999999999999" height="43" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="493.0299999999999" y="53.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">建表</text>
+<rect x="548.48" y="26" width="128.68" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="612.82" y="53.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">第 2 步</text>
+<rect x="679.1599999999999" y="26" width="106.89999999999999" height="43" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="732.6099999999999" y="53.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">建表</text>
+<rect x="788.06" y="26" width="135.93999999999997" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="856.03" y="53.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">第 3 步</text>
+<text x="21" y="110" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">留方向表</text>
+<rect x="200" y="82" width="726" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="200.0" y="82" width="106.89999999999999" height="43" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="253.45" y="109.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">建表</text>
+<rect x="308.9" y="82" width="128.68" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="373.24" y="109.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">第 1 步</text>
+<rect x="439.5799999999999" y="82" width="128.68" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="503.91999999999996" y="109.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">第 2 步</text>
+<rect x="570.26" y="82" width="128.68" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="634.6" y="109.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">第 3 步</text>
+<text x="21" y="166" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">固定权重</text>
+<rect x="200" y="138" width="726" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="200.0" y="138" width="106.89999999999999" height="43" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="253.45" y="165.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">建表</text>
+<rect x="308.9" y="138" width="106.89999999999999" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="362.34999999999997" y="165.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">预排</text>
+<rect x="417.79999999999995" y="138" width="128.68" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="482.14" y="165.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">第 1 步</text>
+<rect x="548.48" y="138" width="128.68" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="612.82" y="165.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">第 2 步</text>
+<rect x="679.1599999999999" y="138" width="128.68" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="743.4999999999999" y="165.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">第 3 步</text>
+<path d="M28 204 L932 204" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="236" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">固定长度请求的准备次序。每次交付都重新读取输入，时长关系须由完整请求测定。</text></svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="345" viewBox="0 0 960 345" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="345" fill="#ffffff"/><title>两次使用同一个 p，反向时两笔都要归还</title><desc>两次使用同一个 p，反向时两笔都要归还</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="343" y="12" width="272" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="479.0" y="42.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">同一份可学习参数 p</text>
+<path d="M479 61 L479 79 L185.375 79 L185.375 105" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M479 61 L479 79 L659.375 79 L659.375 105" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="17.0" y="110" width="97.375" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="65.6875" y="140.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">取端点</text>
+<rect x="135.375" y="110" width="97.375" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="184.0625" y="140.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">消息一</text>
+<path d="M118.375 135.0 L130.375 135.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="253.75" y="110" width="97.375" height="50" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="302.4375" y="140.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">按点汇总</text>
+<path d="M236.75 135.0 L248.75 135.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="372.125" y="110" width="97.375" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="420.8125" y="140.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">状态一</text>
+<path d="M355.125 135.0 L367.125 135.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="490.5" y="110" width="97.375" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="539.1875" y="140.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">再取端点</text>
+<path d="M473.5 135.0 L485.5 135.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="608.875" y="110" width="97.375" height="50" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="657.5625" y="140.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">消息二</text>
+<path d="M591.875 135.0 L603.875 135.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="727.25" y="110" width="97.375" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="775.9375" y="140.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">再汇总</text>
+<path d="M710.25 135.0 L722.25 135.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="845.625" y="110" width="97.375" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="894.3125" y="140.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">状态二</text>
+<path d="M828.625 135.0 L840.625 135.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M185.375 165 L185.375 218 L375 218" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M659.375 165 L659.375 218 L590 218" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="380" y="194" width="205" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="482.5" y="224.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">两笔相加得 dp</text>
+<text x="480" y="270" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">状态二的损失先把反馈送回状态一，再经第一轮回到 p</text>
+<path d="M28 291 L932 291" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="323" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">选择 p 的同一列，同时扰动两个使用位置。比较整份损失的差分与自动微分。</text></svg>

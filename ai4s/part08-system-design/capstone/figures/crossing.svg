@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="385" viewBox="0 0 960 385" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="385" fill="#ffffff"/><title>新斜率不能向旧线段延长</title><desc>新斜率不能向旧线段延长</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M91 214.21875 L882 214.21875" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="220.21875" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">2</text>
+<path d="M91 151.09375 L882 151.09375" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="157.09375" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">4</text>
+<path d="M91 87.96875 L882 87.96875" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="93.96875" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">6</text>
+<path d="M91 56.40625 L882 56.40625" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="62.40625" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">7</text>
+<path d="M91.0 230 L91.0 236" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="91.0" y="256" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M288.75 230 L288.75 236" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="288.75" y="256" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0.5</text>
+<path d="M486.5 230 L486.5 236" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="486.5" y="256" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">1</text>
+<path d="M535.9375 230 L535.9375 236" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="535.9375" y="256" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">1.125</text>
+<path d="M882.0 230 L882.0 236" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="882.0" y="256" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">2</text>
+<path d="M91 28 L91 230 L882 230" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M91.0 214.21875 L486.5 87.96875 L882.0 151.09375" fill="none" stroke="#096764" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="91.0" cy="214.21875" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="486.5" cy="87.96875" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="882.0" cy="151.09375" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<path d="M288.75 56.40625 L486.5 87.96875 L535.9375 95.859375" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<circle cx="288.75" cy="56.40625" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="486.5" cy="87.96875" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="535.9375" cy="95.859375" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="288.75" cy="151.09375" r="6" fill="#315C83" stroke="none" stroke-width="2"/>
+<rect x="149" y="291" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="177" y="306" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">真实折线</text>
+<rect x="450" y="291" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="478" y="306" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">从代表 1.125 反向外推</text>
+<path d="M28 331 L932 331" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="362" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">横轴是位置。在 0.5 处，错误外推给出 7，真实值是 4。</text></svg>

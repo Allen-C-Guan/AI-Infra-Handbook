@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="398" viewBox="0 0 960 398" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="398" fill="#ffffff"/><title>只给带偏置反馈的请求设限</title><desc>只给带偏置反馈的请求设限</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="22" y="80" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">explicit</text>
+<rect x="177" y="57" width="490.74796875" height="31" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="932" y="80" fill="#142F40" text-anchor="end" font-size="19" font-weight="400">70.510 MiB</text>
+<text x="22" y="135" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">sdpa</text>
+<rect x="177" y="112" width="522.0645703125" height="31" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="932" y="135" fill="#142F40" text-anchor="end" font-size="19" font-weight="400">75.009 MiB</text>
+<text x="22" y="190" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">stream</text>
+<rect x="177" y="167" width="437.3958984375" height="31" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="932" y="190" fill="#142F40" text-anchor="end" font-size="19" font-weight="400">62.844 MiB</text>
+<text x="22" y="245" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">repair32</text>
+<rect x="177" y="222" width="358.2496875" height="31" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="932" y="245" fill="#142F40" text-anchor="end" font-size="19" font-weight="400">51.473 MiB</text>
+<text x="22" y="300" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">repair96</text>
+<rect x="177" y="277" width="576.816796875" height="31" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="932" y="300" fill="#142F40" text-anchor="end" font-size="19" font-weight="400">82.876 MiB</text>
+<path d="M511.08 39 L511.08 326" fill="none" stroke="#142F40" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="511.08" y="28" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">48 MiB</text>
+<path d="M622.44 39 L622.44 326" fill="none" stroke="#142F40" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="622.44" y="28" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">64 MiB</text>
+<path d="M733.8 39 L733.8 326" fill="none" stroke="#142F40" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="733.8" y="28" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">80 MiB</text>
+<path d="M28 344 L932 344" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="376" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">L = 96。先按增量空间排除，再看同一份训练要求下的时间。64 MiB 时只剩两项。</text></svg>

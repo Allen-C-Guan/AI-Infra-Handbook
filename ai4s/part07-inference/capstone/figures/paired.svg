@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="445" viewBox="0 0 960 445" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="445" fill="#ffffff"/><title>同轮两条差值</title><desc>同轮两条差值</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="26" y="78" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">甲</text>
+<text x="26" y="118" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">-126.081</text>
+<path d="M147 118 L916 118" fill="none" stroke="#142F40" stroke-width="2" stroke-linejoin="round"/>
+<rect x="160" y="118" width="35" height="76.0" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="218" y="118" width="35" height="9.580398229639671" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="276" y="118" width="35" height="10.414830994154023" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="334" y="118" width="35" height="6.7294249710068" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="392" y="118" width="35" height="6.935575924992981" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="450" y="118" width="35" height="9.018285157848114" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="508" y="118" width="35" height="6.909879327425372" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="566" y="118" width="35" height="9.130065357267236" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="624" y="118" width="35" height="6.652913351749227" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="682" y="118" width="35" height="7.930676665798845" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="740" y="118" width="35" height="7.092325170155431" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="798" y="118" width="35" height="8.099631794805907" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="856" y="118" width="35" height="8.747828468448972" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="26" y="256" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">乙</text>
+<text x="26" y="296" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">+637.083</text>
+<path d="M147 296 L916 296" fill="none" stroke="#142F40" stroke-width="2" stroke-linejoin="round"/>
+<rect x="160" y="296" width="35" height="17.298718752941266" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="218" y="272.5663146703235" width="35" height="23.433685329676482" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="276" y="271.5652730359724" width="35" height="24.4347269640276" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="334" y="269.8129906158262" width="35" height="26.18700938417378" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="392" y="270.01355859837344" width="35" height="25.986441401626553" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="450" y="272.4895881258942" width="35" height="23.51041187410579" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="508" y="269.9069007092683" width="35" height="26.09309929073166" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="566" y="220.0" width="35" height="76.0" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="624" y="269.97959111776674" width="35" height="26.020408882233273" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="682" y="268.98694144921257" width="35" height="27.01305855078743" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="740" y="270.54105359132495" width="35" height="25.458946408675068" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="798" y="270.9198909044446" width="35" height="25.080109095555365" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="856" y="272.14152135403003" width="35" height="23.858478645969992" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<path d="M28 391 L932 391" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="422" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两步减八步，行内独立定标。左侧是各自配对中位差，单位微秒。</text></svg>

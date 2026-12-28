@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="380" fill="#ffffff"/><title>一张雅可比的两种读取</title><desc>一张雅可比的两种读取</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="282" y="42" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">动 x0</text>
+<text x="439" y="42" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">动 x1</text>
+<text x="55" y="102" fill="#142F40" text-anchor="start" font-size="21" font-weight="400">看 u0</text>
+<rect x="208" y="60" width="153" height="73" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="284.5" y="104.55" fill="#B04A21" text-anchor="middle" font-size="23" font-weight="600">1</text>
+<rect x="365" y="60" width="153" height="73" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="441.5" y="104.55" fill="#315C83" text-anchor="middle" font-size="23" font-weight="600">−3</text>
+<text x="55" y="179" fill="#142F40" text-anchor="start" font-size="21" font-weight="400">看 u1</text>
+<rect x="208" y="137" width="153" height="73" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="284.5" y="181.55" fill="#315C83" text-anchor="middle" font-size="23" font-weight="600">−1</text>
+<rect x="365" y="137" width="153" height="73" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="441.5" y="181.55" fill="#B04A21" text-anchor="middle" font-size="23" font-weight="600">3</text>
+<path d="M284 218 L284 248" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M441 218 L441 248" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="208" y="253" width="153" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="284.5" y="285.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">0</text>
+<rect x="365" y="253" width="153" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="441.5" y="285.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">0</text>
+<text x="55" y="286" fill="#142F40" text-anchor="start" font-size="21" font-weight="400">列和</text>
+<rect x="619" y="66" width="273" height="60" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="755.5" y="103.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">对角是 1 和 3</text>
+<rect x="619" y="232" width="273" height="60" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="755.5" y="269.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">全一权重得到两个零</text>
+<text x="30" y="360" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">橙色取同一行号与列号。沿列向下相加，另一个位置的变化抵消了它。</text></svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="297" viewBox="0 0 960 297" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="297" fill="#ffffff"/><title>假设 C 另有执行空间。第三行真正构造或直接计算的只有六次。</title><desc>假设 C 另有执行空间。第三行真正构造或直接计算的只有六次。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="56" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">访问</text>
+<rect x="125.0" y="24" width="61.75" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="155.875" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">A</text>
+<rect x="191.75" y="24" width="61.75" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="222.625" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">B</text>
+<rect x="258.5" y="24" width="61.75" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="289.375" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">C</text>
+<rect x="325.25" y="24" width="61.75" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="356.125" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">A</text>
+<rect x="392.0" y="24" width="61.75" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="422.875" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">B</text>
+<rect x="458.75" y="24" width="61.75" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="489.625" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">C</text>
+<rect x="525.5" y="24" width="61.75" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="556.375" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">A</text>
+<rect x="592.25" y="24" width="61.75" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="623.125" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">B</text>
+<rect x="659.0" y="24" width="61.75" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="689.875" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">C</text>
+<rect x="725.75" y="24" width="61.75" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="756.625" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">A</text>
+<rect x="792.5" y="24" width="61.75" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="823.375" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">B</text>
+<rect x="859.25" y="24" width="61.75" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="890.125" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">C</text>
+<text x="28" y="122" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">都入池</text>
+<rect x="125.0" y="90" width="61.75" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="155.875" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="191.75" y="90" width="61.75" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="222.625" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="258.5" y="90" width="61.75" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="289.375" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="325.25" y="90" width="61.75" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="356.125" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="392.0" y="90" width="61.75" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="422.875" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="458.75" y="90" width="61.75" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="489.625" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="525.5" y="90" width="61.75" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="556.375" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="592.25" y="90" width="61.75" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="623.125" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="659.0" y="90" width="61.75" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="689.875" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="725.75" y="90" width="61.75" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="756.625" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="792.5" y="90" width="61.75" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="823.375" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="859.25" y="90" width="61.75" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="890.125" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<text x="28" y="188" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">C 旁路</text>
+<rect x="125.0" y="156" width="61.75" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="155.875" y="186.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="191.75" y="156" width="61.75" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="222.625" y="186.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="258.5" y="156" width="61.75" height="48" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="289.375" y="186.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">算</text>
+<rect x="325.25" y="156" width="61.75" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="356.125" y="186.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<rect x="392.0" y="156" width="61.75" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="422.875" y="186.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<rect x="458.75" y="156" width="61.75" height="48" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="489.625" y="186.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">算</text>
+<rect x="525.5" y="156" width="61.75" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="556.375" y="186.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<rect x="592.25" y="156" width="61.75" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="623.125" y="186.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<rect x="659.0" y="156" width="61.75" height="48" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="689.875" y="186.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">算</text>
+<rect x="725.75" y="156" width="61.75" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="756.625" y="186.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<rect x="792.5" y="156" width="61.75" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="823.375" y="186.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<rect x="859.25" y="156" width="61.75" height="48" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="890.125" y="186.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">算</text>
+<path d="M28 243 L932 243" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="275" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">假设 C 另有执行空间。第三行真正构造或直接计算的只有六次。</text></svg>

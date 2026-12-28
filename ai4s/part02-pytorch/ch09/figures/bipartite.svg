@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="431" viewBox="0 0 960 431" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="431" fill="#ffffff"/><title>B 的三行到五行</title><desc>B 的三行到五行</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="26" y="49" width="186" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="119.0" y="78.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">源 0　(2, 1)</text>
+<rect x="26" y="162" width="186" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="119.0" y="191.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">源 1　(−2, 3)</text>
+<rect x="26" y="275" width="186" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="119.0" y="304.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">源 2　(5, 4)</text>
+<rect x="751" y="18" width="186" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="844.0" y="46.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">目标 0　(−2, 3)</text>
+<rect x="751" y="91" width="186" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="844.0" y="119.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">目标 1　(0, 0)</text>
+<rect x="751" y="164" width="186" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="844.0" y="192.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">目标 2　(8, 4)</text>
+<rect x="751" y="237" width="186" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="844.0" y="265.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">目标 3　(−16, 1)</text>
+<rect x="751" y="310" width="186" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="844.0" y="338.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">目标 4　(0, 0)</text>
+<path d="M216 185 L395 32" fill="none" stroke="#647C86" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M561 32 L746 41" fill="none" stroke="#647C86" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="399" y="12" width="158" height="40" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="478.0" y="37.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">71　权重 2</text>
+<path d="M216 298 L395 90" fill="none" stroke="#647C86" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M561 90 L746 260" fill="none" stroke="#647C86" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="399" y="70" width="158" height="40" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="478.0" y="95.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">73　权重 −2</text>
+<path d="M216 185 L395 148" fill="none" stroke="#647C86" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M561 148 L746 41" fill="none" stroke="#647C86" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="399" y="128" width="158" height="40" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="478.0" y="153.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">79　权重 −1</text>
+<path d="M216 72 L395 206" fill="none" stroke="#647C86" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M561 206 L746 187" fill="none" stroke="#647C86" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="399" y="186" width="158" height="40" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="478.0" y="211.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">83　权重 4</text>
+<path d="M216 298 L395 264" fill="none" stroke="#B04A21" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M561 264 L746 187" fill="none" stroke="#B04A21" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="399" y="244" width="158" height="40" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="478.0" y="269.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">89　权重 0</text>
+<path d="M216 185 L395 322" fill="none" stroke="#647C86" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M561 322 L746 260" fill="none" stroke="#647C86" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="399" y="302" width="158" height="40" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="478.0" y="327.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">97　权重 3</text>
+<path d="M28 377 L932 377" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="409" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">71 和 79 有相同端点。89 本次贡献为零，它仍需收到梯度。</text></svg>

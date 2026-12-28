@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="429" viewBox="0 0 960 429" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="429" fill="#ffffff"/><title>这一组的临时量条件全部合格。还没有一行能通过四个时间条件。</title><desc>这一组的临时量条件全部合格。还没有一行能通过四个时间条件。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="56" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">主试验</text>
+<rect x="193.0" y="24" width="178.25" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="282.125" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">481 · 16</text>
+<rect x="376.25" y="24" width="178.25" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="465.375" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">481 · 24</text>
+<rect x="559.5" y="24" width="178.25" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="648.625" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">482 · 16</text>
+<rect x="742.75" y="24" width="178.25" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="831.875" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">482 · 24</text>
+<text x="28" y="122" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">三维合批</text>
+<rect x="193.0" y="90" width="178.25" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="282.125" y="120.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">过</text>
+<rect x="376.25" y="90" width="178.25" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="465.375" y="120.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">未过</text>
+<rect x="559.5" y="90" width="178.25" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="648.625" y="120.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">过</text>
+<rect x="742.75" y="90" width="178.25" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="831.875" y="120.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">过</text>
+<text x="28" y="188" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">线性逐向</text>
+<rect x="193.0" y="156" width="178.25" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="282.125" y="186.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">未过</text>
+<rect x="376.25" y="156" width="178.25" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="465.375" y="186.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">未过</text>
+<rect x="559.5" y="156" width="178.25" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="648.625" y="186.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">未过</text>
+<rect x="742.75" y="156" width="178.25" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="831.875" y="186.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">未过</text>
+<text x="28" y="254" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">线性合批</text>
+<rect x="193.0" y="222" width="178.25" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="282.125" y="252.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">未过</text>
+<rect x="376.25" y="222" width="178.25" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="465.375" y="252.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">未过</text>
+<rect x="559.5" y="222" width="178.25" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="648.625" y="252.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">未过</text>
+<rect x="742.75" y="222" width="178.25" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="831.875" y="252.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">过</text>
+<text x="28" y="320" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">线性合批重算</text>
+<rect x="193.0" y="288" width="178.25" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="282.125" y="318.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">未过</text>
+<rect x="376.25" y="288" width="178.25" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="465.375" y="318.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">过</text>
+<rect x="559.5" y="288" width="178.25" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="648.625" y="318.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">未过</text>
+<rect x="742.75" y="288" width="178.25" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="831.875" y="318.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">过</text>
+<path d="M28 375 L932 375" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="407" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">这一组的临时量条件全部合格。还没有一行能通过四个时间条件。</text></svg>

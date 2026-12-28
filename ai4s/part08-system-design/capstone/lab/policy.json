@@ -1,0 +1,13 @@
+{
+ "project": "V8 observation",
+ "input": "periodic lattice, 4096 positions, 65536 samples. Multiplicity 64 or 1. First and last read form one row. Truth from independent scalar sums.",
+ "owner": "each observation owns a coordinate even when coordinates agree. Fixed requires scalar half mean squared error and derivative vs each grid cell. Calibration adds derivative wrt every coordinate. Return values to host memory.",
+ "seeds": [
+  801,
+  802
+ ],
+ "recheck": 803,
+ "targets": "float32. loss absolute <= 2e-5, every output derivative <= 1e-6. Inspect scaled sensor gradient and reject deliberate aliasing. No integer positions. Compare fixed geometry and fixed labels. Include one-call build separately.",
+ "method": "two warm rounds then 9 shuffled. CPU 1 thread and single assigned Ascend independently, medians of complete calls. Inputs resident on CPU or card. separately measured immutable plan preparation from CPU arrays, cached calls, application with one-off rebuild, and calibration.",
+ "gate": "group only for fixed objective when cached group beats cached point by 10% or more in both primary repetitions on a platform and observed reuse covers measured additional setup for both. Treat independent coordinates, sample-level products or metadata updates as a new problem. No time claim for real sensors."
+}

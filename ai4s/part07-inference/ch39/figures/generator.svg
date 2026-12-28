@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="363" viewBox="0 0 960 363" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="363" fill="#ffffff"/><title>把首行对第三行，第二行对第四行。读者环境中这份状态为 5056 B。</title><desc>把首行对第三行，第二行对第四行。读者环境中这份状态为 5056 B。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="56" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">第一次</text>
+<rect x="150.0" y="24" width="92.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="196.0" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">-6</text>
+<rect x="247.0" y="24" width="92.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="293.0" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">-5</text>
+<rect x="344.0" y="24" width="92.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="390.0" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="441.0" y="24" width="92.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="487.0" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">-1</text>
+<rect x="538.0" y="24" width="92.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="584.0" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">-5</text>
+<rect x="635.0" y="24" width="92.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="681.0" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">-1</text>
+<rect x="732.0" y="24" width="92.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="778.0" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="829.0" y="24" width="92.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="875.0" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<text x="28" y="122" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">继续取</text>
+<rect x="150.0" y="90" width="92.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="196.0" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">5</text>
+<rect x="247.0" y="90" width="92.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="293.0" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">-5</text>
+<rect x="344.0" y="90" width="92.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="390.0" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">-4</text>
+<rect x="441.0" y="90" width="92.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="487.0" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">-1</text>
+<rect x="538.0" y="90" width="92.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="584.0" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">-6</text>
+<rect x="635.0" y="90" width="92.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="681.0" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">-8</text>
+<rect x="732.0" y="90" width="92.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="778.0" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">-3</text>
+<rect x="829.0" y="90" width="92.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="875.0" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">6</text>
+<text x="28" y="188" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">重设种子</text>
+<rect x="150.0" y="156" width="92.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="196.0" y="186.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">-6</text>
+<rect x="247.0" y="156" width="92.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="293.0" y="186.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">-5</text>
+<rect x="344.0" y="156" width="92.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="390.0" y="186.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="441.0" y="156" width="92.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="487.0" y="186.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">-1</text>
+<rect x="538.0" y="156" width="92.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="584.0" y="186.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">-5</text>
+<rect x="635.0" y="156" width="92.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="681.0" y="186.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">-1</text>
+<rect x="732.0" y="156" width="92.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="778.0" y="186.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="829.0" y="156" width="92.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="875.0" y="186.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<text x="28" y="254" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">恢复状态</text>
+<rect x="150.0" y="222" width="92.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="196.0" y="252.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">5</text>
+<rect x="247.0" y="222" width="92.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="293.0" y="252.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">-5</text>
+<rect x="344.0" y="222" width="92.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="390.0" y="252.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">-4</text>
+<rect x="441.0" y="222" width="92.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="487.0" y="252.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">-1</text>
+<rect x="538.0" y="222" width="92.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="584.0" y="252.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">-6</text>
+<rect x="635.0" y="222" width="92.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="681.0" y="252.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">-8</text>
+<rect x="732.0" y="222" width="92.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="778.0" y="252.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">-3</text>
+<rect x="829.0" y="222" width="92.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="875.0" y="252.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">6</text>
+<path d="M28 309 L932 309" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="341" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">把首行对第三行，第二行对第四行。读者环境中这份状态为 5056 B。</text></svg>

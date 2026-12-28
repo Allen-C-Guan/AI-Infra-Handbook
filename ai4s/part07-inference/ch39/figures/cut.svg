@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="272" viewBox="0 0 960 272" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="272" fill="#ffffff"/><title>在两次独立动作间退出</title><desc>在两次独立动作间退出</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="94" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">先存状态</text>
+<rect x="163" y="62" width="185" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="255.5" y="92.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">状态 2</text>
+<path d="M355 86 L483 86" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="493" y="62" width="176" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="581.0" y="92.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">消息未发</text>
+<path d="M675 86 L713 86" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="720" y="62" width="191" height="48" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="815.5" y="92.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">用户缺帧</text>
+<text x="24" y="167" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">先交输出</text>
+<rect x="163" y="135" width="185" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="255.5" y="165.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">用户收到</text>
+<path d="M355 159 L483 159" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="493" y="135" width="176" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="581.0" y="165.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">状态仍为 1</text>
+<path d="M675 159 L713 159" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="720" y="135" width="191" height="48" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="815.5" y="165.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">可能重复</text>
+<path d="M416 43 L416 205" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="416" y="28" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">退出</text>
+<path d="M28 218 L932 218" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="250" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">先写哪一边都留下中间状态。把欠发的事实与新状态一起存。</text></svg>

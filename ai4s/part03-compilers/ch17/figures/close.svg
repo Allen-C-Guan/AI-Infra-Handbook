@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="311" viewBox="0 0 960 311" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="311" fill="#ffffff"/><title>试着移动一步计算</title><desc>试着移动一步计算</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="25" y="53" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">向前移</text>
+<rect x="159" y="22" width="200" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="259.0" y="53.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">点表</text>
+<path d="M370 47 L433 47" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="440" y="22" width="196" height="49" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="538.0" y="53.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">投影</text>
+<path d="M645 47 L704 47" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="711" y="22" width="211" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="816.5" y="53.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">共享参数吗？</text>
+<text x="25" y="130" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">向后看</text>
+<rect x="159" y="99" width="200" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="259.0" y="130.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">整张表</text>
+<path d="M370 124 L433 124" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="440" y="99" width="196" height="49" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="538.0" y="130.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">分批交付</text>
+<path d="M645 124 L704 124" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="711" y="99" width="211" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="816.5" y="130.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">需要全表吗？</text>
+<text x="25" y="207" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">沿回程</text>
+<rect x="159" y="176" width="200" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="259.0" y="207.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">每次读取</text>
+<path d="M370 201 L433 201" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="440" y="176" width="196" height="49" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="538.0" y="207.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">汇回梯度</text>
+<path d="M645 201 L704 201" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="711" y="176" width="211" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="816.5" y="207.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">谁接收更新？</text>
+<path d="M28 257 L932 257" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="289" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">想移动一步计算，先把决定它的输入和需要它的读者画全。</text></svg>

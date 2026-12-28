@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="400" fill="#ffffff"/><title>负梯度的方向</title><desc>负梯度的方向</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M72 31 L72 289 L369 289" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round"/>
+<path d="M72 289 L264 289 L264 33" fill="none" stroke="#315C83" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M72 289 L264 33" fill="none" stroke="#096764" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="72" cy="289" r="8" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="264" cy="33" r="8" fill="#096764" stroke="none" stroke-width="2"/>
+<path d="M259 41 L183 143" fill="none" stroke="#B04A21" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="281" y="42" fill="#142F40" text-anchor="start" font-size="21" font-weight="400">(3, 4)</text>
+<text x="76" y="323" fill="#142F40" text-anchor="start" font-size="21" font-weight="400">(0, 0)</text>
+<text x="123" y="144" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">距离 5</text>
+<text x="240" y="106" fill="#B04A21" text-anchor="start" font-size="21" font-weight="400">F</text>
+<text x="163" y="318" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">3</text>
+<text x="277" y="183" fill="#142F40" text-anchor="start" font-size="21" font-weight="400">4</text>
+<rect x="396" y="34" width="244" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="518.0" y="68.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">伸长 1，k = 2</text>
+<path d="M646 62 L683 62" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="689" y="34" width="241" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="809.5" y="68.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">能量 1</text>
+<rect x="396" y="139" width="244" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="518.0" y="173.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">乘负的单位方向</text>
+<path d="M646 167 L683 167" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="689" y="139" width="241" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="809.5" y="173.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">−1.2，−1.6</text>
+<rect x="396" y="244" width="244" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="518.0" y="278.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">与目标力作比较</text>
+<path d="M646 272 L683 272" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="689" y="244" width="241" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="809.5" y="278.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">参数梯度 1</text>
+<text x="30" y="379" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">只看第二个点。力朝向第一个点，大小为 2。右下要再经过一次参数反向。</text></svg>

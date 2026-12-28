@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="446" viewBox="0 0 960 446" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="446" fill="#ffffff"/><title>两份长度不变的邻居表</title><desc>两份长度不变的邻居表</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="231" y="32" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">横坐标 57.25</text>
+<circle cx="260.5" cy="190" r="129.8" fill="#D6ECE6" stroke="#096764" stroke-width="2"/>
+<circle cx="113" cy="72" r="22" fill="#647C86" stroke="none" stroke-width="2"/>
+<text x="113" y="78" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">120</text>
+<circle cx="113" cy="190" r="22" fill="#647C86" stroke="none" stroke-width="2"/>
+<text x="113" y="196" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">184</text>
+<circle cx="113" cy="308" r="22" fill="#647C86" stroke="none" stroke-width="2"/>
+<text x="113" y="314" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">248</text>
+<circle cx="231" cy="72" r="22" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="231" y="78" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">121</text>
+<circle cx="231" cy="308" r="22" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="231" y="314" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">249</text>
+<circle cx="349" cy="72" r="22" fill="#647C86" stroke="none" stroke-width="2"/>
+<text x="349" y="78" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">122</text>
+<circle cx="349" cy="190" r="22" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="349" y="196" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">186</text>
+<circle cx="349" cy="308" r="22" fill="#647C86" stroke="none" stroke-width="2"/>
+<text x="349" y="314" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">250</text>
+<circle cx="260.5" cy="190" r="24" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="260.5" y="196" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">185</text>
+<text x="231" y="366" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">来源　121、186、249</text>
+<text x="723" y="32" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">横坐标 56.75</text>
+<circle cx="693.5" cy="190" r="129.8" fill="#D6ECE6" stroke="#096764" stroke-width="2"/>
+<circle cx="605" cy="72" r="22" fill="#647C86" stroke="none" stroke-width="2"/>
+<text x="605" y="78" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">120</text>
+<circle cx="605" cy="190" r="22" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="605" y="196" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">184</text>
+<circle cx="605" cy="308" r="22" fill="#647C86" stroke="none" stroke-width="2"/>
+<text x="605" y="314" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">248</text>
+<circle cx="723" cy="72" r="22" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="723" y="78" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">121</text>
+<circle cx="723" cy="308" r="22" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="723" y="314" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">249</text>
+<circle cx="841" cy="72" r="22" fill="#647C86" stroke="none" stroke-width="2"/>
+<text x="841" y="78" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">122</text>
+<circle cx="841" cy="190" r="22" fill="#647C86" stroke="none" stroke-width="2"/>
+<text x="841" y="196" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">186</text>
+<circle cx="841" cy="308" r="22" fill="#647C86" stroke="none" stroke-width="2"/>
+<text x="841" y="314" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">250</text>
+<circle cx="693.5" cy="190" r="24" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="693.5" y="196" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">185</text>
+<text x="723" y="366" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">来源　121、184、249</text>
+<path d="M28 390 L932 390" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="425" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">圆心是点 185。绿色点在半径 1.1 以内，灰色点在圆外。两帧都只缺少一对水平连接。</text></svg>

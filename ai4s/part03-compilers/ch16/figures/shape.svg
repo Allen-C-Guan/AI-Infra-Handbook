@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="349" viewBox="0 0 960 349" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="349" fill="#ffffff"/><title>重建消息尺寸</title><desc>重建消息尺寸</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="27" y="26" width="168" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="111.0" y="58.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">索引 [140]</text>
+<path d="M199 52 L225 52" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="230" y="26" width="100" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="280.0" y="58.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">Shape</text>
+<path d="M337 52 L363 52" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="369" y="26" width="195" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="466.5" y="58.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">第 0 项 → 140</text>
+<path d="M570 52 L635 52 L635 91 L699 91" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="27" y="106" width="168" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="111.0" y="138.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">底表 [8,37]</text>
+<path d="M199 132 L225 132" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="230" y="106" width="100" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="280.0" y="138.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">Shape</text>
+<path d="M337 132 L363 132" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="369" y="106" width="195" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="466.5" y="138.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">第 1 项 → 37</text>
+<path d="M570 132 L635 132 L635 91 L699 91" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="705" y="64" width="213" height="54" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="811.5" y="97.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">Pack　[140,37]</text>
+<path d="M808 124 L808 203" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="705" y="209" width="213" height="54" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="811.5" y="242.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">BroadcastTo</text>
+<rect x="30" y="209" width="213" height="54" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="136.5" y="242.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">消息 [140,37]</text>
+<path d="M249 236 L700 236" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="466" y="220" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">消息本来已有目标形状</text>
+<path d="M28 295 L932 295" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="327" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">下方的长箭头传消息。上方两条支路只提供两个尺寸。</text></svg>

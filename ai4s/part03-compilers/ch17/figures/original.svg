@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="404" viewBox="0 0 960 404" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="404" fill="#ffffff"/><title>三份视图写入一份输出</title><desc>三份视图写入一份输出</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="40" y="24" width="279" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="179.5" y="54.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">边输入</text>
+<path d="M179 76 L179 129" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="40" y="134" width="279" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="179.5" y="165.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">列偏移 0</text>
+<rect x="335" y="24" width="279" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="474.5" y="54.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">沿发送端读</text>
+<path d="M474 76 L474 129" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="335" y="134" width="279" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="474.5" y="165.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">列偏移 128</text>
+<rect x="630" y="24" width="279" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="769.5" y="54.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">沿接收端读</text>
+<path d="M769 76 L769 129" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="630" y="134" width="279" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="769.5" y="165.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">列偏移 256</text>
+<rect x="40" y="195" width="869" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="474" y="223" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">buf3　步幅 (384, 1)　共 921600000 B</text>
+<path d="M473 242 L473 267" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="322" y="272" width="302" height="49" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="473.0" y="303.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">外部 addmm</text>
+<path d="M28 350 L932 350" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="382" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">同一行的三段写完以后，矩阵乘仍然要读完整的一行。</text></svg>

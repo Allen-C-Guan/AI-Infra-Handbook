@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="299" viewBox="0 0 960 299" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="299" fill="#ffffff"/><title>换掉闭包能否修复问题</title><desc>换掉闭包能否修复问题</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="134.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">输入方式</text>
+<rect x="23" y="57" width="224" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="135.0" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">独立两项</text>
+<rect x="23" y="116" width="224" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="135.0" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">扩展为两项</text>
+<rect x="23" y="175" width="224" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="135.0" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">闭包读取</text>
+<text x="376.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">初值固定</text>
+<rect x="254" y="57" width="246" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="377.0" y="86.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">(0, 0.5)</text>
+<rect x="254" y="116" width="246" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="377.0" y="145.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="254" y="175" width="246" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="377.0" y="204.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<text x="618.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">初值求导</text>
+<rect x="507" y="57" width="224" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="619.0" y="86.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">(2, 0.5)</text>
+<rect x="507" y="116" width="224" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="619.0" y="145.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="507" y="175" width="224" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="619.0" y="204.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<text x="836.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">期望值</text>
+<rect x="738" y="57" width="198" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="837.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">(2, 0.5)</text>
+<rect x="738" y="116" width="198" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="837.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="738" y="175" width="198" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="837.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<path d="M28 245 L932 245" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="277" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第一行完全没有共享参数的汇总，固定初值时也已出错。再看同一行改变初值标志的对照。</text></svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="390" viewBox="0 0 960 390" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="390" fill="#ffffff"/><title>强制选择后的最低总价</title><desc>强制选择后的最低总价</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M80 227.66666666666666 L561 227.66666666666666" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="71" y="233.66666666666666" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">50</text>
+<path d="M80 183.0 L561 183.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="71" y="189.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">60</text>
+<path d="M80 138.33333333333331 L561 138.33333333333331" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="71" y="144.33333333333331" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">70</text>
+<path d="M80 93.66666666666666 L561 93.66666666666666" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="71" y="99.66666666666666" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">80</text>
+<path d="M80 49.0 L561 49.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="71" y="55.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">90</text>
+<path d="M80.0 250 L80.0 256" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="80.0" y="276" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">2</text>
+<path d="M200.25 250 L200.25 256" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="200.25" y="276" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">3</text>
+<path d="M320.5 250 L320.5 256" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="320.5" y="276" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">4</text>
+<path d="M440.75 250 L440.75 256" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="440.75" y="276" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">5</text>
+<path d="M561.0 250 L561.0 256" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="561.0" y="276" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">6</text>
+<path d="M80 49 L80 250 L561 250" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M80.0 138.33333333333331 L200.25 138.33333333333331 L320.5 138.33333333333331 L440.75 138.33333333333331 L561.0 138.33333333333331" fill="none" stroke="#315C83" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="80.0" cy="138.33333333333331" r="5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="200.25" cy="138.33333333333331" r="5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="320.5" cy="138.33333333333331" r="5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="440.75" cy="138.33333333333331" r="5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="561.0" cy="138.33333333333331" r="5" fill="#315C83" stroke="none" stroke-width="2"/>
+<path d="M80.0 218.73333333333335 L200.25 178.53333333333333 L320.5 138.33333333333331 L440.75 98.13333333333333 L561.0 62.400000000000006" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="80.0" cy="218.73333333333335" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="200.25" cy="178.53333333333333" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="320.5" cy="138.33333333333331" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="440.75" cy="98.13333333333333" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="561.0" cy="62.400000000000006" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="313" y="28" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">四个节点，一位使用者</text>
+<circle cx="320.5" cy="138.33333333333331" r="11" fill="none" stroke="#B04A21" stroke-width="2"/>
+<rect x="83" y="296" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="111" y="311" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">强制留编号</text>
+<rect x="274" y="296" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="302" y="311" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">强制留段长</text>
+<text x="475" y="310" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">消息数</text>
+<rect x="610" y="39" width="313" height="251" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="765" y="78" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">三条消息，多一位读者</text>
+<rect x="640" y="106" width="249" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="764.5" y="138.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">强制留段长　70</text>
+<rect x="640" y="183" width="249" height="51" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="764.5" y="215.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">强制留编号　96</text>
+<text x="762" y="265" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">后者还要保留段长</text>
+<path d="M28 336 L932 336" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="368" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">圈出同价处。再看消息数相同的另一份联合程序，强制提前展开反而要付两笔钱。</text></svg>

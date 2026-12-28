@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="242" viewBox="0 0 960 242" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="242" fill="#ffffff"/><title>单位微秒。两行都交付每条记录对应的位置反馈。</title><desc>单位微秒。两行都交付每条记录对应的位置反馈。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="22" y="44" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">第一组主机</text>
+<rect x="181.0" y="15" width="373.0" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="367.5" y="42.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">重复 64 次</text>
+<rect x="559.0" y="15" width="373.0" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="745.5" y="42.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">位置均不同</text>
+<text x="22" y="100" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">独立校准</text>
+<rect x="181.0" y="71" width="373.0" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="367.5" y="98.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">992.344</text>
+<rect x="559.0" y="71" width="373.0" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="745.5" y="98.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1004.235</text>
+<text x="22" y="156" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">段内修正</text>
+<rect x="181.0" y="127" width="373.0" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="367.5" y="154.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">835.583</text>
+<rect x="559.0" y="127" width="373.0" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="745.5" y="154.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">2163.891</text>
+<path d="M28 188 L932 188" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="219" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">单位微秒。两行都交付每条记录对应的位置反馈。</text></svg>

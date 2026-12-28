@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="235" viewBox="0 0 960 235" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="235" fill="#ffffff"/><title>实际可再分配时间还可能少于这里的理想计算。</title><desc>实际可再分配时间还可能少于这里的理想计算。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="23" y="55" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">按完整请求</text>
+<rect x="184.0" y="22" width="230.66666666666666" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="299.3333333333333" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">20 亿份</text>
+<rect x="440.66666666666663" y="22" width="230.66666666666666" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="556.0" y="54.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">每份省 216 μs</text>
+<path d="M418.66666666666663 48.0 L435.66666666666663 48.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="697.3333333333333" y="22" width="230.66666666666666" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="812.6666666666666" y="54.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">120 设备小时</text>
+<path d="M675.3333333333333 48.0 L692.3333333333333 48.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="23" y="135" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">按推进次数</text>
+<rect x="184.0" y="102" width="230.66666666666666" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="299.3333333333333" y="134.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">20 亿步</text>
+<rect x="440.66666666666663" y="102" width="230.66666666666666" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="556.0" y="134.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">十二步一份</text>
+<path d="M418.66666666666663 128.0 L435.66666666666663 128.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="697.3333333333333" y="102" width="230.66666666666666" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="812.6666666666666" y="134.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">10 设备小时</text>
+<path d="M675.3333333333333 128.0 L692.3333333333333 128.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 181 L932 181" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="213" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">实际可再分配时间还可能少于这里的理想计算。</text></svg>

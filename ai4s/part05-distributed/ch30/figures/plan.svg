@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="433" viewBox="0 0 960 433" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="433" fill="#ffffff"/><title>FFTW 正向计划内的两种安排</title><desc>FFTW 正向计划内的两种安排</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="139.0" y="40" width="170.25" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="224.125" y="74.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">局部两轴</text>
+<rect x="345.25" y="40" width="170.25" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="430.375" y="74.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">交换</text>
+<path d="M313.25 68.0 L340.25 68.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="551.5" y="40" width="170.25" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="636.625" y="74.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">最后一轴</text>
+<path d="M519.5 68.0 L546.5 68.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="757.75" y="40" width="170.25" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="842.875" y="74.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">再交换</text>
+<path d="M725.75 68.0 L752.75 68.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="139.0" y="150" width="170.0" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="224.0" y="184.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">局部两轴</text>
+<rect x="345.0" y="150" width="170.0" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="430.0" y="184.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">交换</text>
+<path d="M313.0 178.0 L340.0 178.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="551.0" y="150" width="170.0" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="636.0" y="184.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">最后一轴</text>
+<path d="M519.0 178.0 L546.0 178.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="26" y="75" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">普通</text>
+<text x="26" y="183" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">转置</text>
+<rect x="759" y="150" width="166" height="56" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="842.0" y="184.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">交给消费者</text>
+<path d="M726 178 L754 178" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="491" y="265" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">3 号一次转置时的三个远端包</text>
+<rect x="135" y="295" width="212" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="241.0" y="325.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">给 0 号　80 B</text>
+<rect x="374" y="295" width="212" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="480.0" y="325.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">给 1 号　80 B</text>
+<rect x="613" y="295" width="212" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="719.0" y="325.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">给 2 号　80 B</text>
+<path d="M28 379 L932 379" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="411" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">一份 240 B 的远端数据由三次成对调用提交。本次统计按目的端汇合，剔除自发。</text></svg>

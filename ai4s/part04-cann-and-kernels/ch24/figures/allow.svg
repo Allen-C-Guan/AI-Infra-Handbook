@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="358" viewBox="0 0 960 358" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="358" fill="#ffffff"/><title>用反演与阶数排除不合法连接</title><desc>用反演与阶数排除不合法连接</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="117.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">X × Y</text>
+<rect x="23" y="57" width="190" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="118.0" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0e × 0e</text>
+<rect x="23" y="116" width="190" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="118.0" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0e × 1o</text>
+<rect x="23" y="175" width="190" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="118.0" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">1o × 0e</text>
+<rect x="23" y="234" width="190" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="118.0" y="263.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">1o × 1o</text>
+<text x="299.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">反演符号</text>
+<rect x="220" y="57" width="159" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="299.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">+</text>
+<rect x="220" y="116" width="159" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="299.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">−</text>
+<rect x="220" y="175" width="159" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="299.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">−</text>
+<rect x="220" y="234" width="159" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="299.5" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">+</text>
+<text x="472.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">可取的阶</text>
+<rect x="386" y="57" width="174" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="473.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="386" y="116" width="174" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="473.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="386" y="175" width="174" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="473.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="386" y="234" width="174" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="473.0" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0、1、2</text>
+<text x="681.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">留下的 Z</text>
+<rect x="567" y="57" width="229" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="681.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0e</text>
+<rect x="567" y="116" width="229" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="681.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1o</text>
+<rect x="567" y="175" width="229" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="681.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1o</text>
+<rect x="567" y="234" width="229" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="681.5" y="263.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0e、1e、2e</text>
+<text x="866.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">指令数</text>
+<rect x="803" y="57" width="128" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="867.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="803" y="116" width="128" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="867.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="803" y="175" width="128" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="867.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="803" y="234" width="128" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="867.0" y="263.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<path d="M28 304 L932 304" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="336" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">只考虑规定的 Z。两支极向量没有通向第三支极向量的双线性路径。</text></svg>

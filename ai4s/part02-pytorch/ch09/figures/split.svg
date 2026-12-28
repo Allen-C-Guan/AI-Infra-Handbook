@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="371" viewBox="0 0 960 371" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="371" fill="#ffffff"/><title>容量与语义分开验收</title><desc>容量与语义分开验收</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="125" y="32" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">实现</text>
+<text x="365" y="32" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">前后向峰值 B</text>
+<text x="615" y="32" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">新边</text>
+<text x="741" y="32" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">节点</text>
+<text x="866" y="32" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">梯度</text>
+<text x="25" y="81" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">原始拼接</text>
+<rect x="232" y="53" width="265" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="364.5" y="81.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">3,198,432</text>
+<rect x="563" y="53" width="102" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="614.0" y="80.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">通过</text>
+<rect x="688" y="53" width="102" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="739.0" y="80.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">通过</text>
+<rect x="813" y="53" width="102" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="864.0" y="80.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">通过</text>
+<text x="25" y="142" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">拆分投影</text>
+<rect x="232" y="114" width="265" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="364.5" y="142.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1,671,168</text>
+<rect x="563" y="114" width="102" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="614.0" y="141.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">通过</text>
+<rect x="688" y="114" width="102" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="739.0" y="141.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">通过</text>
+<rect x="813" y="114" width="102" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="864.0" y="141.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">通过</text>
+<text x="25" y="203" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">重复加偏置</text>
+<rect x="232" y="175" width="265" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="364.5" y="203.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1,671,168</text>
+<rect x="563" y="175" width="102" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="614.0" y="202.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">失败</text>
+<rect x="688" y="175" width="102" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="739.0" y="202.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">失败</text>
+<rect x="813" y="175" width="102" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="864.0" y="202.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">失败</text>
+<text x="25" y="264" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">延后激活</text>
+<rect x="232" y="236" width="265" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="364.5" y="264.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1,671,168</text>
+<rect x="563" y="236" width="102" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="614.0" y="263.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">通过</text>
+<rect x="688" y="236" width="102" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="739.0" y="263.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">失败</text>
+<rect x="813" y="236" width="102" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="864.0" y="263.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">失败</text>
+<path d="M28 317 L932 317" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="349" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">分配数字相同的三个版本里，只有第一层拆分可以交付全部结果。</text></svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="320" fill="#ffffff"/><title>包装对象计数</title><desc>包装对象计数</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M112 212.0 L842 212.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="103" y="218.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M112 181.16666666666666 L842 181.16666666666666" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="103" y="187.16666666666666" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">10</text>
+<path d="M112 150.33333333333334 L842 150.33333333333334" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="103" y="156.33333333333334" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">20</text>
+<path d="M112 119.5 L842 119.5" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="103" y="125.5" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">30</text>
+<path d="M112 88.66666666666667 L842 88.66666666666667" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="103" y="94.66666666666667" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">40</text>
+<path d="M112 57.83333333333334 L842 57.83333333333334" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="103" y="63.83333333333334" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">50</text>
+<path d="M112 27.0 L842 27.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="103" y="33.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">60</text>
+<path d="M112.0 212 L112.0 218" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="112.0" y="238" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">1</text>
+<path d="M233.66666666666669 212 L233.66666666666669 218" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="233.66666666666669" y="238" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">2</text>
+<path d="M355.33333333333337 212 L355.33333333333337 218" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="355.33333333333337" y="238" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">3</text>
+<path d="M477.0 212 L477.0 218" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="477.0" y="238" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">4</text>
+<path d="M598.6666666666667 212 L598.6666666666667 218" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="598.6666666666667" y="238" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">5</text>
+<path d="M720.3333333333334 212 L720.3333333333334 218" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="720.3333333333334" y="238" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">6</text>
+<path d="M112 27 L112 212 L842 212" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="842.0" y="238.0" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">全程</text>
+<path d="M112.0 181.16666666666666 L233.66666666666669 156.5 L355.33333333333337 131.83333333333331 L477.0 107.16666666666667 L598.6666666666667 82.5 L720.3333333333334 57.83333333333334" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="112.0" cy="181.16666666666666" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="233.66666666666669" cy="156.5" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="355.33333333333337" cy="131.83333333333331" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="477.0" cy="107.16666666666667" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="598.6666666666667" cy="82.5" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="720.3333333333334" cy="57.83333333333334" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="842.0" cy="45.5" r="7" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="842.0" y="30.5" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="500">最高 54</text>
+<path d="M28 266 L932 266" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="298" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">前六点是每次更新之后，最后一列单列整个过程的峰值，不是第七步。</text></svg>

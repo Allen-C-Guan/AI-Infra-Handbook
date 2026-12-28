@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="318" viewBox="0 0 960 318" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="318" fill="#ffffff"/><title>1024 个通道的三种交付</title><desc>1024 个通道的三种交付</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="119.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">候选</text>
+<text x="347.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">额外峰值 / B</text>
+<text x="589.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">第一套 / ms</text>
+<text x="810.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">第二套 / ms</text>
+<rect x="26" y="72" width="187" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="119.5" y="102.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">exchange</text>
+<rect x="219" y="72" width="257" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="347.5" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">17,308,160</text>
+<rect x="482" y="72" width="215" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="589.5" y="102.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">12.578</text>
+<rect x="703" y="72" width="215" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="810.5" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">12.701</text>
+<rect x="26" y="132" width="187" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="119.5" y="162.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">cache</text>
+<rect x="219" y="132" width="257" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="347.5" y="162.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">17,370,112</text>
+<rect x="482" y="132" width="215" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="589.5" y="162.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">10.218</text>
+<rect x="703" y="132" width="215" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="810.5" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">10.394</text>
+<rect x="26" y="192" width="187" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="119.5" y="222.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">plain</text>
+<rect x="219" y="192" width="257" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="347.5" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">17,995,776</text>
+<rect x="482" y="192" width="215" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="589.5" y="222.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">8.816</text>
+<rect x="703" y="192" width="215" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="810.5" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">8.957</text>
+<path d="M28 264 L932 264" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="296" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">按峰值由小到大排列。若预算只能给 17,400,000 B，前两项才有资格比较。</text></svg>

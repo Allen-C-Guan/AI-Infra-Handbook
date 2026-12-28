@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="418" viewBox="0 0 960 418" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="418" fill="#ffffff"/><title>直接投影时间与 FFT 时间的比值</title><desc>直接投影时间与 FFT 时间的比值</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="184" y="279.88091799695565" width="68" height="24.119082003044376" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="218" y="270.88091799695565" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0.31</text>
+<rect x="274" y="257.8140846015739" width="68" height="46.18591539842609" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="308" y="248.8140846015739" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">0.59</text>
+<text x="263" y="336" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">512 点</text>
+<rect x="446" y="289.8789004248614" width="68" height="14.121099575138572" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="480" y="280.8789004248614" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0.18</text>
+<rect x="536" y="196.29041295931535" width="68" height="107.70958704068465" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="570" y="187.29041295931535" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">1.38</text>
+<text x="525" y="336" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">2048 点</text>
+<rect x="708" y="293.253416521687" width="68" height="10.746583478313037" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="742" y="284.253416521687" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0.14</text>
+<rect x="798" y="74.39379545791897" width="68" height="229.60620454208103" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="832" y="65.39379545791897" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">2.94</text>
+<text x="787" y="336" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">4096 点</text>
+<rect x="242" y="16" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="270" y="31" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">固定 16 项</text>
+<rect x="536" y="16" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="564" y="31" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">保留 N/2 项</text>
+<path d="M118 304 L924 304" fill="none" stroke="#647C86" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M118 226 L924 226" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="100" y="233" fill="#315C83" text-anchor="end" font-size="18" font-weight="400">等时 1</text>
+<path d="M28 364 L932 364" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="396" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每档 2048 条线。高于虚线时，完整 FFT 更快。三档的宽带方案没有同一个赢家。</text></svg>

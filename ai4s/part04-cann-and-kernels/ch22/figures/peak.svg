@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="383" viewBox="0 0 960 383" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="383" fill="#ffffff"/><title>dR 同时在场的五笔</title><desc>dR 同时在场的五笔</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="22" y="62" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">补零输入</text>
+<rect x="215" y="37" width="584" height="35" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="215" y="37" width="468" height="35" rx="4" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="932" y="61" fill="#142F40" text-anchor="end" font-size="18" font-weight="600">32768 B</text>
+<text x="22" y="111" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">返回存储</text>
+<rect x="215" y="86" width="584" height="35" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="267" y="86" width="520" height="35" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="932" y="110" fill="#142F40" text-anchor="end" font-size="18" font-weight="600">32768 B</text>
+<text x="22" y="160" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">轮换一</text>
+<rect x="215" y="135" width="584" height="35" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="319" y="135" width="312" height="35" rx="4" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="932" y="159" fill="#142F40" text-anchor="end" font-size="18" font-weight="600">32768 B</text>
+<text x="22" y="209" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">轮换二</text>
+<rect x="215" y="184" width="584" height="35" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="371" y="184" width="208" height="35" rx="4" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="932" y="208" fill="#142F40" text-anchor="end" font-size="18" font-weight="600">32768 B</text>
+<text x="22" y="258" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">一次临时申请</text>
+<rect x="215" y="233" width="584" height="35" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="423" y="233" width="104" height="35" rx="4" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="932" y="257" fill="#142F40" text-anchor="end" font-size="18" font-weight="600">16777728 B</text>
+<path d="M475 20 L475 281" fill="none" stroke="#142F40" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="475" y="307" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">这一刻占用增量为 16908800 B</text>
+<path d="M28 329 L932 329" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="361" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">时间区间仅示意。临时申请画出一次，其他两次先后使用了相同的编号。</text></svg>

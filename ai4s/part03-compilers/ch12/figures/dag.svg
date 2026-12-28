@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="425" viewBox="0 0 960 425" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="425" fill="#ffffff"/><title>状态表的生产者</title><desc>状态表的生产者</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="24" y="12" width="154" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="101.0" y="41.0" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">src</text>
+<rect x="250" y="12" width="154" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="327.0" y="41.0" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">x</text>
+<rect x="488" y="12" width="154" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="565.0" y="41.0" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">dst</text>
+<rect x="737" y="12" width="154" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="814.0" y="41.0" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">weight</text>
+<rect x="94" y="107" width="191" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="189.5" y="137.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">send</text>
+<rect x="414" y="107" width="191" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="509.5" y="137.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">receive</text>
+<path d="M101 62 L149 100" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M325 62 L238 100" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M325 62 L457 100" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M564 62 L549 100" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="252" y="201" width="208" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="356.0" y="230.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">difference</text>
+<path d="M189 160 L313 194" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M510 160 L400 194" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M467 224 L568 224" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="576" y="201" width="174" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="663.0" y="230.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">message</text>
+<path d="M814 62 L814 170 L663 170 L663 195" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M663 253 L663 292" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="575" y="299" width="176" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="663.0" y="329.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">state</text>
+<path d="M320 61 L321 82 L48 82 L48 313 L567 313" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M566 62 L693 83 L896 83 L896 325 L757 325" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="226" y="296" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">底表仍需读取</text>
+<text x="839" y="305" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">目的表</text>
+<path d="M28 371 L932 371" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="403" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两次取数之间没有依赖。最后的状态更新仍有三项张量输入。</text></svg>

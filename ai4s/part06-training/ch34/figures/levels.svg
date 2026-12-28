@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="363" viewBox="0 0 960 363" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="363" fill="#ffffff"/><title>层次不同，数字不可相加</title><desc>层次不同，数字不可相加</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="36" y="26" width="884" height="257" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="58" y="62" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">分配器持有的段</text>
+<rect x="62" y="81" width="534" height="175" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="81" y="115" fill="#315C83" text-anchor="start" font-size="19" font-weight="600">已交出的块</text>
+<rect x="82" y="134" width="410" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="287.0" y="162.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">一份存储</text>
+<rect x="82" y="186" width="191" height="49" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="177.5" y="217.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">视图一</text>
+<rect x="287" y="186" width="205" height="49" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="389.5" y="217.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">视图二</text>
+<rect x="620" y="81" width="271" height="79" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="755.5" y="127.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">等待其他流结束</text>
+<rect x="620" y="177" width="271" height="79" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="755.5" y="223.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">空闲块</text>
+<path d="M28 309 L932 309" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="341" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">这是归属关系示意。块的大小、段的布局与分配器策略有关。</text></svg>

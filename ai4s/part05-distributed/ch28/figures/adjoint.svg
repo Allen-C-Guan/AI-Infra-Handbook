@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="414" viewBox="0 0 960 414" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="414" fill="#ffffff"/><title>给点 2 和两条出边分开记账</title><desc>给点 2 和两条出边分开记账</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="154" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">读者的反馈</text>
+<text x="479" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">点 2 收到</text>
+<text x="805" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">边权收到</text>
+<rect x="32" y="54" width="240" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="152.0" y="83.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">目标 3　给 7</text>
+<rect x="362" y="54" width="230" height="45" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="477.0" y="83.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">+7</text>
+<path d="M280 76 L350 76" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="683" y="54" width="239" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="802.5" y="83.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">边 3　28</text>
+<rect x="32" y="116" width="240" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="152.0" y="145.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">目标 4　给 11</text>
+<rect x="362" y="116" width="230" height="45" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="477.0" y="145.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">+11</text>
+<path d="M280 138 L350 138" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="683" y="116" width="239" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="802.5" y="145.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">边 8　44</text>
+<rect x="32" y="178" width="240" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="152.0" y="207.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">目标 1　给 3</text>
+<rect x="362" y="178" width="230" height="45" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="477.0" y="207.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">+3</text>
+<path d="M280 200 L350 200" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="683" y="178" width="239" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="802.5" y="207.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">边 7　12</text>
+<rect x="32" y="240" width="240" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="152.0" y="269.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">自己保留一半</text>
+<rect x="362" y="240" width="230" height="45" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="477.0" y="269.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">+2.5</text>
+<path d="M280 262 L350 262" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="683" y="240" width="239" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="802.5" y="269.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">不含边权</text>
+<text x="478" y="335" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">合计 23.5</text>
+<path d="M28 360 L932 360" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="392" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">点 2 的旧值是 4。权重梯度用反馈乘 4，每条边各有一个位置。</text></svg>

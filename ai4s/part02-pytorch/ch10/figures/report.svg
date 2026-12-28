@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="127" viewBox="0 0 960 127" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="127" fill="#ffffff"/><title>请求审批的三项证据</title><desc>请求审批的三项证据</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="119" y="33" fill="#142F40" text-anchor="middle" font-size="21" font-weight="500">注册与集成</text>
+<rect x="16" y="52" width="206" height="55" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="119.0" y="86.85" fill="#096764" text-anchor="middle" font-size="21" font-weight="600">4 项通过</text>
+<text x="352" y="33" fill="#142F40" text-anchor="middle" font-size="21" font-weight="500">即时与编译</text>
+<rect x="249" y="52" width="206" height="55" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="352.0" y="86.85" fill="#096764" text-anchor="middle" font-size="21" font-weight="600">给出相同梯度</text>
+<text x="585" y="33" fill="#142F40" text-anchor="middle" font-size="21" font-weight="500">局部二阶</text>
+<rect x="482" y="52" width="206" height="55" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="585.0" y="86.85" fill="#096764" text-anchor="middle" font-size="21" font-weight="600">检查通过</text>
+<path d="M715 23 L715 117" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="832" y="33" fill="#B04A21" text-anchor="middle" font-size="21" font-weight="500">参数梯度</text>
+<rect x="739" y="52" width="183" height="55" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="830.5" y="87.55" fill="#B04A21" text-anchor="middle" font-size="23" font-weight="600">45 → 90</text></svg>

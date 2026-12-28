@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="334" viewBox="0 0 960 334" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="334" fill="#ffffff"/><title>按频点组合，而非混合频率</title><desc>按频点组合，而非混合频率</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="251" y="30" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">频点 0</text>
+<text x="399" y="30" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">频点 1</text>
+<text x="547" y="30" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">频点 2</text>
+<text x="695" y="30" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">频点 3</text>
+<text x="843" y="30" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">频点 4</text>
+<text x="14" y="83" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">输入通道 0</text>
+<rect x="185" y="52" width="132" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="251.0" y="82.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">12</text>
+<rect x="333" y="52" width="132" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="399.0" y="82.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="481" y="52" width="132" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="547.0" y="82.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="629" y="52" width="132" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="695.0" y="82.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="777" y="52" width="132" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="843.0" y="82.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">−4</text>
+<text x="14" y="161" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">输入通道 1</text>
+<rect x="185" y="130" width="132" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="251.0" y="160.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="333" y="130" width="132" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="399.0" y="160.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">4</text>
+<rect x="481" y="130" width="132" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="547.0" y="160.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="629" y="130" width="132" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="695.0" y="160.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="777" y="130" width="132" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="843.0" y="160.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<text x="14" y="239" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">输出频谱</text>
+<rect x="185" y="208" width="132" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="251.0" y="238.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">24</text>
+<rect x="333" y="208" width="132" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="399.0" y="238.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">8 + 4i</text>
+<rect x="481" y="208" width="132" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="547.0" y="238.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">补 0</text>
+<rect x="629" y="208" width="132" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="695.0" y="238.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">补 0</text>
+<rect x="777" y="208" width="132" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="843.0" y="238.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">补 0</text>
+<path d="M251 181 L251 201" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M399 181 L399 201" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M474 41 L474 266" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M28 280 L932 280" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="312" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">八点样本的理想值。每个输出频点只把本列的两个通道加权相加，最右三项不参与收缩。</text></svg>

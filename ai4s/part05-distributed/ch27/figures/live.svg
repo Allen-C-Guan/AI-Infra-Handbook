@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="478" viewBox="0 0 960 478" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="478" fill="#ffffff"/><title>两份存储预算的真实重叠</title><desc>两份存储预算的真实重叠</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="338" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">激活已生成</text>
+<text x="573" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">更新 / 投影</text>
+<text x="809" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">最后计算</text>
+<text x="25" y="126" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">wide</text>
+<rect x="237" y="127.25" width="202" height="63.75" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="338" y="217" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">X + Z</text>
+<text x="338" y="152.25" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">17 GiB</text>
+<rect x="472" y="67.25" width="202" height="123.75" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="573" y="217" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">X + Z + 更新</text>
+<text x="573" y="133.25" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">33 GiB</text>
+<rect x="707" y="123.5" width="202" height="67.5" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="808" y="217" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">X + 更新 + Y</text>
+<text x="808" y="148.5" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">18 GiB</text>
+<path d="M147 101 L930 101" fill="none" stroke="#647C86" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="168" y="90" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">24 GiB</text>
+<text x="25" y="307" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">slim</text>
+<rect x="237" y="308.25" width="202" height="63.75" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="338" y="398" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">X + Z</text>
+<text x="338" y="333.25" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">17 GiB</text>
+<rect x="472" y="304.5" width="202" height="67.5" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="573" y="398" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">X + Z + Q</text>
+<text x="573" y="329.5" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">18 GiB</text>
+<rect x="707" y="360.75" width="202" height="11.25" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="808" y="398" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">X + Q + Y</text>
+<text x="808" y="351.75" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">3 GiB</text>
+<path d="M147 282 L930 282" fill="none" stroke="#647C86" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="168" y="271" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">24 GiB</text>
+<path d="M28 424 L932 424" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="456" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">本图先省去参数与边界。wide 的第二列单靠主体就超过了限额。</text></svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="393" viewBox="0 0 960 393" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="393" fill="#ffffff"/><title>三个进程中的同题比较</title><desc>三个进程中的同题比较</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="27" y="62" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">host</text>
+<rect x="169" y="16" width="566.38976" height="19" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="749.38976" y="32" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">884.984</text>
+<rect x="169" y="40" width="566.97856" height="19" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="749.97856" y="56" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">885.904</text>
+<rect x="169" y="64" width="605.04576" height="19" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="788.04576" y="80" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">945.384</text>
+<text x="27" y="153" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">event</text>
+<rect x="169" y="107" width="433.42911999999995" height="19" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="616.42912" y="123" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">677.233</text>
+<rect x="169" y="131" width="434.63872000000003" height="19" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="617.63872" y="147" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">679.123</text>
+<rect x="169" y="155" width="479.95712000000003" height="19" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="662.95712" y="171" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">749.933</text>
+<text x="27" y="244" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">separate</text>
+<rect x="169" y="198" width="453.76832" height="19" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="636.76832" y="214" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">709.013</text>
+<rect x="169" y="222" width="450.22911999999997" height="19" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="633.22912" y="238" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">703.483</text>
+<rect x="169" y="246" width="499.26592" height="19" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="682.26592" y="262" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">780.103</text>
+<rect x="169" y="298" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="197" y="313" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">记录 391</text>
+<rect x="374" y="298" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="402" y="313" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">记录 392</text>
+<rect x="579" y="298" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="607" y="313" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">记录 393</text>
+<path d="M28 339 L932 339" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="371" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">各取二十一轮同步完成中位数，单位微秒。分开观察，避免把批次间波动算作改进。</text></svg>

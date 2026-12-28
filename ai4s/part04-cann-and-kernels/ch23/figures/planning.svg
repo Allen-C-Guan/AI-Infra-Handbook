@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="417" viewBox="0 0 960 417" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="417" fill="#ffffff"/><title>选择与执行分开</title><desc>选择与执行分开</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="121.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">main 前向</text>
+<rect x="23" y="57" width="198" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="122.0" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">auto</text>
+<rect x="23" y="116" width="198" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="122.0" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">cached</text>
+<rect x="23" y="175" width="198" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="122.0" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">forceR</text>
+<rect x="23" y="234" width="198" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="122.0" y="263.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">expression</text>
+<rect x="23" y="293" width="198" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="122.0" y="322.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">flatR</text>
+<text x="369.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">有什么已经做好</text>
+<rect x="228" y="57" width="283" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="369.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">常规入口</text>
+<rect x="228" y="116" width="283" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="369.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">整数路径</text>
+<rect x="228" y="175" width="283" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="369.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">写死相同路径</text>
+<rect x="228" y="234" width="283" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="369.5" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">可调用表达式</text>
+<rect x="228" y="293" width="283" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="369.5" y="322.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">两次二维乘法</text>
+<text x="618.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">CPU，μs</text>
+<rect x="518" y="57" width="202" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="619.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">283.40</text>
+<rect x="518" y="116" width="202" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="619.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">148.75</text>
+<rect x="518" y="175" width="202" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="619.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">149.85</text>
+<rect x="518" y="234" width="202" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="619.0" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">94.49</text>
+<rect x="518" y="293" width="202" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="619.0" y="322.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">41.37</text>
+<text x="828.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">950DT，μs</text>
+<rect x="727" y="57" width="203" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="828.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">198.53</text>
+<rect x="727" y="116" width="203" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="828.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">81.98</text>
+<rect x="727" y="175" width="203" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="828.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">82.50</text>
+<rect x="727" y="234" width="203" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="828.5" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">104.53</text>
+<rect x="727" y="293" width="203" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="828.5" y="322.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">51.38</text>
+<path d="M28 363 L932 363" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="395" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">已有路径的两行可比较执行入口。离开这一对以后，变动还可能来自分解方法。</text></svg>

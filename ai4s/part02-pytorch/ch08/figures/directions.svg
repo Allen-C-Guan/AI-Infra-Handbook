@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="381" viewBox="0 0 960 381" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="381" fill="#ffffff"/><title>显式方向状态</title><desc>显式方向状态</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="31" y="31" width="151" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="106.5" y="61.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">值</text>
+<path d="M191 55 L250 55" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="258" y="31" width="190" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="353.0" y="61.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">权重与偏置</text>
+<path d="M456 55 L561 55" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="569" y="31" width="343" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="740.5" y="61.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">y = tanh z</text>
+<rect x="31" y="103" width="151" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="106.5" y="133.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">位置一阶</text>
+<path d="M191 127 L250 127" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="258" y="103" width="190" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="353.0" y="133.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">只乘权重</text>
+<path d="M456 127 L561 127" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="569" y="103" width="343" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="740.5" y="133.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">a × 位置一阶</text>
+<rect x="31" y="175" width="151" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="106.5" y="205.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">时间一阶</text>
+<path d="M191 199 L250 199" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="258" y="175" width="190" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="353.0" y="205.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">只乘权重</text>
+<path d="M456 199 L561 199" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="569" y="175" width="343" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="740.5" y="205.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">a × 时间一阶</text>
+<rect x="31" y="247" width="151" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="106.5" y="277.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">位置二阶</text>
+<path d="M191 271 L250 271" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="258" y="247" width="190" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="353.0" y="277.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">只乘权重</text>
+<path d="M456 271 L561 271" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="569" y="247" width="343" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="740.5" y="277.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">还依赖位置一阶的平方</text>
+<path d="M733 153 L733 161 L931 161 L931 269 L918 269" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M28 327 L932 327" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="359" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">先过线性层，再过激活。a = 1 − y²。位置方向的一阶量还要服务二阶路径。</text></svg>

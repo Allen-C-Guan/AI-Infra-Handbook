@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="337" viewBox="0 0 960 337" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="337" fill="#ffffff"/><title>同一台主机内的六个选择</title><desc>同一台主机内的六个选择</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="20" y="91" fill="#142F40" text-anchor="start" font-size="22" font-weight="600">逐对</text>
+<text x="266" y="30" fill="#142F40" text-anchor="middle" font-size="23" font-weight="600">CPU</text>
+<rect x="102" y="55" width="247.88184809963218" height="24" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="357.8818480996322" y="74" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">365.85</text>
+<rect x="102" y="85" width="304.5860489126928" height="24" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="414.5860489126928" y="104" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">449.54</text>
+<text x="701" y="30" fill="#142F40" text-anchor="middle" font-size="23" font-weight="600">昇腾</text>
+<rect x="537" y="55" width="287.610588885817" height="24" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="832.6105888858169" y="74" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">660.50</text>
+<rect x="537" y="85" width="297.21647774398673" height="24" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="842.2164777439867" y="104" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">682.56</text>
+<text x="20" y="165" fill="#142F40" text-anchor="start" font-size="22" font-weight="600">按行</text>
+<rect x="102" y="129" width="235.74014325353292" height="24" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="345.7401432535329" y="148" fill="#B04A21" text-anchor="start" font-size="18" font-weight="700">347.93</text>
+<rect x="102" y="159" width="288.3519390849841" height="24" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="398.3519390849841" y="178" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">425.58</text>
+<rect x="537" y="129" width="315.0" height="24" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="860.0" y="148" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">723.40</text>
+<rect x="537" y="159" width="282.58121371302184" height="24" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="827.5812137130218" y="178" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">648.95</text>
+<text x="20" y="239" fill="#142F40" text-anchor="start" font-size="22" font-weight="600">整表</text>
+<rect x="102" y="203" width="247.65148093179323" height="24" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="357.65148093179323" y="222" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">365.51</text>
+<rect x="102" y="233" width="314.99999999999994" height="24" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="424.99999999999994" y="252" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">464.91</text>
+<rect x="537" y="203" width="249.12607132983135" height="24" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="794.1260713298313" y="222" fill="#B04A21" text-anchor="start" font-size="18" font-weight="700">572.12</text>
+<rect x="537" y="233" width="290.35823887199336" height="24" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="835.3582388719933" y="252" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">666.81</text>
+<path d="M28 282 L932 282" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="480" y="318" fill="#445E6B" text-anchor="middle" font-size="21" font-weight="500">每组上排为即时执行，下排为编译。单位 μs，两列各用自己的比例尺。</text></svg>

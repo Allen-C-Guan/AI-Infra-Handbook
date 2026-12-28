@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="306" viewBox="0 0 960 306" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="306" fill="#ffffff"/><title>相同的额外字节</title><desc>相同的额外字节</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="60" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">two</text>
+<rect x="138" y="39" width="88.318752" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="236.31875200000002" y="58" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">748.464</text>
+<text x="24" y="135" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">scan</text>
+<rect x="138" y="114" width="635.802054" height="24" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="783.802054" y="133" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">5388.153</text>
+<text x="24" y="210" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">stage</text>
+<rect x="138" y="189" width="107.083112" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="255.083112" y="208" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">907.484</text>
+<path d="M28 252 L932 252" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="284" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">65536 行的试验，同步完成微秒。scan 还要等坐标传回并作决定。</text></svg>

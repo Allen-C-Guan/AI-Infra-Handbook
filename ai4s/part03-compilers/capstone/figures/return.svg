@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="280" fill="#ffffff"/><title>两次回程</title><desc>两次回程</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="28" y="12" width="163" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="109.5" y="44.7" fill="#096764" text-anchor="middle" font-size="22" font-weight="600">回执 1</text>
+<path d="M109 66 L316 142" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="210" y="12" width="163" height="50" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="291.5" y="44.7" fill="#B04A21" text-anchor="middle" font-size="22" font-weight="600">回执 −1</text>
+<path d="M291 66 L808 142" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="392" y="12" width="163" height="50" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="473.5" y="44.7" fill="#B04A21" text-anchor="middle" font-size="22" font-weight="600">回执 3</text>
+<path d="M473 66 L825 142" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="574" y="12" width="163" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="655.5" y="44.7" fill="#096764" text-anchor="middle" font-size="22" font-weight="600">回执 2</text>
+<path d="M655 66 L524 142" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="756" y="12" width="163" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="837.5" y="44.7" fill="#096764" text-anchor="middle" font-size="22" font-weight="600">回执 4</text>
+<path d="M837 66 L110 142" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="24" y="150" width="172" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="110.0" y="182.7" fill="#315C83" text-anchor="middle" font-size="22" font-weight="600">(0, 0) 收 4</text>
+<rect x="230" y="150" width="172" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="316.0" y="182.7" fill="#315C83" text-anchor="middle" font-size="22" font-weight="600">(0, 1) 收 1</text>
+<rect x="438" y="150" width="172" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="524.0" y="182.7" fill="#315C83" text-anchor="middle" font-size="22" font-weight="600">(0, 2) 收 2</text>
+<rect x="730" y="150" width="172" height="50" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="816.0" y="182.7" fill="#B04A21" text-anchor="middle" font-size="22" font-weight="600">(1, 1) 收 2</text>
+<path d="M28 222 L932 222" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="480" y="258" fill="#445E6B" text-anchor="middle" font-size="21" font-weight="500">使用次数和地址都要保留，重复地址对应的贡献相加。</text></svg>

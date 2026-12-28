@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="327" viewBox="0 0 960 327" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="327" fill="#ffffff"/><title>相同出现次数，两种完全不同的约束</title><desc>相同出现次数，两种完全不同的约束</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="392" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">模拟八槽 LRU 缺失</text>
+<text x="787" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">未进静态编译区域</text>
+<text x="18" y="91" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">循环到达</text>
+<rect x="195" y="60" width="273.53999999999996" height="43" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="477.53999999999996" y="88" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">291</text>
+<rect x="610" y="60" width="256.62" height="43" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="875.62" y="88" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">273</text>
+<text x="18" y="157" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">相邻重复</text>
+<rect x="195" y="126" width="91.17999999999999" height="43" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="295.18" y="154" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">97</text>
+<rect x="610" y="126" width="256.62" height="43" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="875.62" y="154" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">273</text>
+<text x="18" y="223" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">按尺寸排序</text>
+<rect x="195" y="192" width="86.47999999999999" height="43" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="290.48" y="220" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">92</text>
+<rect x="610" y="192" width="256.62" height="43" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="875.62" y="220" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">273</text>
+<path d="M28 273 L932 273" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="305" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每行都是 300 份相同请求。右栏来自实际进入记录，左栏是假设允许持续淘汰与重建的模拟。</text></svg>

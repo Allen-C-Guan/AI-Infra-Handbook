@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="280" fill="#ffffff"/><title>广播与真实副本的地址</title><desc>广播与真实副本的地址</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="212" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">组步幅为 0</text>
+<text x="714" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">组步幅为 36864</text>
+<rect x="33" y="58" width="122" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="94.0" y="89.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">g = 0</text>
+<path d="M160 82 L230 128" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="33" y="150" width="122" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="94.0" y="181.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">g = 95</text>
+<path d="M160 174 L230 128" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="234" y="104" width="183" height="49" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="325.5" y="135.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">地址 18725</text>
+<rect x="517" y="58" width="122" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="578.0" y="89.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">g = 0</text>
+<path d="M644 82 L714 82" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="517" y="150" width="122" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="578.0" y="181.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">g = 95</text>
+<path d="M644 174 L714 174" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="719" y="58" width="205" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="821.5" y="89.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">地址 18725</text>
+<rect x="719" y="150" width="205" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="821.5" y="181.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">地址 3520805</text>
+<path d="M468 15 L468 210" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M28 226 L932 226" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="258" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">图中地址按元素计。新张量若要在两组写不同的值，不能继续沿同一地址写。</text></svg>

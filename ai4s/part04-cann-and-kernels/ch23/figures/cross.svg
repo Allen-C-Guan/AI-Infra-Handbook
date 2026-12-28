@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="407" viewBox="0 0 960 407" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="407" fill="#ffffff"/><title>两条代价曲线的交点</title><desc>两条代价曲线的交点</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="245" y="43" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">乘积数，千项</text>
+<path d="M91 260.0 L417 260.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="266.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M91 196.33333333333334 L417 196.33333333333334" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="202.33333333333334" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">10</text>
+<path d="M91 132.66666666666669 L417 132.66666666666669" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="138.66666666666669" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">20</text>
+<path d="M91 69.0 L417 69.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="75.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">30</text>
+<path d="M91.0 260 L91.0 266" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="91.0" y="286" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M184.14285714285714 260 L184.14285714285714 266" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="184.14285714285714" y="286" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">4</text>
+<path d="M277.2857142857143 260 L277.2857142857143 266" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="277.2857142857143" y="286" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">8</text>
+<path d="M323.8571428571429 260 L323.8571428571429 266" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="323.8571428571429" y="286" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">10</text>
+<path d="M417.0 260 L417.0 266" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="417.0" y="286" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">14</text>
+<path d="M91 69 L91 260 L417 260" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M91.0 260.0 L417.0 77.45493333333334" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<path d="M91.0 155.68853333333334 L417.0 132.87040000000002" fill="none" stroke="#315C83" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="303.8979591836735" cy="140.78689523809527" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<path d="M303.8979591836735 140.78689523809527 L303.8979591836735 260.0" fill="none" stroke="#B04A21" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="719" y="43" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">第一步的元素数</text>
+<path d="M565 260.0 L891 260.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="556" y="266.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M565 211.10399999999998 L891 211.10399999999998" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="556" y="217.10399999999998" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">256</text>
+<path d="M565 162.208 L891 162.208" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="556" y="168.208" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">512</text>
+<path d="M565 113.31200000000001 L891 113.31200000000001" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="556" y="119.31200000000001" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">768</text>
+<path d="M565.0 260 L565.0 266" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="565.0" y="286" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M658.1428571428571 260 L658.1428571428571 266" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="658.1428571428571" y="286" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">4</text>
+<path d="M751.2857142857142 260 L751.2857142857142 266" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="751.2857142857142" y="286" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">8</text>
+<path d="M797.8571428571429 260 L797.8571428571429 266" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="797.8571428571429" y="286" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">10</text>
+<path d="M891.0 260 L891.0 266" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="891.0" y="286" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">14</text>
+<path d="M565 69 L565 260 L891 260" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M565.0 260.0 L891.0 88.864" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<path d="M565.0 211.10399999999998 L891.0 211.10399999999998" fill="none" stroke="#315C83" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="658.1428571428571" cy="211.10399999999998" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<path d="M658.1428571428571 211.10399999999998 L658.1428571428571 260.0" fill="none" stroke="#B04A21" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<rect x="114" y="315" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="142" y="330" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">左路</text>
+<rect x="265" y="315" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="293" y="330" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">右路</text>
+<rect x="420" y="315" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="448" y="330" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">交点</text>
+<text x="640" y="330" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">横轴为总行数 N</text>
+<path d="M28 353 L932 353" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="385" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第 5 至第 9 行，左路少乘，右路少留。交点分别在 64/7 和 4。</text></svg>

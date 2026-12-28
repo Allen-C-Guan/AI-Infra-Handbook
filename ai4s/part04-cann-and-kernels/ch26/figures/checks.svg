@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="358" viewBox="0 0 960 358" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="358" fill="#ffffff"/><title>检查器能回答哪种问题</title><desc>检查器能回答哪种问题</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="133.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">检查项目</text>
+<rect x="23" y="57" width="222" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="134.0" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">Schema、Fake</text>
+<rect x="23" y="116" width="222" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="134.0" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">登记工具</text>
+<rect x="23" y="175" width="222" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="134.0" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">指定梯度</text>
+<rect x="23" y="234" width="222" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="134.0" y="263.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">二阶作用</text>
+<text x="333.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">CPU</text>
+<rect x="252" y="57" width="164" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="334.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">通过</text>
+<rect x="252" y="116" width="164" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="334.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">通过</text>
+<rect x="252" y="175" width="164" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="334.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">逐项对照</text>
+<rect x="252" y="234" width="164" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="334.0" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">HVP</text>
+<text x="536.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">NPU</text>
+<rect x="423" y="57" width="227" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="536.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">通过</text>
+<rect x="423" y="116" width="227" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="536.5" y="145.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">工具未覆盖</text>
+<rect x="423" y="175" width="227" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="536.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">逐项对照</text>
+<rect x="423" y="234" width="227" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="536.5" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">HVP</text>
+<text x="792.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">独立检查</text>
+<rect x="657" y="57" width="271" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="792.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">形状与别名</text>
+<rect x="657" y="116" width="271" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="792.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">查登记和调用</text>
+<rect x="657" y="175" width="271" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="792.5" y="204.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">微分与差分 −39</text>
+<rect x="657" y="234" width="271" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="792.5" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">完整 140 × 37</text>
+<path d="M28 304 L932 304" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="336" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">工具范围不能替代函数数值验收。普通图外路径与特殊图回调的承诺也不同。</text></svg>

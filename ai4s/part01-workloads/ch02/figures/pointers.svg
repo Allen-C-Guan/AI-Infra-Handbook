@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="369" viewBox="0 0 960 369" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="369" fill="#ffffff"/><title>从图找节点，从节点找图</title><desc>从图找节点，从节点找图</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="149" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">新行号</text>
+<rect x="167" y="118" width="142" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="238.0" y="147.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="313" y="118" width="142" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="384.0" y="147.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="459" y="118" width="142" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="530.0" y="147.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="605" y="118" width="142" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="676.0" y="147.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<rect x="751" y="118" width="142" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="822.0" y="147.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">4</text>
+<text x="28" y="210" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">batch</text>
+<rect x="167" y="179" width="142" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="238.0" y="208.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="313" y="179" width="142" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="384.0" y="208.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="459" y="179" width="142" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="530.0" y="208.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="605" y="179" width="142" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="676.0" y="208.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="751" y="179" width="142" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="822.0" y="208.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<text x="28" y="271" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">传感器值</text>
+<rect x="167" y="240" width="142" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="238.0" y="269.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="313" y="240" width="142" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="384.0" y="269.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<rect x="459" y="240" width="142" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="530.0" y="269.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">9</text>
+<rect x="605" y="240" width="142" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="676.0" y="269.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<rect x="751" y="240" width="142" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="822.0" y="269.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<text x="167" y="34" fill="#315C83" text-anchor="middle" font-size="21" font-weight="500">0</text>
+<path d="M167 47 L167 104" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="605" y="34" fill="#315C83" text-anchor="middle" font-size="21" font-weight="500">3</text>
+<path d="M605 47 L605 104" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="897" y="34" fill="#315C83" text-anchor="middle" font-size="21" font-weight="500">5</text>
+<path d="M897 47 L897 104" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="28" y="34" fill="#315C83" text-anchor="start" font-size="21" font-weight="400">ptr</text>
+<path d="M185 73 L589 73" fill="none" stroke="#647C86" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="387.0" y="61" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">样本 0</text>
+<path d="M627 73 L876 73" fill="none" stroke="#647C86" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="751.5" y="61" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">样本 1</text>
+<path d="M28 315 L932 315" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="347" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">ptr 的最后一个值为总节点数。对于第二张图，取 [3,5) 的两行即可。</text></svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="297" viewBox="0 0 960 297" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="297" fill="#ffffff"/><title>不要拿着整张表的锁等 A 完成。</title><desc>不要拿着整张表的锁等 A 完成。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="56" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">首位</text>
+<rect x="165.0" y="24" width="185.25" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="257.625" y="54.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">预留</text>
+<rect x="355.25" y="24" width="185.25" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="447.875" y="54.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">开始构造</text>
+<rect x="545.5" y="24" width="185.25" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="638.125" y="54.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">仍在构造</text>
+<rect x="735.75" y="24" width="185.25" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="828.375" y="54.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">发布</text>
+<text x="28" y="122" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">同键 A</text>
+<rect x="165.0" y="90" width="185.25" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="257.625" y="120.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">尚未到达</text>
+<rect x="355.25" y="90" width="185.25" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="447.875" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">加入等待</text>
+<rect x="545.5" y="90" width="185.25" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="638.125" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">继续等</text>
+<rect x="735.75" y="90" width="185.25" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="828.375" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">领取</text>
+<text x="28" y="188" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">不同键 D</text>
+<rect x="165.0" y="156" width="185.25" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="257.625" y="186.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">·</text>
+<rect x="355.25" y="156" width="185.25" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="447.875" y="186.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">·</text>
+<rect x="545.5" y="156" width="185.25" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="638.125" y="186.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">独立完成</text>
+<rect x="735.75" y="156" width="185.25" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="828.375" y="186.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">·</text>
+<path d="M28 243 L932 243" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="275" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">不要拿着整张表的锁等 A 完成。</text></svg>

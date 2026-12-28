@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="407" viewBox="0 0 960 407" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="407" fill="#ffffff"/><title>消费零频的两条路线</title><desc>消费零频的两条路线</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="138.0" y="33" width="239.33333333333334" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="257.6666666666667" y="67.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">正向</text>
+<rect x="413.33333333333337" y="33" width="239.33333333333334" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="533.0" y="67.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">按实际轴留零频</text>
+<path d="M381.33333333333337 61.0 L408.33333333333337 61.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="688.6666666666667" y="33" width="239.33333333333334" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="808.3333333333334" y="67.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">直接逆向</text>
+<path d="M656.6666666666667 61.0 L683.6666666666667 61.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="138.0" y="161" width="145.2" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="210.6" y="194.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">正向</text>
+<rect x="299.2" y="161" width="145.2" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="371.79999999999995" y="194.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">恢复原分片</text>
+<path d="M287.2 189.0 L294.2 189.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="460.4" y="161" width="145.2" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="533.0" y="194.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">选频率</text>
+<path d="M448.4 189.0 L455.4 189.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="621.5999999999999" y="161" width="145.2" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="694.1999999999999" y="194.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">还给逆计划</text>
+<path d="M609.5999999999999 189.0 L616.5999999999999 189.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="782.8" y="161" width="145.2" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="855.4" y="194.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">逆向</text>
+<path d="M770.8 189.0 L777.8 189.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="22" y="68" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">直接</text>
+<text x="22" y="198" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">恢复后</text>
+<path d="M372 225 L372 269" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="221" y="275" width="302" height="43" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="372.0" y="302.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">AllToAll + 路由置换</text>
+<path d="M694 225 L694 269" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="543" y="275" width="302" height="43" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="694.0" y="302.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">AllToAll + 路由置换</text>
+<text x="492" y="120" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">筛选本身没有新增集合操作</text>
+<path d="M28 353 L932 353" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="385" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两条路线的正、逆各有两次 AllToAll。下方两次额外交付在独立编译边界处可见。</text></svg>

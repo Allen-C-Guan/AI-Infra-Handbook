@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="301" viewBox="0 0 960 301" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="301" fill="#ffffff"/><title>一个签名，多种调用者</title><desc>一个签名，多种调用者</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="24" y="93" width="212" height="62" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="130.0" y="131.35" fill="#FFFFFF" text-anchor="middle" font-size="21" font-weight="600">rowbook::reduce</text>
+<path d="M241 124 L269 124 L269 44 L313 44" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="321" y="21" width="197" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="419.5" y="50.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">CPU 张量</text>
+<path d="M525 44 L563 44" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="572" y="21" width="356" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="750.0" y="50.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">检查输入，计算实际行和</text>
+<path d="M241 124 L269 124 L269 124 L313 124" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="321" y="101" width="197" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="419.5" y="130.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">FakeTensor</text>
+<path d="M525 124 L563 124" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="572" y="101" width="356" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="750.0" y="130.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">声明四行两列与真实布局</text>
+<path d="M241 124 L269 124 L269 204 L313 204" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="321" y="181" width="197" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="419.5" y="210.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">Autograd</text>
+<path d="M525 204 L563 204" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="572" y="181" width="356" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="750.0" y="210.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">生成包装，前向后保存与反传</text>
+<path d="M28 247 L932 247" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="279" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">真实训练调用可以依次经过多层。某个入口可用，不能替其他调用者作答。</text></svg>

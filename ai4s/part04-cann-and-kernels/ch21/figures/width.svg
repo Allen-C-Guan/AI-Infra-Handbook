@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="432" viewBox="0 0 960 432" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="432" fill="#ffffff"/><title>原宽 64，三个候选</title><desc>原宽 64，三个候选</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="19" y="88" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">16384 点推理</text>
+<rect x="194" y="61" width="444.01438631029004" height="14" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="710" y="75" fill="#315C83" text-anchor="start" font-size="16" font-weight="600">230.87 μs</text>
+<rect x="194" y="83" width="508.0" height="14" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="710" y="97" fill="#096764" text-anchor="start" font-size="16" font-weight="600">264.14 μs</text>
+<rect x="194" y="105" width="449.1878549254183" height="14" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="710" y="119" fill="#B04A21" text-anchor="start" font-size="16" font-weight="600">233.56 μs</text>
+<text x="19" y="164" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">16384 点训练</text>
+<rect x="194" y="137" width="377.0016537981555" height="14" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="710" y="151" fill="#315C83" text-anchor="start" font-size="16" font-weight="600">731.45 μs</text>
+<rect x="194" y="159" width="393.11873864916146" height="14" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="710" y="173" fill="#096764" text-anchor="start" font-size="16" font-weight="600">762.72 μs</text>
+<rect x="194" y="181" width="508.0" height="14" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="710" y="195" fill="#B04A21" text-anchor="start" font-size="16" font-weight="600">985.61 μs</text>
+<text x="19" y="240" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">65536 点推理</text>
+<rect x="194" y="213" width="498.0780355936022" height="14" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="710" y="227" fill="#315C83" text-anchor="start" font-size="16" font-weight="600">435.23 μs</text>
+<rect x="194" y="235" width="439.94241946384324" height="14" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="710" y="249" fill="#096764" text-anchor="start" font-size="16" font-weight="600">384.43 μs</text>
+<rect x="194" y="257" width="508.0" height="14" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="710" y="271" fill="#B04A21" text-anchor="start" font-size="16" font-weight="600">443.90 μs</text>
+<text x="19" y="316" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">65536 点训练</text>
+<rect x="194" y="289" width="224.7672833197448" height="14" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="710" y="303" fill="#315C83" text-anchor="start" font-size="16" font-weight="600">1155.91 μs</text>
+<rect x="194" y="311" width="195.72998939708862" height="14" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="710" y="325" fill="#096764" text-anchor="start" font-size="16" font-weight="600">1006.58 μs</text>
+<rect x="194" y="333" width="508.0" height="14" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="710" y="347" fill="#B04A21" text-anchor="start" font-size="16" font-weight="600">2612.49 μs</text>
+<rect x="193" y="19" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="221" y="34" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">追加一列</text>
+<rect x="393" y="19" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="421" y="34" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">单独求度</text>
+<rect x="593" y="19" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="621" y="34" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">补宽至 128</text>
+<path d="M28 378 L932 378" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="410" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第一份记录。同一行共用比例尺，换行后重新缩放。要把求度、补列与反向一并算入。</text></svg>

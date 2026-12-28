@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="338" viewBox="0 0 960 338" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="338" fill="#ffffff"/><title>按相同收缩下标拆成两份外积</title><desc>按相同收缩下标拆成两份外积</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="125" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">A 的列</text>
+<text x="366" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">B 的行</text>
+<text x="595" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">两份贡献</text>
+<text x="823" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">同位置加</text>
+<rect x="88" y="51" width="72" height="41" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="124.0" y="77.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="88" y="96" width="72" height="41" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="124.0" y="122.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<text x="225" y="104" fill="#142F40" text-anchor="middle" font-size="25" font-weight="500">×</text>
+<rect x="292" y="71" width="72" height="41" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="328.0" y="97.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="368" y="71" width="72" height="41" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="404.0" y="97.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">−1</text>
+<path d="M453 94 L503 94" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="510" y="51" width="83" height="41" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="551.5" y="77.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="597" y="51" width="83" height="41" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="638.5" y="77.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">−1</text>
+<rect x="510" y="96" width="83" height="41" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="551.5" y="122.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">4</text>
+<rect x="597" y="96" width="83" height="41" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="638.5" y="122.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">−2</text>
+<path d="M687 94 L710 94 L710 151 L733 151" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="88" y="166" width="72" height="41" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="124.0" y="192.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="88" y="211" width="72" height="41" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="124.0" y="237.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">−1</text>
+<text x="225" y="219" fill="#142F40" text-anchor="middle" font-size="25" font-weight="500">×</text>
+<rect x="292" y="186" width="72" height="41" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="328.0" y="212.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">−2</text>
+<rect x="368" y="186" width="72" height="41" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="404.0" y="212.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<path d="M453 209 L503 209" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="510" y="166" width="83" height="41" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="551.5" y="192.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">−4</text>
+<rect x="597" y="166" width="83" height="41" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="638.5" y="192.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">6</text>
+<rect x="510" y="211" width="83" height="41" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="551.5" y="237.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="597" y="211" width="83" height="41" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="638.5" y="237.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">−3</text>
+<path d="M687 209 L710 209 L710 151 L733 151" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="742" y="107" width="82" height="41" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="783.0" y="133.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">−2</text>
+<rect x="828" y="107" width="82" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="869.0" y="133.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">5</text>
+<rect x="742" y="152" width="82" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="783.0" y="178.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">6</text>
+<rect x="828" y="152" width="82" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="869.0" y="178.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">−5</text>
+<path d="M28 284 L932 284" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="316" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">左上角一格有两份贡献，2 和 −4。相加得到 −2，任何一份都不能直接作为结果。</text></svg>

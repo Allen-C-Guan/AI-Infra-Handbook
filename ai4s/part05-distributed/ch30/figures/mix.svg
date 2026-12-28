@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="364" viewBox="0 0 960 364" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="364" fill="#ffffff"/><title>对一个频率的两组实数分量应用同一行权重</title><desc>对一个频率的两组实数分量应用同一行权重</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="226" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">输入 0</text>
+<text x="388" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">输入 1</text>
+<text x="548" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">输入 2</text>
+<text x="773" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">乘 1/2 后</text>
+<text x="34" y="92" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">权重</text>
+<rect x="148" y="60" width="155" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="225.5" y="89.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="308" y="60" width="155" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="385.5" y="89.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">−1</text>
+<rect x="468" y="60" width="155" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="545.5" y="89.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<text x="34" y="174" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">实部</text>
+<rect x="148" y="142" width="155" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="225.5" y="171.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="308" y="142" width="155" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="385.5" y="171.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<rect x="468" y="142" width="155" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="545.5" y="171.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">−2</text>
+<path d="M637 166 L687 166" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="697" y="142" width="173" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="783.5" y="172.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">−1.5</text>
+<text x="34" y="256" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">虚部</text>
+<rect x="148" y="224" width="155" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="225.5" y="253.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="308" y="224" width="155" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="385.5" y="253.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">−1</text>
+<rect x="468" y="224" width="155" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="545.5" y="253.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<path d="M637 248 L687 248" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="697" y="224" width="173" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="783.5" y="254.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<path d="M28 310 L932 310" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="342" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">先用表头的权重对实部求和，再对虚部求和。组合起来是 −1.5 + 3i。</text></svg>

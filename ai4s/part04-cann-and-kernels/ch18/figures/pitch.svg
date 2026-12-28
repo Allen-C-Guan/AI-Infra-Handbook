@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="360" fill="#ffffff"/><title>用户数组与二进制报告</title><desc>用户数组与二进制报告</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="202" y="16" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="230" y="31" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">用户数组</text>
+<rect x="375" y="16" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="403" y="31" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">另有 1024 B</text>
+<text x="33" y="82" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">行距 37</text>
+<rect x="192" y="60" width="9.107692307692307" height="30" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="201.1076923076923" y="60" width="15.753846153846155" height="30" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="784" y="81" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">1616 B</text>
+<text x="891" y="81" fill="#315C83" text-anchor="middle" font-size="19" font-weight="500">≤ 16 块</text>
+<text x="33" y="129" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">行距 40</text>
+<rect x="192" y="107" width="9.846153846153847" height="30" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="201.84615384615384" y="107" width="15.753846153846155" height="30" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="784" y="128" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">1664 B</text>
+<text x="891" y="128" fill="#315C83" text-anchor="middle" font-size="19" font-weight="500">≤ 16 块</text>
+<text x="33" y="176" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">行距 48</text>
+<rect x="192" y="154" width="11.815384615384616" height="30" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="203.81538461538463" y="154" width="15.753846153846155" height="30" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="784" y="175" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">1792 B</text>
+<text x="891" y="175" fill="#315C83" text-anchor="middle" font-size="19" font-weight="500">≤ 16 块</text>
+<text x="33" y="223" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">行距 1024</text>
+<rect x="192" y="201" width="252.06153846153848" height="30" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="444.0615384615385" y="201" width="15.753846153846155" height="30" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="784" y="222" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">17408 B</text>
+<text x="891" y="222" fill="#315C83" text-anchor="middle" font-size="19" font-weight="500">≤ 13 块</text>
+<text x="33" y="270" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">行距 2048</text>
+<rect x="192" y="248" width="504.12307692307695" height="30" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="696.123076923077" y="248" width="15.753846153846155" height="30" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="784" y="269" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">33792 B</text>
+<text x="891" y="269" fill="#315C83" text-anchor="middle" font-size="19" font-weight="500">≤ 6 块</text>
+<path d="M28 306 L932 306" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="338" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">读二进制报告后别把 1 KiB 再加一次。最后两行的并发上界受共享空间约束。</text></svg>

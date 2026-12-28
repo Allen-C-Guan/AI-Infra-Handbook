@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="378" viewBox="0 0 960 378" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="378" fill="#ffffff"/><title>私有占位</title><desc>私有占位</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="96.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">single</text>
+<text x="244.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">原发出</text>
+<text x="394.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">原收到</text>
+<text x="587.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">补齐后发 / 收</text>
+<text x="817.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">读者最后留下</text>
+<rect x="26" y="72" width="140" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="96.0" y="102.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0 号</text>
+<rect x="172" y="72" width="144" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="244.0" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">16</text>
+<rect x="322" y="72" width="145" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="394.5" y="102.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">16</text>
+<rect x="473" y="72" width="229" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="587.5" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">16 / 16</text>
+<rect x="708" y="72" width="219" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="817.5" y="102.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">16</text>
+<rect x="26" y="132" width="140" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="96.0" y="162.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">1 号</text>
+<rect x="172" y="132" width="144" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="244.0" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">16</text>
+<rect x="322" y="132" width="145" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="394.5" y="162.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="473" y="132" width="229" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="587.5" y="162.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">17 / 1</text>
+<rect x="708" y="132" width="219" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="817.5" y="162.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="26" y="192" width="140" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="96.0" y="222.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">2 号</text>
+<rect x="172" y="192" width="144" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="244.0" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">16</text>
+<rect x="322" y="192" width="145" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="394.5" y="222.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">32</text>
+<rect x="473" y="192" width="229" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="587.5" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">16 / 32</text>
+<rect x="708" y="192" width="219" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="817.5" y="222.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">32</text>
+<rect x="26" y="252" width="140" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="96.0" y="282.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">3 号</text>
+<rect x="172" y="252" width="144" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="244.0" y="282.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="322" y="252" width="145" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="394.5" y="282.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="473" y="252" width="229" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="587.5" y="282.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">1 / 1</text>
+<rect x="708" y="252" width="219" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="817.5" y="282.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<path d="M28 324 L932 324" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="356" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">只给自己加一行。完成后删去，所有跨端长度均不变。</text></svg>

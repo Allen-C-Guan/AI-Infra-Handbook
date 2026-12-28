@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="345" viewBox="0 0 960 345" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="345" fill="#ffffff"/><title>拼接用目标表规定行号</title><desc>拼接用目标表规定行号</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="107" y="30" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">三条消息</text>
+<text x="436" y="30" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">汇聚结果</text>
+<text x="645" y="30" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">旧特征</text>
+<text x="835" y="30" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">按列拼接</text>
+<rect x="24" y="62" width="170" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="109.0" y="91.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">(2, −1)</text>
+<path d="M195 85 L333 75" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="24" y="132" width="170" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="109.0" y="161.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">(3, 4)</text>
+<path d="M195 155 L333 181.0" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="24" y="202" width="170" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="109.0" y="231.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">(−1, 2)</text>
+<path d="M195 225 L333 197.0" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="338" y="51" width="189" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="432.5" y="81.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">(2, −1)</text>
+<text x="552" y="81" fill="#445E6B" text-anchor="middle" font-size="20" font-weight="500">+</text>
+<rect x="584" y="51" width="119" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="643.5" y="81.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">行 0</text>
+<path d="M708 74 L766 74" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="770" y="51" width="78" height="47" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="851" y="51" width="70" height="47" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="844" y="81" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">节点 0</text>
+<rect x="338" y="108" width="189" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="432.5" y="138.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">(0, 0)</text>
+<text x="552" y="138" fill="#445E6B" text-anchor="middle" font-size="20" font-weight="500">+</text>
+<rect x="584" y="108" width="119" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="643.5" y="138.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">行 1</text>
+<path d="M708 131 L766 131" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="770" y="108" width="78" height="47" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="851" y="108" width="70" height="47" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="844" y="138" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">节点 1</text>
+<rect x="338" y="165" width="189" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="432.5" y="195.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">(2, 6)</text>
+<text x="552" y="195" fill="#445E6B" text-anchor="middle" font-size="20" font-weight="500">+</text>
+<rect x="584" y="165" width="119" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="643.5" y="195.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">行 2</text>
+<path d="M708 188 L766 188" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="770" y="165" width="78" height="47" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="851" y="165" width="70" height="47" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="844" y="195" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">节点 2</text>
+<rect x="338" y="222" width="189" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="432.5" y="252.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">(0, 0)</text>
+<text x="552" y="252" fill="#445E6B" text-anchor="middle" font-size="20" font-weight="500">+</text>
+<rect x="584" y="222" width="119" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="643.5" y="252.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">行 3</text>
+<path d="M708 245 L766 245" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="770" y="222" width="78" height="47" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="851" y="222" width="70" height="47" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="844" y="252" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">节点 3</text>
+<path d="M28 291 L932 291" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="323" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">“+”在这里只表示把两份特征放在同一行。节点 3 没收到消息，仍然要给旧特征留位置。</text></svg>

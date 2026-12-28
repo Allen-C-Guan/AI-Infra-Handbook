@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="526" viewBox="0 0 960 526" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="526" fill="#ffffff"/><title>四次对照中领先者改变了</title><desc>四次对照中领先者改变了</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="26" y="15" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="54" y="30" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">整图</text>
+<rect x="238" y="15" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="266" y="30" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">共享矩阵</text>
+<text x="932" y="30" fill="#445E6B" text-anchor="end" font-size="18" font-weight="400">偏斜 2048 份  ·  μs</text>
+<text x="25" y="98" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">主表一</text>
+<rect x="201" y="49" width="445.37498648794724" height="27" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="658.3749864879472" y="69" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">69.48</text>
+<rect x="201" y="93" width="491.5919360069181" height="27" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="704.5919360069181" y="113" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">76.69</text>
+<text x="25" y="203" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">主表二</text>
+<rect x="201" y="154" width="470.24624364933516" height="27" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="683.2462436493352" y="174" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">73.36</text>
+<rect x="201" y="198" width="573.4491406334449" height="27" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="786.4491406334449" y="218" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">89.46</text>
+<text x="25" y="308" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">加入图算子库一</text>
+<rect x="201" y="259" width="523.1938168846611" height="27" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="736.1938168846611" y="279" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">81.62</text>
+<rect x="201" y="303" width="449.86206896551727" height="27" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="662.8620689655172" y="323" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">70.18</text>
+<text x="25" y="413" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">加入图算子库二</text>
+<rect x="201" y="364" width="593.0" height="27" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="806.0" y="384" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">92.51</text>
+<rect x="201" y="408" width="449.09285482650523" height="27" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="662.0928548265052" y="428" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">70.06</text>
+<path d="M28 472 L932 472" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="504" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每一行都在同一进程内比较。复核输入摘要相同，仍不能断言翻转由导入库引起。</text></svg>

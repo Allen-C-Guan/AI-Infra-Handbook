@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="378" viewBox="0 0 960 378" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="378" fill="#ffffff"/><title>打开偏置这一列</title><desc>打开偏置这一列</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="107.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">方案</text>
+<text x="263.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">前向</text>
+<text x="432.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">两输入梯度</text>
+<text x="622.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">偏置梯度</text>
+<text x="818.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">更新后偏置</text>
+<rect x="26" y="72" width="162" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="107.0" y="102.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">low4</text>
+<rect x="194" y="72" width="138" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="263.0" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0.0</text>
+<rect x="338" y="72" width="189" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="432.5" y="102.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">通过</text>
+<rect x="533" y="72" width="178" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="622.0" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">-1.0</text>
+<rect x="717" y="72" width="203" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="818.5" y="102.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0.125</text>
+<rect x="26" y="132" width="162" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="107.0" y="162.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">low2</text>
+<rect x="194" y="132" width="138" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="263.0" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1.0</text>
+<rect x="338" y="132" width="189" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="432.5" y="162.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">通过</text>
+<rect x="533" y="132" width="178" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="622.0" y="162.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">0.0</text>
+<rect x="717" y="132" width="203" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="818.5" y="162.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">0.0</text>
+<rect x="26" y="192" width="162" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="107.0" y="222.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">low1</text>
+<rect x="194" y="192" width="138" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="263.0" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0.0</text>
+<rect x="338" y="192" width="189" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="432.5" y="222.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">通过</text>
+<rect x="533" y="192" width="178" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="622.0" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0.0</text>
+<rect x="717" y="192" width="203" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="818.5" y="222.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0.0</text>
+<rect x="26" y="252" width="162" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="107.0" y="282.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">wide2</text>
+<rect x="194" y="252" width="138" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="263.0" y="282.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1.0</text>
+<rect x="338" y="252" width="189" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="432.5" y="282.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">通过</text>
+<rect x="533" y="252" width="178" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="622.0" y="282.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">-1.0</text>
+<rect x="717" y="252" width="203" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="818.5" y="282.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0.125</text>
+<path d="M28 324 L932 324" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="356" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">前向目标为 1，偏置梯度目标为 −1。低精度块宽 2 只通过前两道检查。</text></svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="264" viewBox="0 0 960 264" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="264" fill="#ffffff"/><title>一包内的三项分配</title><desc>一包内的三项分配</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="35" y="27" width="166.17543859649123" height="55" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="118.08771929824562" y="60.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">源数 9472 B</text>
+<path d="M206.17543859649123 54 L411 100" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="35" y="119" width="332.35087719298247" height="55" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="201.17543859649123" y="152.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">偏移 18944 B</text>
+<path d="M372.35087719298247 146 L411 100" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="419" y="73" width="154" height="53" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="496.0" y="106.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">本地 Gather</text>
+<path d="M580 100 L609 100" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="614" y="73" width="332.35087719298247" height="53" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="780.1754385964912" y="106.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">输出 18944 B</text>
+<path d="M28 210 L932 210" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="242" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">条长按申请量画。三份合计 47360 B。输入和偏移都要等取数结束才能复用。</text></svg>

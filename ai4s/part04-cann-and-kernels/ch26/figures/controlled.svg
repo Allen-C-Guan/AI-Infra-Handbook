@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="358" viewBox="0 0 960 358" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="358" fill="#ffffff"/><title>同一份前向之后换一行代码</title><desc>同一份前向之后换一行代码</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="110.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">名字</text>
+<rect x="23" y="57" width="176" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="111.0" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">line</text>
+<rect x="23" y="116" width="176" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="111.0" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">fan</text>
+<rect x="23" y="175" width="176" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="111.0" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">take</text>
+<rect x="23" y="234" width="176" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="111.0" y="263.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">registered</text>
+<text x="306.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">前向</text>
+<rect x="206" y="57" width="201" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="306.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">ReceiverPage</text>
+<rect x="206" y="116" width="201" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="306.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">ReceiverPage</text>
+<rect x="206" y="175" width="201" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="306.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">ReceiverPage</text>
+<rect x="206" y="234" width="201" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="306.5" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">ReceiverPage</text>
+<text x="536.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">外部求导组织</text>
+<rect x="414" y="57" width="245" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="536.5" y="86.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">同一份 Function</text>
+<rect x="414" y="116" width="245" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="536.5" y="145.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">同一份 Function</text>
+<rect x="414" y="175" width="245" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="536.5" y="204.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">同一份 Function</text>
+<rect x="414" y="234" width="245" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="536.5" y="263.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">普通库登记</text>
+<text x="797.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">反向设备任务</text>
+<rect x="666" y="57" width="263" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="797.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">ReturnPage</text>
+<rect x="666" y="116" width="263" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="797.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">FanBack</text>
+<rect x="666" y="175" width="263" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="797.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">GatherV2</text>
+<rect x="666" y="234" width="263" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="797.5" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">ReturnPage</text>
+<path d="M28 304 L932 304" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="336" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">前三项可以控制外层组织。最后一项虽然设备任务相同，仍不能只用算法解释差额。</text></svg>

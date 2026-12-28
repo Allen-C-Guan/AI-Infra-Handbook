@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="299" viewBox="0 0 960 299" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="299" fill="#ffffff"/><title>第一块全空时的占位值</title><desc>第一块全空时的占位值</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="125.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">读取进度</text>
+<rect x="23" y="57" width="205" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="125.5" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">前两键无效</text>
+<rect x="23" y="116" width="205" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="125.5" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">尾键有效</text>
+<rect x="23" y="175" width="205" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="125.5" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">尾键也无效</text>
+<text x="328.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">本块最高分</text>
+<rect x="235" y="57" width="187" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="328.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">−∞</text>
+<rect x="235" y="116" width="187" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="328.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">−1000</text>
+<rect x="235" y="175" width="187" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="328.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">−∞</text>
+<text x="517.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">状态 m</text>
+<rect x="429" y="57" width="177" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="517.5" y="86.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">0 仅占位</text>
+<rect x="429" y="116" width="177" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="517.5" y="145.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">−1000</text>
+<rect x="429" y="175" width="177" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="517.5" y="204.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">0 仅占位</text>
+<text x="672.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">分母</text>
+<rect x="613" y="57" width="120" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="673.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="613" y="116" width="120" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="673.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="613" y="175" width="120" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="673.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<text x="833.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">答案</text>
+<rect x="740" y="57" width="187" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="833.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">暂不交付</text>
+<rect x="740" y="116" width="187" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="833.5" y="145.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">11</text>
+<rect x="740" y="175" width="187" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="833.5" y="204.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<path d="M28 245 L932 245" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="277" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">后两行是两种结局。第一块没有实际读数时，不让占位的 0 参加下一次最大值比较。</text></svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="364" viewBox="0 0 960 364" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="364" fill="#ffffff"/><title>沿附加返回值找反向输入</title><desc>沿附加返回值找反向输入</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="148" y="32" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">形状</text>
+<text x="457" y="32" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">前向返回</text>
+<text x="816" y="32" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">下一位读者</text>
+<rect x="32" y="53" width="226" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="145.0" y="82.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">标量</text>
+<path d="M269 76 L338 76" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="347" y="53" width="224" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="459.0" y="82.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">mean</text>
+<path d="M579 76 L694 76" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="703" y="53" width="228" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="817.0" y="82.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">用户</text>
+<rect x="32" y="118" width="226" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="145.0" y="147.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">4 个坐标</text>
+<path d="M269 141 L338 141" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="347" y="118" width="224" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="459.0" y="147.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">primals_1</text>
+<path d="M579 141 L694 141" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="703" y="118" width="228" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="817.0" y="147.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">反向读坐标</text>
+<rect x="32" y="183" width="226" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="145.0" y="212.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">2 个参数</text>
+<path d="M269 206 L338 206" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="347" y="183" width="224" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="459.0" y="212.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">primals_2</text>
+<path d="M579 206 L694 206" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="703" y="183" width="228" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="817.0" y="212.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">反向读参数</text>
+<path d="M462 102 L462 109 L647 109 L647 270 L703 270" fill="none" stroke="#B04A21" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="6 5"/>
+<text x="399" y="275" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">另由损失端送回权重 1</text>
+<rect x="710" y="249" width="217" height="42" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="818.5" y="276.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">tangents_1</text>
+<path d="M28 310 L932 310" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="342" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">虚线表示从用户目标发起回传，权重不是前向的第四份返回值。</text></svg>

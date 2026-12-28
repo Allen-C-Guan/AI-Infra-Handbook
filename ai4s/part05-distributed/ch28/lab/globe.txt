@@ -1,0 +1,5 @@
+numpy==1.26.4
+scipy==1.17.1
+trimesh==4.6.5
+rtree==1.4.1
+pymetis==2025.2.2

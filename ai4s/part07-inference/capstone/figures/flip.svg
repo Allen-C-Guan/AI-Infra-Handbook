@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="380" fill="#ffffff"/><title>全量回传减设备保留</title><desc>全量回传减设备保留</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M500 23 L500 320" fill="none" stroke="#142F40" stroke-width="2" stroke-linejoin="round"/>
+<text x="19" y="46" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">701     N = 32</text>
+<rect x="443.99639" y="26" width="56.00361" height="25" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="434.99639" y="45" fill="#142F40" text-anchor="end" font-size="16" font-weight="600">-109.811</text>
+<text x="19" y="94" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">701     N = 65536</text>
+<rect x="500.0" y="74" width="308.97483000000005" height="25" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="817.9748300000001" y="93" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">+605.833</text>
+<text x="19" y="142" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">702     N = 32</text>
+<rect x="439.09529" y="122" width="60.904709999999994" height="25" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="430.09529" y="141" fill="#142F40" text-anchor="end" font-size="16" font-weight="600">-119.421</text>
+<text x="19" y="190" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">702     N = 65536</text>
+<rect x="500.0" y="170" width="204.40902000000003" height="25" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="713.40902" y="189" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">+400.802</text>
+<text x="19" y="238" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">703     N = 32</text>
+<rect x="444.4253" y="218" width="55.5747" height="25" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="435.4253" y="237" fill="#142F40" text-anchor="end" font-size="16" font-weight="600">-108.970</text>
+<text x="19" y="286" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">703     N = 65536</text>
+<rect x="500.0" y="266" width="321.01542" height="25" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="830.01542" y="285" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">+629.442</text>
+<path d="M28 326 L932 326" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="357" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">八步图，单位微秒。小场全量更早，大场设备保留更早。</text></svg>

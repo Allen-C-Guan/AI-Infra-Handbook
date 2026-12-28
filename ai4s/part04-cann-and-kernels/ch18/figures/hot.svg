@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="334" viewBox="0 0 960 334" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="334" fill="#ffffff"/><title>让一个接收点得到一半消息</title><desc>让一个接收点得到一半消息</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="96" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">每行八条</text>
+<rect x="148" y="65" width="45" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="196" y="65" width="45" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="244" y="65" width="45" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="292" y="65" width="45" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="340" y="65" width="45" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="388" y="65" width="45" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="436" y="65" width="45" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="484" y="65" width="45" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="532" y="65" width="45" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="580" y="65" width="45" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="628" y="65" width="45" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="676" y="65" width="45" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="724" y="65" width="45" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="772" y="65" width="45" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="820" y="65" width="45" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="868" y="65" width="45" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<path d="M168 114 L168 146" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M216 114 L216 146" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M264 114 L264 146" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M312 114 L312 146" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M360 114 L360 146" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M408 114 L408 146" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M456 114 L456 146" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M504 114 L504 146" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="734" y="148" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">后半图仍按每行八条分配</text>
+<text x="24" y="201" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">半数集中</text>
+<rect x="148" y="170" width="45" height="47" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="196" y="170" width="45" height="47" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="244" y="170" width="45" height="47" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="292" y="170" width="45" height="47" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="340" y="170" width="45" height="47" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="388" y="170" width="45" height="47" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="436" y="170" width="45" height="47" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="484" y="170" width="45" height="47" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="532" y="170" width="45" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="580" y="170" width="45" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="628" y="170" width="45" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="676" y="170" width="45" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="724" y="170" width="45" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="772" y="170" width="45" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="820" y="170" width="45" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="868" y="170" width="45" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<path d="M168 219 L330 251" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M216 219 L330 251" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M264 219 L330 251" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M312 219 L330 251" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M360 219 L330 251" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M408 219 L330 251" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M456 219 L330 251" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M504 219 L330 251" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="734" y="253" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">后半图仍按每行八条分配</text>
+<text x="341" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">前 65536 条边</text>
+<text x="714" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">后 65536 条边</text>
+<path d="M28 280 L932 280" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="312" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每个小格表示 4096 条边。前半图的消息现在都到第 0 行，8191 行空了。</text></svg>

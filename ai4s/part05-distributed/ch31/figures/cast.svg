@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="322" viewBox="0 0 960 322" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="322" fill="#ffffff"/><title>先量化输入还是先做相加</title><desc>先量化输入还是先做相加</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="27" y="78" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">FP16</text>
+<path d="M192 72 L863 72" fill="none" stroke="#142F40" stroke-width="2" stroke-linejoin="round"/>
+<path d="M192 64 L192 80" fill="none" stroke="#142F40" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="192" y="108" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">4096</text>
+<path d="M522 64 L522 80" fill="none" stroke="#142F40" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="522" y="108" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">4100</text>
+<path d="M852 64 L852 80" fill="none" stroke="#142F40" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="852" y="108" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">4104</text>
+<circle cx="274.5" cy="72" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="274.5" y="51" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="500">4097</text>
+<path d="M265.5 68 L197 68" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="27" y="210" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">BF16</text>
+<path d="M192 204 L863 204" fill="none" stroke="#142F40" stroke-width="2" stroke-linejoin="round"/>
+<path d="M192 196 L192 212" fill="none" stroke="#142F40" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="192" y="240" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">256</text>
+<path d="M522 196 L522 212" fill="none" stroke="#142F40" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="522" y="240" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">258</text>
+<path d="M852 196 L852 212" fill="none" stroke="#142F40" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="852" y="240" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">260</text>
+<circle cx="357.0" cy="204" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="357.0" y="183" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="500">257</text>
+<path d="M348.0 200 L197 200" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M28 268 L932 268" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="300" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">相邻刻度对应可表示的数。输入写入时丢掉的那一份，归并库拿不到。</text></svg>

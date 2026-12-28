@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="306" viewBox="0 0 960 306" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="306" fill="#ffffff"/><title>预报窗口与逐帧交付</title><desc>预报窗口与逐帧交付</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="132" y="39" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">输入窗口</text>
+<rect x="23" y="58" width="107" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="76.5" y="89.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">旧帧</text>
+<rect x="134" y="58" width="107" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="187.5" y="89.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">当前</text>
+<text x="479" y="39" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">更新窗口</text>
+<rect x="370" y="58" width="107" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="423.5" y="89.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">当前</text>
+<rect x="481" y="58" width="107" height="50" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="534.5" y="89.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">预测 1</text>
+<path d="M251 83 L362 83" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="307" y="57" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">模型</text>
+<path d="M534 115 L534 173" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="453" y="183" width="152" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="529.0" y="212.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">交付 1</text>
+<text x="445" y="151" fill="#096764" text-anchor="middle" font-size="17" font-weight="500">保留</text>
+<text x="826" y="39" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">更新窗口</text>
+<rect x="717" y="58" width="107" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="770.5" y="89.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">预测 1</text>
+<rect x="828" y="58" width="107" height="50" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="881.5" y="89.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">预测 2</text>
+<path d="M598 83 L709 83" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="654" y="57" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">模型</text>
+<path d="M881 115 L881 173" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="800" y="183" width="152" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="876.0" y="212.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">交付 2</text>
+<text x="792" y="151" fill="#096764" text-anchor="middle" font-size="17" font-weight="500">保留</text>
+<text x="26" y="197" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">外部量随时刻供给</text>
+<text x="26" y="225" fill="#445E6B" text-anchor="start" font-size="19" font-weight="600">旧窗口须按时更新</text>
+<path d="M28 252 L932 252" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="284" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">水平箭头跟踪下一次调用需要的窗口。竖直箭头只登记这一次对外提供的新结果。</text></svg>

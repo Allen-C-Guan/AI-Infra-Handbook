@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="307" viewBox="0 0 960 307" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="307" fill="#ffffff"/><title>每次只改一项</title><desc>每次只改一项</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="300" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">直接</text>
+<text x="723" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">图</text>
+<text x="26" y="89" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">固定</text>
+<rect x="175" y="54" width="250" height="57" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="300.0" y="89.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">13549.021</text>
+<path d="M300 115 L300 168" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="598" y="54" width="250" height="57" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="723.0" y="89.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">11810.513</text>
+<path d="M723 115 L723 168" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M431 82 L592 82" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="26" y="208" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">重排</text>
+<rect x="175" y="173" width="250" height="57" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="300.0" y="208.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">13563.831</text>
+<rect x="598" y="173" width="250" height="57" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="723.0" y="208.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">11865.473</text>
+<path d="M431 201 L592 201" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="513" y="145" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">只换调度</text>
+<path d="M28 253 L932 253" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="285" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">齐长输入 472，追加单卡试验，微秒。横向只换执行方式。</text></svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="366" viewBox="0 0 960 366" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="366" fill="#ffffff"/><title>从布尔值继续查有效表项</title><desc>从布尔值继续查有效表项</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="32" y="21" width="236" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="150.0" y="51.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">index_add</text>
+<path d="M275 45 L355 45" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="363" y="21" width="197" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="461.5" y="51.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">直接注册</text>
+<path d="M568 45 L649 45" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="657" y="21" width="266" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="790.0" y="51.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">RegisterNPU</text>
+<rect x="32" y="94" width="236" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="150.0" y="124.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">index_add_</text>
+<path d="M275 118 L355 118" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="363" y="94" width="197" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="461.5" y="124.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">无直接注册</text>
+<path d="M568 118 L649 118" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)" stroke-dasharray="6 5"/>
+<rect x="657" y="94" width="266" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="790.0" y="124.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">默认组合实现</text>
+<rect x="32" y="167" width="236" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="150.0" y="197.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">index_add.out</text>
+<path d="M275 191 L355 191" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="363" y="167" width="197" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="461.5" y="197.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">直接注册</text>
+<path d="M568 191 L649 191" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="657" y="167" width="266" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="790.0" y="197.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">RegisterNPU</text>
+<rect x="32" y="240" width="236" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="150.0" y="270.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">segment_reduce</text>
+<path d="M275 264 L355 264" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="363" y="240" width="197" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="461.5" y="270.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">无直接注册</text>
+<path d="M568 264 L649 264" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)" stroke-dasharray="6 5"/>
+<rect x="657" y="240" width="266" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="790.0" y="270.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">后端回退</text>
+<path d="M28 312 L932 312" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="344" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">四行都查同一个 PrivateUse1 位置。第二行与第四行只看直接查询都得到否。</text></svg>

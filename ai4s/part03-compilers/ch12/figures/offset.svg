@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="351" viewBox="0 0 960 351" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="351" fill="#ffffff"/><title>写入发生在拼接结果的不同区间</title><desc>写入发生在拼接结果的不同区间</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="18" y="18" width="203" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="119.5" y="48.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">buf3</text>
+<path d="M120 72 L120 143" fill="none" stroke="#096764" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="253" y="18" width="203" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="354.5" y="48.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">buf1</text>
+<path d="M355 72 L590 143" fill="none" stroke="#B04A21" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="488" y="18" width="203" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="589.5" y="48.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">buf4</text>
+<path d="M590 72 L355 143" fill="none" stroke="#B04A21" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="723" y="18" width="203" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="824.5" y="48.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">buf5</text>
+<path d="M825 72 L825 143" fill="none" stroke="#096764" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="18" y="152" width="203" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="119.5" y="181.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">偏移 0</text>
+<text x="119" y="230" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">第 1 帧</text>
+<rect x="18" y="252" width="47" height="24" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="69" y="252" width="47" height="24" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="120" y="252" width="47" height="24" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="171" y="252" width="47" height="24" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="253" y="152" width="203" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="354.5" y="181.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">偏移 4</text>
+<text x="354" y="230" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">第 2 帧</text>
+<rect x="253" y="252" width="47" height="24" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="304" y="252" width="47" height="24" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="355" y="252" width="47" height="24" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="406" y="252" width="47" height="24" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="488" y="152" width="203" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="589.5" y="181.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">偏移 8</text>
+<text x="589" y="230" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">第 3 帧</text>
+<rect x="488" y="252" width="47" height="24" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="539" y="252" width="47" height="24" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="590" y="252" width="47" height="24" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="641" y="252" width="47" height="24" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="723" y="152" width="203" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="824.5" y="181.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">偏移 12</text>
+<text x="824" y="230" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">第 4 帧</text>
+<rect x="723" y="252" width="47" height="24" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="774" y="252" width="47" height="24" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="825" y="252" width="47" height="24" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="876" y="252" width="47" height="24" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<path d="M28 297 L932 297" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="329" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">buf6 的四个窗口共占 16 项。buf2 另交末帧四项，不能从名字推断帧序。</text></svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="278" viewBox="0 0 960 278" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="278" fill="#ffffff"/><title>第一组，微秒。四项都返回损失与场反馈。</title><desc>第一组，微秒。四项都返回损失与场反馈。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="26" y="40" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">每次定位</text>
+<rect x="221" y="20" width="73.39226178256195" height="25" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="306.39226178256195" y="39" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">923.804</text>
+<text x="26" y="92" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">已有逐条</text>
+<rect x="221" y="72" width="44.90287241019478" height="25" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="277.9028724101948" y="91" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">565.202</text>
+<text x="26" y="144" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">已有分组</text>
+<rect x="221" y="124" width="13.80297655602714" height="25" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="246.80297655602715" y="143" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">173.741</text>
+<text x="26" y="196" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">现场建组</text>
+<rect x="221" y="176" width="541.0" height="25" rx="3" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="774.0" y="195" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">6809.682</text>
+<path d="M28 224 L932 224" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="255" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第一组，微秒。四项都返回损失与场反馈。</text></svg>

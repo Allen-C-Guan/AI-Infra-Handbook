@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="344" viewBox="0 0 960 344" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="344" fill="#ffffff"/><title>力的两种用途</title><desc>力的两种用途</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="23" y="97" width="172" height="57" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="109.0" y="132.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">位置与参数</text>
+<path d="M198 125 L242 125" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="245" y="97" width="142" height="57" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="316.0" y="132.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">能量</text>
+<path d="M390 125 L434 125" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="437" y="97" width="129" height="57" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="501.5" y="132.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">力</text>
+<path d="M568 125 L590 125 L590 54 L627 54" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="630" y="28" width="130" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="695.0" y="60.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">状态推进</text>
+<path d="M762 54 L797 54" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="799" y="28" width="136" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="867.0" y="60.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">要数值</text>
+<path d="M568 125 L590 125 L590 187 L627 187" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="630" y="161" width="130" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="695.0" y="193.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">训练误差</text>
+<path d="M762 187 L797 187" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="799" y="161" width="136" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="867.0" y="193.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">要响应</text>
+<path d="M867 216 L867 264 L111 264 L111 158" fill="none" stroke="#B04A21" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="459" y="247" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">对参数再问一次，力会怎样改变</text>
+<path d="M28 290 L932 290" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="322" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">上面的使用者拿到力就可以推进。训练还要沿生成力的关系向参数回传。</text></svg>

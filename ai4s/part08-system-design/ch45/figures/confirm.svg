@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="297" viewBox="0 0 960 297" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="297" fill="#ffffff"/><title>本次规则为混合时间至少缩短 5%，动态增加不超过 10%。</title><desc>本次规则为混合时间至少缩短 5%，动态增加不超过 10%。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="56" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">检查</text>
+<rect x="158.0" y="24" width="251.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="283.5" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">混合节省</text>
+<rect x="414.0" y="24" width="251.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="539.5" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">动态代价</text>
+<rect x="670.0" y="24" width="251.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="795.5" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">门槛</text>
+<text x="28" y="122" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">首批</text>
+<rect x="158.0" y="90" width="251.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="283.5" y="120.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">23.50%</text>
+<rect x="414.0" y="90" width="251.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="539.5" y="120.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">1.30%</text>
+<rect x="670.0" y="90" width="251.0" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="795.5" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">通过</text>
+<text x="28" y="188" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">确认批</text>
+<rect x="158.0" y="156" width="251.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="283.5" y="186.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">22.18%</text>
+<rect x="414.0" y="156" width="251.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="539.5" y="186.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">1.46%</text>
+<rect x="670.0" y="156" width="251.0" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="795.5" y="186.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">通过</text>
+<path d="M28 243 L932 243" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="275" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">本次规则为混合时间至少缩短 5%，动态增加不超过 10%。</text></svg>

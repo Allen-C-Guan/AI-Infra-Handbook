@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="363" viewBox="0 0 960 363" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="363" fill="#ffffff"/><title>迟到的清零</title><desc>迟到的清零</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="26" y="52" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">Python 调用</text>
+<path d="M193 46 L925 46" fill="none" stroke="#647C86" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="26" y="124" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">主机工作线程</text>
+<path d="M193 118 L925 118" fill="none" stroke="#647C86" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="26" y="196" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">直接启动器</text>
+<path d="M193 190 L925 190" fill="none" stroke="#647C86" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="26" y="268" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">设备流收到</text>
+<path d="M193 262 L925 262" fill="none" stroke="#647C86" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="204" y="22" width="160" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="284.0" y="52.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">zero_ 返回</text>
+<rect x="417" y="22" width="171" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="502.5" y="52.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">使用缓存地址</text>
+<rect x="642" y="94" width="159" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="721.5" y="124.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">提交清零</text>
+<rect x="426" y="166" width="153" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="502.5" y="196.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">提交计算</text>
+<rect x="467" y="238" width="144" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="539.0" y="268.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">归并</text>
+<rect x="748" y="238" width="144" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="820.0" y="268.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">清零</text>
+<path d="M285 73 L285 118 L636 118" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M502 74 L502 162" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M543 217 L543 234" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M723 146 L723 190 L821 190 L821 234" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M28 309 L932 309" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="341" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">跨过主机队列直接提交时，设备流可能先收到计算。末尾等待不能把它们倒过来。</text></svg>

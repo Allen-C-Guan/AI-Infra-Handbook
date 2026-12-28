@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="297" viewBox="0 0 960 297" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="297" fill="#ffffff"/><title>从左到右逐条处理，只有第五条使状态和待发记录一起改变。</title><desc>从左到右逐条处理，只有第五条使状态和待发记录一起改变。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="56" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">返回</text>
+<rect x="150.0" y="24" width="105.85714285714286" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="202.92857142857144" y="54.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">retry</text>
+<rect x="260.8571428571429" y="24" width="105.85714285714286" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="313.78571428571433" y="54.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">wait</text>
+<rect x="371.7142857142857" y="24" width="105.85714285714286" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="424.64285714285717" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">old</text>
+<rect x="482.57142857142856" y="24" width="105.85714285714286" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="535.5" y="54.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">wrong</text>
+<rect x="593.4285714285714" y="24" width="105.85714285714286" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="646.3571428571429" y="54.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">ok</text>
+<rect x="704.2857142857143" y="24" width="105.85714285714286" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="757.2142857142858" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">old</text>
+<rect x="815.1428571428571" y="24" width="105.85714285714286" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="868.0714285714286" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">old</text>
+<text x="28" y="122" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">已确认帧</text>
+<rect x="150.0" y="90" width="105.85714285714286" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="202.92857142857144" y="120.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="260.8571428571429" y="90" width="105.85714285714286" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="313.78571428571433" y="120.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="371.7142857142857" y="90" width="105.85714285714286" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="424.64285714285717" y="120.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="482.57142857142856" y="90" width="105.85714285714286" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="535.5" y="120.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="593.4285714285714" y="90" width="105.85714285714286" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="646.3571428571429" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="704.2857142857143" y="90" width="105.85714285714286" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="757.2142857142858" y="120.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="815.1428571428571" y="90" width="105.85714285714286" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="868.0714285714286" y="120.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<text x="28" y="188" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">待发记录</text>
+<rect x="150.0" y="156" width="105.85714285714286" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="202.92857142857144" y="186.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="260.8571428571429" y="156" width="105.85714285714286" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="313.78571428571433" y="186.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="371.7142857142857" y="156" width="105.85714285714286" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="424.64285714285717" y="186.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="482.57142857142856" y="156" width="105.85714285714286" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="535.5" y="186.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="593.4285714285714" y="156" width="105.85714285714286" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="646.3571428571429" y="186.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="704.2857142857143" y="156" width="105.85714285714286" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="757.2142857142858" y="186.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="815.1428571428571" y="156" width="105.85714285714286" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="868.0714285714286" y="186.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<path d="M28 243 L932 243" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="275" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">从左到右逐条处理，只有第五条使状态和待发记录一起改变。</text></svg>

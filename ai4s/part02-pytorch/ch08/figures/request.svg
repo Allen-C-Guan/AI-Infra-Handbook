@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="338" viewBox="0 0 960 338" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="338" fill="#ffffff"/><title>一次更新怎样得到</title><desc>一次更新怎样得到</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="24.0" y="41" width="202.0" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="125.0" y="75.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">坐标 160 × 2</text>
+<rect x="258.0" y="41" width="202.0" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="359.0" y="75.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">输入特征 160 × 3</text>
+<path d="M230.0 69.0 L253.0 69.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="492.0" y="41" width="202.0" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="593.0" y="75.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">两层宽度 24</text>
+<path d="M464.0 69.0 L487.0 69.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="726.0" y="41" width="202.0" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="827.0" y="75.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">输出 160 项</text>
+<path d="M698.0 69.0 L721.0 69.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="129" y="133" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">位置与时间</text>
+<text x="365" y="133" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">周期编码</text>
+<text x="594" y="133" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">线性与激活</text>
+<text x="824" y="133" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">按点组成残差</text>
+<rect x="40" y="204" width="213" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="146.5" y="236.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">参数表 721 项</text>
+<path d="M251 199 L585 143" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M832 146 L832 196" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="715" y="202" width="211" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="820.5" y="234.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">平方均值</text>
+<rect x="348" y="202" width="270" height="51" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="483.0" y="234.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">一次更新，721 项梯度</text>
+<path d="M709 227 L629 227" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M343 227 L264 227" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 284 L932 284" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="316" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">改变点数时沿上面一行改形状。权重表与最后汇总的一份参数梯度都仍是 721 项。</text></svg>

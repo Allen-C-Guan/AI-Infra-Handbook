@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="329" viewBox="0 0 960 329" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="329" fill="#ffffff"/><title>两处相互独立的决定</title><desc>两处相互独立的决定</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="348" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">各方向独立逆变换</text>
+<text x="777" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">一次批量逆变换</text>
+<text x="22" y="93" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">三坐标</text>
+<rect x="199" y="55" width="293" height="62" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="345.5" y="92.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">xyz.separate</text>
+<path d="M345 121 L345 172" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="628" y="55" width="293" height="62" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="774.5" y="92.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">xyz.batch</text>
+<path d="M774 121 L774 172" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M502 85 L620 85" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="22" y="215" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">线性</text>
+<rect x="199" y="177" width="293" height="62" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="345.5" y="214.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">flat.separate</text>
+<rect x="628" y="177" width="293" height="62" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="774.5" y="214.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">flat.batch</text>
+<path d="M502 207 L620 207" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M28 275 L932 275" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="307" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">横向还会改动读取的组织方式。纵向只改寻址。</text></svg>

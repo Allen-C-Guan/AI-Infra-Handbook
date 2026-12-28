@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="367" viewBox="0 0 960 367" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="367" fill="#ffffff"/><title>兼容与兜底</title><desc>兼容与兜底</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="48" y="24" width="391" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="243.5" y="56.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">OpAPI 内兼容检查</text>
+<path d="M68 76 L68 126 L110 126" fill="none" stroke="#647C86" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="117" y="106" width="335" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="284.5" y="134.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">两个符号可用，继续查 ACLNN</text>
+<path d="M68 76 L68 192 L110 192" fill="none" stroke="#647C86" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="117" y="172" width="335" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="284.5" y="200.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">符号缺失且允许，转 ACL 适配</text>
+<path d="M68 76 L68 258 L110 258" fill="none" stroke="#647C86" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="117" y="238" width="335" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="284.5" y="266.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">只支持 ACLNN，缺失时报错</text>
+<rect x="513" y="24" width="391" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="708.5" y="56.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">Dispatcher 的兜底项</text>
+<path d="M533 76 L533 126 L575 126" fill="none" stroke="#647C86" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="582" y="106" width="335" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="749.5" y="134.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">先查允许条件</text>
+<path d="M533 76 L533 192 L575 192" fill="none" stroke="#647C86" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="582" y="172" width="335" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="749.5" y="200.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">未获允许时终止</text>
+<path d="M533 76 L533 258 L575 258" fill="none" stroke="#647C86" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="582" y="238" width="335" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="749.5" y="266.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">允许时才进入 CPU 处理</text>
+<path d="M28 313 L932 313" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="345" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">左栏是插件已接到调用后的选择，右栏从后端兜底项开始。两栏没有顺序依赖。</text></svg>

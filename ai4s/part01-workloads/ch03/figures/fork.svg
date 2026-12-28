@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="399" viewBox="0 0 960 399" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="399" fill="#ffffff"/><title>谁最后抵达汇合点</title><desc>谁最后抵达汇合点</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M136.0 44 L136.0 321" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="136.0" y="34" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M220.8 44 L220.8 321" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="220.8" y="34" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">4</text>
+<path d="M358.6 44 L358.6 321" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="358.6" y="34" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">10.5</text>
+<path d="M475.2 44 L475.2 321" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="475.2" y="34" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">16</text>
+<path d="M644.8 44 L644.8 321" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="644.8" y="34" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">24</text>
+<path d="M729.6 44 L729.6 321" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="729.6" y="34" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">28</text>
+<path d="M772.0 44 L772.0 321" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="772.0" y="34" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">30</text>
+<path d="M856.8 44 L856.8 321" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="856.8" y="34" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">34</text>
+<path d="M899.1999999999999 44 L899.1999999999999 321" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="899.1999999999999" y="34" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">36</text>
+<text x="25" y="103" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">原方案</text>
+<rect x="136.0" y="81" width="83.80000000000001" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="177.9" y="108.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">备</text>
+<rect x="220.8" y="64" width="550.2" height="36" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="495.90000000000003" y="88.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">A　26</text>
+<rect x="220.8" y="105" width="507.8" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="474.70000000000005" y="129.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">B　24</text>
+<rect x="772.0" y="81" width="126.19999999999993" height="42" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="835.0999999999999" y="108.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">尾段 6</text>
+<path d="M772.0 58 L772.0 150" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round"/>
+<text x="899.1999999999999" y="163" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="500">36</text>
+<text x="25" y="250" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">优化 A</text>
+<rect x="136.0" y="228" width="83.80000000000001" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="177.9" y="255.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">备</text>
+<rect x="220.8" y="211" width="136.8" height="36" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="289.20000000000005" y="235.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">A　6.5</text>
+<rect x="220.8" y="252" width="507.8" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="474.70000000000005" y="276.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">B　24</text>
+<rect x="729.6" y="228" width="126.19999999999993" height="42" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="792.7" y="255.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">尾段 6</text>
+<path d="M729.6 205 L729.6 297" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round"/>
+<text x="856.8" y="310" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="500">34</text>
+<path d="M358.6 254 L729.6 254" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-linejoin="round"/>
+<text x="538.8" y="236" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">等 B 的 17.5 ms</text>
+<path d="M28 344 L932 344" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="377" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">单位为毫秒。两边的尾段均由合并 1、回传 3、验收 2 组成。</text></svg>

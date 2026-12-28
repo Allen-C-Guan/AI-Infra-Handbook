@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="361" viewBox="0 0 960 361" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="361" fill="#ffffff"/><title>同一首次更新的分段峰值</title><desc>同一首次更新的分段峰值</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M118 245.0 L834 245.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="109" y="251.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M118 197.5 L834 197.5" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="109" y="203.5" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">6</text>
+<path d="M118 150.0 L834 150.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="109" y="156.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">12</text>
+<path d="M118 102.5 L834 102.5" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="109" y="108.5" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">18</text>
+<path d="M118 55.0 L834 55.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="109" y="61.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">24</text>
+<path d="M118 55 L118 245 L834 245" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="118.0" y="274" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">输入与编码</text>
+<text x="297.0" y="274" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">分母</text>
+<text x="476.0" y="274" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">梯度</text>
+<text x="655.0" y="274" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">参数</text>
+<text x="834.0" y="274" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">确认</text>
+<rect x="174" y="11" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="202" y="26" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">合并读取</text>
+<path d="M118.0 89.63155110677084 L297.0 236.08601888020834 L476.0 77.7410888671875 L655.0 109.39615885416666 L834.0 85.64615885416666" fill="none" stroke="#096764" stroke-width="3.0" stroke-linejoin="round"/>
+<circle cx="118.0" cy="89.63155110677084" r="8" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="297.0" cy="236.08601888020834" r="8" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="476.0" cy="77.7410888671875" r="8" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="655.0" cy="109.39615885416666" r="8" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="834.0" cy="85.64615885416666" r="8" fill="#096764" stroke="none" stroke-width="2"/>
+<rect x="404" y="11" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="432" y="26" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">紧凑输入</text>
+<path d="M118.0 103.4857177734375 L297.0 236.08601888020834 L476.0 77.7410888671875 L655.0 109.39615885416666 L834.0 85.64615885416666" fill="none" stroke="#315C83" stroke-width="2.3" stroke-linejoin="round"/>
+<circle cx="118.0" cy="103.4857177734375" r="6" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="297.0" cy="236.08601888020834" r="6" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="476.0" cy="77.7410888671875" r="6" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="655.0" cy="109.39615885416666" r="6" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="834.0" cy="85.64615885416666" r="6" fill="#315C83" stroke="none" stroke-width="2"/>
+<rect x="634" y="11" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="662" y="26" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">手工重放</text>
+<path d="M118.0 89.63155110677084 L297.0 236.08601888020834 L476.0 69.82442220052084 L655.0 109.39615885416666 L834.0 85.64615885416666" fill="none" stroke="#B04A21" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<circle cx="118.0" cy="89.63155110677084" r="4" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="297.0" cy="236.08601888020834" r="4" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="476.0" cy="69.82442220052084" r="4" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="655.0" cy="109.39615885416666" r="4" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="834.0" cy="85.64615885416666" r="4" fill="#B04A21" stroke="none" stroke-width="2"/>
+<path d="M28 307 L932 307" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="338" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">纵轴为相对起点的 MiB。第一套 65536 列的第 0 端，重放在求梯度时更高。</text></svg>

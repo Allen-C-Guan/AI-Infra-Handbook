@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="308" viewBox="0 0 960 308" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="308" fill="#ffffff"/><title>任务时间账</title><desc>任务时间账</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="20" y="75" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">原程序</text>
+<rect x="132" y="43" width="286" height="52" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="275.0" y="75.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">其余 32</text>
+<rect x="420" y="43" width="106" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="473.0" y="75.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">12</text>
+<rect x="528" y="43" width="106" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="581.0" y="75.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">12</text>
+<rect x="636" y="43" width="106" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="689.0" y="75.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">12</text>
+<rect x="744" y="43" width="106" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="797.0" y="75.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">12</text>
+<text x="857" y="75" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">80</text>
+<text x="20" y="167" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">改写后</text>
+<rect x="132" y="135" width="286" height="52" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="275.0" y="167.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">其余 32</text>
+<rect x="420" y="135" width="79" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="459.5" y="167.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">9</text>
+<rect x="501" y="135" width="16" height="52" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="509.0" y="167.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="519" y="135" width="79" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="558.5" y="167.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">9</text>
+<rect x="600" y="135" width="16" height="52" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="608.0" y="167.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="618" y="135" width="79" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="657.5" y="167.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">9</text>
+<rect x="699" y="135" width="16" height="52" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="707.0" y="167.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="717" y="135" width="79" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="756.5" y="167.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">9</text>
+<rect x="798" y="135" width="16" height="52" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="806.0" y="167.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="816" y="135" width="61" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="846.5" y="167.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">7</text>
+<text x="884" y="167" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">83</text>
+<rect x="135" y="213" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="163" y="228" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">每次额外 2 毫秒</text>
+<rect x="495" y="213" width="20" height="15" rx="2" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="523" y="228" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">末尾转换 7 毫秒</text>
+<path d="M28 254 L932 254" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="286" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">单位为毫秒，按总量拼接。每次局部节省 3，四次共省 12。</text></svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="438" viewBox="0 0 960 438" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="438" fill="#ffffff"/><title>四帧完整工作的中位数</title><desc>四帧完整工作的中位数</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="26" y="76" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">原始边表</text>
+<rect x="251" y="48" width="148.91008000000002" height="20" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="410.91008" y="64" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">3.384</text>
+<rect x="251" y="73" width="149.34920000000002" height="20" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="411.3492" y="89" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">3.394</text>
+<text x="26" y="141" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">每帧重建，转 CSR</text>
+<rect x="251" y="113" width="560.57232" height="20" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="822.57232" y="129" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">12.740</text>
+<rect x="251" y="138" width="558.9711599999999" height="20" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="820.9711599999999" y="154" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">12.704</text>
+<text x="26" y="206" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">复用，转 CSR</text>
+<rect x="251" y="178" width="405.92024" height="20" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="667.9202399999999" y="194" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">9.225</text>
+<rect x="251" y="203" width="404.03044" height="20" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="666.03044" y="219" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">9.183</text>
+<text x="26" y="271" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">每帧重建，原型</text>
+<rect x="251" y="243" width="400.26492" height="20" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="662.2649200000001" y="259" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">9.097</text>
+<rect x="251" y="268" width="400.44708" height="20" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="662.44708" y="284" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">9.101</text>
+<text x="26" y="336" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">复用，原型</text>
+<rect x="251" y="308" width="240.00592000000003" height="20" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="502.00592000000006" y="324" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">5.455</text>
+<rect x="251" y="333" width="241.11604" height="20" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="503.11604" y="349" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">5.480</text>
+<rect x="251" y="13" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="279" y="28" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">进程一</text>
+<rect x="436" y="13" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="464" y="28" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">进程二</text>
+<path d="M28 384 L932 384" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="416" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">固定关系，单位为毫秒。另给已排序输入的那条缩短了计时范围，没有放入这张对照。</text></svg>

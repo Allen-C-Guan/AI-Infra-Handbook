@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="250" fill="#ffffff"/><title>同为 ir 起点和终点</title><desc>同为 ir 起点和终点</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="32" y="59" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">ir</text>
+<rect x="148.0" y="26" width="245.33333333333334" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="270.6666666666667" y="58.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">ir</text>
+<rect x="415.33333333333337" y="26" width="245.33333333333334" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="538.0" y="58.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">三次取数与计算</text>
+<path d="M397.33333333333337 51.5 L410.33333333333337 51.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="682.6666666666667" y="26" width="245.33333333333334" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="805.3333333333334" y="58.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">ir</text>
+<path d="M664.6666666666667 51.5 L677.6666666666667 51.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="32" y="147" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">round</text>
+<rect x="148.0" y="114" width="138.4" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="217.2" y="146.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">ir</text>
+<rect x="308.4" y="114" width="138.4" height="51" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="377.59999999999997" y="146.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">转 X</text>
+<path d="M290.4 139.5 L303.4 139.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="468.8" y="114" width="138.4" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="538.0" y="146.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">mul 求值</text>
+<path d="M450.8 139.5 L463.8 139.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="629.2" y="114" width="138.4" height="51" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="698.4000000000001" y="146.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">转 Z</text>
+<path d="M611.2 139.5 L624.2 139.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="789.6" y="114" width="138.4" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="858.8000000000001" y="146.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">ir</text>
+<path d="M771.6 139.5 L784.6 139.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 196 L932 196" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="228" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">2048 行的设备记录。两条路分别看见 3 次和 5 次 GatherV2，差在 X 与 Z。</text></svg>

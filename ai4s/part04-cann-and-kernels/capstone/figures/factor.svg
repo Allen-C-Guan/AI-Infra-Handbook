@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="280" fill="#ffffff"/><title>同一张输入表的三种分解</title><desc>同一张输入表的三种分解</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="25" y="19" width="143" height="50" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="96.5" y="51.0" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">factor</text>
+<rect x="201.0" y="19" width="170.66666666666666" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="286.3333333333333" y="49.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">写入 A</text>
+<rect x="394.66666666666663" y="19" width="170.66666666666666" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="479.99999999999994" y="49.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">格点 K</text>
+<path d="M375.66666666666663 43.0 L389.66666666666663 43.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="588.3333333333333" y="19" width="170.66666666666666" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="673.6666666666666" y="49.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">按 A 转置读回</text>
+<path d="M569.3333333333333 43.0 L583.3333333333333 43.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M768 43 L802 43" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="809" y="19" width="121" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="869.5" y="50.0" fill="#FFFFFF" text-anchor="middle" font-size="20" font-weight="600">Y</text>
+<rect x="25" y="87" width="143" height="50" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="96.5" y="119.0" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">two</text>
+<rect x="201.0" y="87" width="267.5" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="334.75" y="117.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">按 K A 直接得 Z</text>
+<rect x="491.5" y="87" width="267.5" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="625.25" y="117.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">按 A 转置读回</text>
+<path d="M472.5 111.0 L486.5 111.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M768 111 L802 111" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="809" y="87" width="121" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="869.5" y="118.0" fill="#FFFFFF" text-anchor="middle" font-size="20" font-weight="600">Y</text>
+<rect x="25" y="155" width="143" height="50" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="96.5" y="187.0" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">one</text>
+<rect x="201.0" y="155" width="558.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="480.0" y="185.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">按 W 一次交付</text>
+<path d="M768 179 L802 179" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="809" y="155" width="121" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="869.5" y="186.0" fill="#FFFFFF" text-anchor="middle" font-size="20" font-weight="600">Y</text>
+<path d="M28 229 L932 229" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="480" y="261" fill="#445E6B" text-anchor="middle" font-size="20" font-weight="500">若 Z 还要交给另一位读者，前两行仍有机会直接回答。</text></svg>

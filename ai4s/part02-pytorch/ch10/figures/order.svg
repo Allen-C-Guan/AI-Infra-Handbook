@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="353" viewBox="0 0 960 353" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="353" fill="#ffffff"/><title>平移后的边界，先后顺序的两份观测</title><desc>平移后的边界，先后顺序的两份观测</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="22" y="52" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">即时，自然</text>
+<rect x="202.0" y="22" width="349.0" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="376.5" y="50.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">归约入口检查</text>
+<rect x="579.0" y="22" width="349.0" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="753.5" y="50.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">endpoints</text>
+<path d="M555.0 44.0 L574.0 44.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="22" y="123" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">编译，自然</text>
+<rect x="202.0" y="93" width="160.5" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="282.25" y="121.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">累计长度</text>
+<rect x="390.5" y="93" width="160.5" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="470.75" y="121.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">右侧查询</text>
+<path d="M366.5 115.0 L385.5 115.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="579.0" y="93" width="160.5" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="659.25" y="121.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">归约检查</text>
+<path d="M555.0 115.0 L574.0 115.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="767.5" y="93" width="160.5" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="847.75" y="121.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">endpoints</text>
+<path d="M743.5 115.0 L762.5 115.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="22" y="194" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">即时，设中断</text>
+<path d="M28 149 L932 149" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="202.0" y="164" width="349.0" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="376.5" y="192.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">归约入口检查</text>
+<rect x="579.0" y="164" width="349.0" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="753.5" y="192.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">endpoints</text>
+<path d="M555.0 186.0 L574.0 186.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="22" y="265" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">编译，设中断</text>
+<rect x="202.0" y="235" width="349.0" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="376.5" y="263.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">累计长度</text>
+<rect x="579.0" y="235" width="349.0" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="753.5" y="263.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">查询前停止</text>
+<path d="M555.0 257.0 L574.0 257.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 299 L932 299" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="331" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">下面的停止是受控实验。没有插入中断时，两个真正抛出的错误相同。</text></svg>

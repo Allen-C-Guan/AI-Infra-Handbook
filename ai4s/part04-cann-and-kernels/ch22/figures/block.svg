@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="296" viewBox="0 0 960 296" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="296" fill="#ffffff"/><title>把实部与虚部放进四个块</title><desc>把实部与虚部放进四个块</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="20" y="105" width="109" height="65" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="74.5" y="144.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">A</text>
+<rect x="132" y="105" width="109" height="65" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="186.5" y="144.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">B</text>
+<text x="284" y="146" fill="#142F40" text-anchor="middle" font-size="30" font-weight="500">×</text>
+<rect x="344" y="39" width="118" height="83" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="403.0" y="87.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">U</text>
+<rect x="467" y="39" width="118" height="83" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="526.0" y="87.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">V</text>
+<rect x="344" y="127" width="118" height="83" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="403.0" y="175.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">−V</text>
+<rect x="467" y="127" width="118" height="83" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="526.0" y="175.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">U</text>
+<text x="639" y="146" fill="#142F40" text-anchor="middle" font-size="27" font-weight="500">=</text>
+<rect x="686" y="105" width="126" height="65" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="749.0" y="144.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">AU − BV</text>
+<rect x="816" y="105" width="126" height="65" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="879.0" y="144.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">AV + BU</text>
+<path d="M28 242 L932 242" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="274" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">左上和右下都由 U 生成。反向的两份贡献相加，V 还要处理左下块的负号。</text></svg>

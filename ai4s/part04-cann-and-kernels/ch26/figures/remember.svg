@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="317" viewBox="0 0 960 317" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="317" fill="#ffffff"/><title>消息四十沿同一条路画两遍</title><desc>消息四十沿同一条路画两遍</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="241" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">进入</text>
+<text x="436" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">汇总</text>
+<text x="630" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">消费</text>
+<text x="823" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">反馈</text>
+<text x="32" y="90" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">地址</text>
+<path d="M240 109 L240 145" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<rect x="158" y="57" width="165" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="240.5" y="89.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">X[40]</text>
+<path d="M434 109 L434 145" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M326 83 L347 83" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="352" y="57" width="165" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="434.5" y="89.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">本地 40 格</text>
+<path d="M628 109 L628 145" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M520 83 L541 83" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="546" y="57" width="165" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="628.5" y="89.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">Y[5]</text>
+<path d="M822 109 L822 145" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M714 83 L735 83" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="740" y="57" width="165" height="52" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="822.5" y="89.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">dX[40]</text>
+<text x="32" y="181" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">次序</text>
+<rect x="158" y="148" width="165" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="240.5" y="180.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">搬入并交接</text>
+<path d="M326 174 L347 174" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="352" y="148" width="165" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="434.5" y="180.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">向量归并</text>
+<path d="M520 174 L541 174" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="546" y="148" width="165" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="628.5" y="180.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">读取结果</text>
+<path d="M714 174 L735 174" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="740" y="148" width="165" height="52" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="822.5" y="180.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">取回 G[5]</text>
+<text x="540" y="240" fill="#096764" text-anchor="middle" font-size="21" font-weight="600">最后的读者在哪里，地址就要保留到哪里</text>
+<path d="M28 263 L932 263" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="295" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">把接收点移到另一张卡。新画出的那段箭头，正是下一篇要安排的工作。</text></svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="323" viewBox="0 0 960 323" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="323" fill="#ffffff"/><title>七个有效位置的不同权重</title><desc>七个有效位置的不同权重</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="315" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0 号 · 三点</text>
+<text x="537" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">1 号</text>
+<text x="648" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">2 号</text>
+<text x="815" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">3 号 · 两点</text>
+<text x="26" y="84" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">按点</text>
+<rect x="152" y="51" width="105" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="204.5" y="82.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1/7</text>
+<rect x="263" y="51" width="105" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="315.5" y="82.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1/7</text>
+<rect x="374" y="51" width="105" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="426.5" y="82.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1/7</text>
+<rect x="485" y="51" width="105" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="537.5" y="82.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1/7</text>
+<rect x="596" y="51" width="105" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="648.5" y="82.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1/7</text>
+<rect x="707" y="51" width="105" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="759.5" y="82.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1/7</text>
+<rect x="818" y="51" width="105" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="870.5" y="82.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1/7</text>
+<text x="26" y="158" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">按样本</text>
+<rect x="152" y="125" width="105" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="204.5" y="156.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1/8</text>
+<rect x="263" y="125" width="105" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="315.5" y="156.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1/8</text>
+<rect x="374" y="125" width="105" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="426.5" y="156.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1/8</text>
+<rect x="485" y="125" width="105" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="537.5" y="156.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1/8</text>
+<rect x="596" y="125" width="105" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="648.5" y="156.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1/6</text>
+<rect x="707" y="125" width="105" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="759.5" y="156.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1/6</text>
+<rect x="818" y="125" width="105" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="870.5" y="156.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1/6</text>
+<text x="26" y="232" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">按进程</text>
+<rect x="152" y="199" width="105" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="204.5" y="230.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1/12</text>
+<rect x="263" y="199" width="105" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="315.5" y="230.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1/12</text>
+<rect x="374" y="199" width="105" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="426.5" y="230.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1/12</text>
+<rect x="485" y="199" width="105" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="537.5" y="230.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">1/4</text>
+<rect x="596" y="199" width="105" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="648.5" y="230.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">1/4</text>
+<rect x="707" y="199" width="105" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="759.5" y="230.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1/8</text>
+<rect x="818" y="199" width="105" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="870.5" y="230.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1/8</text>
+<path d="M482 40 L482 256" fill="none" stroke="#647C86" stroke-width="1.7" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M593 40 L593 256" fill="none" stroke="#647C86" stroke-width="1.7" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M704 40 L704 256" fill="none" stroke="#647C86" stroke-width="1.7" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M28 269 L932 269" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="301" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">1 号和 2 号各有一个有效点。局部平均后再平均，会给这两点各四分之一的权重。</text></svg>

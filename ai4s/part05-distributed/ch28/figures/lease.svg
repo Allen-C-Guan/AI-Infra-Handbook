@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="365" viewBox="0 0 960 365" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="365" fill="#ffffff"/><title>在两条切线之间临时换主人</title><desc>在两条切线之间临时换主人</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="23" y="64" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">原始入口</text>
+<rect x="193" y="35" width="357.0" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="371.5" y="64.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">4096 行</text>
+<rect x="553.0" y="35" width="360.0" height="46" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="733.0" y="64.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">4096 行</text>
+<text x="23" y="166" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">中间 K 步</text>
+<rect x="193" y="137" width="120.75" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="253.375" y="166.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">1408 行</text>
+<rect x="316.75" y="137" width="596.25" height="46" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="614.875" y="166.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">6784 行</text>
+<text x="23" y="268" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">要求的出口</text>
+<rect x="193" y="239" width="357.0" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="371.5" y="268.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">4096 行</text>
+<rect x="553.0" y="239" width="360.0" height="46" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="733.0" y="268.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">4096 行</text>
+<path d="M316 108 L553 108" fill="none" stroke="#B04A21" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M316 97 L316 119" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round"/>
+<path d="M553 97 L553 119" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round"/>
+<text x="569" y="114" fill="#B04A21" text-anchor="start" font-size="18" font-weight="400">2688 行换端</text>
+<path d="M316 209 L553 209" fill="none" stroke="#B04A21" stroke-width="2.4" stroke-linejoin="round"/>
+<path d="M316 198 L316 220" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round"/>
+<path d="M553 198 L553 220" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round"/>
+<text x="569" y="215" fill="#B04A21" text-anchor="start" font-size="18" font-weight="400">2688 行换端</text>
+<path d="M28 311 L932 311" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="343" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">原始状态在按点分区上，交付也在同一个位置。预生成迁移索引没有免掉两次搬运。</text></svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="279" viewBox="0 0 960 279" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="279" fill="#ffffff"/><title>哪些分支需要改变自己的分片</title><desc>哪些分支需要改变自己的分片</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="26" y="44" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">return</text>
+<rect x="157.0" y="14" width="233.0" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="273.5" y="45.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">列片借边</text>
+<rect x="426.0" y="14" width="233.0" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="542.5" y="45.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">整行投影后返回</text>
+<path d="M394.0 38.5 L421.0 38.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="695.0" y="14" width="233.0" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="811.5" y="45.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">列片更新</text>
+<path d="M663.0 38.5 L690.0 38.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="26" y="109" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">each</text>
+<rect x="157.0" y="79" width="233.0" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="273.5" y="110.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">换成行片</text>
+<rect x="426.0" y="79" width="233.0" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="542.5" y="110.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">借行并更新</text>
+<path d="M394.0 103.5 L421.0 103.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="695.0" y="79" width="233.0" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="811.5" y="110.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">换回列片</text>
+<path d="M663.0 103.5 L690.0 103.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="26" y="174" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">stay</text>
+<rect x="157.0" y="144" width="233.0" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="273.5" y="175.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">只进入一次</text>
+<rect x="426.0" y="144" width="233.0" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="542.5" y="175.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">留在行片上更新</text>
+<path d="M394.0 168.5 L421.0 168.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="695.0" y="144" width="233.0" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="811.5" y="175.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">被读取时送副本</text>
+<path d="M663.0 168.5 L690.0 168.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="26" y="239" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">partial</text>
+<rect x="157.0" y="209" width="233.0" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="273.5" y="240.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">列片借边</text>
+<rect x="426.0" y="209" width="233.0" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="542.5" y="240.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">合并频带贡献</text>
+<path d="M394.0 233.5 L421.0 233.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="695.0" y="209" width="233.0" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="811.5" y="240.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">列片重建并更新</text>
+<path d="M663.0 233.5 L690.0 233.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/></svg>

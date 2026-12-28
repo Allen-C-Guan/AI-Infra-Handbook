@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="314" viewBox="0 0 960 314" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="314" fill="#ffffff"/><title>把返回别名连回来</title><desc>把返回别名连回来</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="20" y="25" width="205" height="52" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="122.5" y="57.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">index_add</text>
+<rect x="282" y="25" width="155" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="359.5" y="57.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">self</text>
+<rect x="489" y="25" width="164" height="52" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="571.0" y="57.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">未指定 out</text>
+<rect x="748" y="25" width="181" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="838.5" y="57.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">返回 独立结果</text>
+<rect x="20" y="101" width="205" height="52" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="122.5" y="133.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">index_add_</text>
+<rect x="282" y="101" width="155" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="359.5" y="133.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">self (a!)</text>
+<rect x="489" y="101" width="164" height="52" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="571.0" y="133.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">未指定 out</text>
+<rect x="748" y="101" width="181" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="838.5" y="133.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">返回 self</text>
+<path d="M357 155 L357 166 L839 166 L839 155" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="20" y="177" width="205" height="52" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="122.5" y="209.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">index_add.out</text>
+<rect x="282" y="177" width="155" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="359.5" y="209.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">self</text>
+<rect x="489" y="177" width="164" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="571.0" y="209.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">out (a!)</text>
+<rect x="748" y="177" width="181" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="838.5" y="209.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">返回 out</text>
+<path d="M660 203 L741 203" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M28 260 L932 260" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="292" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">(a!) 指出该声明里允许写入并与返回值关联的那一份。</text></svg>

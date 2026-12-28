@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="342" viewBox="0 0 960 342" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="342" fill="#ffffff"/><title>位置 4 同时向两边支付</title><desc>位置 4 同时向两边支付</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="182" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">位置 3</text>
+<text x="475" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">位置 4</text>
+<text x="775" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">位置 5</text>
+<text x="20" y="99" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">帧 0</text>
+<rect x="116" y="68" width="132" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="182.0" y="98.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">8</text>
+<rect x="409" y="68" width="132" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="475.0" y="98.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">80</text>
+<rect x="709" y="68" width="132" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="775.0" y="98.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">16</text>
+<path d="M400 96 L257 96" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="332" y="82" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">9</text>
+<path d="M550 96 L701 96" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="635" y="82" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">8</text>
+<path d="M182 124 L182 195" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M475 124 L475 195" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M775 124 L775 195" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="20" y="235" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">帧 1</text>
+<rect x="116" y="204" width="132" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="182.0" y="234.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">17</text>
+<rect x="409" y="204" width="132" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="475.0" y="234.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">63</text>
+<rect x="709" y="204" width="132" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="775.0" y="234.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">24</text>
+<path d="M400 232 L257 232" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="332" y="218" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">5.75</text>
+<path d="M550 232 L701 232" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="635" y="218" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">4.875</text>
+<text x="662" y="165" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">切口</text>
+<path d="M28 288 L932 288" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="320" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">只画位置 4 的两笔支出。帧 1 时位置 3 和 5 也会向更外侧付款。</text></svg>

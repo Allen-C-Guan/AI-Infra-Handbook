@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="394" viewBox="0 0 960 394" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="394" fill="#ffffff"/><title>主机上的四个端点</title><desc>主机上的四个端点</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="37" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">主机提交</text>
+<rect x="210" y="17" width="277.4822260805995" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="497.4822260805995" y="36" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">406.952</text>
+<text x="24" y="91" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">等复制事件</text>
+<rect x="210" y="71" width="301.6608017770405" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="521.6608017770404" y="90" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">442.412</text>
+<text x="24" y="145" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">主机值</text>
+<rect x="210" y="125" width="347.40031210679115" height="24" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="567.4003121067911" y="144" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">509.493</text>
+<text x="24" y="199" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">文件同步</text>
+<rect x="210" y="179" width="582.0" height="24" rx="2" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="802.0" y="198" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">853.554</text>
+<text x="24" y="253" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">设备 a 至 b</text>
+<rect x="210" y="233" width="214.32609536127768" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="434.3260953612777" y="252" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">314.328</text>
+<text x="24" y="307" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">设备 a 至 c</text>
+<rect x="210" y="287" width="267.71260869259595" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="487.71260869259595" y="306" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">392.624</text>
+<path d="M28 340 L932 340" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="372" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第二次诊断，单位微秒。四项主机时间和两项设备时间分别从各自的起点量。</text></svg>

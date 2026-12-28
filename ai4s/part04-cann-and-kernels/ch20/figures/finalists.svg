@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="605" viewBox="0 0 960 605" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="605" fill="#ffffff"/><title>独立结果与求导</title><desc>独立结果与求导</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="195" y="19" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="223" y="34" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">前向</text>
+<rect x="418" y="19" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="446" y="34" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">含消息梯度</text>
+<text x="21" y="96" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">按行</text>
+<rect x="181" y="62" width="525.8607" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="715.8607" y="80" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">330.73</text>
+<rect x="181" y="93" width="611.9115" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="801.9115" y="111" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">384.85</text>
+<text x="21" y="179" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">展开</text>
+<rect x="181" y="145" width="320.44859999999994" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="510.44859999999994" y="163" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">201.54</text>
+<rect x="181" y="176" width="413.22509999999994" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="603.2250999999999" y="194" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">259.89</text>
+<text x="21" y="262" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">固定整行</text>
+<rect x="181" y="228" width="233.3802" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="423.3802" y="246" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">146.78</text>
+<rect x="181" y="259" width="352.01009999999997" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="542.0101" y="277" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">221.39</text>
+<text x="21" y="345" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">轮换</text>
+<rect x="181" y="311" width="202.5183" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="392.5183" y="329" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">127.37</text>
+<rect x="181" y="342" width="306.5838" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="496.5838" y="360" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">192.82</text>
+<text x="21" y="428" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">两阶段</text>
+<rect x="181" y="394" width="277.4232" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="467.4232" y="412" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">174.48</text>
+<rect x="181" y="425" width="374.3814" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="564.3814" y="443" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">235.46</text>
+<text x="21" y="511" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">共享小矩阵</text>
+<rect x="181" y="477" width="119.9178" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="309.9178" y="495" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">75.42</text>
+<rect x="181" y="508" width="230.9793" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="420.97929999999997" y="526" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">145.27</text>
+<path d="M28 551 L932 551" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="583" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">2048 份偏斜输入，第一轮中位数，单位微秒。每次调用都要交出一份独立结果。</text></svg>

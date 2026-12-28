@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="273" viewBox="0 0 960 273" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="273" fill="#ffffff"/><title>两次中点舍入</title><desc>两次中点舍入</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M40 127 L916 127" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M95.0 107 L95.0 150" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<text x="95.0" y="184" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">2048</text>
+<path d="M480.0 107 L480.0 150" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<text x="480.0" y="184" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">2050</text>
+<path d="M865.0 107 L865.0 150" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<text x="865.0" y="184" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">2052</text>
+<text x="287.5" y="34" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">2049</text>
+<circle cx="287.5" cy="127" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<path d="M287.5 47 L95.0 103" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="672.5" y="34" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">2051</text>
+<circle cx="672.5" cy="127" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<path d="M672.5 47 L865.0 103" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M28 219 L932 219" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="251" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">以 2 为单位看有效数。1024 和 1026 为偶数，1025 为奇数。</text></svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="355" viewBox="0 0 960 355" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="355" fill="#ffffff"/><title>同一请求的不同落点</title><desc>同一请求的不同落点</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="24.0" y="24" width="277.3333333333333" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="162.66666666666666" y="58.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">生成配置</text>
+<rect x="337.3333333333333" y="24" width="277.3333333333333" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="58.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">grad_input 规则</text>
+<path d="M305.3333333333333 52.0 L332.3333333333333 52.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="650.6666666666666" y="24" width="277.3333333333333" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="789.3333333333333" y="58.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">aclnnTanhBackward</text>
+<path d="M618.6666666666666 52.0 L645.6666666666666 52.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="24.0" y="114" width="277.3333333333333" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="162.66666666666666" y="148.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">acl_op 命令</text>
+<rect x="337.3333333333333" y="114" width="277.3333333333333" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="148.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">先 y 再 g</text>
+<path d="M305.3333333333333 142.0 L332.3333333333333 142.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="650.6666666666666" y="114" width="277.3333333333333" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="789.3333333333333" y="148.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">TanhGrad</text>
+<path d="M618.6666666666666 142.0 L645.6666666666666 142.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="24.0" y="204" width="277.3333333333333" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="162.66666666666666" y="238.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">TorchAir 默认重载</text>
+<rect x="337.3333333333333" y="204" width="277.3333333333333" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="238.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">数据输入重新排序</text>
+<path d="M305.3333333333333 232.0 L332.3333333333333 232.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="650.6666666666666" y="204" width="277.3333333333333" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="789.3333333333333" y="238.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">GE TanhGrad</text>
+<path d="M618.6666666666666 232.0 L645.6666666666666 232.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="30" y="334" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">三条证据分别核查。没有一条设备时间线表明它们会依次执行。</text></svg>

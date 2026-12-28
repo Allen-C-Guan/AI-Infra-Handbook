@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="310" viewBox="0 0 960 310" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="310" fill="#ffffff"/><title>同组与另开组</title><desc>同组与另开组</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="26" y="62" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">原数据组</text>
+<rect x="186" y="39" width="23" height="36" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="197.5" y="62.25" fill="#096764" text-anchor="middle" font-size="15" font-weight="600">长</text>
+<rect x="213" y="39" width="23" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="224.5" y="62.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">值</text>
+<rect x="240" y="39" width="23" height="36" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="251.5" y="62.25" fill="#096764" text-anchor="middle" font-size="15" font-weight="600">长</text>
+<rect x="267" y="39" width="23" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="278.5" y="62.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">值</text>
+<rect x="294" y="39" width="23" height="36" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="305.5" y="62.25" fill="#096764" text-anchor="middle" font-size="15" font-weight="600">长</text>
+<rect x="321" y="39" width="23" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="332.5" y="62.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">值</text>
+<rect x="348" y="39" width="23" height="36" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="359.5" y="62.25" fill="#096764" text-anchor="middle" font-size="15" font-weight="600">长</text>
+<rect x="375" y="39" width="23" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="386.5" y="62.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">值</text>
+<rect x="402" y="39" width="23" height="36" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="413.5" y="62.25" fill="#096764" text-anchor="middle" font-size="15" font-weight="600">长</text>
+<rect x="429" y="39" width="23" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="440.5" y="62.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">值</text>
+<rect x="456" y="39" width="23" height="36" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="467.5" y="62.25" fill="#096764" text-anchor="middle" font-size="15" font-weight="600">长</text>
+<rect x="483" y="39" width="23" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="494.5" y="62.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">值</text>
+<rect x="510" y="39" width="23" height="36" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="521.5" y="62.25" fill="#096764" text-anchor="middle" font-size="15" font-weight="600">长</text>
+<rect x="537" y="39" width="23" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="548.5" y="62.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">值</text>
+<rect x="564" y="39" width="23" height="36" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="575.5" y="62.25" fill="#096764" text-anchor="middle" font-size="15" font-weight="600">长</text>
+<rect x="591" y="39" width="23" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="602.5" y="62.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">值</text>
+<rect x="618" y="39" width="23" height="36" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="629.5" y="62.25" fill="#096764" text-anchor="middle" font-size="15" font-weight="600">长</text>
+<rect x="645" y="39" width="23" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="656.5" y="62.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">值</text>
+<rect x="672" y="39" width="23" height="36" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="683.5" y="62.25" fill="#096764" text-anchor="middle" font-size="15" font-weight="600">长</text>
+<rect x="699" y="39" width="23" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="710.5" y="62.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">值</text>
+<rect x="726" y="39" width="23" height="36" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="737.5" y="62.25" fill="#FFFFFF" text-anchor="middle" font-size="15" font-weight="600">和</text>
+<rect x="753" y="39" width="23" height="36" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="764.5" y="62.25" fill="#FFFFFF" text-anchor="middle" font-size="15" font-weight="600">和</text>
+<text x="798" y="63" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">下一次 22</text>
+<text x="26" y="142" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">独立检查组</text>
+<rect x="186" y="119" width="23" height="36" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="197.5" y="142.25" fill="#096764" text-anchor="middle" font-size="15" font-weight="600">长</text>
+<rect x="213" y="119" width="23" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="224.5" y="142.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">值</text>
+<rect x="240" y="119" width="23" height="36" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="251.5" y="142.25" fill="#096764" text-anchor="middle" font-size="15" font-weight="600">长</text>
+<rect x="267" y="119" width="23" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="278.5" y="142.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">值</text>
+<rect x="294" y="119" width="23" height="36" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="305.5" y="142.25" fill="#096764" text-anchor="middle" font-size="15" font-weight="600">长</text>
+<rect x="321" y="119" width="23" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="332.5" y="142.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">值</text>
+<rect x="348" y="119" width="23" height="36" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="359.5" y="142.25" fill="#096764" text-anchor="middle" font-size="15" font-weight="600">长</text>
+<rect x="375" y="119" width="23" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="386.5" y="142.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">值</text>
+<rect x="402" y="119" width="23" height="36" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="413.5" y="142.25" fill="#096764" text-anchor="middle" font-size="15" font-weight="600">长</text>
+<rect x="429" y="119" width="23" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="440.5" y="142.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">值</text>
+<rect x="456" y="119" width="23" height="36" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="467.5" y="142.25" fill="#096764" text-anchor="middle" font-size="15" font-weight="600">长</text>
+<rect x="483" y="119" width="23" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="494.5" y="142.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">值</text>
+<rect x="510" y="119" width="23" height="36" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="521.5" y="142.25" fill="#096764" text-anchor="middle" font-size="15" font-weight="600">长</text>
+<rect x="537" y="119" width="23" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="548.5" y="142.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">值</text>
+<rect x="564" y="119" width="23" height="36" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="575.5" y="142.25" fill="#096764" text-anchor="middle" font-size="15" font-weight="600">长</text>
+<rect x="591" y="119" width="23" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="602.5" y="142.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">值</text>
+<rect x="618" y="119" width="23" height="36" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="629.5" y="142.25" fill="#096764" text-anchor="middle" font-size="15" font-weight="600">长</text>
+<rect x="645" y="119" width="23" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="656.5" y="142.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">值</text>
+<rect x="672" y="119" width="23" height="36" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="683.5" y="142.25" fill="#096764" text-anchor="middle" font-size="15" font-weight="600">长</text>
+<rect x="699" y="119" width="23" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="710.5" y="142.25" fill="#315C83" text-anchor="middle" font-size="15" font-weight="600">值</text>
+<text x="798" y="143" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">下一次 20</text>
+<text x="26" y="222" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">另一次数据组</text>
+<rect x="186" y="199" width="23" height="36" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="197.5" y="222.25" fill="#FFFFFF" text-anchor="middle" font-size="15" font-weight="600">和</text>
+<rect x="213" y="199" width="23" height="36" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="224.5" y="222.25" fill="#FFFFFF" text-anchor="middle" font-size="15" font-weight="600">和</text>
+<text x="798" y="223" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">下一次 2</text>
+<path d="M28 95 L932 95" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M28 256 L932 256" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="288" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">上方是原来的执行。下方把十次检查各拆成长度和内容，放进独立组。</text></svg>

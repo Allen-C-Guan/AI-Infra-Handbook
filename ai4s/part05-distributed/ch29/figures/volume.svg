@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="363" viewBox="0 0 960 363" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="363" fill="#ffffff"/><title>一行有 131072 个单精度数</title><desc>一行有 131072 个单精度数</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="87" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">逐步借</text>
+<rect x="160" y="53" width="280" height="58" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="300.0" y="88.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">512 KiB</text>
+<rect x="450" y="53" width="280" height="58" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="590.0" y="88.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">512 KiB</text>
+<text x="827" y="89" fill="#142F40" text-anchor="middle" font-size="21" font-weight="600">2 次</text>
+<text x="445" y="142" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">每帧算 m 行</text>
+<text x="28" y="213" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">一次借</text>
+<rect x="160" y="179" width="570" height="58" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="445.0" y="214.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">1 MiB</text>
+<text x="827" y="215" fill="#142F40" text-anchor="middle" font-size="21" font-weight="600">1 次</text>
+<text x="445" y="268" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">首帧多算 1 行</text>
+<path d="M28 309 L932 309" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="341" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">从一端看，两种方案都发 1 MiB。反方向还有一份，两个方向合计 2 MiB。</text></svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="353" viewBox="0 0 960 353" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="353" fill="#ffffff"/><title>预热后的峰值窗口</title><desc>预热后的峰值窗口</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="22" y="55" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">已就绪</text>
+<text x="22" y="140" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">本次调用</text>
+<text x="22" y="223" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">返回时</text>
+<rect x="170" y="25" width="735" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="537.5" y="54.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">输入、可复用空间等可能早已存在</text>
+<rect x="390" y="108" width="367" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="573.5" y="137.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">增量峰值 1536 B</text>
+<rect x="632" y="191" width="275" height="46" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="769.5" y="220.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">仍活跃 1536 B</text>
+<path d="M374 77 L374 180" fill="none" stroke="#647C86" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M775 77 L775 180" fill="none" stroke="#647C86" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="374" y="272" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">重置并记基线</text>
+<text x="775" y="272" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">同步完成</text>
+<path d="M28 299 L932 299" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="331" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">直接、四槽、显式 scatter 在这个窗口读数相同。原有活跃量不参加增量计算。</text></svg>

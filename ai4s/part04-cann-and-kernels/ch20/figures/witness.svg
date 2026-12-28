@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="330" fill="#ffffff"/><title>流 24 上的两项任务</title><desc>流 24 上的两项任务</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M205.71428571428572 227 L205.71428571428572 233" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="205.71428571428572" y="253" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">398</text>
+<path d="M311.1428571428571 227 L311.1428571428571 233" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="311.1428571428571" y="253" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">400</text>
+<path d="M416.57142857142856 227 L416.57142857142856 233" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="416.57142857142856" y="253" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">402</text>
+<path d="M522.0 227 L522.0 233" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="522.0" y="253" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">404</text>
+<path d="M627.4285714285714 227 L627.4285714285714 233" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="627.4285714285714" y="253" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">406</text>
+<path d="M732.8571428571429 227 L732.8571428571429 233" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="732.8571428571429" y="253" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">408</text>
+<path d="M838.2857142857143 227 L838.2857142857143 233" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="838.2857142857143" y="253" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">410</text>
+<path d="M153 94 L153 227 L891 227" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="26" y="135" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">计算 2724</text>
+<rect x="230.1737142857142" y="109" width="109.22400000000016" height="32" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="284.1737142857142" y="97" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="500">398.464 μs</text>
+<text x="26" y="197" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">清零 2725</text>
+<rect x="718.9405714285709" y="171" width="67.68514285714241" height="32" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="772.9405714285709" y="159" fill="#315C83" text-anchor="middle" font-size="17" font-weight="500">407.736 μs</text>
+<text x="525" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">从第一个命名窗口起点算起，单位微秒</text>
+<path d="M28 276 L932 276" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="308" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">2724 号已经在 400.536 μs 完成。2725 号还要等到 407.736 μs 才启动。</text></svg>

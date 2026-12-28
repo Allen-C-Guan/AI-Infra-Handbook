@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="325" viewBox="0 0 960 325" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="325" fill="#ffffff"/><title>每次试探的真实记录</title><desc>每次试探的真实记录</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="29" y="22" width="95" height="49" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="76.5" y="52.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">Mul</text>
+<rect x="129" y="22" width="95" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="176.5" y="52.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">Mul</text>
+<rect x="229" y="22" width="95" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="276.5" y="52.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">Add</text>
+<rect x="329" y="22" width="95" height="49" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="376.5" y="52.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">Mul</text>
+<rect x="429" y="22" width="95" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="476.5" y="52.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">Add</text>
+<rect x="529" y="22" width="95" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="576.5" y="52.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">Mul</text>
+<rect x="629" y="22" width="95" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="676.5" y="52.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">Add</text>
+<rect x="729" y="22" width="95" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="776.5" y="52.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">Sub</text>
+<rect x="829" y="22" width="95" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="876.5" y="52.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">Abs</text>
+<text x="30" y="123" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">容易</text>
+<rect x="184" y="103" width="31.68" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="225.68" y="122" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">9 条</text>
+<text x="30" y="174" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">中等</text>
+<rect x="184" y="154" width="95.04" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="289.04" y="173" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">27 条</text>
+<text x="30" y="225" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">困难</text>
+<rect x="184" y="205" width="633.6" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="827.6" y="224" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">180 条</text>
+<path d="M28 271 L932 271" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="303" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">上方是一组九条记录，深绿为两次变化率。下方按每份请求统计。</text></svg>

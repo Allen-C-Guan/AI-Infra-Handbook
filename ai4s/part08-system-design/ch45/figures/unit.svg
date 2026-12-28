@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="331" viewBox="0 0 960 331" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="331" fill="#ffffff"/><title>时间覆盖范围</title><desc>时间覆盖范围</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="38" y="76" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">甲  10 位</text>
+<rect x="184" y="38" width="66" height="58" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="217.0" y="72.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">帧 1</text>
+<rect x="256" y="38" width="66" height="58" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="289.0" y="72.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">帧 2</text>
+<rect x="328" y="38" width="66" height="58" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="361.0" y="72.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">帧 3</text>
+<rect x="400" y="38" width="66" height="58" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="433.0" y="72.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">帧 4</text>
+<rect x="472" y="38" width="66" height="58" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="505.0" y="72.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">帧 5</text>
+<rect x="544" y="38" width="66" height="58" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="577.0" y="72.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">帧 6</text>
+<rect x="616" y="38" width="66" height="58" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="649.0" y="72.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">帧 7</text>
+<rect x="688" y="38" width="66" height="58" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="721.0" y="72.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">帧 8</text>
+<rect x="760" y="38" width="66" height="58" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="793.0" y="72.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">帧 9</text>
+<rect x="832" y="38" width="66" height="58" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="865.0" y="72.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">帧 10</text>
+<text x="542" y="125" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">100 行</text>
+<text x="38" y="201" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">乙  20 位</text>
+<rect x="184" y="163" width="66" height="58" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="217.0" y="197.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">帧 1</text>
+<rect x="256" y="163" width="66" height="58" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="289.0" y="197.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">帧 2</text>
+<rect x="328" y="163" width="66" height="58" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="361.0" y="197.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">帧 3</text>
+<rect x="400" y="163" width="66" height="58" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="433.0" y="197.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">帧 4</text>
+<rect x="472" y="163" width="66" height="58" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="505.0" y="197.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">帧 5</text>
+<rect x="544" y="163" width="66" height="58" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="577.0" y="197.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">帧 6</text>
+<rect x="616" y="163" width="66" height="58" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="649.0" y="197.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">帧 7</text>
+<rect x="688" y="163" width="66" height="58" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="721.0" y="197.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">帧 8</text>
+<rect x="760" y="163" width="66" height="58" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="793.0" y="197.6" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">无</text>
+<rect x="832" y="163" width="66" height="58" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="865.0" y="197.6" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">无</text>
+<text x="542" y="250" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">160 行</text>
+<path d="M28 277 L932 277" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="309" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">乙多交了六十行，却没有第 10 帧。</text></svg>

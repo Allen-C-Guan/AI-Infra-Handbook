@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="364" viewBox="0 0 960 364" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="364" fill="#ffffff"/><title>先看谁发起，再认被复制的张量</title><desc>先看谁发起，再认被复制的张量</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="90" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">原生段和</text>
+<rect x="205" y="61" width="229" height="43" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="319.5" y="89.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">前向   140 × 37</text>
+<rect x="448" y="61" width="229" height="43" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="562.5" y="89.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">反向   140 × 37</text>
+<text x="24" y="148" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">自定义包装</text>
+<rect x="205" y="119" width="229" height="43" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="319.5" y="147.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">前向   140 × 37</text>
+<text x="24" y="206" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">C++ 扫描</text>
+<rect x="205" y="177" width="446" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="428.0" y="205.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">未见这两种形状的复制</text>
+<text x="24" y="264" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">编号组合</text>
+<rect x="205" y="235" width="229" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="319.5" y="263.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">前向   8 × 37</text>
+<text x="205" y="34" fill="#445E6B" text-anchor="start" font-size="19" font-weight="600">在有间隔的输入上，按事件出现次序排列</text>
+<path d="M28 310 L932 310" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="342" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">消息的紧排副本有 5,180 个元素。初始化输出所用的 296 个元素属于另一张表。</text></svg>

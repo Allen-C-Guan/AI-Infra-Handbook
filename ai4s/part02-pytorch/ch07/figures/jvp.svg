@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="318" viewBox="0 0 960 318" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="318" fill="#ffffff"/><title>两次空间方向与一次时间方向</title><desc>两次空间方向与一次时间方向</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="19" y="94" width="165" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="101.5" y="127.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">原模型 m</text>
+<path d="M188 120 L248 51" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="254.0" y="23" width="207.33333333333334" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="357.6666666666667" y="57.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">空间 JVP</text>
+<rect x="487.33333333333337" y="23" width="207.33333333333334" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="591.0" y="57.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">再取空间 JVP</text>
+<path d="M465.33333333333337 51.0 L482.33333333333337 51.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="720.6666666666667" y="23" width="207.33333333333334" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="824.3333333333334" y="57.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">曲率</text>
+<path d="M698.6666666666667 51.0 L715.6666666666667 51.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M188 120 L248 201" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="254.0" y="173" width="207.33333333333334" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="357.6666666666667" y="207.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">时间 JVP</text>
+<rect x="487.33333333333337" y="173" width="207.33333333333334" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="591.0" y="207.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">直接取出</text>
+<path d="M465.33333333333337 201.0 L482.33333333333337 201.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="720.6666666666667" y="173" width="207.33333333333334" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="824.3333333333334" y="207.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">时间斜率</text>
+<path d="M698.6666666666667 201.0 L715.6666666666667 201.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="30" y="295" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两支都使用同一组参数。残差形成以后，还要执行一次参数反向。</text></svg>

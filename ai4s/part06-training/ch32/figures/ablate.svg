@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="508" viewBox="0 0 960 508" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="508" fill="#ffffff"/><title>同一张清单，提前准备不同内容</title><desc>同一张清单，提前准备不同内容</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="195" y="14" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="223" y="29" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">slab</text>
+<rect x="433" y="14" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="461" y="29" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">patch</text>
+<text x="24" y="89" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">pread</text>
+<rect x="190" y="56" width="620.0" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="820.0" y="75" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">318.6</text>
+<rect x="190" y="86" width="90.83835034837924" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="290.8383503483792" y="105" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">46.7</text>
+<text x="24" y="169" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">compressed</text>
+<rect x="190" y="136" width="613.2058672242533" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="813.2058672242533" y="155" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">315.1</text>
+<rect x="190" y="166" width="87.44597422573236" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="287.44597422573236" y="185" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">44.9</text>
+<text x="24" y="249" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">decoded</text>
+<rect x="190" y="216" width="51.60444809161602" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="251.604448091616" y="235" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">26.5</text>
+<rect x="190" y="246" width="57.256119428436456" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="257.2561194284365" y="265" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">29.4</text>
+<text x="24" y="329" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">memory</text>
+<rect x="190" y="296" width="34.98719544192498" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="234.987195441925" y="315" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">18.0</text>
+<rect x="190" y="326" width="34.88587948658644" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="234.88587948658645" y="345" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">17.9</text>
+<text x="24" y="409" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">ready</text>
+<rect x="190" y="376" width="10.483533734466901" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="210.4835337344669" y="395" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">5.4</text>
+<rect x="190" y="406" width="10.677078925124185" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="210.6770789251242" y="425" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">5.5</text>
+<path d="M28 454 L932 454" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="486" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">单位 ms。把压缩字节提前放入内存仍需解码，不能直接拿这一差值估计 h5py 内核。</text></svg>

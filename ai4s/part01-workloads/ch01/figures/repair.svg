@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="374" viewBox="0 0 960 374" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="374" fill="#ffffff"/><title>一次重排连带改动什么</title><desc>一次重排连带改动什么</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="27" y="52" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">窗口</text>
+<rect x="188.0" y="20" width="230.66666666666666" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="303.3333333333333" y="51.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">特征换位</text>
+<rect x="442.66666666666663" y="20" width="230.66666666666666" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="558.0" y="51.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">窗口里的地址</text>
+<path d="M422.66666666666663 44.5 L437.66666666666663 44.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="697.3333333333333" y="20" width="230.66666666666666" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="812.6666666666666" y="51.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">检查窗内顺序</text>
+<path d="M677.3333333333333 44.5 L692.3333333333333 44.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="27" y="127" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">网格</text>
+<rect x="188.0" y="95" width="230.66666666666666" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="303.3333333333333" y="126.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">特征换位</text>
+<rect x="442.66666666666663" y="95" width="230.66666666666666" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="558.0" y="126.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">两排端点编号</text>
+<path d="M422.66666666666663 119.5 L437.66666666666663 119.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="697.3333333333333" y="95" width="230.66666666666666" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="812.6666666666666" y="126.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">输出还原</text>
+<path d="M677.3333333333333 119.5 L692.3333333333333 119.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="27" y="202" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">移动</text>
+<rect x="188.0" y="170" width="230.66666666666666" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="303.3333333333333" y="201.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">特征换位</text>
+<rect x="442.66666666666663" y="170" width="230.66666666666666" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="558.0" y="201.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">坐标与身份同步</text>
+<path d="M422.66666666666663 194.5 L437.66666666666663 194.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="697.3333333333333" y="170" width="230.66666666666666" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="812.6666666666666" y="201.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">检查邻居有效性</text>
+<path d="M677.3333333333333 194.5 L692.3333333333333 194.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="27" y="277" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">位置对</text>
+<rect x="188.0" y="245" width="230.66666666666666" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="303.3333333333333" y="276.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">特征换位</text>
+<rect x="442.66666666666663" y="245" width="230.66666666666666" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="558.0" y="276.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">查询行和参考列</text>
+<path d="M422.66666666666663 269.5 L437.66666666666663 269.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="697.3333333333333" y="245" width="230.66666666666666" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="812.6666666666666" y="276.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">按原顺序交付</text>
+<path d="M677.3333333333333 269.5 L692.3333333333333 269.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 318 L932 318" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="353" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">若只做第一栏，哪一份关系最先不再可信？</text></svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="292" viewBox="0 0 960 292" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="292" fill="#ffffff"/><title>同一段长，两种排列</title><desc>同一段长，两种排列</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="86" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">原先</text>
+<rect x="138" y="55" width="66" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="171.0" y="85.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="208" y="55" width="66" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="241.0" y="85.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="278" y="55" width="66" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="311.0" y="85.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="348" y="55" width="66" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="381.0" y="85.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="418" y="55" width="66" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="451.0" y="85.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<path d="M495 79 L553 79" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="560" y="55" width="66" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="593.0" y="85.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="630" y="55" width="66" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="663.0" y="85.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">4</text>
+<rect x="700" y="55" width="66" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="733.0" y="85.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="770" y="55" width="66" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="803.0" y="85.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="840" y="55" width="66" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="873.0" y="85.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<text x="28" y="177" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">改动</text>
+<rect x="138" y="146" width="66" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="171.0" y="176.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="208" y="146" width="66" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="241.0" y="176.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="278" y="146" width="66" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="311.0" y="176.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="348" y="146" width="66" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="381.0" y="176.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="418" y="146" width="66" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="451.0" y="176.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<path d="M495 170 L553 170" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="560" y="146" width="66" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="593.0" y="176.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="630" y="146" width="66" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="663.0" y="176.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">4</text>
+<rect x="700" y="146" width="66" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="733.0" y="176.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="770" y="146" width="66" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="803.0" y="176.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="840" y="146" width="66" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="873.0" y="176.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<text x="314" y="32" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">目的序列</text>
+<text x="735" y="32" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">要去哪里取消息</text>
+<path d="M28 238 L932 238" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="270" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两行对第 0 个接收者都贡献两次。取走的消息从 1、4 变成 0、4。</text></svg>

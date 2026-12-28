@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="341" viewBox="0 0 960 341" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="341" fill="#ffffff"/><title>全收集的额外存储</title><desc>全收集的额外存储</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="27" y="51" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">先申请整表</text>
+<rect x="182" y="22" width="467.2" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="415.6" y="51.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">整表 128</text>
+<text x="845" y="50" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">≈ 128</text>
+<text x="27" y="114" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">再连续化</text>
+<rect x="182" y="85" width="467.2" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="415.6" y="114.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">整表 128</text>
+<rect x="649.2" y="85" width="175.2" height="46" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="736.8000000000001" y="114.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">48</text>
+<text x="845" y="113" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">≈ 176</text>
+<text x="27" y="177" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">截出副本</text>
+<rect x="182" y="148" width="467.2" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="415.6" y="177.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">整表 128</text>
+<rect x="649.2" y="148" width="116.8" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="707.6" y="177.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">32</text>
+<text x="845" y="176" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">≈ 160</text>
+<text x="27" y="240" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">交给下游</text>
+<rect x="182.0" y="211" width="116.8" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="240.4" y="240.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">32</text>
+<text x="845" y="239" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">≈ 32</text>
+<path d="M28 287 L932 287" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="319" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">单位 MiB。按源码分配顺序与单独峰值重建，精确峰值还比 176 MiB 多 512 B。</text></svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="357" viewBox="0 0 960 357" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="357" fill="#ffffff"/><title>先算本次贡献，再把权重向前交还</title><desc>先算本次贡献，再把权重向前交还</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="532" y="35" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">第 2 步收到的权重</text>
+<rect x="532" y="57" width="348" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="706.0" y="88.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">(0, 0, 1, 0)</text>
+<path d="M706 111 L706 143" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="532" y="150" width="348" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="706.0" y="179.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">与差值 (−3, 2, 1, 0) 乘加</text>
+<path d="M706 203 L706 236" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="621" y="241" width="170" height="40" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="706.0" y="267.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">贡献 1</text>
+<text x="74" y="35" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">第 1 步收到的权重</text>
+<rect x="74" y="57" width="348" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="248.0" y="88.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">(0, 0.25, 0.75, 0)</text>
+<path d="M248 111 L248 143" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="74" y="150" width="348" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="248.0" y="179.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">与差值 (−4, 4, 0, 0) 乘加</text>
+<path d="M248 203 L248 236" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="163" y="241" width="170" height="40" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="248.0" y="267.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">贡献 1</text>
+<path d="M523 81 L432 81" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="479" y="66" fill="#315C83" text-anchor="middle" font-size="16" font-weight="500">回传</text>
+<text x="479" y="268" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">相加得 2</text>
+<path d="M28 303 L932 303" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="335" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">起点没有外部梯度请求，第一帧收到的权重仍需参加左边的乘加。</text></svg>

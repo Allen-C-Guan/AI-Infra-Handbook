@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="349" viewBox="0 0 960 349" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="349" fill="#ffffff"/><title>恢复函数与编译后的计算区</title><desc>恢复函数与编译后的计算区</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="235" y="23" width="694" height="252" rx="12" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="261" y="59" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">恢复函数　位置在第 8 行</text>
+<rect x="25" y="90" width="157" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="103.5" y="122.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">栈顶 2</text>
+<path d="M184 116 L262 116" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="265" y="90" width="177" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="353.5" y="122.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">___stack0</text>
+<path d="M444 116 L481 116" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="483" y="90" width="153" height="52" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="559.5" y="122.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">加一</text>
+<path d="M639 116 L671 116" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="673" y="90" width="217" height="52" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="781.5" y="122.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">3 &gt; 4 为假</text>
+<rect x="25" y="189" width="157" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="103.5" y="221.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">x、i</text>
+<path d="M184 215 L464 215" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="465" y="169" width="436" height="90" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="670" y="206" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">后段图　开表和求和</text>
+<text x="670" y="235" fill="#096764" text-anchor="middle" font-size="17" font-weight="500">无需再接收最大编号</text>
+<path d="M790 144 L790 168" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 295 L932 295" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="327" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">上面的橙色输入影响走哪条路。下面的蓝色输入才进入求和图。</text></svg>

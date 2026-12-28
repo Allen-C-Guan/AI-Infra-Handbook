@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="264" viewBox="0 0 960 264" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="264" fill="#ffffff"/><title>观察第二次求力的暂停与恢复</title><desc>观察第二次求力的暂停与恢复</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="125" y="31" width="60" height="49" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="155.0" y="61.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">S0</text>
+<rect x="198" y="31" width="60" height="49" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="228.0" y="61.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">F0</text>
+<path d="M240 86 L286 127" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="271" y="132" width="60" height="49" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="301.0" y="162.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">S0</text>
+<path d="M313 126 L359 84" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="344" y="31" width="60" height="49" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="374.0" y="61.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">E0</text>
+<rect x="417" y="31" width="60" height="49" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="447.0" y="61.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">S1</text>
+<rect x="490" y="31" width="60" height="49" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="520.0" y="61.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">F1</text>
+<path d="M532 86 L578 127" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="563" y="132" width="60" height="49" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="593.0" y="162.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">S0</text>
+<rect x="636" y="132" width="60" height="49" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="666.0" y="162.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">F0</text>
+<rect x="709" y="132" width="60" height="49" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="739.0" y="162.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">E0</text>
+<rect x="782" y="132" width="60" height="49" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="812.0" y="162.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">S1</text>
+<path d="M824 126 L870 84" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="855" y="31" width="60" height="49" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="885.0" y="61.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">E1</text>
+<text x="20" y="62" fill="#096764" text-anchor="start" font-size="17" font-weight="600">原执行</text>
+<text x="20" y="163" fill="#315C83" text-anchor="start" font-size="17" font-weight="600">重放</text>
+<path d="M28 210 L932 210" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="242" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">S 为进入，F 为将求力，E 为完成更新。重放最后一次进入时可能没有对应的 E。</text></svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="304" viewBox="0 0 960 304" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="304" fill="#ffffff"/><title>同方向多字段顺序</title><desc>同方向多字段顺序</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="176" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0 号发送</text>
+<text x="484" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">形状与类型</text>
+<text x="778" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">1 号读取</text>
+<rect x="36" y="60" width="270" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="171.0" y="90.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">温度</text>
+<path d="M316 83 L636 83" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="352" y="60" width="242" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="473.0" y="90.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">32 项　FP32</text>
+<rect x="648" y="60" width="264" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="780.0" y="90.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">当成速度</text>
+<rect x="36" y="166" width="270" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="171.0" y="196.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">速度</text>
+<path d="M316 189 L636 189" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="352" y="166" width="242" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="473.0" y="196.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">32 项　FP32</text>
+<rect x="648" y="166" width="264" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="780.0" y="196.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">当成温度</text>
+<path d="M28 250 L932 250" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="282" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两份包各有 128 B。只查长度，发现不了同一方向的字段对调。</text></svg>

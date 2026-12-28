@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="379" viewBox="0 0 960 379" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="379" fill="#ffffff"/><title>计时从左往右，每一格是一种工作</title><desc>计时从左往右，每一格是一种工作</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="267" y="38" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">接收原边</text>
+<text x="447" y="38" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">建结构</text>
+<text x="627" y="38" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">合并值</text>
+<text x="807" y="38" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">计算本步</text>
+<text x="35" y="91" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">row</text>
+<rect x="182" y="60" width="171" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="267.5" y="89.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">已有</text>
+<rect x="362" y="60" width="171" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="447.5" y="89.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">无需</text>
+<rect x="542" y="60" width="171" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="627.5" y="89.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">无需</text>
+<rect x="722" y="60" width="171" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="807.5" y="89.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">逐边计算</text>
+<text x="35" y="153" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">static</text>
+<rect x="182" y="122" width="171" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="267.5" y="151.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">已有</text>
+<rect x="362" y="122" width="171" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="447.5" y="151.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">已有</text>
+<rect x="542" y="122" width="171" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="627.5" y="151.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">已有且固定</text>
+<rect x="722" y="122" width="171" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="807.5" y="151.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">稀疏乘和修正</text>
+<text x="35" y="215" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">update</text>
+<rect x="182" y="184" width="171" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="267.5" y="213.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">已有</text>
+<rect x="362" y="184" width="171" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="447.5" y="213.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">已有</text>
+<rect x="542" y="184" width="171" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="627.5" y="213.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">本次更新</text>
+<rect x="722" y="184" width="171" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="807.5" y="213.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">稀疏乘和修正</text>
+<text x="35" y="277" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">full</text>
+<rect x="182" y="246" width="171" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="267.5" y="275.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">已有</text>
+<rect x="362" y="246" width="171" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="447.5" y="275.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">本次建表</text>
+<rect x="542" y="246" width="171" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="627.5" y="275.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">本次更新</text>
+<rect x="722" y="246" width="171" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="807.5" y="275.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">稀疏乘和修正</text>
+<path d="M28 325 L932 325" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="357" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">深绿和浅绿在计时内。橙色数值提前算好，权重变动时必须退出 static。</text></svg>

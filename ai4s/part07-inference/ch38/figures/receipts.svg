@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="268" viewBox="0 0 960 268" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="268" fill="#ffffff"/><title>按接收地址确定交付</title><desc>按接收地址确定交付</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="490" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">时效 12 小时</text>
+<text x="775" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">时效 24 小时</text>
+<rect x="32" y="98" width="125" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="94.5" y="128.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">起报 0</text>
+<path d="M162 122 L186 122 L186 83 L211 83" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="216" y="58" width="124" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="278.0" y="88.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">成员 0</text>
+<rect x="360" y="58" width="260" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="490.0" y="88.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">(0, 12)</text>
+<rect x="645" y="58" width="260" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="775.0" y="88.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">(0, 24)</text>
+<path d="M162 122 L186 122 L186 167 L211 167" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="216" y="142" width="124" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="278.0" y="172.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">成员 1</text>
+<rect x="360" y="142" width="260" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="490.0" y="172.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">(1, 12)</text>
+<rect x="645" y="142" width="260" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="775.0" y="172.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">(1, 24)</text>
+<path d="M28 214 L932 214" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="246" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">一次批量推进可以同时给两行填数。用户是否要求两列，需要另行约定。</text></svg>

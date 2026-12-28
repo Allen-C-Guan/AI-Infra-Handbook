@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="466" viewBox="0 0 960 466" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="466" fill="#ffffff"/><title>从模型意图到多设备执行</title><desc>从模型意图到多设备执行</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="27" y="55" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">应用任务</text>
+<rect x="174" y="21" width="300" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="324.0" y="52.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">成员、时效与交付</text>
+<rect x="491" y="21" width="300" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="641.0" y="52.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">数据源、写出、进度</text>
+<path d="M319 75 L319 96" fill="none" stroke="#647C86" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M641 75 L641 96" fill="none" stroke="#647C86" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="27" y="133" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">领域模型</text>
+<rect x="174" y="99" width="300" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="324.0" y="130.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">节点、边、位置对</text>
+<rect x="491" y="99" width="300" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="641.0" y="130.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">几何结构、更新规则</text>
+<path d="M319 153 L319 174" fill="none" stroke="#647C86" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M641 153 L641 174" fill="none" stroke="#647C86" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="27" y="211" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">框架接口</text>
+<rect x="174" y="177" width="300" height="52" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="324.0" y="208.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">PyTorch 张量与求导</text>
+<rect x="491" y="177" width="300" height="52" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="641.0" y="208.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">JAX 数组与函数变换</text>
+<path d="M319 231 L319 252" fill="none" stroke="#647C86" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M641 231 L641 252" fill="none" stroke="#647C86" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="27" y="289" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">计算程序</text>
+<rect x="174" y="255" width="300" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="324.0" y="286.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">立即分派或捕获图</text>
+<rect x="491" y="255" width="300" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="641.0" y="286.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">降低、编译与执行</text>
+<path d="M319 309 L319 330" fill="none" stroke="#647C86" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M641 309 L641 330" fill="none" stroke="#647C86" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="27" y="367" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">设备与库</text>
+<rect x="174" y="333" width="300" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="324.0" y="364.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">CUDA、数学库与领域库</text>
+<rect x="491" y="333" width="300" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="641.0" y="364.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">昇腾扩展、TorchAir、CANN</text>
+<path d="M799 125 L832 125" fill="none" stroke="#096764" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M799 203 L832 203" fill="none" stroke="#096764" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M799 281 L832 281" fill="none" stroke="#096764" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M799 359 L832 359" fill="none" stroke="#096764" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="832" y="98" width="105" height="288" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="884" y="175" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">跨设备</text>
+<text x="884" y="224" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">交接</text>
+<text x="884" y="273" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">NCCL</text>
+<text x="884" y="322" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">HCCL</text>
+<path d="M28 412 L932 412" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="444" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">按问题分行，两列给出角色或实例。虚线表示可能的交接，不是厂商之间一一配对的路线。</text></svg>

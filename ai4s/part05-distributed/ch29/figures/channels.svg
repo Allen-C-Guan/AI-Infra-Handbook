@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="444" viewBox="0 0 960 444" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="444" fill="#ffffff"/><title>去掉共有的第一行输入后</title><desc>去掉共有的第一行输入后</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="185" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">每端第一行以外</text>
+<text x="481" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">逐步再取 H</text>
+<text x="743" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">加宽多取 C</text>
+<text x="26" y="86" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">B = 64</text>
+<text x="26" y="119" fill="#445E6B" text-anchor="start" font-size="18" font-weight="600">128 → 16</text>
+<rect x="339" y="64" width="31.875" height="24" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="339" y="120" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">4 KiB</text>
+<rect x="629" y="64" width="255.0" height="24" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="629" y="120" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">32 KiB</text>
+<text x="26" y="193" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">B = 64</text>
+<text x="26" y="226" fill="#445E6B" text-anchor="start" font-size="18" font-weight="600">128 → 512</text>
+<rect x="339" y="171" width="255.0" height="24" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="339" y="227" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">128 KiB</text>
+<rect x="629" y="171" width="63.75" height="24" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="629" y="227" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">32 KiB</text>
+<text x="26" y="300" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">B = 512</text>
+<text x="26" y="333" fill="#445E6B" text-anchor="start" font-size="18" font-weight="600">2048 → 16</text>
+<rect x="339" y="278" width="1.9921875" height="24" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="339" y="334" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">32 KiB</text>
+<rect x="629" y="278" width="255.0" height="24" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="629" y="334" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">4096 KiB</text>
+<path d="M28 390 L932 390" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="422" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">同行共用一把尺，不同行分别缩放。第三行右侧 4096 KiB 等于 4 MiB。</text></svg>

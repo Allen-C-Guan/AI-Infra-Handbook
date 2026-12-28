@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="324" viewBox="0 0 960 324" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="324" fill="#ffffff"/><title>观察相同梯度经过的两套入口</title><desc>观察相同梯度经过的两套入口</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="20" y="80" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">分别接单</text>
+<rect x="184" y="24" width="169" height="107" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="194" y="48" width="149" height="58" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="268.5" y="83.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">损失反向</text>
+<rect x="370" y="24" width="169" height="107" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="380" y="48" width="149" height="58" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="454.5" y="83.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">汇聚反向</text>
+<path d="M346 77 L377 77" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="566" y="48" width="149" height="58" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="640.5" y="83.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">钩子</text>
+<path d="M532 77 L563 77" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="752" y="48" width="149" height="58" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="826.5" y="83.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">写入</text>
+<path d="M718 77 L749 77" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="20" y="204" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">运行时接单</text>
+<rect x="177" y="148" width="753" height="107" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="194" y="172" width="149" height="58" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="268.5" y="207.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">损失反向</text>
+<rect x="380" y="172" width="149" height="58" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="454.5" y="207.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">汇聚反向</text>
+<path d="M346 201 L377 201" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="566" y="172" width="149" height="58" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="640.5" y="207.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">钩子</text>
+<path d="M532 201 L563 201" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="752" y="172" width="149" height="58" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="826.5" y="207.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">写入</text>
+<path d="M718 201 L749 201" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 270 L932 270" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="302" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">上排是两处局部反向编译回调的范围。下排引擎捕获还包括叶子钩子和梯度累加。</text></svg>

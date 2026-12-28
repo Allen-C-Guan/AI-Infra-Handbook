@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="387" viewBox="0 0 960 387" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="387" fill="#ffffff"/><title>分桶的两个成本轴</title><desc>分桶的两个成本轴</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="117" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">容量策略</text>
+<text x="387" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">额外节点</text>
+<text x="704" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">额外边</text>
+<text x="894" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">组合数</text>
+<text x="31" y="77" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">最大档</text>
+<rect x="224" y="52" width="204.3476877217734" height="32" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="437.3476877217734" y="75" fill="#096764" text-anchor="start" font-size="17" font-weight="600">12.02%</text>
+<rect x="543" y="52" width="186.36300757149576" height="32" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="738.3630075714957" y="75" fill="#315C83" text-anchor="start" font-size="17" font-weight="600">10.96%</text>
+<rect x="853" y="48" width="78" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="892.0" y="75.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<text x="31" y="132" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">按点</text>
+<rect x="224" y="107" width="28.916870428616082" height="32" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="261.9168704286161" y="130" fill="#096764" text-anchor="start" font-size="17" font-weight="600">1.70%</text>
+<rect x="543" y="107" width="186.36300757149576" height="32" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="738.3630075714957" y="130" fill="#315C83" text-anchor="start" font-size="17" font-weight="600">10.96%</text>
+<rect x="853" y="103" width="78" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="892.0" y="130.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">6</text>
+<text x="31" y="187" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">按边</text>
+<rect x="224" y="162" width="204.3476877217734" height="32" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="437.3476877217734" y="185" fill="#096764" text-anchor="start" font-size="17" font-weight="600">12.02%</text>
+<rect x="543" y="162" width="19.39981370984838" height="32" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="571.3998137098483" y="185" fill="#315C83" text-anchor="start" font-size="17" font-weight="600">1.14%</text>
+<rect x="853" y="158" width="78" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="892.0" y="185.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">8</text>
+<text x="31" y="242" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">分别向上取整</text>
+<rect x="224" y="217" width="28.916870428616082" height="32" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="261.9168704286161" y="240" fill="#096764" text-anchor="start" font-size="17" font-weight="600">1.70%</text>
+<rect x="543" y="217" width="19.39981370984838" height="32" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="571.3998137098483" y="240" fill="#315C83" text-anchor="start" font-size="17" font-weight="600">1.14%</text>
+<rect x="853" y="213" width="78" height="41" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="892.0" y="240.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">13</text>
+<text x="31" y="297" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">双桶</text>
+<rect x="224" y="272" width="97.01172714109185" height="32" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="330.01172714109185" y="295" fill="#096764" text-anchor="start" font-size="17" font-weight="600">5.71%</text>
+<rect x="543" y="272" width="86.8272573847445" height="32" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="638.8272573847445" y="295" fill="#315C83" text-anchor="start" font-size="17" font-weight="600">5.11%</text>
+<rect x="853" y="268" width="78" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="892.0" y="295.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<path d="M28 333 L932 333" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="365" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">额外比例的分母取实际有效数。两轴分别取整节约了槽位，也带来更多形状。</text></svg>

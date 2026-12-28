@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="345" viewBox="0 0 960 345" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="345" fill="#ffffff"/><title>三种不能相互代用的字节</title><desc>三种不能相互代用的字节</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="32" y="66" fill="#142F40" text-anchor="start" font-size="20" font-weight="400">最大同时持有</text>
+<rect x="233" y="34" width="231.84" height="51" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="477.84000000000003" y="66" fill="#142F40" text-anchor="start" font-size="20" font-weight="400">504 B</text>
+<text x="32" y="152" fill="#142F40" text-anchor="start" font-size="20" font-weight="400">新表容量之和</text>
+<rect x="233" y="120" width="187.68" height="51" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="433.68" y="152" fill="#142F40" text-anchor="start" font-size="20" font-weight="400">408 B</text>
+<text x="32" y="238" fill="#142F40" text-anchor="start" font-size="20" font-weight="400">接口逻辑读写</text>
+<rect x="233" y="206" width="585.12" height="51" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="831.12" y="238" fill="#142F40" text-anchor="start" font-size="20" font-weight="400">1,272 B</text>
+<path d="M28 290 L932 290" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="323" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">三项都能从同一份程序得到。要问外部内存实际搬了多少，还得指定接口并另行测量。</text></svg>

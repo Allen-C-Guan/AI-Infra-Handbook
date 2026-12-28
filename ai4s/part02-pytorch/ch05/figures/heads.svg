@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="324" viewBox="0 0 960 324" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="324" fill="#ffffff"/><title>屏蔽与共享</title><desc>屏蔽与共享</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="18" y="81" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">请求 0</text>
+<rect x="155" y="52" width="67" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="188.5" y="81.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">0.0</text>
+<rect x="226" y="52" width="67" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="259.5" y="81.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">0.0</text>
+<rect x="297" y="52" width="67" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="330.5" y="81.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">2.0</text>
+<rect x="368" y="52" width="67" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="401.5" y="81.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">3.0</text>
+<path d="M442 74 L524 43" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="527" y="23" width="105" height="40" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="579.5" y="49.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">头 0</text>
+<path d="M442 74 L658 70" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="661" y="50" width="105" height="40" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="713.5" y="76.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">头 1</text>
+<path d="M442 74 L792 97" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="795" y="77" width="105" height="40" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="847.5" y="103.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">头 2</text>
+<text x="18" y="190" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">请求 1</text>
+<rect x="155" y="161" width="67" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="188.5" y="190.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">0.0</text>
+<rect x="226" y="161" width="67" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="259.5" y="190.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">1.0</text>
+<rect x="297" y="161" width="67" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="330.5" y="190.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">0.0</text>
+<rect x="368" y="161" width="67" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="401.5" y="190.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">3.0</text>
+<path d="M442 183 L524 152" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="527" y="132" width="105" height="40" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="579.5" y="158.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">头 0</text>
+<path d="M442 183 L658 179" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="661" y="159" width="105" height="40" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="713.5" y="185.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">头 1</text>
+<path d="M442 183 L792 206" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="795" y="186" width="105" height="40" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="847.5" y="212.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">头 2</text>
+<path d="M28 270 L932 270" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="302" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">橙色位置按请求置零。每个请求的三个头共享同一行，头间没有差异。</text></svg>

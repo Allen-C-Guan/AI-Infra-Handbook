@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="479" viewBox="0 0 960 479" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="479" fill="#ffffff"/><title>五份小图什么时候可以归还</title><desc>五份小图什么时候可以归还</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="31" y="111" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">甲  统一反向</text>
+<rect x="210" y="19" width="112" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="266.0" y="48.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">37</text>
+<path d="M265 66 L265 90" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="210" y="94" width="112" height="40" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="266.0" y="121.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">损失</text>
+<path d="M265 136 L538 170" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="346" y="19" width="112" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="402.0" y="48.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">37</text>
+<path d="M401 66 L401 90" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="346" y="94" width="112" height="40" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="402.0" y="121.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">损失</text>
+<path d="M401 136 L538 170" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="482" y="19" width="112" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="538.0" y="48.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">37</text>
+<path d="M537 66 L537 90" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="482" y="94" width="112" height="40" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="538.0" y="121.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">损失</text>
+<path d="M537 136 L538 170" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="618" y="19" width="112" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="674.0" y="48.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">37</text>
+<path d="M673 66 L673 90" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="618" y="94" width="112" height="40" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="674.0" y="121.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">损失</text>
+<path d="M673 136 L538 170" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="754" y="19" width="112" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="810.0" y="48.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">12</text>
+<path d="M809 66 L809 90" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="754" y="94" width="112" height="40" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="810.0" y="121.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">损失</text>
+<path d="M809 136 L538 170" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="31" y="308" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">乙  逐块反向</text>
+<rect x="210" y="216" width="112" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="266.0" y="245.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">37</text>
+<path d="M265 263 L265 287" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="210" y="291" width="112" height="40" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="266.0" y="318.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">损失</text>
+<path d="M265 333 L265 363" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="210" y="366" width="112" height="39" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="266.0" y="391.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">反向</text>
+<rect x="346" y="216" width="112" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="402.0" y="245.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">37</text>
+<path d="M401 263 L401 287" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="346" y="291" width="112" height="40" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="402.0" y="318.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">损失</text>
+<path d="M401 333 L401 363" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="346" y="366" width="112" height="39" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="402.0" y="391.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">反向</text>
+<rect x="482" y="216" width="112" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="538.0" y="245.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">37</text>
+<path d="M537 263 L537 287" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="482" y="291" width="112" height="40" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="538.0" y="318.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">损失</text>
+<path d="M537 333 L537 363" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="482" y="366" width="112" height="39" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="538.0" y="391.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">反向</text>
+<rect x="618" y="216" width="112" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="674.0" y="245.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">37</text>
+<path d="M673 263 L673 287" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="618" y="291" width="112" height="40" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="674.0" y="318.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">损失</text>
+<path d="M673 333 L673 363" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="618" y="366" width="112" height="39" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="674.0" y="391.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">反向</text>
+<rect x="754" y="216" width="112" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="810.0" y="245.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">12</text>
+<path d="M809 263 L809 287" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="754" y="291" width="112" height="40" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="810.0" y="318.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">损失</text>
+<path d="M809 333 L809 363" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="754" y="366" width="112" height="39" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="810.0" y="391.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">反向</text>
+<rect x="409" y="172" width="260" height="38" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="539.0" y="197.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">统一触发参数反向</text>
+<text x="30" y="457" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">上方的五个标量同时持有五份历史。下方每次完成后只需累积参数梯度。</text></svg>

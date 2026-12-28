@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="313" viewBox="0 0 960 313" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="313" fill="#ffffff"/><title>前向读写各自换接口</title><desc>前向读写各自换接口</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="466" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">按行加回 r</text>
+<text x="766" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">展开后加回 v</text>
+<text x="29" y="95" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">按行读取 r</text>
+<rect x="329" y="61" width="272" height="64" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="465.0" y="99.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">rr　358.2 / 655.5</text>
+<rect x="629" y="61" width="272" height="64" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="765.0" y="99.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">rv　161.14 / 552.12</text>
+<text x="29" y="190" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">展开后读取 v</text>
+<rect x="329" y="156" width="272" height="64" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="465.0" y="194.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">vr　370.32 / 524.89</text>
+<rect x="629" y="156" width="272" height="64" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="765.0" y="194.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">vv　168.89 / 355.96</text>
+<path d="M28 259 L932 259" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="291" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每格依次列推理和含边状态的训练完成中位数，单位微秒。取第一次乱序网格记录。</text></svg>

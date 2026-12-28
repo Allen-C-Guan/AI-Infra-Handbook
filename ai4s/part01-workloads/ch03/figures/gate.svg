@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="361" viewBox="0 0 960 361" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="361" fill="#ffffff"/><title>用受控放行排除碰巧成功</title><desc>用受控放行排除碰巧成功</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="27" y="69" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">主线程</text>
+<text x="27" y="164" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">线程 A</text>
+<text x="27" y="259" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">线程 B</text>
+<rect x="144" y="36" width="184" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="236.0" y="68.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">确认 B 已开始</text>
+<rect x="418" y="36" width="114" height="51" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="475.0" y="68.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">观察一</text>
+<rect x="583" y="36" width="117" height="51" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="641.5" y="68.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">放行 B</text>
+<rect x="777" y="36" width="131" height="51" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="842.5" y="68.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">观察二</text>
+<path d="M336 61 L410 61" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M540 61 L575 61" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M708 61 L769 61" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="295" y="132" width="158" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="374.0" y="163.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">预测完成</text>
+<path d="M461 157 L479 92" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="144" y="227" width="128" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="208.0" y="258.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">B 就绪</text>
+<rect x="281" y="227" width="365" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="463.5" y="257.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">尚未放行</text>
+<rect x="660" y="227" width="174" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="747.0" y="257.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">订正完成</text>
+<path d="M191 220 L191 92" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M642 93 L691 221" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M839 248 L850 92" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M28 306 L932 306" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="339" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第一处拿到 [4, 6, 8]。直到放行并等待 B，才能交付 [3, 8, 9]。</text></svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="281" viewBox="0 0 960 281" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="281" fill="#ffffff"/><title>目的编号的双重用途</title><desc>目的编号的双重用途</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="294" y="32" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="600">FX</text>
+<rect x="189" y="56" width="209" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="293.5" y="86.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">receive</text>
+<rect x="189" y="151" width="209" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="293.5" y="181.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">state</text>
+<text x="541" y="32" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="600">ATen</text>
+<rect x="436" y="56" width="209" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="540.5" y="86.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">index.Tensor</text>
+<path d="M404 80 L430 80" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="436" y="151" width="209" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="540.5" y="181.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">index_put　True</text>
+<path d="M404 175 L430 175" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="788" y="32" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="600">调度依赖</text>
+<rect x="683" y="56" width="209" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="787.5" y="86.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">按行读取</text>
+<path d="M651 80 L677 80" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="683" y="151" width="209" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="787.5" y="181.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">按地址累加</text>
+<path d="M651 175 L677 175" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="18" y="101" width="130" height="51" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="83.0" y="133.5" fill="#FFFFFF" text-anchor="middle" font-size="20" font-weight="600">dst</text>
+<path d="M151 127 L167 127 L167 80 L183 80" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M151 127 L167 127 L167 175 L183 175" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M28 227 L932 227" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="259" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">先看决定接收行的张量，再看是否保留累加。名字相似不保证写入行为相同。</text></svg>

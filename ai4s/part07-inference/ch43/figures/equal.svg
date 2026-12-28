@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="430" fill="#ffffff"/><title>普通路径自身先优化</title><desc>普通路径自身先优化</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="75" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">431</text>
+<rect x="149" y="38" width="262.0176900000003" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="421.0176900000003" y="57" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">164.791</text>
+<rect x="149" y="70" width="608.0350800000004" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="767.0350800000004" y="89" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">382.412</text>
+<text x="28" y="169" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">432</text>
+<rect x="149" y="132" width="190.5789899999998" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="349.5789899999998" y="151" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">119.861</text>
+<rect x="149" y="164" width="563.3242799999991" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="722.3242799999991" y="183" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">354.292</text>
+<text x="28" y="263" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">433</text>
+<rect x="149" y="226" width="237.75428999999994" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="396.75428999999997" y="245" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">149.531</text>
+<rect x="149" y="258" width="616.03278" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="775.03278" y="277" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">387.442</text>
+<rect x="140" y="334" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="168" y="349" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">原普通执行减去复用输入</text>
+<rect x="516" y="334" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="544" y="349" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">复用输入减去图重放</text>
+<path d="M28 376 L932 376" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="408" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">纵列为三组输入。配对末帧差取中位数，单位微秒，两项分别计算。</text></svg>

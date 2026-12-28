@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="378" viewBox="0 0 960 378" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="378" fill="#ffffff"/><title>第一轮的 1 号和 0 号</title><desc>第一轮的 1 号和 0 号</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="132.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">进程</text>
+<text x="351.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">本端发送</text>
+<text x="574.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">本端接收</text>
+<text x="811.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">接收块起点</text>
+<rect x="26" y="72" width="212" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="132.0" y="102.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">1 号去程</text>
+<rect x="244" y="72" width="214" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="351.0" y="102.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">[18,12]</text>
+<rect x="464" y="72" width="221" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="574.5" y="102.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">[12,12]</text>
+<rect x="691" y="72" width="240" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="811.0" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">[0,12]</text>
+<rect x="26" y="132" width="212" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="132.0" y="162.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0 号去程</text>
+<rect x="244" y="132" width="214" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="351.0" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">[18,12]</text>
+<rect x="464" y="132" width="221" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="574.5" y="162.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">[18,18]</text>
+<rect x="691" y="132" width="240" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="811.0" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">[0,18]</text>
+<rect x="26" y="192" width="212" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="132.0" y="222.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0 号回程</text>
+<rect x="244" y="192" width="214" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="351.0" y="222.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">[18,18]</text>
+<rect x="464" y="192" width="221" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="574.5" y="222.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">[18,12]</text>
+<rect x="691" y="192" width="240" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="811.0" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">[0,18]</text>
+<rect x="26" y="252" width="212" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="132.0" y="282.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">1 号回程</text>
+<rect x="244" y="252" width="214" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="351.0" y="282.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">[12,12]</text>
+<rect x="464" y="252" width="221" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="574.5" y="282.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">[18,12]</text>
+<rect x="691" y="252" width="240" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="811.0" y="282.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">[0,18]</text>
+<path d="M28 324 L932 324" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="356" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">去程第一项是发给 0 号的长度。回程最后一轮，原来的接收长度改成发送长度。</text></svg>

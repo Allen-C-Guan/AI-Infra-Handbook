@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="345" viewBox="0 0 960 345" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="345" fill="#ffffff"/><title>同一条四步请求</title><desc>同一条四步请求</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="26" y="53" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">每步还原</text>
+<rect x="164" y="20" width="53" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="190.5" y="50.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">X</text>
+<rect x="254" y="20" width="53" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="280.5" y="50.0" fill="#FFFFFF" text-anchor="middle" font-size="20" font-weight="600">Y</text>
+<path d="M222 43 L249 43" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="344" y="20" width="53" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="370.5" y="50.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">X</text>
+<path d="M312 43 L339 43" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="434" y="20" width="53" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="460.5" y="50.0" fill="#FFFFFF" text-anchor="middle" font-size="20" font-weight="600">Y</text>
+<path d="M402 43 L429 43" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="524" y="20" width="53" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="550.5" y="50.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">X</text>
+<path d="M492 43 L519 43" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="614" y="20" width="53" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="640.5" y="50.0" fill="#FFFFFF" text-anchor="middle" font-size="20" font-weight="600">Y</text>
+<path d="M582 43 L609 43" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="704" y="20" width="53" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="730.5" y="50.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">X</text>
+<path d="M672 43 L699 43" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="794" y="20" width="53" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="820.5" y="50.0" fill="#FFFFFF" text-anchor="middle" font-size="20" font-weight="600">Y</text>
+<path d="M762 43 L789 43" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="884" y="20" width="53" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="910.5" y="50.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">X</text>
+<path d="M852 43 L879 43" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="26" y="127" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">只交末帧</text>
+<rect x="164" y="94" width="53" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="190.5" y="124.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">X</text>
+<rect x="254" y="94" width="53" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="280.5" y="124.0" fill="#FFFFFF" text-anchor="middle" font-size="20" font-weight="600">Y</text>
+<path d="M222 117 L249 117" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="344" y="94" width="53" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="370.5" y="124.0" fill="#FFFFFF" text-anchor="middle" font-size="20" font-weight="600">Y</text>
+<path d="M312 117 L339 117" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="434" y="94" width="53" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="460.5" y="124.0" fill="#FFFFFF" text-anchor="middle" font-size="20" font-weight="600">Y</text>
+<path d="M402 117 L429 117" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="524" y="94" width="53" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="550.5" y="124.0" fill="#FFFFFF" text-anchor="middle" font-size="20" font-weight="600">Y</text>
+<path d="M492 117 L519 117" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="614" y="94" width="53" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="640.5" y="124.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">X</text>
+<path d="M582 117 L609 117" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="728" y="126" fill="#B04A21" text-anchor="start" font-size="19" font-weight="600">2 次换轴</text>
+<text x="26" y="201" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">每步只读</text>
+<rect x="164" y="168" width="53" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="190.5" y="198.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">X</text>
+<rect x="254" y="168" width="53" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="280.5" y="198.0" fill="#FFFFFF" text-anchor="middle" font-size="20" font-weight="600">Y</text>
+<path d="M222 191 L249 191" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M281 215 L281 235" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="254" y="239" width="53" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="280.5" y="264.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">X</text>
+<rect x="344" y="168" width="53" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="370.5" y="198.0" fill="#FFFFFF" text-anchor="middle" font-size="20" font-weight="600">Y</text>
+<path d="M312 191 L339 191" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M371 215 L371 235" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="344" y="239" width="53" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="370.5" y="264.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">X</text>
+<rect x="434" y="168" width="53" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="460.5" y="198.0" fill="#FFFFFF" text-anchor="middle" font-size="20" font-weight="600">Y</text>
+<path d="M402 191 L429 191" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M461 215 L461 235" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="434" y="239" width="53" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="460.5" y="264.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">X</text>
+<rect x="524" y="168" width="53" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="550.5" y="198.0" fill="#FFFFFF" text-anchor="middle" font-size="20" font-weight="600">Y</text>
+<path d="M492 191 L519 191" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="614" y="168" width="53" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="640.5" y="198.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">X</text>
+<path d="M582 191 L609 191" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="728" y="200" fill="#B04A21" text-anchor="start" font-size="19" font-weight="600">5 次换轴</text>
+<path d="M28 293 L932 293" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="323" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">蓝色 X 为列片，绿色 Y 为行片。绿色箭头保留布局，橙色箭头发生换轴。</text></svg>

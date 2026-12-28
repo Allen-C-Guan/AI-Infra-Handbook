@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="370" viewBox="0 0 960 370" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="370" fill="#ffffff"/><title>检查点重算的两个指标</title><desc>检查点重算的两个指标</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="23" y="82" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">不开</text>
+<rect x="146" y="54" width="476.3062857142857" height="25" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="634.3062857142857" y="73" fill="#096764" text-anchor="start" font-size="16" font-weight="400">5001216</text>
+<rect x="146" y="84" width="519.6068571428572" height="25" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="677.6068571428572" y="103" fill="#315C83" text-anchor="start" font-size="16" font-weight="400">5455872</text>
+<text x="848" y="88" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">无</text>
+<text x="23" y="167" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">一段</text>
+<rect x="146" y="139" width="149.40647619047618" height="25" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="307.40647619047616" y="158" fill="#096764" text-anchor="start" font-size="16" font-weight="400">1568768</text>
+<rect x="146" y="169" width="523.3386666666667" height="25" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="681.3386666666667" y="188" fill="#315C83" text-anchor="start" font-size="16" font-weight="400">5495056</text>
+<text x="848" y="173" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">0、1、2、3</text>
+<text x="23" y="252" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">两段</text>
+<rect x="146" y="224" width="171.25180952380953" height="25" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="329.2518095238095" y="243" fill="#096764" text-anchor="start" font-size="16" font-weight="400">1798144</text>
+<rect x="146" y="254" width="355.5977142857143" height="25" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="513.5977142857143" y="273" fill="#315C83" text-anchor="start" font-size="16" font-weight="400">3733776</text>
+<text x="848" y="258" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">2、3、0、1</text>
+<rect x="147" y="15" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="175" y="30" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">保存量 B</text>
+<rect x="395" y="15" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="423" y="30" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">完整峰值 B</text>
+<text x="843" y="30" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">重新进入顺序</text>
+<path d="M28 316 L932 316" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="348" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">多留一次分段边界后，峰值反而下降。重新进入次数按模块统计。</text></svg>

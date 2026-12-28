@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="305" viewBox="0 0 960 305" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="305" fill="#ffffff"/><title>九格按逻辑地址重排。位置是表面读数，另查每个格子保留的变化量。</title><desc>九格按逻辑地址重排。位置是表面读数，另查每个格子保留的变化量。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="263" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">帧 1</text>
+<text x="451" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">帧 2</text>
+<text x="639" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">帧 3</text>
+<text x="827" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">帧 4</text>
+<text x="40" y="84" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">A0</text>
+<rect x="173" y="53" width="181" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="263.5" y="83.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">11.0</text>
+<rect x="361" y="53" width="181" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="451.5" y="83.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">11.5</text>
+<rect x="549" y="53" width="181" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="639.5" y="83.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">8.25</text>
+<rect x="737" y="53" width="181" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="827.5" y="83.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">4.625</text>
+<text x="40" y="144" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">A1</text>
+<rect x="173" y="113" width="181" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="263.5" y="143.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">7.5</text>
+<rect x="361" y="113" width="181" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="451.5" y="143.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">3.75</text>
+<rect x="549" y="113" width="181" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="639.5" y="143.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1.875</text>
+<rect x="737" y="113" width="181" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="827.5" y="143.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">-0.0625</text>
+<text x="40" y="204" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">B0</text>
+<rect x="173" y="173" width="181" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="263.5" y="203.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">3.5</text>
+<path d="M28 251 L932 251" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="283" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">九格按逻辑地址重排。位置是表面读数，另查每个格子保留的变化量。</text></svg>

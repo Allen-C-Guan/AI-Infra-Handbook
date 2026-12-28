@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="250" fill="#ffffff"/><title>两类输入的回读</title><desc>两类输入的回读</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="21" y="51" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">求源梯度</text>
+<rect x="158.0" y="21" width="232.66666666666666" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="274.3333333333333" y="55.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">保留原权重</text>
+<rect x="426.66666666666663" y="21" width="232.66666666666666" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="543.0" y="55.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">反向图乘加</text>
+<path d="M394.66666666666663 49.0 L421.66666666666663 49.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="695.3333333333333" y="21" width="232.66666666666666" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="811.6666666666666" y="55.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">按源行交付</text>
+<path d="M663.3333333333333 49.0 L690.3333333333333 49.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="21" y="146" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">求边权梯度</text>
+<rect x="158.0" y="116" width="232.66666666666666" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="274.3333333333333" y="150.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">保留源特征</text>
+<rect x="426.66666666666663" y="116" width="232.66666666666666" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="543.0" y="150.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">原连接点积</text>
+<path d="M394.66666666666663 144.0 L421.66666666666663 144.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="695.3333333333333" y="116" width="232.66666666666666" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="811.6666666666666" y="150.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">按边交付</text>
+<path d="M663.3333333333333 144.0 L690.3333333333333 144.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 196 L932 196" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="228" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">本例每条边只有一个系数，末维需合并为一个数。两条路径还要用到原图结构与上游。</text></svg>

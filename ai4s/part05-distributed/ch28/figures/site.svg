@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="350" viewBox="0 0 960 350" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="350" fill="#ffffff"/><title>投影相对于交换的位置</title><desc>投影相对于交换的位置</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="166" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">发送方</text>
+<text x="481" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">跨端</text>
+<text x="790" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">目标端</text>
+<rect x="19" y="64" width="103" height="51" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="70.5" y="96.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">edge</text>
+<rect x="138" y="64" width="200" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="238.0" y="96.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">取原值</text>
+<path d="M344 89 L630 89" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="397" y="64" width="180" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="487.0" y="96.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">32 列</text>
+<rect x="639" y="64" width="300" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="789.0" y="96.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">逐边相减再乘 W</text>
+<rect x="19" y="140" width="103" height="51" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="70.5" y="172.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">early</text>
+<rect x="138" y="140" width="200" height="51" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="238.0" y="172.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">先乘 W 再取行</text>
+<path d="M344 165 L630 165" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="397" y="140" width="180" height="51" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="487.0" y="172.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">128 列</text>
+<rect x="639" y="140" width="300" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="789.0" y="172.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">逐边相减</text>
+<rect x="19" y="216" width="103" height="51" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="70.5" y="248.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">late</text>
+<rect x="138" y="216" width="200" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="238.0" y="248.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">取原值</text>
+<path d="M344 241 L630 241" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="397" y="216" width="180" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="487.0" y="248.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">32 列</text>
+<rect x="639" y="216" width="300" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="789.0" y="248.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">先乘 W 再逐边相减</text>
+<path d="M28 296 L932 296" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="328" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">三条路线最后还要在本端截断并归并。投影从边移到点与在边界前后移动是两次选择。</text></svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="354" viewBox="0 0 960 354" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="354" fill="#ffffff"/><title>建两份计划与执行一批正向</title><desc>建两份计划与执行一批正向</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="443" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">准备正逆计划，μs</text>
+<text x="780" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">正向一批，μs</text>
+<text x="23" y="83" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">整行 · ESTIMATE</text>
+<rect x="285" y="60" width="205" height="26" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="285" y="60" width="17.4449875" height="26" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="502" y="81" fill="#315C83" text-anchor="start" font-size="18" font-weight="600">680.78</text>
+<rect x="633" y="60" width="202" height="26" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="633" y="60" width="64.26485714285714" height="26" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="847" y="81" fill="#096764" text-anchor="start" font-size="18" font-weight="600">44.54</text>
+<text x="23" y="140" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">整行 · MEASURE</text>
+<rect x="285" y="117" width="205" height="26" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="285" y="117" width="164.17835" height="26" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="502" y="138" fill="#315C83" text-anchor="start" font-size="18" font-weight="600">6406.96</text>
+<rect x="633" y="117" width="202" height="26" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="633" y="117" width="80.94428571428573" height="26" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="847" y="138" fill="#096764" text-anchor="start" font-size="18" font-weight="600">56.10</text>
+<text x="23" y="197" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">交错 · ESTIMATE</text>
+<rect x="285" y="174" width="205" height="26" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="285" y="174" width="18.8184875" height="26" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="502" y="195" fill="#315C83" text-anchor="start" font-size="18" font-weight="600">734.38</text>
+<rect x="633" y="174" width="202" height="26" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="633" y="174" width="119.19442857142857" height="26" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="847" y="195" fill="#096764" text-anchor="start" font-size="18" font-weight="600">82.61</text>
+<text x="23" y="254" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">交错 · MEASURE</text>
+<rect x="285" y="231" width="205" height="26" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="285" y="231" width="192.11651874999998" height="26" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="502" y="252" fill="#315C83" text-anchor="start" font-size="18" font-weight="600">7497.23</text>
+<rect x="633" y="231" width="202" height="26" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="633" y="231" width="181.56914285714285" height="26" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="847" y="252" fill="#096764" text-anchor="start" font-size="18" font-weight="600">125.84</text>
+<path d="M28 300 L932 300" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="332" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">FFTW，512 点，每批 64 条。两列各自从零开始，同列比较。</text></svg>

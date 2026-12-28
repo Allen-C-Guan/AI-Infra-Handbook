@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="357" viewBox="0 0 960 357" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="357" fill="#ffffff"/><title>每 128 列占据多少字节</title><desc>每 128 列占据多少字节</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="27" y="60" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">节点表</text>
+<rect x="168" y="29" width="94" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="215.0" y="60.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600"></text>
+<text x="374" y="61" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">10 万行　51.2 MB</text>
+<text x="27" y="132" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">边状态</text>
+<rect x="168" y="101" width="557" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="446.5" y="132.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">60 万行 × 128 列　307.2 MB</text>
+<text x="27" y="203" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">整行输入</text>
+<rect x="168" y="173" width="184" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="260.0" y="204.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">边自身　128 列</text>
+<rect x="357" y="173" width="184" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="449.0" y="204.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">发送点　128 列</text>
+<rect x="546" y="173" width="184" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="638.0" y="204.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">接收点　128 列</text>
+<text x="844" y="204" fill="#B04A21" text-anchor="middle" font-size="21" font-weight="700">921.6 MB</text>
+<path d="M171 233 L171 247 L727 247 L727 233" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round"/>
+<text x="451" y="278" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">共 60 万行 × 384 列 × 4 字节</text>
+<path d="M28 303 L932 303" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="335" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">上排仅示意行数之比。第三排的三段宽度相同，每段都已按边展开。</text></svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="314" viewBox="0 0 960 314" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="314" fill="#ffffff"/><title>长短两端交换后，空位换到了哪里</title><desc>长短两端交换后，空位换到了哪里</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="23" y="68" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">行数 1 + 4</text>
+<rect x="184" y="40" width="28" height="49" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="215" y="40" width="28" height="49" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="246" y="40" width="28" height="49" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="277" y="40" width="28" height="49" rx="3" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<rect x="308" y="40" width="28" height="49" rx="3" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<rect x="339" y="40" width="28" height="49" rx="3" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<rect x="370" y="40" width="28" height="49" rx="3" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<rect x="401" y="40" width="28" height="49" rx="3" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<rect x="432" y="40" width="28" height="49" rx="3" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<rect x="463" y="40" width="28" height="49" rx="3" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<rect x="494" y="40" width="28" height="49" rx="3" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<rect x="525" y="40" width="28" height="49" rx="3" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<rect x="556" y="40" width="28" height="49" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="587" y="40" width="28" height="49" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="618" y="40" width="28" height="49" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="649" y="40" width="28" height="49" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="680" y="40" width="28" height="49" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="711" y="40" width="28" height="49" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="742" y="40" width="28" height="49" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="773" y="40" width="28" height="49" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="804" y="40" width="28" height="49" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="835" y="40" width="28" height="49" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="866" y="40" width="28" height="49" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="897" y="40" width="28" height="49" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="369" y="116" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">槽 0　取 3 项</text>
+<text x="740" y="116" fill="#315C83" text-anchor="middle" font-size="19" font-weight="500">槽 1　取 12 项</text>
+<text x="23" y="186" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">行数 4 + 1</text>
+<rect x="184" y="158" width="28" height="49" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="215" y="158" width="28" height="49" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="246" y="158" width="28" height="49" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="277" y="158" width="28" height="49" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="308" y="158" width="28" height="49" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="339" y="158" width="28" height="49" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="370" y="158" width="28" height="49" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="401" y="158" width="28" height="49" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="432" y="158" width="28" height="49" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="463" y="158" width="28" height="49" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="494" y="158" width="28" height="49" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="525" y="158" width="28" height="49" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="556" y="158" width="28" height="49" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="587" y="158" width="28" height="49" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="618" y="158" width="28" height="49" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="649" y="158" width="28" height="49" rx="3" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<rect x="680" y="158" width="28" height="49" rx="3" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<rect x="711" y="158" width="28" height="49" rx="3" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<rect x="742" y="158" width="28" height="49" rx="3" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<rect x="773" y="158" width="28" height="49" rx="3" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<rect x="804" y="158" width="28" height="49" rx="3" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<rect x="835" y="158" width="28" height="49" rx="3" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<rect x="866" y="158" width="28" height="49" rx="3" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<rect x="897" y="158" width="28" height="49" rx="3" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="369" y="234" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">槽 0　取 12 项</text>
+<text x="740" y="234" fill="#315C83" text-anchor="middle" font-size="19" font-weight="500">槽 1　取 3 项</text>
+<path d="M28 260 L932 260" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="292" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">浅橙色为填充。1 + 4 要跳过 [3,12)，4 + 1 则舍去末尾的 [15,24)。</text></svg>

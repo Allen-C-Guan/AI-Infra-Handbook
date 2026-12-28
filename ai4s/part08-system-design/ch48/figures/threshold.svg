@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="389" viewBox="0 0 960 389" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="389" fill="#ffffff"/><title>额外代价的可行范围</title><desc>额外代价的可行范围</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M102 279.0 L888 279.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="93" y="285.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M102 224.11111111111111 L888 224.11111111111111" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="93" y="230.11111111111111" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">2</text>
+<path d="M102 169.22222222222223 L888 169.22222222222223" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="93" y="175.22222222222223" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">4</text>
+<path d="M102 114.33333333333334 L888 114.33333333333334" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="93" y="120.33333333333334" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">6</text>
+<path d="M102 59.44444444444446 L888 59.44444444444446" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="93" y="65.44444444444446" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">8</text>
+<path d="M102.0 279 L102.0 285" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="102.0" y="305" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M191.3181818181818 279 L191.3181818181818 285" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="191.3181818181818" y="305" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0.25</text>
+<path d="M280.6363636363636 279 L280.6363636363636 285" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="280.6363636363636" y="305" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0.5</text>
+<path d="M459.27272727272725 279 L459.27272727272725 285" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="459.27272727272725" y="305" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">1</text>
+<path d="M637.9090909090909 279 L637.9090909090909 285" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="637.9090909090909" y="305" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">1.5</text>
+<path d="M816.5454545454545 279 L816.5454545454545 285" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="816.5454545454545" y="305" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">2</text>
+<path d="M102 32 L102 279 L888 279" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="102.0,279.0 102.0,59.4 816.5,279.0" fill="#D6ECE6" stroke="#096764" stroke-width="1"/>
+<circle cx="191.3181818181818" cy="86.88888888888889" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="459.27272727272725" cy="169.22222222222223" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="816.5454545454545" cy="279.0" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="816.5454545454545" cy="86.88888888888889" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="702" y="62" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">当前点 (2, 7)</text>
+<text x="297" y="235" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">合格区域</text>
+<path d="M28 335 L932 335" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="367" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">横轴每次重排，纵轴末尾转换，均为毫秒。边界上总计 76 毫秒。</text></svg>

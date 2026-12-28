@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="346" viewBox="0 0 960 346" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="346" fill="#ffffff"/><title>纸的两面</title><desc>纸的两面</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="245" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">工作从哪里来</text>
+<rect x="35" y="62" width="421" height="73" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="245.5" y="107.95" fill="#096764" text-anchor="middle" font-size="27" font-weight="600">576</text>
+<path d="M245 145 L245 188" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="35" y="195" width="421" height="73" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="245.5" y="240.95" fill="#B04A21" text-anchor="middle" font-size="27" font-weight="600">134217728</text>
+<text x="711" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">用户等到什么时候</text>
+<rect x="501" y="62" width="421" height="73" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="711.5" y="107.95" fill="#315C83" text-anchor="middle" font-size="27" font-weight="600">80 毫秒</text>
+<path d="M711 145 L711 188" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="501" y="195" width="421" height="73" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="711.5" y="240.95" fill="#B04A21" text-anchor="middle" font-size="27" font-weight="600">83 毫秒</text>
+<path d="M28 292 L932 292" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="324" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">左边从参数到频率位置。右边从原交付到改写后的交付。</text></svg>

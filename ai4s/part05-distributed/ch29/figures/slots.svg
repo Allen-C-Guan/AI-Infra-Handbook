@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="435" viewBox="0 0 960 435" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="435" fill="#ffffff"/><title>七个位置中的五个滑窗</title><desc>七个位置中的五个滑窗</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="222" y="20" width="92" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="268.0" y="49.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">8</text>
+<rect x="319" y="20" width="92" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="365.0" y="49.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">8</text>
+<rect x="416" y="20" width="92" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="462.0" y="49.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">8</text>
+<rect x="513" y="20" width="92" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="559.0" y="49.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">8</text>
+<rect x="610" y="20" width="92" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="656.0" y="49.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">17</text>
+<rect x="707" y="20" width="92" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="753.0" y="49.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">63</text>
+<rect x="804" y="20" width="92" height="46" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="850.0" y="49.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">24</text>
+<text x="21" y="114" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">输出 0</text>
+<rect x="222" y="86" width="92" height="40" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="268.0" y="112.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">8</text>
+<rect x="319" y="86" width="92" height="40" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="365.0" y="112.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">8</text>
+<rect x="416" y="86" width="92" height="40" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="462.0" y="112.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">8</text>
+<text x="21" y="170" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">输出 1</text>
+<rect x="319" y="142" width="92" height="40" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="365.0" y="168.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">8</text>
+<rect x="416" y="142" width="92" height="40" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="462.0" y="168.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">8</text>
+<rect x="513" y="142" width="92" height="40" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="559.0" y="168.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">8</text>
+<text x="21" y="226" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">输出 2</text>
+<rect x="416" y="198" width="92" height="40" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="462.0" y="224.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">8</text>
+<rect x="513" y="198" width="92" height="40" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="559.0" y="224.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">8</text>
+<rect x="610" y="198" width="92" height="40" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="656.0" y="224.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">17</text>
+<text x="21" y="282" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">输出 3</text>
+<rect x="513" y="254" width="92" height="40" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="559.0" y="280.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">8</text>
+<rect x="610" y="254" width="92" height="40" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="656.0" y="280.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">17</text>
+<rect x="707" y="254" width="92" height="40" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="753.0" y="280.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">63</text>
+<text x="21" y="338" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">输出 4</text>
+<rect x="610" y="310" width="92" height="40" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="656.0" y="336.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">17</text>
+<rect x="707" y="310" width="92" height="40" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="753.0" y="336.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">63</text>
+<rect x="804" y="310" width="92" height="40" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="850.0" y="336.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">24</text>
+<text x="137" y="337" fill="#B04A21" text-anchor="start" font-size="19" font-weight="600">等 24</text>
+<path d="M801 11 L801 366" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M28 381 L932 381" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="413" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">位置 4 的右邻居到达以前，前四个窗口已经凑齐。第一格 8 是真实外端的补值。</text></svg>

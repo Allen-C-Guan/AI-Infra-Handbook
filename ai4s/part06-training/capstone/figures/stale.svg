@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="308" viewBox="0 0 960 308" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="308" fill="#ffffff"/><title>核第一次更新后落在何处</title><desc>核第一次更新后落在何处</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M57 137 L920 137" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M350 30 L350 223" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<circle cx="111.71875" cy="137" r="8" fill="#096764" stroke="none" stroke-width="2"/>
+<path d="M111.71875 128 L111.71875 74" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="111.71875" y="53" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">正确 −1/128</text>
+<circle cx="458.3096590909091" cy="137" r="8" fill="#315C83" stroke="none" stroke-width="2"/>
+<path d="M458.3096590909091 128 L458.3096590909091 74" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="458.3096590909091" y="53" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">方向错位 +5/1408</text>
+<circle cx="826.5625" cy="137" r="8" fill="#B04A21" stroke="none" stroke-width="2"/>
+<path d="M826.5625 128 L826.5625 74" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="826.5625" y="53" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">分母错位 +1/64</text>
+<text x="350" y="211" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">初值 0</text>
+<path d="M28 254 L932 254" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="285" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两种正向移动来自两种不同的错误。应查的第一项证据也不同。</text></svg>

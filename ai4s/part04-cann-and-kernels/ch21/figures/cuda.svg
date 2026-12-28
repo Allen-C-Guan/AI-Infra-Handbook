@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="228" viewBox="0 0 960 228" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="228" fill="#ffffff"/><title>把框架源代码和独立程序分开</title><desc>把框架源代码和独立程序分开</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="52" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">ATen 这个分支</text>
+<rect x="184.0" y="21" width="167.25" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="267.625" y="51.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">临时描述符</text>
+<rect x="376.25" y="21" width="167.25" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="459.875" y="51.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">ALG2</text>
+<path d="M355.25 45.5 L371.25 45.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="568.5" y="21" width="167.25" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="652.125" y="51.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">查空间</text>
+<path d="M547.5 45.5 L563.5 45.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="760.75" y="21" width="167.25" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="844.375" y="51.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">乘一次</text>
+<path d="M739.75 45.5 L755.75 45.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="24" y="131" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">随书程序</text>
+<rect x="184.0" y="100" width="167.25" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="267.625" y="130.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">保持描述符</text>
+<rect x="376.25" y="100" width="167.25" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="459.875" y="130.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">ALG1</text>
+<path d="M355.25 124.5 L371.25 124.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="568.5" y="100" width="167.25" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="652.125" y="130.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">查空间并预处理</text>
+<path d="M547.5 124.5 L563.5 124.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="760.75" y="100" width="167.25" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="844.375" y="130.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">换值再乘一次</text>
+<path d="M739.75 124.5 L755.75 124.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 174 L932 174" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="206" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">上行按源代码阅读。下行核验编译、动态符号与主机答案，设备分支仍待 CUDA 实机验证。</text></svg>

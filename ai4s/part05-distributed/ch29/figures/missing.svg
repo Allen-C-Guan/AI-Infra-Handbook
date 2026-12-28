@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="379" viewBox="0 0 960 379" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="379" fill="#ffffff"/><title>每个局部步骤都有独立证据</title><desc>每个局部步骤都有独立证据</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="48" y="14" width="20" height="15" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="76" y="29" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">缺记录</text>
+<rect x="224" y="14" width="20" height="15" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="252" y="29" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">未相交</text>
+<rect x="407" y="14" width="20" height="15" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="435" y="29" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">操作相交</text>
+<rect x="649" y="14" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="677" y="29" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">子任务也相交</text>
+<text x="24" y="106" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">常规一</text>
+<rect x="168" y="75" width="59" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="197.5" y="104.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">？</text>
+<rect x="232" y="75" width="59" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="261.5" y="104.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">？</text>
+<rect x="296" y="75" width="59" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="325.5" y="104.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">？</text>
+<rect x="360" y="75" width="59" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="389.5" y="104.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">？</text>
+<rect x="424" y="75" width="59" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="453.5" y="104.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">？</text>
+<rect x="488" y="75" width="59" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="517.5" y="104.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">？</text>
+<rect x="552" y="75" width="59" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="581.5" y="104.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">？</text>
+<rect x="616" y="75" width="59" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="645.5" y="104.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">？</text>
+<rect x="680" y="75" width="59" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="709.5" y="104.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">？</text>
+<rect x="744" y="75" width="59" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="773.5" y="104.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">？</text>
+<rect x="808" y="75" width="59" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="837.5" y="104.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">？</text>
+<rect x="872" y="75" width="59" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="901.5" y="104.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">？</text>
+<text x="24" y="186" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">补采一</text>
+<rect x="168" y="155" width="59" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="197.5" y="184.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="232" y="155" width="59" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="261.5" y="184.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">传</text>
+<rect x="296" y="155" width="59" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="325.5" y="184.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">段</text>
+<rect x="360" y="155" width="59" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="389.5" y="184.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">段</text>
+<rect x="424" y="155" width="59" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="453.5" y="184.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="488" y="155" width="59" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="517.5" y="184.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">段</text>
+<rect x="552" y="155" width="59" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="581.5" y="184.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">段</text>
+<rect x="616" y="155" width="59" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="645.5" y="184.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">段</text>
+<rect x="680" y="155" width="59" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="709.5" y="184.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="744" y="155" width="59" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="773.5" y="184.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">传</text>
+<rect x="808" y="155" width="59" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="837.5" y="184.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">传</text>
+<rect x="872" y="155" width="59" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="901.5" y="184.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">传</text>
+<text x="24" y="266" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">补采二</text>
+<rect x="168" y="235" width="59" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="197.5" y="264.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">段</text>
+<rect x="232" y="235" width="59" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="261.5" y="264.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">段</text>
+<rect x="296" y="235" width="59" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="325.5" y="264.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">段</text>
+<rect x="360" y="235" width="59" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="389.5" y="264.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">传</text>
+<rect x="424" y="235" width="59" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="453.5" y="264.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">传</text>
+<rect x="488" y="235" width="59" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="517.5" y="264.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">传</text>
+<rect x="552" y="235" width="59" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="581.5" y="264.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">传</text>
+<rect x="616" y="235" width="59" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="645.5" y="264.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">传</text>
+<rect x="680" y="235" width="59" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="709.5" y="264.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">传</text>
+<rect x="744" y="235" width="59" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="773.5" y="264.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">传</text>
+<rect x="808" y="235" width="59" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="837.5" y="264.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">传</text>
+<rect x="872" y="235" width="59" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="901.5" y="264.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">段</text>
+<path d="M550 53 L550 307" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M28 325 L932 325" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="357" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">32 行迟等。左六格是 0 号，右六格是 1 号。问号仅表示缺子任务，操作区间仍可查。</text></svg>

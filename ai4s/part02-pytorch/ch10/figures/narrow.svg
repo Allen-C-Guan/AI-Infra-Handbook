@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="270" viewBox="0 0 960 270" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="270" fill="#ffffff"/><title>缩窄前后</title><desc>缩窄前后</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="23" y="74" width="203" height="57" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="124.5" y="110.2" fill="#315C83" text-anchor="middle" font-size="22" font-weight="600">4,294,967,297</text>
+<path d="M230 102 L258 102 L258 46 L286 46" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="294" y="21" width="238" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="413.0" y="52.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">保留原值与 3 比较</text>
+<path d="M539 46 L573 46" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="581" y="21" width="158" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="660.0" y="52.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">超界，拒绝</text>
+<text x="850" y="53" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">低 32 位也为 1</text>
+<path d="M230 102 L258 102 L258 158 L286 158" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="294" y="133" width="238" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="413.0" y="164.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">先换 int32</text>
+<path d="M539 158 L573 158" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="581" y="133" width="158" height="50" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="660.0" y="164.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">只看见 1</text>
+<path d="M745 158 L773 158" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="780" y="133" width="149" height="50" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="854.5" y="164.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">误放行</text>
+<path d="M28 216 L932 216" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="248" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">在本次转换中，原值和合法编号 1 落入同一表示。再扩宽只能保住转换结果。</text></svg>

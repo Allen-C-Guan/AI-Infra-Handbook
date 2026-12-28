@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="334" viewBox="0 0 960 334" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="334" fill="#ffffff"/><title>只改变一份输出约定或一项依赖</title><desc>只改变一份输出约定或一项依赖</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="255" y="30" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">只交末帧</text>
+<text x="700" y="30" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">逐帧交付</text>
+<text x="21" y="90" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">独立</text>
+<rect x="85" y="58" width="258.51716999999996" height="25" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="352.51716999999996" y="78" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">1444</text>
+<rect x="85" y="91" width="184.84793000000002" height="25" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="278.84793" y="111" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">1033</text>
+<rect x="529" y="58" width="260.06372999999996" height="25" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="798.06373" y="78" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">1453</text>
+<rect x="529" y="91" width="233.28175" height="25" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="771.28175" y="111" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">1303</text>
+<text x="21" y="186" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">均值</text>
+<rect x="85" y="154" width="284.06584" height="25" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="378.06584" y="174" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">1587</text>
+<rect x="85" y="187" width="243.87676" height="25" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="337.87676" y="207" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">1362</text>
+<rect x="529" y="154" width="284.44532" height="25" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="822.44532" y="174" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">1589</text>
+<rect x="529" y="187" width="294.73602999999997" height="25" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="832.73603" y="207" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">1647</text>
+<rect x="140" y="245" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="168" y="260" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">频带归并，立即等</text>
+<rect x="540" y="245" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="568" y="260" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">通道常驻</text>
+<path d="M28 282 L932 282" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="312" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第一批四卡，四步完成用时中位数，单位微秒。沿行或列移动时只改变一个条件。</text></svg>

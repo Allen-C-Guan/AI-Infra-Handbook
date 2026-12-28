@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="292" viewBox="0 0 960 292" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="292" fill="#ffffff"/><title>从四帧变成八个平面</title><desc>从四帧变成八个平面</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="60" y="14" width="168" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="144.0" y="44.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">温度帧 7</text>
+<path d="M144 65 L144 88 L90 137" fill="none" stroke="#315C83" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="41" y="142" width="96" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="89.0" y="170.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">输入</text>
+<text x="89" y="216" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">0</text>
+<path d="M144 65 L144 109 L426 137" fill="none" stroke="#096764" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="377" y="142" width="96" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="425.0" y="170.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">标记</text>
+<text x="425" y="216" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">3</text>
+<rect x="285" y="14" width="168" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="369.0" y="44.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">温度帧 8</text>
+<path d="M369 65 L369 88 L202 137" fill="none" stroke="#315C83" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="153" y="142" width="96" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="201.0" y="170.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">输入</text>
+<text x="201" y="216" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">1</text>
+<path d="M369 65 L369 109 L538 137" fill="none" stroke="#096764" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="489" y="142" width="96" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="537.0" y="170.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">标记</text>
+<text x="537" y="216" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">4</text>
+<rect x="510" y="14" width="168" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="594.0" y="44.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">温度帧 9</text>
+<path d="M594 65 L594 88 L314 137" fill="none" stroke="#315C83" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="265" y="142" width="96" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="313.0" y="170.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">输入</text>
+<text x="313" y="216" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">2</text>
+<path d="M594 65 L594 109 L650 137" fill="none" stroke="#096764" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="601" y="142" width="96" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="649.0" y="170.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">标记</text>
+<text x="649" y="216" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">5</text>
+<rect x="735" y="14" width="168" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="819.0" y="44.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">温度帧 10</text>
+<path d="M819 65 L819 88 L762 137" fill="none" stroke="#315C83" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="713" y="142" width="96" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="761.0" y="170.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">目标</text>
+<text x="761" y="216" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">6</text>
+<path d="M819 65 L819 109 L874 137" fill="none" stroke="#096764" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="825" y="142" width="96" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="873.0" y="170.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">权重</text>
+<text x="873" y="216" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">7</text>
+<path d="M28 238 L932 238" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="270" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每个平面 8 × 12 × 4 = 384 B。八个平面合计 3072 B。</text></svg>

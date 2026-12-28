@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="326" viewBox="0 0 960 326" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="326" fill="#ffffff"/><title>跨度为 4、32、8 字节的三条路</title><desc>跨度为 4、32、8 字节的三条路</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="253" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">第 0 列</text>
+<text x="417" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">第 1 列</text>
+<text x="581" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">第 2 列</text>
+<text x="745" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">第 3 列</text>
+<text x="25" y="90" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">连续</text>
+<rect x="189" y="60" width="127" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="252.5" y="90.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">296</text>
+<rect x="353" y="60" width="127" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="416.5" y="90.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">300</text>
+<path d="M321 83 L348 83" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="517" y="60" width="127" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="580.5" y="90.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">304</text>
+<path d="M485 83 L512 83" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="681" y="60" width="127" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="744.5" y="90.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">308</text>
+<path d="M649 83 L676 83" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="881" y="91" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">+4 B</text>
+<text x="25" y="162" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">转置存放</text>
+<rect x="189" y="132" width="127" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="252.5" y="162.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">8</text>
+<rect x="353" y="132" width="127" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="416.5" y="162.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">40</text>
+<path d="M321 155 L348 155" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="517" y="132" width="127" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="580.5" y="162.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">72</text>
+<path d="M485 155 L512 155" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="681" y="132" width="127" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="744.5" y="162.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">104</text>
+<path d="M649 155 L676 155" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="881" y="163" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">+32 B</text>
+<text x="25" y="234" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">隔列视图</text>
+<rect x="189" y="204" width="127" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="252.5" y="234.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">612</text>
+<rect x="353" y="204" width="127" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="416.5" y="234.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">620</text>
+<path d="M321 227 L348 227" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="517" y="204" width="127" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="580.5" y="234.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">628</text>
+<path d="M485 227 L512 227" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="681" y="204" width="127" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="744.5" y="234.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">636</text>
+<path d="M649 227 L676 227" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="881" y="235" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">+8 B</text>
+<path d="M28 272 L932 272" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="304" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">数据逐项相同。最后一列都读到 77，偏移分别为 308、104 和 636 B。</text></svg>

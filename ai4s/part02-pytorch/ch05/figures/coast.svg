@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="392" viewBox="0 0 960 392" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="392" fill="#ffffff"/><title>两片海域分别收集</title><desc>两片海域分别收集</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="36" y="31" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">海域 A　浮标与值</text>
+<text x="343" y="31" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">网格与均值</text>
+<path d="M166 291 L318 155" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M166 87 L318 87" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M166 155 L318 87" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M166 223 L318 155" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="6 5"/>
+<path d="M166 87 L318 155" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="24" y="64" width="139" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="93.5" y="93.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">11　0</text>
+<rect x="24" y="132" width="139" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="93.5" y="161.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">13　2</text>
+<rect x="24" y="200" width="139" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="93.5" y="229.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">17　缺</text>
+<rect x="24" y="268" width="139" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="93.5" y="297.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">19　6</text>
+<rect x="323" y="64" width="134" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="390.0" y="93.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">101　1</text>
+<rect x="323" y="132" width="134" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="390.0" y="161.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">103　3</text>
+<rect x="323" y="200" width="134" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="390.0" y="229.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">109　无</text>
+<text x="512" y="31" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">海域 B　浮标与值</text>
+<text x="819" y="31" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">网格与均值</text>
+<path d="M642 223 L794 223" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M642 155 L794 155" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="6 5"/>
+<path d="M642 87 L794 87" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M642 87 L794 223" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="500" y="64" width="139" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="569.5" y="93.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">31　8</text>
+<rect x="500" y="132" width="139" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="569.5" y="161.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">37　缺</text>
+<rect x="500" y="200" width="139" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="569.5" y="229.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">41　2</text>
+<rect x="799" y="64" width="134" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="866.0" y="93.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">201　8</text>
+<rect x="799" y="132" width="134" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="866.0" y="161.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">203　无</text>
+<rect x="799" y="200" width="134" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="866.0" y="229.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">205　5</text>
+<rect x="799" y="268" width="134" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="866.0" y="297.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">207　无</text>
+<path d="M472 20 L472 321" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M28 338 L932 338" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="370" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">不要漏掉 109 与 207。203 明明接了一条线，为什么仍然交不出结果？</text></svg>

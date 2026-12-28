@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="305" viewBox="0 0 960 305" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="305" fill="#ffffff"/><title>共享存储</title><desc>共享存储</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="37" y="90" width="184" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="129.0" y="120.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">一块存储</text>
+<rect x="335" y="21" width="173" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="421.5" y="51.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">原输入</text>
+<path d="M225 114 L281 114 L281 46 L325 46" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="675" y="21" width="225" height="48" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="787.5" y="51.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">没有反馈</text>
+<path d="M515 45 L666 45" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)" stroke-dasharray="6 5"/>
+<rect x="335" y="158" width="173" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="421.5" y="188.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">新叶子</text>
+<path d="M225 114 L281 114 L281 183 L325 183" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="675" y="158" width="225" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="787.5" y="188.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">梯度 4、6</text>
+<path d="M515 182 L666 182" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M28 251 L932 251" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="283" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">同址的两份输入在 Autograd 中没有自动的父子关系。</text></svg>

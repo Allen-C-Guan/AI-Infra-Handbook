@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="315" viewBox="0 0 960 315" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="315" fill="#ffffff"/><title>给三项主要内容 900 MiB</title><desc>给三项主要内容 900 MiB</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="15" y="12" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="43" y="27" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">输入</text>
+<rect x="181" y="12" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="209" y="27" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">参数</text>
+<rect x="328" y="12" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="356" y="27" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">输出</text>
+<text x="21" y="98" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">只切参数</text>
+<rect x="174" y="69" width="120.832" height="39" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="294.832" y="69" width="7.552" height="39" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="302.384" y="69" width="483.328" height="39" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="794.712" y="96" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">1296 MiB</text>
+<text x="21" y="162" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">切查询</text>
+<rect x="174" y="133" width="120.832" height="39" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="294.832" y="133" width="15.104" height="39" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="309.936" y="133" width="241.664" height="39" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="539.5999999999999" y="160" fill="#FFFFFF" text-anchor="end" font-size="18" font-weight="400">800 MiB</text>
+<text x="21" y="226" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">各端收全</text>
+<rect x="174" y="197" width="120.832" height="39" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="294.832" y="197" width="15.104" height="39" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="309.936" y="197" width="483.328" height="39" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="802.2639999999999" y="224" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">1312 MiB</text>
+<path d="M598.8 45 L598.8 247" fill="none" stroke="#142F40" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="598.8" y="31" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">900 MiB</text>
+<path d="M28 261 L932 261" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="293" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">查询独立且可以分开交付时，切输出位置才真正减少必须同时在场的数据。</text></svg>

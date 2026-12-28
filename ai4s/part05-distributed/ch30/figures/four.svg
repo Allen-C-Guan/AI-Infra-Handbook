@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="502" viewBox="0 0 960 502" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="502" fill="#ffffff"/><title>从首地址到计算位置</title><desc>从首地址到计算位置</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="24.0" y="29" width="199.0" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="123.5" y="63.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">原表偏移 7</text>
+<rect x="259.0" y="29" width="199.0" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="358.5" y="63.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">发送偏移 5</text>
+<path d="M227.0 57.0 L254.0 57.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="494.0" y="29" width="199.0" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="593.5" y="63.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">接收偏移 23</text>
+<path d="M462.0 57.0 L489.0 57.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="729.0" y="29" width="199.0" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="828.5" y="63.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">拼好后偏移 14</text>
+<path d="M697.0 57.0 L724.0 57.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="207" y="139" fill="#142F40" text-anchor="middle" font-size="20" font-weight="500">0 号收件顺序</text>
+<rect x="46" y="169" width="336" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="214.0" y="200.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">来自 0　x = 0</text>
+<text x="349" y="201" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">+0</text>
+<rect x="46" y="234" width="336" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="214.0" y="265.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">来自 0　x = 1</text>
+<text x="349" y="266" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">+9</text>
+<rect x="46" y="299" width="336" height="49" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="214.0" y="330.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">来自 1　x = 0</text>
+<text x="349" y="331" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">+18</text>
+<rect x="46" y="364" width="336" height="49" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="214.0" y="395.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">来自 1　x = 1</text>
+<text x="349" y="396" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">+27</text>
+<text x="728" y="139" fill="#142F40" text-anchor="middle" font-size="20" font-weight="500">按 x 再按 y</text>
+<rect x="567" y="169" width="336" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="735.0" y="200.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">来自 0　x = 0</text>
+<text x="870" y="201" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">+0</text>
+<rect x="567" y="234" width="336" height="49" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="735.0" y="265.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">来自 1　x = 0</text>
+<text x="870" y="266" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">+9</text>
+<rect x="567" y="299" width="336" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="735.0" y="330.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">来自 0　x = 1</text>
+<text x="870" y="331" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">+18</text>
+<rect x="567" y="364" width="336" height="49" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="735.0" y="395.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">来自 1　x = 1</text>
+<text x="870" y="396" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">+27</text>
+<path d="M394 193 L554 193" fill="none" stroke="#647C86" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M394 258 L554 323" fill="none" stroke="#647C86" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M394 323 L554 258" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M394 388 L554 388" fill="none" stroke="#647C86" stroke-width="1.7" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 448 L932 448" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="480" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每块九项，右边的 + 数字是块起点。标记 23 在橙色块内偏移 5，随块从 18 + 5 到 9 + 5。</text></svg>

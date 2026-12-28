@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="526" viewBox="0 0 960 526" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="526" fill="#ffffff"/><title>长度 160 的两种签收任务</title><desc>长度 160 的两种签收任务</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="26" y="15" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="54" y="30" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">SDPA</text>
+<rect x="238" y="15" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="266" y="30" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">原生方案</text>
+<text x="932" y="30" fill="#445E6B" text-anchor="end" font-size="18" font-weight="400">完成时间 · μs</text>
+<text x="25" y="98" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">冻结 · 第一次</text>
+<rect x="201" y="49" width="346.47897605003635" height="27" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="559.4789760500364" y="69" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">754.81</text>
+<rect x="201" y="93" width="287.81977923304385" height="27" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="500.81977923304385" y="113" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">627.02</text>
+<text x="25" y="203" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">学习 · 第一次</text>
+<rect x="201" y="154" width="379.9053999659406" height="27" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="592.9053999659407" y="174" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">827.63</text>
+<rect x="201" y="198" width="593.0" height="27" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="806.0" y="218" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">1,291.86</text>
+<text x="25" y="308" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">冻结 · 第二次</text>
+<rect x="201" y="259" width="339.82306906321116" height="27" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="552.8230690632112" y="279" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">740.31</text>
+<rect x="201" y="303" width="287.4112442524732" height="27" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="500.4112442524732" y="323" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">626.13</text>
+<text x="25" y="413" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">学习 · 第二次</text>
+<rect x="201" y="364" width="374.9846190763705" height="27" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="587.9846190763706" y="384" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">816.91</text>
+<rect x="201" y="408" width="590.4661650643259" height="27" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="803.4661650643259" y="428" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">1,286.34</text>
+<path d="M28 472 L932 472" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="504" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">冻结使用 fixed，学习使用 repair96。只在同一组的两根柱之间比较。</text></svg>

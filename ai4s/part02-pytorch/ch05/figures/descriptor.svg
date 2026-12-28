@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="341" viewBox="0 0 960 341" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="341" fill="#ffffff"/><title>主机描述符</title><desc>主机描述符</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="67" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">视图</text>
+<rect x="117" y="34" width="152" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="193.0" y="66.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">尺寸 3 × 4</text>
+<rect x="279" y="34" width="152" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="355.0" y="66.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">步幅 4、1</text>
+<rect x="441" y="34" width="152" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="517.0" y="66.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">偏移 4</text>
+<path d="M607 59 L702 103" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="24" y="159" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">存储</text>
+<rect x="117" y="126" width="152" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="193.0" y="158.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">长度 24</text>
+<rect x="279" y="126" width="152" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="355.0" y="158.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">格式 ND</text>
+<rect x="441" y="126" width="152" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="517.0" y="158.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">空数据指针</text>
+<path d="M607 151 L702 103" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="715" y="68" width="191" height="64" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="810.5" y="107.7" fill="#142F40" text-anchor="middle" font-size="22" font-weight="600">aclTensor</text>
+<text x="25" y="245" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">回读</text>
+<rect x="118" y="211" width="207" height="53" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="221.5" y="244.5" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">偏移 4</text>
+<rect x="329" y="211" width="207" height="53" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="432.5" y="244.5" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">格式 2</text>
+<rect x="540" y="211" width="207" height="53" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="643.5" y="244.5" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">类型 0</text>
+<path d="M815 140 L815 237" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M815 237 L753 237" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M28 287 L932 287" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="319" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">输入类型 FLOAT。只查询主机属性，没有向设备提交计算。</text></svg>

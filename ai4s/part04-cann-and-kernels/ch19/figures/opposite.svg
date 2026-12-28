@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="389" viewBox="0 0 960 389" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="389" fill="#ffffff"/><title>单项改善与整体变化</title><desc>单项改善与整体变化</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="240" y="31" fill="#142F40" text-anchor="middle" font-size="20" font-weight="650">交叉配对</text>
+<text x="25" y="94" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">读</text>
+<rect x="93" y="68" width="17.131875" height="20" rx="2" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="116.13187500000001" y="84" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">22.84</text>
+<rect x="93" y="92" width="15.629999999999999" height="20" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="114.63" y="108" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">20.84</text>
+<text x="25" y="173" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">写</text>
+<rect x="93" y="147" width="112.47" height="20" rx="2" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="211.47" y="163" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">149.96</text>
+<rect x="93" y="171" width="182.1375" height="20" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="281.1375" y="187" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">242.85</text>
+<text x="25" y="252" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">推理</text>
+<rect x="93" y="226" width="184.0125" height="20" rx="2" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="283.0125" y="242" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">245.35</text>
+<rect x="93" y="250" width="267.1275" height="20" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="366.1275" y="266" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">356.17</text>
+<text x="707" y="31" fill="#142F40" text-anchor="middle" font-size="20" font-weight="650">乱序网格</text>
+<text x="492" y="94" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">读</text>
+<rect x="560" y="68" width="17.041875" height="20" rx="2" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="583.041875" y="84" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">22.72</text>
+<rect x="560" y="92" width="15.68625" height="20" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="581.68625" y="108" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">20.91</text>
+<text x="492" y="173" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">写</text>
+<rect x="560" y="147" width="181.855" height="20" rx="2" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="747.855" y="163" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">242.47</text>
+<rect x="560" y="171" width="129.145" height="20" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="695.145" y="187" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">172.19</text>
+<text x="492" y="252" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">推理</text>
+<rect x="560" y="226" width="261.585" height="20" rx="2" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="827.585" y="242" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">348.78</text>
+<rect x="560" y="250" width="213.93" height="20" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="779.9300000000001" y="266" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">285.24</text>
+<rect x="321" y="302" width="20" height="15" rx="2" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="349" y="317" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">原序</text>
+<rect x="512" y="302" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="540" y="317" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">按源</text>
+<path d="M28 335 L932 335" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="367" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">同一把尺，单位微秒。两种图先看写的一段。第一份 950DT 记录，单独测量的三种窗口。</text></svg>

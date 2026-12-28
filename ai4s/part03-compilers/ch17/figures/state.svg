@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="417" viewBox="0 0 960 417" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="417" fill="#ffffff"/><title>同一个起点的两种所有权</title><desc>同一个起点的两种所有权</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="191.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">看谁</text>
+<rect x="23" y="57" width="337" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="191.5" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">全网登记的参数数</text>
+<rect x="23" y="116" width="337" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="191.5" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">第一层权重形状</text>
+<rect x="23" y="175" width="337" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="191.5" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">列起始偏移</text>
+<rect x="23" y="234" width="337" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="191.5" y="263.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">首层去重 B</text>
+<rect x="23" y="293" width="337" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="191.5" y="322.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">全网优化器张量 B</text>
+<text x="486.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">原模型</text>
+<rect x="367" y="57" width="239" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="486.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">54</text>
+<rect x="367" y="116" width="239" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="486.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">16 × 48</text>
+<rect x="367" y="175" width="239" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="486.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="367" y="234" width="239" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="486.5" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">3072</text>
+<rect x="367" y="293" width="239" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="486.5" y="322.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">54760</text>
+<text x="770.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">库开关</text>
+<rect x="613" y="57" width="316" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="771.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">58</text>
+<rect x="613" y="116" width="316" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="771.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">三份 16 × 16</text>
+<rect x="613" y="175" width="316" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="771.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0，16，32</text>
+<rect x="613" y="234" width="316" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="771.0" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">3072</text>
+<rect x="613" y="293" width="316" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="771.0" y="322.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">54776</text>
+<path d="M28 363 L932 363" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="395" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">首层只统计第一个边块的权重。最后一行按本次单组 AdamW 的实际存储统计。</text></svg>

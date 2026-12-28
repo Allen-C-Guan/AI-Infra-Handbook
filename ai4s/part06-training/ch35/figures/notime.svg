@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="508" viewBox="0 0 960 508" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="508" fill="#ffffff"/><title>更新同一张权重的完成时间</title><desc>更新同一张权重的完成时间</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="195" y="14" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="223" y="29" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">第一套 / μs</text>
+<rect x="433" y="14" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="461" y="29" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">第二套 / μs</text>
+<text x="24" y="89" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">plain</text>
+<rect x="190" y="56" width="244.29469231952413" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="444.29469231952413" y="75" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">796.7</text>
+<rect x="190" y="86" width="269.9328113539662" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="469.9328113539662" y="105" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">880.3</text>
+<text x="24" y="169" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">step</text>
+<rect x="190" y="136" width="530.0160590013744" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="730.0160590013744" y="155" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">1728.5</text>
+<rect x="190" y="166" width="562.2168741675606" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="762.2168741675606" y="185" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">1833.5</text>
+<text x="24" y="249" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">region</text>
+<rect x="190" y="216" width="414.5629572698016" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="614.5629572698016" y="235" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">1352.0</text>
+<rect x="190" y="246" width="454.0734421111825" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="654.0734421111824" y="265" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">1480.8</text>
+<text x="24" y="329" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">selective</text>
+<rect x="190" y="296" width="554.0200967496719" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="754.0200967496719" y="315" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">1806.7</text>
+<rect x="190" y="326" width="602.8312607972921" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="802.8312607972921" y="345" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">1965.9</text>
+<text x="24" y="409" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">both</text>
+<rect x="190" y="376" width="573.1267968697064" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="773.1267968697064" y="395" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">1869.1</text>
+<rect x="190" y="406" width="620.0" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="820.0" y="425" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">2021.9</text>
+<path d="M28 454 L932 454" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="486" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">最后两行的反向设备任务从 9 次降为 6 次，完整更新时间却没有缩短。</text></svg>

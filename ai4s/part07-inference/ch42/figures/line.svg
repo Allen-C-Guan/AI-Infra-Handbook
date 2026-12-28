@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="279" viewBox="0 0 960 279" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="279" fill="#ffffff"/><title>共同起点</title><desc>共同起点</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="35" y="58" width="122" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="96.0" y="87.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">求解</text>
+<rect x="162" y="58" width="122" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="223.0" y="87.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">能量</text>
+<rect x="289" y="58" width="122" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="350.0" y="87.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">力</text>
+<rect x="416" y="58" width="122" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="477.0" y="87.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">初态</text>
+<rect x="543" y="58" width="122" height="46" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="604.0" y="87.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">能量</text>
+<rect x="670" y="58" width="122" height="46" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="731.0" y="87.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">力</text>
+<rect x="797" y="58" width="122" height="46" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="858.0" y="87.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">初态</text>
+<text x="349" y="38" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">间距 2</text>
+<text x="730" y="38" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">间距 4</text>
+<path d="M98 163 L98 116" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M225 163 L225 116" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M352 163 L352 116" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M479 163 L479 116" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M606 163 L606 116" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M733 163 L733 116" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M860 163 L860 116" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M98 163 L860 163" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round"/>
+<text x="480" y="197" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">共同到达时刻</text>
+<path d="M28 225 L932 225" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="257" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">排头任务一次拿到多久的执行权，决定后面第一位还要等多久。</text></svg>

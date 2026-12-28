@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="438" viewBox="0 0 960 438" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="438" fill="#ffffff"/><title>4 MiB 邻居交付</title><desc>4 MiB 邻居交付</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="195" y="14" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="223" y="29" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">批量收发</text>
+<rect x="433" y="14" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="461" y="29" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">变长</text>
+<rect x="671" y="14" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="699" y="29" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">全收集后截取</text>
+<text x="24" y="104" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">Gloo 第一批</text>
+<rect x="190" y="56" width="213.15499676946143" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="413.15499676946143" y="75" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">1.00</text>
+<rect x="190" y="86" width="208.04058694212256" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="408.04058694212256" y="105" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">0.98</text>
+<rect x="190" y="116" width="620.0" height="24" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="820.0" y="135" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">2.91</text>
+<text x="24" y="214" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">HCCL 第一批</text>
+<rect x="190" y="166" width="213.15499676946143" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="413.15499676946143" y="185" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">1.00</text>
+<rect x="190" y="196" width="138.7691607733981" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="338.7691607733981" y="215" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">0.65</text>
+<rect x="190" y="226" width="111.79545606154748" height="24" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="311.7954560615475" y="245" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">0.52</text>
+<text x="24" y="324" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">HCCL 第二批</text>
+<rect x="190" y="276" width="213.15499676946143" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="413.15499676946143" y="295" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">1.00</text>
+<rect x="190" y="306" width="163.4302531992682" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="363.43025319926824" y="325" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">0.77</text>
+<rect x="190" y="336" width="134.29858524905399" height="24" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="334.298585249054" y="355" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">0.63</text>
+<path d="M28 384 L932 384" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="416" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">各环境内部将批量收发用时定为 1。条越短，完成越早。不可跨行比较绝对时长。</text></svg>

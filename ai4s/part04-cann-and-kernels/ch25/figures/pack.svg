@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="345" viewBox="0 0 960 345" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="345" fill="#ffffff"/><title>沿第二组的置换找回旧地址</title><desc>沿第二组的置换找回旧地址</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="166" y="20" width="166" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="249.0" y="50.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">旧键 0</text>
+<path d="M249 72 L249 154" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="166" y="161" width="166" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="249.0" y="191.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">新键 0</text>
+<rect x="166" y="224" width="166" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="249.0" y="253.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">K0、V0、B0</text>
+<rect x="348" y="20" width="166" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="431.0" y="50.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">旧键 1</text>
+<path d="M431 72 L613 154" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="348" y="161" width="166" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="431.0" y="191.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">新键 1</text>
+<rect x="348" y="224" width="166" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="431.0" y="253.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">K2、V2、B2</text>
+<rect x="530" y="20" width="166" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="613.0" y="50.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">旧键 2</text>
+<path d="M613 72 L431 154" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="530" y="161" width="166" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="613.0" y="191.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">新键 2</text>
+<rect x="530" y="224" width="166" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="613.0" y="253.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">K1、V1、B1</text>
+<rect x="712" y="20" width="166" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="795.0" y="50.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">旧键 3</text>
+<path d="M795 72 L795 154" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="712" y="161" width="166" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="795.0" y="191.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">新键 3</text>
+<rect x="712" y="224" width="166" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="795.0" y="253.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">K3、V3、B3</text>
+<text x="32" y="51" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">原来</text>
+<text x="32" y="192" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">重排</text>
+<text x="32" y="255" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">实际来源</text>
+<path d="M28 291 L932 291" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="323" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">其他组可以把新列 1 指向原列 1。本组却要从原列 2 读偏置，并把反馈送回原列 2。</text></svg>

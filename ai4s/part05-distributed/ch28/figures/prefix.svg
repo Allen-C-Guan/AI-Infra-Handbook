@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="388" viewBox="0 0 960 388" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="388" fill="#ffffff"/><title>沿全局行号选切口</title><desc>沿全局行号选切口</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="23" y="75" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">每点 1</text>
+<rect x="254" y="43" width="328.0" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="418.0" y="73.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">4096</text>
+<rect x="584.0" y="43" width="330.0" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="749.0" y="73.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">4096</text>
+<path d="M584.0 31 L584.0 103" fill="none" stroke="#142F40" stroke-width="2" stroke-linejoin="round"/>
+<text x="23" y="155" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">每边 1</text>
+<rect x="254" y="123" width="111.4375" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="309.71875" y="153.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1408</text>
+<rect x="367.4375" y="123" width="546.5625" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="640.71875" y="153.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">6784</text>
+<path d="M367.4375 111 L367.4375 183" fill="none" stroke="#142F40" stroke-width="2" stroke-linejoin="round"/>
+<text x="23" y="235" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">每点 8 加每边 1</text>
+<rect x="254" y="203" width="135.52685546875" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="321.763427734375" y="233.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1707</text>
+<rect x="391.52685546875" y="203" width="522.47314453125" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="652.763427734375" y="233.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">6485</text>
+<path d="M391.52685546875 191 L391.52685546875 263" fill="none" stroke="#142F40" stroke-width="2" stroke-linejoin="round"/>
+<path d="M419 17 L419 39" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M419 93 L419 122" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M419 173 L419 202" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M419 253 L419 286" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="420" y="310" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">加密区到这里为止</text>
+<path d="M28 334 L932 334" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="366" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">按假设的工作量换一种切线以后，先查新的点数，再验入边和实际时间。</text></svg>

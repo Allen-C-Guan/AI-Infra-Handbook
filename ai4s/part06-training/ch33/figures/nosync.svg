@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="309" viewBox="0 0 960 309" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="309" fill="#ffffff"/><title>第一次微批的前向检查点</title><desc>第一次微批的前向检查点</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="22" y="55" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">都同步</text>
+<rect x="158" y="22" width="201" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="258.5" y="52.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">DDP 前向</text>
+<rect x="394" y="22" width="201" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="494.5" y="52.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">反向</text>
+<path d="M614 46 L657 46" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="664" y="22" width="260" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="794.0" y="52.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">本次仍发桶</text>
+<text x="22" y="131" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">只包反向</text>
+<rect x="384" y="89" width="224" height="66" rx="9" fill="#FBE6D4" stroke="#B04A21" stroke-width="1.5"/>
+<rect x="158" y="98" width="201" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="258.5" y="128.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">DDP 前向</text>
+<rect x="394" y="98" width="201" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="494.5" y="128.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">反向</text>
+<path d="M614 122 L657 122" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="664" y="98" width="260" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="794.0" y="128.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">本次仍发桶</text>
+<text x="22" y="207" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">前后都包</text>
+<rect x="147" y="165" width="461" height="66" rx="9" fill="#FBE6D4" stroke="#B04A21" stroke-width="1.5"/>
+<rect x="158" y="174" width="201" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="258.5" y="204.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">DDP 前向</text>
+<rect x="394" y="174" width="201" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="494.5" y="204.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">反向</text>
+<path d="M614 198 L657 198" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="664" y="174" width="260" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="794.0" y="204.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">本次不发桶</text>
+<path d="M365 14 L365 235" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M28 255 L932 255" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="287" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">橙框是 no_sync 的范围。竖线标出前向结束时已经作出的决定。</text></svg>

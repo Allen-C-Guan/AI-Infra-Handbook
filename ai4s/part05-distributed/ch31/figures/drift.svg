@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="412" viewBox="0 0 960 412" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="412" fill="#ffffff"/><title>第 4 项的十二次更新</title><desc>第 4 项的十二次更新</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M103 276.5 L892 276.5" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="94" y="282.5" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M103 225.66666666666669 L892 225.66666666666669" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="94" y="231.66666666666669" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0.1</text>
+<path d="M103 174.83333333333331 L892 174.83333333333331" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="94" y="180.83333333333331" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0.2</text>
+<path d="M103 149.41666666666666 L892 149.41666666666666" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="94" y="155.41666666666666" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0.25</text>
+<path d="M103 124.0 L892 124.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="94" y="130.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0.3</text>
+<path d="M103 73.16666666666663 L892 73.16666666666663" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="94" y="79.16666666666663" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0.4</text>
+<path d="M103.0 307 L103.0 313" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="103.0" y="333" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M234.5 307 L234.5 313" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="234.5" y="333" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">2</text>
+<path d="M366.0 307 L366.0 313" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="366.0" y="333" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">4</text>
+<path d="M497.5 307 L497.5 313" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="497.5" y="333" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">6</text>
+<path d="M629.0 307 L629.0 313" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="629.0" y="333" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">8</text>
+<path d="M760.5 307 L760.5 313" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="760.5" y="333" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">10</text>
+<path d="M892.0 307 L892.0 313" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="892.0" y="333" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">12</text>
+<path d="M103 63 L103 307 L892 307" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="88" y="16" width="20" height="15" rx="2" fill="#142F40" stroke="none" stroke-width="1.5"/>
+<text x="116" y="31" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">FP32 完整</text>
+<path d="M103.0 276.5 L168.75 212.95833333333331 L234.5 181.1875 L300.25 165.30208333333331 L366.0 157.359375 L431.75 153.38802083333331 L497.5 151.40234375 L563.25 150.40950520833331 L629.0 149.9130859375 L694.75 149.66487630208331 L760.5 149.540771484375 L826.25 149.47871907552081 L892.0 149.4593276977539" fill="none" stroke="#142F40" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="103.0" cy="276.5" r="3.8" fill="#142F40" stroke="none" stroke-width="2"/>
+<circle cx="168.75" cy="212.95833333333331" r="3.8" fill="#142F40" stroke="none" stroke-width="2"/>
+<circle cx="234.5" cy="181.1875" r="3.8" fill="#142F40" stroke="none" stroke-width="2"/>
+<circle cx="300.25" cy="165.30208333333331" r="3.8" fill="#142F40" stroke="none" stroke-width="2"/>
+<circle cx="366.0" cy="157.359375" r="3.8" fill="#142F40" stroke="none" stroke-width="2"/>
+<circle cx="431.75" cy="153.38802083333331" r="3.8" fill="#142F40" stroke="none" stroke-width="2"/>
+<circle cx="497.5" cy="151.40234375" r="3.8" fill="#142F40" stroke="none" stroke-width="2"/>
+<circle cx="563.25" cy="150.40950520833331" r="3.8" fill="#142F40" stroke="none" stroke-width="2"/>
+<circle cx="629.0" cy="149.9130859375" r="3.8" fill="#142F40" stroke="none" stroke-width="2"/>
+<circle cx="694.75" cy="149.66487630208331" r="3.8" fill="#142F40" stroke="none" stroke-width="2"/>
+<circle cx="760.5" cy="149.540771484375" r="3.8" fill="#142F40" stroke="none" stroke-width="2"/>
+<circle cx="826.25" cy="149.47871907552081" r="3.8" fill="#142F40" stroke="none" stroke-width="2"/>
+<circle cx="892.0" cy="149.4593276977539" r="3.8" fill="#142F40" stroke="none" stroke-width="2"/>
+<rect x="301" y="16" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="329" y="31" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">FP16 完整</text>
+<path d="M103.0 276.5 L168.75 212.95833333333331 L234.5 169.2734375 L300.25 139.24007161458331 L366.0 118.59213256835938 L431.75 104.39764404296875 L497.5 94.63214619954425 L563.25 87.93048604329425 L629.0 83.32309468587238 L694.75 80.14290873209634 L760.5 77.95556131998697 L826.25 76.46630350748697 L892.0 75.44243876139322" fill="none" stroke="#B04A21" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="103.0" cy="276.5" r="3.8" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="168.75" cy="212.95833333333331" r="3.8" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="234.5" cy="169.2734375" r="3.8" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="300.25" cy="139.24007161458331" r="3.8" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="366.0" cy="118.59213256835938" r="3.8" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="431.75" cy="104.39764404296875" r="3.8" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="497.5" cy="94.63214619954425" r="3.8" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="563.25" cy="87.93048604329425" r="3.8" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="629.0" cy="83.32309468587238" r="3.8" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="694.75" cy="80.14290873209634" r="3.8" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="760.5" cy="77.95556131998697" r="3.8" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="826.25" cy="76.46630350748697" r="3.8" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="892.0" cy="75.44243876139322" r="3.8" fill="#B04A21" stroke="none" stroke-width="2"/>
+<rect x="514" y="16" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="542" y="31" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">FP16 拆开</text>
+<path d="M103.0 276.5 L168.75 244.72916666666666 L234.5 220.90104166666666 L300.25 203.02994791666666 L366.0 189.62662760416666 L431.75 179.57413736979166 L497.5 172.0347696940104 L563.25 166.38024393717447 L629.0 162.13741048177081 L694.75 158.95722452799478 L760.5 156.57208506266275 L826.25 154.78323046366373 L892.0 153.44134712219238" fill="none" stroke="#096764" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="103.0" cy="276.5" r="3.8" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="168.75" cy="244.72916666666666" r="3.8" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="234.5" cy="220.90104166666666" r="3.8" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="300.25" cy="203.02994791666666" r="3.8" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="366.0" cy="189.62662760416666" r="3.8" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="431.75" cy="179.57413736979166" r="3.8" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="497.5" cy="172.0347696940104" r="3.8" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="563.25" cy="166.38024393717447" r="3.8" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="629.0" cy="162.13741048177081" r="3.8" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="694.75" cy="158.95722452799478" r="3.8" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="760.5" cy="156.57208506266275" r="3.8" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="826.25" cy="154.78323046366373" r="3.8" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="892.0" cy="153.44134712219238" r="3.8" fill="#096764" stroke="none" stroke-width="2"/>
+<rect x="727" y="16" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="755" y="31" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">FP16 加余数</text>
+<path d="M103.0 276.5 L168.75 212.95833333333331 L234.5 169.2734375 L300.25 139.24007161458331 L366.0 118.59213256835938 L431.75 104.39764404296875 L497.5 285.34246826171875 L563.25 155.52882893880206 L629.0 129.7770792643229 L694.75 112.09214274088541 L760.5 227.01320393880206 L826.25 115.44297281901041 L892.0 102.22580973307291" fill="none" stroke="#315C83" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="103.0" cy="276.5" r="3.8" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="168.75" cy="212.95833333333331" r="3.8" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="234.5" cy="169.2734375" r="3.8" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="300.25" cy="139.24007161458331" r="3.8" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="366.0" cy="118.59213256835938" r="3.8" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="431.75" cy="104.39764404296875" r="3.8" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="497.5" cy="285.34246826171875" r="3.8" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="563.25" cy="155.52882893880206" r="3.8" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="629.0" cy="129.7770792643229" r="3.8" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="694.75" cy="112.09214274088541" r="3.8" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="760.5" cy="227.01320393880206" r="3.8" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="826.25" cy="115.44297281901041" r="3.8" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="892.0" cy="102.22580973307291" r="3.8" fill="#315C83" stroke="none" stroke-width="2"/>
+<path d="M103.0 149.41666666666666 L892.0 149.41666666666666" fill="none" stroke="#647C86" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M103.0 276.5 L892.0 276.5" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="591.5" y="293.345" fill="#315C83" text-anchor="middle" font-size="16" font-weight="500">第六步 −0.0174</text>
+<path d="M28 358 L932 358" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="390" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">水平虚线是最优值。各路径在这一项上的误差，不能代替八个位置的整体评价。</text></svg>

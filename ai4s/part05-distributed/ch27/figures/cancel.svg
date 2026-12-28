@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="299" viewBox="0 0 960 299" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="299" fill="#ffffff"/><title>两个偏差合计为零</title><desc>两个偏差合计为零</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="101.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">位置</text>
+<rect x="23" y="57" width="158" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="102.0" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">正确</text>
+<rect x="23" y="116" width="158" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="102.0" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">封边</text>
+<rect x="23" y="175" width="158" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="102.0" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">误差</text>
+<text x="239.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="188" y="57" width="103" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="239.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1.75</text>
+<rect x="188" y="116" width="103" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="239.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1.75</text>
+<rect x="188" y="175" width="103" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="239.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<text x="349.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="298" y="57" width="103" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="349.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">2.75</text>
+<rect x="298" y="116" width="103" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="349.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">2.75</text>
+<rect x="298" y="175" width="103" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="349.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<text x="466.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="408" y="57" width="118" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="467.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">4</text>
+<rect x="408" y="116" width="118" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="467.0" y="145.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">2.5</text>
+<rect x="408" y="175" width="118" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="467.0" y="204.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">−1.5</text>
+<text x="591.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<rect x="533" y="57" width="118" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="592.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">5.25</text>
+<rect x="533" y="116" width="118" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="592.0" y="145.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">6.75</text>
+<rect x="533" y="175" width="118" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="592.0" y="204.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">1.5</text>
+<text x="716.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">4</text>
+<rect x="658" y="57" width="118" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="717.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">4.25</text>
+<rect x="658" y="116" width="118" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="717.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">4.25</text>
+<rect x="658" y="175" width="118" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="717.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<text x="852.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">总和</text>
+<rect x="783" y="57" width="139" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="852.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">18</text>
+<rect x="783" y="116" width="139" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="852.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">18</text>
+<rect x="783" y="175" width="139" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="852.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<path d="M28 245 L932 245" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="277" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第 2 格少 1.5，第 3 格多 1.5。即使总和正确也应当退回。</text></svg>

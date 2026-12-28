@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="358" viewBox="0 0 960 358" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="358" fill="#ffffff"/><title>包围范围与分段</title><desc>包围范围与分段</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="25" y="52" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">单步函数调用三次</text>
+<rect x="26" y="71" width="288" height="70" rx="8" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="35" y="83" width="63" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="66.5" y="112.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">乘</text>
+<rect x="104" y="83" width="63" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="135.5" y="112.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">最大</text>
+<rect x="173" y="83" width="63" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="204.5" y="112.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">归约</text>
+<rect x="242" y="83" width="63" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="273.5" y="112.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">加</text>
+<rect x="335" y="71" width="288" height="70" rx="8" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="344" y="83" width="63" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="375.5" y="112.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">乘</text>
+<rect x="413" y="83" width="63" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="444.5" y="112.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">最大</text>
+<rect x="482" y="83" width="63" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="513.5" y="112.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">归约</text>
+<rect x="551" y="83" width="63" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="582.5" y="112.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">加</text>
+<rect x="644" y="71" width="288" height="70" rx="8" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="653" y="83" width="63" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="684.5" y="112.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">乘</text>
+<rect x="722" y="83" width="63" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="753.5" y="112.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">最大</text>
+<rect x="791" y="83" width="63" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="822.5" y="112.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">归约</text>
+<rect x="860" y="83" width="63" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="891.5" y="112.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">加</text>
+<text x="698" y="53" fill="#315C83" text-anchor="middle" font-size="18" font-weight="500">四个区域循环三次，共十二次</text>
+<text x="25" y="190" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">外层函数调用一次</text>
+<rect x="26" y="209" width="907" height="70" rx="8" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="35" y="221" width="63" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="66.5" y="250.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">乘</text>
+<rect x="104" y="221" width="63" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="135.5" y="250.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">最大</text>
+<rect x="173" y="221" width="63" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="204.5" y="250.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">归约</text>
+<rect x="242" y="221" width="63" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="273.5" y="250.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">加</text>
+<rect x="344" y="221" width="63" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="375.5" y="250.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">乘</text>
+<rect x="413" y="221" width="63" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="444.5" y="250.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">最大</text>
+<rect x="482" y="221" width="63" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="513.5" y="250.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">归约</text>
+<rect x="551" y="221" width="63" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="582.5" y="250.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">加</text>
+<rect x="653" y="221" width="63" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="684.5" y="250.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">乘</text>
+<rect x="722" y="221" width="63" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="753.5" y="250.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">最大</text>
+<rect x="791" y="221" width="63" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="822.5" y="250.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">归约</text>
+<rect x="860" y="221" width="63" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="891.5" y="250.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">加</text>
+<text x="698" y="191" fill="#315C83" text-anchor="middle" font-size="18" font-weight="500">四个区域循环三次，共十二次</text>
+<path d="M28 304 L932 304" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="336" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">灰底框表示交给编译的范围，内部是返回函数的执行次序。扩大包围范围没有越过条件跳转。</text></svg>

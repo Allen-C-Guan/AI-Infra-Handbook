@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="333" viewBox="0 0 960 333" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="333" fill="#ffffff"/><title>外部验证阶段的最后一批</title><desc>外部验证阶段的最后一批</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="63" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">原方案</text>
+<rect x="176" y="34" width="20" height="45" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="196" y="34" width="196" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="294.0" y="63.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">第 1 批</text>
+<rect x="396" y="34" width="196" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="494.0" y="63.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">第 2 批</text>
+<rect x="596" y="34" width="196" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="694.0" y="63.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">第 3 批</text>
+<text x="812" y="63" fill="#142F40" text-anchor="start" font-size="21" font-weight="400">62 秒</text>
+<text x="28" y="142" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">打分提速</text>
+<rect x="176" y="113" width="10" height="45" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="186" y="113" width="196" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="284.0" y="142.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">第 1 批</text>
+<rect x="386" y="113" width="196" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="484.0" y="142.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">第 2 批</text>
+<rect x="586" y="113" width="196" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="684.0" y="142.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">第 3 批</text>
+<text x="812" y="142" fill="#142F40" text-anchor="start" font-size="21" font-weight="400">61 秒</text>
+<text x="28" y="221" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">多一工作位</text>
+<rect x="176" y="192" width="20" height="45" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="196" y="192" width="196" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="294.0" y="221.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">第 1 批</text>
+<rect x="396" y="192" width="196" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="494.0" y="221.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">第 2 批</text>
+<text x="812" y="221" fill="#142F40" text-anchor="start" font-size="21" font-weight="400">42 秒</text>
+<path d="M28 277 L932 277" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="312" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">橙色为打分。第一、二行每批 2 份结果，第三行每批 3 份。条长按秒绘制。</text></svg>

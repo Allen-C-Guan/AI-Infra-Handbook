@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="392" viewBox="0 0 960 392" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="392" fill="#ffffff"/><title>在越界处画一条竖线</title><desc>在越界处画一条竖线</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="27" y="72" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">第 1 份权重</text>
+<rect x="190" y="50" width="714" height="30" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="27" y="117" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">保存的边表</text>
+<rect x="271.6" y="95" width="306.0" height="30" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="27" y="162" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">成对状态</text>
+<rect x="394" y="140" width="367.2" height="30" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="27" y="207" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">反向临时量</text>
+<rect x="598" y="185" width="142.80000000000004" height="30" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="27" y="252" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">参数梯度</text>
+<rect x="649.0" y="230" width="244.80000000000004" height="30" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="27" y="297" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">更新历史</text>
+<rect x="802" y="275" width="102" height="30" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="700" y="27" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">先处理穿过这里的对象</text>
+<path d="M700 35 L700 323" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="6 5"/>
+<path d="M28 338 L932 338" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="370" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">横线止于可覆盖的时刻。改变重放策略，还要保证重新取回的是当时的数据。</text></svg>

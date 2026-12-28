@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="404" viewBox="0 0 960 404" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="404" fill="#ffffff"/><title>按流水号找到保存与回读</title><desc>按流水号找到保存与回读</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="308" y="36" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">第 1 步</text>
+<rect x="202" y="53" width="215" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="309.5" y="83.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">(−4, 4, 0, 0)</text>
+<circle cx="309" cy="136" r="19" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="309" y="142" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<text x="309" y="189" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">32 B</text>
+<path d="M309 202 L814 275" fill="none" stroke="#096764" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="202" y="284" width="215" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="309.5" y="312.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1 号</text>
+<text x="562" y="36" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">第 2 步</text>
+<rect x="456" y="53" width="215" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="563.5" y="83.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">(−3, 2, 1, 0)</text>
+<circle cx="563" cy="136" r="19" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="563" y="142" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<text x="563" y="189" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">32 B</text>
+<path d="M563 202 L306 275" fill="none" stroke="#315C83" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="456" y="284" width="215" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="563.5" y="312.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2 号</text>
+<text x="816" y="36" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">第 2 步</text>
+<rect x="710" y="53" width="215" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="817.5" y="83.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0.25</text>
+<circle cx="817" cy="136" r="19" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="817" y="142" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<text x="817" y="189" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">8 B</text>
+<path d="M817 202 L560 275" fill="none" stroke="#315C83" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="710" y="284" width="215" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="817.5" y="312.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0 号</text>
+<text x="24" y="84" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">保存内容</text>
+<text x="24" y="143" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">保存号</text>
+<text x="24" y="310" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">回读次序</text>
+<path d="M28 350 L932 350" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="382" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">同一参数 a 在第二步要用来计算状态梯度。这里 72 B 是各次保存的逻辑大小之和。</text></svg>

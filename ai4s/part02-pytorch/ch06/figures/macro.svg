@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="258" viewBox="0 0 960 258" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="258" fill="#ffffff"/><title>两次出现就等于两次传输吗</title><desc>两次出现就等于两次传输吗</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="25" y="28" width="202" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="126.0" y="59.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">实参表达式</text>
+<path d="M126 88 L126 136" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="126" y="174" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">文本出现位置</text>
+<rect x="259" y="28" width="202" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="360.0" y="59.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">宏展开</text>
+<path d="M360 88 L360 136" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="360" y="174" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">求值与缓存条件</text>
+<rect x="493" y="28" width="202" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="594.0" y="59.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">主机记录</text>
+<path d="M594 88 L594 136" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="594" y="174" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">提交和等待</text>
+<rect x="727" y="28" width="202" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="828.0" y="59.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">设备活动</text>
+<path d="M828 88 L828 136" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="828" y="174" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">实际传输量</text>
+<path d="M28 204 L932 204" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="236" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">V1 与 V2 可能在不同位置准备和传递参数。必须按当前构建与运行条件核对。</text></svg>

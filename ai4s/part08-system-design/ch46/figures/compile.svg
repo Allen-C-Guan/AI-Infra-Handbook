@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="300" fill="#ffffff"/><title>展开八次调用。横向宽度只表示顺序。</title><desc>展开八次调用。横向宽度只表示顺序。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="69" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">请求外层</text>
+<path d="M154 62 L909 62" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="154" y="40" width="140.45" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="224.225" y="67.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">构造材料</text>
+<rect x="297.45" y="40" width="480.2" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="537.55" y="67.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">Python 循环逐步调用</text>
+<rect x="780.65" y="40" width="125.35000000000002" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="843.325" y="67.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">收集结果</text>
+<text x="24" y="134" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">编译区域</text>
+<path d="M154 127 L909 127" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="297.45" y="105" width="57.4" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="326.15" y="132.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">1</text>
+<rect x="357.85" y="105" width="57.4" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="386.55" y="132.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">2</text>
+<rect x="418.25" y="105" width="57.4" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="446.95" y="132.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">3</text>
+<rect x="478.65" y="105" width="57.4" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="507.34999999999997" y="132.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">4</text>
+<rect x="539.05" y="105" width="57.4" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="567.75" y="132.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">5</text>
+<rect x="599.45" y="105" width="57.4" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="628.1500000000001" y="132.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">6</text>
+<rect x="659.8499999999999" y="105" width="57.4" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="688.55" y="132.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">7</text>
+<rect x="720.25" y="105" width="57.4" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="748.95" y="132.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">8</text>
+<text x="24" y="199" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">状态依赖</text>
+<path d="M154 192 L909 192" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="297.45" y="170" width="178.2" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="386.54999999999995" y="197.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">从前一步读</text>
+<rect x="478.65" y="170" width="299.0" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="628.15" y="197.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">当前结果交给下一步</text>
+<path d="M28 246 L932 246" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="278" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">展开八次调用。横向宽度只表示顺序。</text></svg>

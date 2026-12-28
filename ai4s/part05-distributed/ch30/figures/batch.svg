@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="411" viewBox="0 0 960 411" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="411" fill="#ffffff"/><title>合并三份场的逆变换</title><desc>合并三份场的逆变换</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="45" y="52" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">场 0</text>
+<rect x="145.0" y="21" width="144.6" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="217.3" y="49.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">沿 x 逆回</text>
+<rect x="304.6" y="21" width="144.6" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="376.90000000000003" y="49.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">同列</text>
+<path d="M293.6 44.0 L299.6 44.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="464.2" y="21" width="144.6" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="536.5" y="49.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">沿 y 逆回</text>
+<path d="M453.2 44.0 L459.2 44.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="623.8" y="21" width="144.6" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="696.0999999999999" y="49.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">同行</text>
+<path d="M612.8 44.0 L618.8 44.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="783.4" y="21" width="144.6" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="855.6999999999999" y="49.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">沿 z 逆回</text>
+<path d="M772.4 44.0 L778.4 44.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="45" y="116" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">场 1</text>
+<rect x="145.0" y="85" width="144.6" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="217.3" y="113.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">沿 x 逆回</text>
+<rect x="304.6" y="85" width="144.6" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="376.90000000000003" y="113.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">同列</text>
+<path d="M293.6 108.0 L299.6 108.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="464.2" y="85" width="144.6" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="536.5" y="113.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">沿 y 逆回</text>
+<path d="M453.2 108.0 L459.2 108.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="623.8" y="85" width="144.6" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="696.0999999999999" y="113.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">同行</text>
+<path d="M612.8 108.0 L618.8 108.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="783.4" y="85" width="144.6" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="855.6999999999999" y="113.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">沿 z 逆回</text>
+<path d="M772.4 108.0 L778.4 108.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="45" y="180" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">场 2</text>
+<rect x="145.0" y="149" width="144.6" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="217.3" y="177.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">沿 x 逆回</text>
+<rect x="304.6" y="149" width="144.6" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="376.90000000000003" y="177.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">同列</text>
+<path d="M293.6 172.0 L299.6 172.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="464.2" y="149" width="144.6" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="536.5" y="177.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">沿 y 逆回</text>
+<path d="M453.2 172.0 L459.2 172.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="623.8" y="149" width="144.6" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="696.0999999999999" y="177.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">同行</text>
+<path d="M612.8 172.0 L618.8 172.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="783.4" y="149" width="144.6" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="855.6999999999999" y="177.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">沿 z 逆回</text>
+<path d="M772.4 172.0 L778.4 172.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 219 L932 219" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="32" y="291" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">一次批量</text>
+<rect x="145.0" y="257" width="144.6" height="55" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="217.3" y="290.45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">三场 x</text>
+<rect x="304.6" y="257" width="144.6" height="55" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="376.90000000000003" y="290.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">同列</text>
+<path d="M293.6 284.5 L299.6 284.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="464.2" y="257" width="144.6" height="55" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="536.5" y="290.45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">三场 y</text>
+<path d="M453.2 284.5 L459.2 284.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="623.8" y="257" width="144.6" height="55" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="696.0999999999999" y="290.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">同行</text>
+<path d="M612.8 284.5 L618.8 284.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="783.4" y="257" width="144.6" height="55" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="855.6999999999999" y="290.45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">三场 z</text>
+<path d="M772.4 284.5 L778.4 284.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 357 L932 357" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="389" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">带颜色的是全交换。六次变成两次，同一条路仍要给对端三份数据。</text></svg>

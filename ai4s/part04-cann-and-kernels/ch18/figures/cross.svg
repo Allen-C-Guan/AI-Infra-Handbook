@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="311" viewBox="0 0 960 311" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="311" fill="#ffffff"/><title>同一种补宽，两种符号</title><desc>同一种补宽，两种符号</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="117" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">第一轮单发</text>
+<text x="335" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">37 列中位数</text>
+<text x="798" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">补到 64 后</text>
+<text x="61" y="102" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">普通</text>
+<rect x="239" y="73" width="189" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="333.5" y="103.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">285.51 μs</text>
+<rect x="697" y="73" width="189" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="791.5" y="103.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">278.68 μs</text>
+<text x="564" y="78" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">配对节省 6.79 μs</text>
+<path d="M438 99 L689 99" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="61" y="206" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">重放</text>
+<rect x="239" y="177" width="189" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="333.5" y="207.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">183.93 μs</text>
+<rect x="697" y="177" width="189" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="791.5" y="207.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">217.57 μs</text>
+<text x="564" y="182" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">配对多用 33.08 μs</text>
+<path d="M438 203 L689 203" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M28 257 L932 257" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="289" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">算差先配对，再取中位数。两个蓝框之间也能对照，但不能把横竖两种节省直接相加。</text></svg>

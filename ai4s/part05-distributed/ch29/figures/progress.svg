@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="302" viewBox="0 0 960 302" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="302" fill="#ffffff"/><title>末尾等待和整次迭代</title><desc>末尾等待和整次迭代</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="294" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0 号最后一次等齐</text>
+<text x="717" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">两端交付</text>
+<text x="28" y="94" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">late</text>
+<rect x="133" y="76" width="254.1755288321463" height="24" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="396.1755288321463" y="95" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">83.74</text>
+<rect x="547" y="76" width="244.98571427838692" height="24" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="800.9857142783869" y="95" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">2057.88</text>
+<text x="28" y="181" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">poll</text>
+<rect x="133" y="163" width="38.54823481721242" height="24" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="180.5482348172124" y="182" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">12.70</text>
+<rect x="547" y="163" width="243.83452379576434" height="24" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="799.8345237957643" y="182" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">2048.21</text>
+<path d="M497 54 L497 219" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M28 248 L932 248" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="280" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">16 行，单位微秒。左边七轮插桩，右边独立十五轮。同列内比较长度。</text></svg>

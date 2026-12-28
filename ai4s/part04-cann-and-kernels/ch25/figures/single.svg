@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="322" viewBox="0 0 960 322" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="322" fill="#ffffff"/><title>只改一格的反事实检验</title><desc>只改一格的反事实检验</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="219" y="31" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">全空在中间</text>
+<rect x="23" y="53" width="95" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="70.5" y="83.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="122" y="53" width="95" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="169.5" y="83.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="221" y="53" width="95" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="268.5" y="83.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="320" y="53" width="95" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="367.5" y="83.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="23" y="106" width="95" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="70.5" y="136.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">−∞</text>
+<rect x="122" y="106" width="95" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="169.5" y="136.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">−∞</text>
+<rect x="221" y="106" width="95" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="268.5" y="136.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">−∞</text>
+<rect x="320" y="106" width="95" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="367.5" y="136.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">−∞</text>
+<rect x="23" y="159" width="95" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="70.5" y="189.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="122" y="159" width="95" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="169.5" y="189.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">−∞</text>
+<rect x="221" y="159" width="95" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="268.5" y="189.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">ln 3</text>
+<rect x="320" y="159" width="95" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="367.5" y="189.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">−∞</text>
+<text x="218" y="243" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">前向 4 项，反向 4 项非有限</text>
+<text x="724" y="31" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">只给中间行打开一格</text>
+<rect x="528" y="53" width="95" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="575.5" y="83.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="627" y="53" width="95" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="674.5" y="83.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="726" y="53" width="95" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="773.5" y="83.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="825" y="53" width="95" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="872.5" y="83.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="528" y="106" width="95" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="575.5" y="136.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">−∞</text>
+<rect x="627" y="106" width="95" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="674.5" y="136.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">−∞</text>
+<rect x="726" y="106" width="95" height="49" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="773.5" y="136.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="825" y="106" width="95" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="872.5" y="136.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">−∞</text>
+<rect x="528" y="159" width="95" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="575.5" y="189.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="627" y="159" width="95" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="674.5" y="189.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">−∞</text>
+<rect x="726" y="159" width="95" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="773.5" y="189.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">ln 3</text>
+<rect x="825" y="159" width="95" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="872.5" y="189.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">−∞</text>
+<text x="723" y="243" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">前向与反向均无非有限值</text>
+<path d="M430 130 L515 130" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M28 268 L932 268" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="300" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">只改第 1 行、第 2 列。换回负无穷以后，原来的错误再次出现。</text></svg>

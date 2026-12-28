@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="299" viewBox="0 0 960 299" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="299" fill="#ffffff"/><title>双重检查步幅与首地址</title><desc>双重检查步幅与首地址</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="116.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">存储偏移</text>
+<rect x="23" y="57" width="187" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="116.5" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="23" y="116" width="187" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="116.5" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">32</text>
+<rect x="23" y="175" width="187" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="116.5" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<text x="311.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">步幅</text>
+<rect x="217" y="57" width="190" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="312.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">(37, 1)</text>
+<rect x="217" y="116" width="190" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="312.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">(37, 1)</text>
+<rect x="217" y="175" width="190" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="312.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">(75, 2)</text>
+<text x="493.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">连续</text>
+<rect x="414" y="57" width="159" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="493.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">是</text>
+<rect x="414" y="116" width="159" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="493.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">是</text>
+<rect x="414" y="175" width="159" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="493.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">否</text>
+<text x="754.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">进入模板前</text>
+<rect x="580" y="57" width="349" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="754.5" y="86.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">复制，检查地址</text>
+<rect x="580" y="116" width="349" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="754.5" y="145.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">基址合格可直接读</text>
+<rect x="580" y="175" width="349" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="754.5" y="204.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">连续格式复制</text>
+<path d="M28 245 L932 245" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="277" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">偏移按元素计。仅检查连续性会漏掉第一行。data_ptr 已经包含偏移。</text></svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="393" viewBox="0 0 960 393" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="393" fill="#ffffff"/><title>缓存数的阶梯</title><desc>缓存数的阶梯</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="70" y="229" width="99" height="44" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="119.5" y="257.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<text x="119" y="309" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">R</text>
+<text x="119" y="35" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">+1</text>
+<rect x="216" y="229" width="99" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="265.5" y="257.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="216" y="178" width="99" height="44" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="265.5" y="206.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<text x="265" y="309" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">I</text>
+<text x="265" y="35" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">+1</text>
+<rect x="362" y="229" width="99" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="411.5" y="257.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="362" y="178" width="99" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="411.5" y="206.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<text x="411" y="309" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">dI</text>
+<text x="411" y="35" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">+0</text>
+<rect x="508" y="229" width="99" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="557.5" y="257.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="508" y="178" width="99" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="557.5" y="206.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="508" y="127" width="99" height="44" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="557.5" y="155.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<text x="557" y="309" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">dR</text>
+<text x="557" y="35" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">+1</text>
+<rect x="654" y="229" width="99" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="703.5" y="257.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="654" y="178" width="99" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="703.5" y="206.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="654" y="127" width="99" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="703.5" y="155.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<text x="703" y="309" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">改排法等</text>
+<text x="703" y="35" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">+0</text>
+<rect x="800" y="229" width="99" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="849.5" y="257.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="800" y="178" width="99" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="849.5" y="206.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="800" y="127" width="99" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="849.5" y="155.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="800" y="76" width="99" height="44" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="849.5" y="104.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">4</text>
+<text x="849" y="309" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">换长度</text>
+<text x="849" y="35" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">+1</text>
+<path d="M28 339 L932 339" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="371" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">深色表示新增。容量设为 10，空位充足。若已满，条目数不变也可能刚刚发生淘汰。</text></svg>

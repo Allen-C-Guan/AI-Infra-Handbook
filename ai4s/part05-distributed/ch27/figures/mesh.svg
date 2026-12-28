@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="364" viewBox="0 0 960 364" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="364" fill="#ffffff"/><title>一台进程有两个组</title><desc>一台进程有两个组</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="235" y="60" width="196" height="65" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="333.0" y="100.2" fill="#FFFFFF" text-anchor="middle" font-size="22" font-weight="600">进程 0</text>
+<text x="333" y="45" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">左三格</text>
+<rect x="630" y="60" width="196" height="65" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="728.0" y="100.2" fill="#FFFFFF" text-anchor="middle" font-size="22" font-weight="600">进程 1</text>
+<text x="728" y="45" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">右两格</text>
+<text x="35" y="98" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">样本 A</text>
+<path d="M440 84 L622 84" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M622 103 L440 103" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="532" y="131" fill="#096764" text-anchor="middle" font-size="17" font-weight="500">空间组</text>
+<rect x="235" y="218" width="196" height="65" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="333.0" y="258.2" fill="#FFFFFF" text-anchor="middle" font-size="22" font-weight="600">进程 2</text>
+<text x="333" y="203" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">左三格</text>
+<rect x="630" y="218" width="196" height="65" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="728.0" y="258.2" fill="#FFFFFF" text-anchor="middle" font-size="22" font-weight="600">进程 3</text>
+<text x="728" y="203" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">右两格</text>
+<text x="35" y="256" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">样本 B</text>
+<path d="M440 242 L622 242" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M622 261 L440 261" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="532" y="289" fill="#096764" text-anchor="middle" font-size="17" font-weight="500">空间组</text>
+<path d="M333 132 L333 187" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="333" y="161" fill="#315C83" text-anchor="middle" font-size="19" font-weight="500"></text>
+<text x="389" y="165" fill="#315C83" text-anchor="middle" font-size="17" font-weight="500">样本组</text>
+<path d="M728 132 L728 187" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="728" y="161" fill="#315C83" text-anchor="middle" font-size="19" font-weight="500"></text>
+<text x="784" y="165" fill="#315C83" text-anchor="middle" font-size="17" font-weight="500">样本组</text>
+<path d="M28 310 L932 310" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="342" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">2 号向 3 号借边界，与 0 号在样本方向合贡献。箭头只表示组内一笔消息。</text></svg>

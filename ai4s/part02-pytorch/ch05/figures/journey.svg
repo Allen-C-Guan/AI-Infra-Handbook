@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="268" viewBox="0 0 960 268" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="268" fill="#ffffff"/><title>201 号的回归报告</title><desc>201 号的回归报告</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="32.0" y="28" width="257.3333333333333" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="160.66666666666666" y="63.7" fill="#096764" text-anchor="middle" font-size="22" font-weight="600">31 号观测到 8</text>
+<rect x="351.3333333333333" y="28" width="257.3333333333333" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="480.0" y="63.7" fill="#315C83" text-anchor="middle" font-size="22" font-weight="600">网格行收到 8</text>
+<path d="M293.3333333333333 56.0 L346.3333333333333 56.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="670.6666666666666" y="28" width="257.3333333333333" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="799.3333333333333" y="63.7" fill="#B04A21" text-anchor="middle" font-size="22" font-weight="600">201 号读到 8</text>
+<path d="M612.6666666666666 56.0 L665.6666666666666 56.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M161 89 L161 111" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="49" y="117" width="224" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="161.0" y="147.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">边的两端</text>
+<text x="161" y="193" fill="#142F40" text-anchor="middle" font-size="20" font-weight="500">送向哪个行号</text>
+<path d="M477 89 L477 111" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="365" y="117" width="224" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="477.0" y="147.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">结果与有效位</text>
+<text x="477" y="193" fill="#142F40" text-anchor="middle" font-size="20" font-weight="500">哪一行实际有效</text>
+<path d="M793 89 L793 111" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="681" y="117" width="224" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="793.0" y="147.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">外部编号表</text>
+<text x="793" y="193" fill="#142F40" text-anchor="middle" font-size="20" font-weight="500">这行应该交给谁</text>
+<path d="M28 214 L932 214" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="246" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每次先固定前一个位置。若交付错误，只看中间七个数能否分清原因？</text></svg>

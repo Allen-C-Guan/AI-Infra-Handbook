@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="492" viewBox="0 0 960 492" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="492" fill="#ffffff"/><title>能装下多少节点</title><desc>能装下多少节点</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M114 357.0 L864 357.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="105" y="363.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M114 260.68 L864 260.68" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="105" y="266.68" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">512</text>
+<path d="M114 164.36 L864 164.36" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="105" y="170.36" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">1024</text>
+<path d="M114 68.04000000000002 L864 68.04000000000002" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="105" y="74.04000000000002" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">1536</text>
+<path d="M114.0 357 L114.0 363" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="114.0" y="383" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M322.33333333333337 357 L322.33333333333337 363" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="322.33333333333337" y="383" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">200</text>
+<path d="M530.6666666666667 357 L530.6666666666667 363" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="530.6666666666667" y="383" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">400</text>
+<path d="M600.4583333333333 357 L600.4583333333333 363" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="600.4583333333333" y="383" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">467</text>
+<path d="M744.2083333333334 357 L744.2083333333334 363" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="744.2083333333334" y="383" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">605</text>
+<path d="M864.0 357 L864.0 363" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="864.0" y="383" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">720</text>
+<path d="M114 56 L114 357 L864 357" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M114.0 164.36 L864.0 164.36" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M114.0 356.62375 L864.0 60.32687499999997" fill="none" stroke="#315C83" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="600.4583333333333" cy="164.4423046875" r="5" fill="#315C83" stroke="none" stroke-width="2"/>
+<path d="M600.4583333333333 164.36 L600.4583333333333 357.0" fill="none" stroke="#315C83" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M114.0 356.62375 L864.0 128.051875" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="744.2083333333334" cy="164.5598828125" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<path d="M744.2083333333334 164.36 L744.2083333333334 357.0" fill="none" stroke="#096764" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="34" y="29" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">存储 / KiB</text>
+<rect x="270" y="13" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="298" y="28" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">拼接</text>
+<rect x="433" y="13" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="461" y="28" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">分投影</text>
+<text x="302.54166666666663" y="153.36" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="500">1 MiB 额度</text>
+<text x="763" y="418" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">节点数</text>
+<path d="M28 437 L932 437" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="470" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">只计所列对象，D = 16，E = 8N。两个交点附近还要实际测试通过值与紧随其后的尺寸。</text></svg>

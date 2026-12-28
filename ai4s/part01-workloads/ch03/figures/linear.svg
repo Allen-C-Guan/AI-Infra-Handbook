@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="452" viewBox="0 0 960 452" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="452" fill="#ffffff"/><title>从 field/linear 还原被计算了两遍的区间</title><desc>从 field/linear 还原被计算了两遍的区间</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="26" y="53" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">101　field/linear</text>
+<rect x="320.0" y="33" width="538.395" height="25" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="934" y="54" fill="#142F40" text-anchor="end" font-size="17" font-weight="400">97.89</text>
+<text x="26" y="95" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">102　aten::t</text>
+<rect x="347.55499999999995" y="75" width="20.129999999999825" height="25" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="934" y="96" fill="#142F40" text-anchor="end" font-size="17" font-weight="400">3.66</text>
+<text x="26" y="137" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">103　aten::transpose</text>
+<rect x="353.05499999999995" y="117" width="14.135000000000275" height="25" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="934" y="138" fill="#142F40" text-anchor="end" font-size="17" font-weight="400">2.57</text>
+<text x="26" y="179" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">104　aten::as_strided</text>
+<rect x="361.6350000000003" y="159" width="4.2349999999999" height="25" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="934" y="180" fill="#142F40" text-anchor="end" font-size="17" font-weight="400">0.77</text>
+<text x="26" y="221" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">105　aten::matmul</text>
+<rect x="378.85000000000025" y="201" width="401.16999999999973" height="25" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="934" y="222" fill="#142F40" text-anchor="end" font-size="17" font-weight="400">72.94</text>
+<text x="26" y="263" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">106　aten::mm</text>
+<rect x="385.8900000000001" y="243" width="391.7650000000001" height="25" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="934" y="264" fill="#142F40" text-anchor="end" font-size="17" font-weight="400">71.23</text>
+<text x="26" y="305" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">107　aten::resolve_conj</text>
+<rect x="400.7950000000003" y="285" width="1.5" height="25" rx="1" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="934" y="306" fill="#142F40" text-anchor="end" font-size="17" font-weight="400">0.24</text>
+<text x="26" y="347" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">108　aten::resolve_conj</text>
+<rect x="404.4250000000001" y="327" width="1.5" height="25" rx="1" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="934" y="348" fill="#142F40" text-anchor="end" font-size="17" font-weight="400">0.09</text>
+<path d="M307 20 L307 381" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M876 20 L876 381" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M28 397 L932 397" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="430" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">单位为微秒。横向按首轮时间戳对齐，极短区间保留最小可见宽度。先看 105 与 106。</text></svg>

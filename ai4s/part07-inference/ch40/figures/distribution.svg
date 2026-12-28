@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="382" viewBox="0 0 960 382" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="382" fill="#ffffff"/><title>每名成员的等待</title><desc>每名成员的等待</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="142" y="208" width="66" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="142" y="183" width="66" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="142" y="158" width="66" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="142" y="133" width="66" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="142" y="108" width="66" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="175" y="263" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">A0</text>
+<text x="175" y="94" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">5</text>
+<rect x="240" y="208" width="66" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="240" y="183" width="66" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="240" y="158" width="66" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="240" y="133" width="66" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="240" y="108" width="66" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="240" y="83" width="66" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="240" y="58" width="66" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="273" y="263" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">A1</text>
+<text x="273" y="44" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">7</text>
+<text x="371" y="263" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">B0</text>
+<text x="371" y="219" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">0</text>
+<text x="469" y="263" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">M0</text>
+<text x="469" y="219" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">0</text>
+<rect x="534" y="208" width="66" height="22" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="534" y="183" width="66" height="22" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="534" y="158" width="66" height="22" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="534" y="133" width="66" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="534" y="108" width="66" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="534" y="83" width="66" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="534" y="58" width="66" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="567" y="263" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">M1</text>
+<text x="567" y="44" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">7</text>
+<rect x="632" y="208" width="66" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="632" y="183" width="66" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="665" y="263" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">D0</text>
+<text x="665" y="169" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">2</text>
+<rect x="730" y="208" width="66" height="22" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="730" y="183" width="66" height="22" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="730" y="158" width="66" height="22" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="730" y="133" width="66" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="730" y="108" width="66" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="763" y="263" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">F0</text>
+<text x="763" y="94" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">5</text>
+<text x="861" y="263" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">G0</text>
+<text x="861" y="219" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">0</text>
+<rect x="202" y="288" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="230" y="303" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">首次前</text>
+<rect x="555" y="288" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="583" y="303" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">后续步骤前</text>
+<path d="M28 328 L932 328" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="360" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">等待优先策略。按成员编号对齐，不能用两张各自排过序的表相减。</text></svg>

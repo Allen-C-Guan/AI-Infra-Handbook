@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="535" viewBox="0 0 960 535" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="535" fill="#ffffff"/><title>沿行乘，最后按列加</title><desc>沿行乘，最后按列加</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="99.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">指令</text>
+<rect x="23" y="57" width="153" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="99.5" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="23" y="116" width="153" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="99.5" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="23" y="175" width="153" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="99.5" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="23" y="234" width="153" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="99.5" y="263.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="23" y="293" width="153" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="99.5" y="322.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">4</text>
+<rect x="23" y="352" width="153" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="99.5" y="381.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">5</text>
+<rect x="23" y="411" width="153" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="99.5" y="440.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">合计</text>
+<text x="304.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">角表非零</text>
+<rect x="183" y="57" width="243" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="304.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="183" y="116" width="243" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="304.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="183" y="175" width="243" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="304.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="183" y="234" width="243" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="304.5" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="183" y="293" width="243" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="304.5" y="322.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">6</text>
+<rect x="183" y="352" width="243" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="304.5" y="381.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">11</text>
+<rect x="183" y="411" width="243" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="304.5" y="440.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">27</text>
+<text x="554.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">副本连接</text>
+<rect x="433" y="57" width="243" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="554.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">4</text>
+<rect x="433" y="116" width="243" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="554.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">6</text>
+<rect x="433" y="175" width="243" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="554.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">6</text>
+<rect x="433" y="234" width="243" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="554.5" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">4</text>
+<rect x="433" y="293" width="243" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="554.5" y="322.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="433" y="352" width="243" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="554.5" y="381.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="433" y="411" width="243" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="554.5" y="440.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">24</text>
+<text x="806.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">贡献数</text>
+<rect x="683" y="57" width="248" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="807.0" y="86.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">4</text>
+<rect x="683" y="116" width="248" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="807.0" y="145.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">18</text>
+<rect x="683" y="175" width="248" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="807.0" y="204.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">18</text>
+<rect x="683" y="234" width="248" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="807.0" y="263.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">12</text>
+<rect x="683" y="293" width="248" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="807.0" y="322.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">12</text>
+<rect x="683" y="352" width="248" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="807.0" y="381.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">22</text>
+<rect x="683" y="411" width="248" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="807.0" y="440.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">86</text>
+<path d="M28 481 L932 481" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="513" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第 5 行有 11 种角组合，却只有两种副本连接。各行的权重不能跨指令相乘。</text></svg>

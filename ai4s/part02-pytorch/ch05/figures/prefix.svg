@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="378" viewBox="0 0 960 378" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="378" fill="#ffffff"/><title>两组偏移</title><desc>两组偏移</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="26" y="94" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">浮标</text>
+<text x="203" y="48" fill="#647C86" text-anchor="middle" font-size="18" font-weight="500">0</text>
+<rect x="153" y="61" width="101" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="203.5" y="94.2" fill="#096764" text-anchor="middle" font-size="22" font-weight="600">11</text>
+<text x="313" y="48" fill="#647C86" text-anchor="middle" font-size="18" font-weight="500">1</text>
+<rect x="263" y="61" width="101" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="313.5" y="94.2" fill="#096764" text-anchor="middle" font-size="22" font-weight="600">13</text>
+<text x="423" y="48" fill="#647C86" text-anchor="middle" font-size="18" font-weight="500">2</text>
+<rect x="373" y="61" width="101" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="423.5" y="94.2" fill="#096764" text-anchor="middle" font-size="22" font-weight="600">17</text>
+<text x="533" y="48" fill="#647C86" text-anchor="middle" font-size="18" font-weight="500">3</text>
+<rect x="483" y="61" width="101" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="533.5" y="94.2" fill="#096764" text-anchor="middle" font-size="22" font-weight="600">19</text>
+<text x="643" y="48" fill="#647C86" text-anchor="middle" font-size="18" font-weight="500">4</text>
+<rect x="593" y="61" width="101" height="51" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="643.5" y="94.2" fill="#B04A21" text-anchor="middle" font-size="22" font-weight="600">31</text>
+<text x="753" y="48" fill="#647C86" text-anchor="middle" font-size="18" font-weight="500">5</text>
+<rect x="703" y="61" width="101" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="753.5" y="94.2" fill="#315C83" text-anchor="middle" font-size="22" font-weight="600">37</text>
+<text x="863" y="48" fill="#647C86" text-anchor="middle" font-size="18" font-weight="500">6</text>
+<rect x="813" y="61" width="101" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="863.5" y="94.2" fill="#315C83" text-anchor="middle" font-size="22" font-weight="600">41</text>
+<path d="M588 23 L588 131" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="26" y="209" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">网格</text>
+<text x="203" y="163" fill="#647C86" text-anchor="middle" font-size="18" font-weight="500">0</text>
+<rect x="153" y="176" width="101" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="203.5" y="209.2" fill="#096764" text-anchor="middle" font-size="22" font-weight="600">101</text>
+<text x="313" y="163" fill="#647C86" text-anchor="middle" font-size="18" font-weight="500">1</text>
+<rect x="263" y="176" width="101" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="313.5" y="209.2" fill="#096764" text-anchor="middle" font-size="22" font-weight="600">103</text>
+<text x="423" y="163" fill="#647C86" text-anchor="middle" font-size="18" font-weight="500">2</text>
+<rect x="373" y="176" width="101" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="423.5" y="209.2" fill="#096764" text-anchor="middle" font-size="22" font-weight="600">109</text>
+<text x="533" y="163" fill="#647C86" text-anchor="middle" font-size="18" font-weight="500">3</text>
+<rect x="483" y="176" width="101" height="51" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="533.5" y="209.2" fill="#B04A21" text-anchor="middle" font-size="22" font-weight="600">201</text>
+<text x="643" y="163" fill="#647C86" text-anchor="middle" font-size="18" font-weight="500">4</text>
+<rect x="593" y="176" width="101" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="643.5" y="209.2" fill="#315C83" text-anchor="middle" font-size="22" font-weight="600">203</text>
+<text x="753" y="163" fill="#647C86" text-anchor="middle" font-size="18" font-weight="500">5</text>
+<rect x="703" y="176" width="101" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="753.5" y="209.2" fill="#315C83" text-anchor="middle" font-size="22" font-weight="600">205</text>
+<text x="863" y="163" fill="#647C86" text-anchor="middle" font-size="18" font-weight="500">6</text>
+<rect x="813" y="176" width="101" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="863.5" y="209.2" fill="#315C83" text-anchor="middle" font-size="22" font-weight="600">207</text>
+<path d="M478 138 L478 246" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M643 115 L535 170" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="128" y="280" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">B 的局部列 2</text>
+<rect x="329" y="252" width="192" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="425.0" y="281.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">批内边列 7</text>
+<path d="M529 275 L576 275" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="584" y="252" width="285" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="726.5" y="281.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">源行 4  →  目标行 3</text>
+<path d="M28 324 L932 324" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="356" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">看上下两行的橙格。B 的两个局部 0，进入批后相差 1。</text></svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="384" viewBox="0 0 960 384" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="384" fill="#ffffff"/><title>从失败类型决定下一项工作</title><desc>从失败类型决定下一项工作</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="24.0" y="16" width="282.6666666666667" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="165.33333333333334" y="50.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">输入斜率或参数梯度错</text>
+<rect x="334.6666666666667" y="16" width="282.6666666666667" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="50.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">定位第一条丢失的边</text>
+<path d="M310.6666666666667 44.0 L329.6666666666667 44.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="645.3333333333334" y="16" width="282.6666666666667" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="786.6666666666667" y="50.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">反向规则与保存</text>
+<path d="M621.3333333333334 44.0 L640.3333333333334 44.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="24.0" y="94" width="282.6666666666667" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="165.33333333333334" y="128.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">立即执行通，转换失败</text>
+<rect x="334.6666666666667" y="94" width="282.6666666666667" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="128.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">保存真实 FX 重载</text>
+<path d="M310.6666666666667 122.0 L329.6666666666667 122.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="645.3333333333334" y="94" width="282.6666666666667" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="786.6666666666667" y="128.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">图前端与转换器</text>
+<path d="M621.3333333333334 122.0 L640.3333333333334 122.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="24.0" y="172" width="282.6666666666667" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="165.33333333333334" y="206.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">设备忙时很短，间隙大</text>
+<rect x="334.6666666666667" y="172" width="282.6666666666667" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="206.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">检查主机和流等待</text>
+<path d="M310.6666666666667 200.0 L329.6666666666667 200.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="645.3333333333334" y="172" width="282.6666666666667" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="786.6666666666667" y="206.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">调度与图组织</text>
+<path d="M621.3333333333334 200.0 L640.3333333333334 200.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="24.0" y="250" width="282.6666666666667" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="165.33333333333334" y="284.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">少数任务占住关键路径</text>
+<rect x="334.6666666666667" y="250" width="282.6666666666667" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="284.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">核查步幅与真实流量</text>
+<path d="M310.6666666666667 278.0 L329.6666666666667 278.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="645.3333333333334" y="250" width="282.6666666666667" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="786.6666666666667" y="284.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">再评估库或核</text>
+<path d="M621.3333333333334 278.0 L640.3333333333334 278.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="30" y="360" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每一行先锁定证据，右列是第一位接手者。实际故障可能横跨几层。</text></svg>

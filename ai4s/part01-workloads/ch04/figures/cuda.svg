@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="402" viewBox="0 0 960 402" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="402" fill="#ffffff"/><title>把同一条声明分到不同设备</title><desc>把同一条声明分到不同设备</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="338" y="17" width="284" height="53" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="480.0" y="50.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">index_add.out</text>
+<path d="M480 72 L480 94 L235 94 L235 117" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="45" y="123" width="380" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="235.0" y="154.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">CPU　有运行记录</text>
+<rect x="45" y="198" width="380" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="235.0" y="229.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">检查更新轴、α 与索引类型</text>
+<path d="M235 175 L235 194" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="45" y="273" width="380" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="235.0" y="304.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">散加或切片路径</text>
+<path d="M235 250 L235 269" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M480 72 L480 94 L706 94 L706 117" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="516" y="123" width="380" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="706.0" y="154.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">CUDA　按源码推断</text>
+<rect x="516" y="198" width="380" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="706.0" y="229.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">先看确定性与寻址条件</text>
+<path d="M706 175 L706 194" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="516" y="273" width="380" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="706.0" y="304.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">再查索引数与切片布局</text>
+<path d="M706 250 L706 269" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 348 L932 348" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="380" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">如果要求确定性，本次 CUDA 代码有提前返回的分支。不能照搬 CPU 里的子操作名称。</text></svg>

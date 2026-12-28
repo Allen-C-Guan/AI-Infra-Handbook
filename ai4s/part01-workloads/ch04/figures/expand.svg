@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="398" viewBox="0 0 960 398" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="398" fill="#ffffff"/><title>一个下标怎样服务两个通道</title><desc>一个下标怎样服务两个通道</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="113" y="61" width="108" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="167.0" y="90.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="536" y="61" width="118" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="595.0" y="90.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<path d="M227 82 L527 82" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="664" y="61" width="118" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="723.0" y="90.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<path d="M227 82 L527 82" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="816" y="87" fill="#445E6B" text-anchor="start" font-size="17" font-weight="400">0</text>
+<rect x="113" y="115" width="108" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="167.0" y="144.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="536" y="115" width="118" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="595.0" y="144.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<path d="M227 136 L527 136" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="664" y="115" width="118" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="723.0" y="144.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<path d="M227 136 L527 136" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="816" y="141" fill="#445E6B" text-anchor="start" font-size="17" font-weight="400">1</text>
+<rect x="113" y="169" width="108" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="167.0" y="198.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="536" y="169" width="118" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="595.0" y="198.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<path d="M227 190 L527 190" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="664" y="169" width="118" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="723.0" y="198.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<path d="M227 190 L527 190" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="816" y="195" fill="#445E6B" text-anchor="start" font-size="17" font-weight="400">2</text>
+<rect x="113" y="223" width="108" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="167.0" y="252.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="536" y="223" width="118" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="595.0" y="252.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<path d="M227 244 L527 244" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="664" y="223" width="118" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="723.0" y="252.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<path d="M227 244 L527 244" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="816" y="249" fill="#445E6B" text-anchor="start" font-size="17" font-weight="400">3</text>
+<rect x="113" y="277" width="108" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="167.0" y="306.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="536" y="277" width="118" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="595.0" y="306.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<path d="M227 298 L527 298" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="664" y="277" width="118" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="723.0" y="306.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<path d="M227 298 L527 298" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="816" y="303" fill="#445E6B" text-anchor="start" font-size="17" font-weight="400">4</text>
+<text x="167" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">原编号</text>
+<text x="589" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">通道 0</text>
+<text x="722" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">通道 1</text>
+<text x="830" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">偏移</text>
+<text x="375" y="43" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">步幅 (1, 0)</text>
+<path d="M28 344 L932 344" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="376" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">从第一列走到第二列，索引不增加偏移。右侧两项重复引用同一个 INT64 元素。</text></svg>

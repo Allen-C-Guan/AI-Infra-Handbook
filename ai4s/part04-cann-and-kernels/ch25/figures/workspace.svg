@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="346" viewBox="0 0 960 346" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="346" fill="#ffffff"/><title>直接程序中的两次同步与释放</title><desc>直接程序中的两次同步与释放</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="343" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">V4 前向</text>
+<text x="732" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">V4 反向</text>
+<text x="25" y="92" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">工作区</text>
+<text x="25" y="160" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">行统计两份</text>
+<text x="25" y="228" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">偏置反馈槽</text>
+<path d="M530 40 L530 260" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<rect x="171" y="59" width="330" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="336.0" y="90.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">16,778,240 B</text>
+<rect x="557" y="59" width="330" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="722.0" y="90.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">21,187,072 B</text>
+<rect x="171" y="127" width="717" height="49" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="529.5" y="158.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">最大值与分母 · 一直保留</text>
+<rect x="171" y="195" width="717" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="529.5" y="226.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">反向目标地址已由调用者单独预填</text>
+<path d="M167 271 L920 271" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 292 L932 292" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="324" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">同步后释放前向临时空间，随后才申请反向工作区。按活跃对象计数，不能重复计两次。</text></svg>

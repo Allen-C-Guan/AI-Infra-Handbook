@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="305" viewBox="0 0 960 305" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="305" fill="#ffffff"/><title>真实输出前缀之外，给每个位置都送 5</title><desc>真实输出前缀之外，给每个位置都送 5</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="161" y="23" width="88" height="39" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="205.0" y="49.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="161" y="86" width="88" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="205.0" y="117.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">−3</text>
+<path d="M205 139 L205 179" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="161" y="182" width="88" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="205.0" y="211.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">核对</text>
+<rect x="257" y="23" width="88" height="39" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="301.0" y="49.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="257" y="86" width="88" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="301.0" y="117.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">−2</text>
+<path d="M301 139 L301 179" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="257" y="182" width="88" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="301.0" y="211.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">核对</text>
+<rect x="353" y="23" width="88" height="39" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="397.0" y="49.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="353" y="86" width="88" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="397.0" y="117.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">−1</text>
+<path d="M397 139 L397 179" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="353" y="182" width="88" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="397.0" y="211.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">核对</text>
+<rect x="449" y="23" width="88" height="39" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="493.0" y="49.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<rect x="449" y="86" width="88" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="493.0" y="117.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<path d="M493 139 L493 179" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="449" y="182" width="88" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="493.0" y="211.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">核对</text>
+<rect x="545" y="23" width="88" height="39" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="589.0" y="49.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">4</text>
+<rect x="545" y="86" width="88" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="589.0" y="117.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<path d="M589 139 L589 179" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="545" y="182" width="88" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="589.0" y="211.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">零</text>
+<rect x="641" y="23" width="88" height="39" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="685.0" y="49.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<rect x="641" y="86" width="88" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="685.0" y="117.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<path d="M685 139 L685 179" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="641" y="182" width="88" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="685.0" y="211.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">零</text>
+<rect x="737" y="23" width="88" height="39" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="781.0" y="49.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">6</text>
+<rect x="737" y="86" width="88" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="781.0" y="117.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<path d="M781 139 L781 179" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="737" y="182" width="88" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="781.0" y="211.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">零</text>
+<rect x="833" y="23" width="88" height="39" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="877.0" y="49.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">7</text>
+<rect x="833" y="86" width="88" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="877.0" y="117.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<path d="M877 139 L877 179" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="833" y="182" width="88" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="877.0" y="211.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">零</text>
+<text x="22" y="50" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">行号</text>
+<text x="22" y="116" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">上游权重</text>
+<text x="22" y="212" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">坐标梯度</text>
+<path d="M540 10 L540 243" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M28 251 L932 251" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="283" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">右边四行是补位。若只给它们零权重，测试很难检出不该存在的梯度通路。</text></svg>

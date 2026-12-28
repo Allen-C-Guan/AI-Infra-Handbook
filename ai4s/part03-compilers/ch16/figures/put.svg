@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="356" viewBox="0 0 960 356" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="356" fill="#ffffff"/><title>从不同形参位置辨认底表、行号与消息</title><desc>从不同形参位置辨认底表、行号与消息</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="26" y="51" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">Python 顺序</text>
+<rect x="187" y="21" width="225" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="299.5" y="51.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">底表 b</text>
+<path d="M299 72 L299 122" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="441" y="21" width="225" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="553.5" y="51.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">消息 x</text>
+<path d="M553 72 L807 122" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="695" y="21" width="225" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="807.5" y="51.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">编号 i</text>
+<path d="M807 72 L553 122" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="26" y="157" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">index_add</text>
+<rect x="187" y="127" width="225" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="299.5" y="157.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">旧表与轴 0</text>
+<path d="M299 178 L299 228" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="441" y="127" width="225" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="553.5" y="157.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">编号 i</text>
+<path d="M553 178 L553 228" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="695" y="127" width="225" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="807.5" y="157.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">消息 x</text>
+<path d="M807 178 L807 228" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="26" y="263" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">index_put</text>
+<rect x="187" y="233" width="225" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="299.5" y="263.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">旧表</text>
+<rect x="441" y="233" width="225" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="553.5" y="263.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">列表 [i]</text>
+<rect x="695" y="233" width="225" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="807.5" y="263.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">消息 x · 累加</text>
+<path d="M28 302 L932 302" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="334" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">沿颜色跟随每一份值。行号先是第三个形参，进入通用索引写操作时已经在第二个位置。</text></svg>

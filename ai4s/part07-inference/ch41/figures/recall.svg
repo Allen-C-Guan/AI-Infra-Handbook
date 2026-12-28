@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="305" viewBox="0 0 960 305" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="305" fill="#ffffff"/><title>给旧答案接三条线</title><desc>给旧答案接三条线</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="351" y="22" width="260" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="481.0" y="52.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">旧的计算结果</text>
+<path d="M480 74 L480 96 L167 96 L167 129" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="38" y="135" width="258" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="167.0" y="165.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">还有效吗</text>
+<text x="167" y="223" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">找产生它的条件</text>
+<path d="M480 74 L480 96 L475 96 L475 129" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="346" y="135" width="258" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="475.0" y="165.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">能回收吗</text>
+<text x="475" y="223" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">找末位读者</text>
+<path d="M480 74 L480 96 L783 96 L783 129" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="654" y="135" width="258" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="783.0" y="165.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">值得留吗</text>
+<text x="783" y="223" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">看完整交付时间</text>
+<path d="M28 251 L932 251" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="283" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">三项问题由不同的证据回答。即使借用合法，也仍然可能不值得保留。</text></svg>

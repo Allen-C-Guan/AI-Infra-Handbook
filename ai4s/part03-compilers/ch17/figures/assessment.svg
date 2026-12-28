@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="362" viewBox="0 0 960 362" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="362" fill="#ffffff"/><title>让第二份请求改变决策</title><desc>让第二份请求改变决策</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="52" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">首调容量</text>
+<rect x="188.0" y="21" width="230.0" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="303.0" y="51.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">预算 800 MB</text>
+<rect x="443.0" y="21" width="230.0" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="558.0" y="51.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">输出也收费</text>
+<path d="M422.0 45.5 L438.0 45.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="698.0" y="21" width="230.0" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="813.0" y="51.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">改为 300 MB</text>
+<path d="M677.0 45.5 L693.0 45.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="24" y="123" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">旧状态</text>
+<rect x="188.0" y="92" width="230.0" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="303.0" y="122.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">同一参数组</text>
+<rect x="443.0" y="92" width="230.0" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="558.0" y="122.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">重做两步</text>
+<path d="M422.0 116.5 L438.0 116.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="698.0" y="92" width="230.0" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="813.0" y="122.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">两组学习率</text>
+<path d="M677.0 116.5 L693.0 116.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="24" y="194" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">频谱</text>
+<rect x="188.0" y="163" width="230.0" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="303.0" y="193.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">通道连续</text>
+<rect x="443.0" y="163" width="230.0" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="558.0" y="193.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">只测消费者</text>
+<path d="M422.0 187.5 L438.0 187.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="698.0" y="163" width="230.0" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="813.0" y="193.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">加入生产成本</text>
+<path d="M677.0 187.5 L693.0 187.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="24" y="265" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">路径</text>
+<rect x="188.0" y="234" width="230.0" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="303.0" y="264.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">常系数</text>
+<rect x="443.0" y="234" width="230.0" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="558.0" y="264.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">合并相同段</text>
+<path d="M422.0 258.5 L438.0 258.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="698.0" y="234" width="230.0" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="813.0" y="264.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">改为可训练</text>
+<path d="M677.0 258.5 L693.0 258.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 308 L932 308" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="340" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每次挑一行。先写当前方案生效的条件，再试最右边的变化。</text></svg>

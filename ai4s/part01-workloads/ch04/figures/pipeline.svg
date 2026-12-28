@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="300" fill="#ffffff"/><title>从一项工作到完成登记</title><desc>从一项工作到完成登记</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="24.0" y="22" width="211.75" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="129.875" y="56.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">Pipeline 分配</text>
+<rect x="254.75" y="22" width="211.75" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="360.625" y="56.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">Runner 取初值</text>
+<path d="M239.75 50.0 L249.75 50.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="485.5" y="22" width="211.75" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="591.375" y="56.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">迭代器产出</text>
+<path d="M470.5 50.0 L480.5 50.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="716.25" y="22" width="211.75" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="822.125" y="56.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">按流交付</text>
+<path d="M701.25 50.0 L711.25 50.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M827 83 L827 113 L711 113 L711 154" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="33" y="162" width="219" height="53" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="142.5" y="195.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">登记完成</text>
+<rect x="308" y="162" width="219" height="53" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="417.5" y="195.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">项目结束处理</text>
+<path d="M300 188 L259 188" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="583" y="162" width="219" height="53" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="692.5" y="195.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">输出 flush</text>
+<path d="M575 188 L534 188" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="42" y="119" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">同一工作可以先后产生很多帧</text>
+<path d="M28 246 L932 246" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="278" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">先核对写出与刷新语义，再问何时允许标记完成。评分等可选步骤只在配置启用时发生。</text></svg>

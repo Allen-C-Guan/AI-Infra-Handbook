@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="366" viewBox="0 0 960 366" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="366" fill="#ffffff"/><title>两套邻接</title><desc>两套邻接</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="220" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">入口，按直线距离找 M</text>
+<text x="716" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">出口，取最近面上的三个 M</text>
+<circle cx="220" cy="177" r="106" fill="#D6ECE6" stroke="#096764" stroke-width="2"/>
+<path d="M82 259 L350 248 L252 87 L82 259" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="82" cy="259" r="25" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="82" y="265" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">M0</text>
+<circle cx="350" cy="248" r="25" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="350" y="254" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">M1</text>
+<circle cx="252" cy="87" r="25" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="252" y="93" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">M2</text>
+<circle cx="220" cy="177" r="21" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="220" y="183" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">G</text>
+<path d="M229.04526102667975 151.5602033624632 L242.95473897332025 112.4397966375368" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M576 259 L844 248 L746 87 L576 259" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="576" cy="259" r="25" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="576" y="265" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">M0</text>
+<path d="M599.2114619364698 245.20768203774978 L690.7885380635302 190.79231796225022" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<circle cx="844" cy="248" r="25" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="844" y="254" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">M1</text>
+<path d="M820.3037890308835 235.05822323994408 L737.6962109691165 189.94177676005592" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<circle cx="746" cy="87" r="25" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="746" y="93" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">M2</text>
+<path d="M736.9547389733202 112.4397966375368 L723.0452610266798 151.5602033624632" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<circle cx="714" cy="177" r="21" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="714" y="183" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">G</text>
+<path d="M478 33 L478 291" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M28 312 L932 312" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="344" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">示意同一 G 在入口只有一个邻居，出口却读三行。实际在三维单位球面坐标上查询。</text></svg>

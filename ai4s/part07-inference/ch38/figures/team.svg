@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="315" viewBox="0 0 960 315" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="315" fill="#ffffff"/><title>先找到第一处分歧。证据指到哪一层，第一项干预就放在哪里。</title><desc>先找到第一处分歧。证据指到哪一层，第一项干预就放在哪里。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="23" y="55" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">网格数值错</text>
+<rect x="156.0" y="22" width="240.0" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="276.0" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">连接版本</text>
+<rect x="422.0" y="22" width="240.0" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="542.0" y="54.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">目的表实值</text>
+<path d="M400.0 48.0 L417.0 48.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="688.0" y="22" width="240.0" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="808.0" y="54.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">输入装入路径</text>
+<path d="M666.0 48.0 L683.0 48.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="23" y="135" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">力没有返回</text>
+<rect x="156.0" y="102" width="240.0" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="276.0" y="134.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">导数起点</text>
+<rect x="422.0" y="102" width="240.0" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="542.0" y="134.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">模式与反向节点</text>
+<path d="M400.0 128.0 L417.0 128.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="688.0" y="102" width="240.0" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="808.0" y="134.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">前向执行上下文</text>
+<path d="M666.0 128.0 L683.0 128.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="23" y="215" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">等待仍很久</text>
+<rect x="156.0" y="182" width="240.0" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="276.0" y="214.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">追到末位读者</text>
+<rect x="422.0" y="182" width="240.0" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="542.0" y="214.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">划出关键区间</text>
+<path d="M400.0 208.0 L417.0 208.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="688.0" y="182" width="240.0" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="808.0" y="214.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">核对相应分派</text>
+<path d="M666.0 208.0 L683.0 208.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 261 L932 261" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="293" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">先找到第一处分歧。证据指到哪一层，第一项干预就放在哪里。</text></svg>

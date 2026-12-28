@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="278" viewBox="0 0 960 278" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="278" fill="#ffffff"/><title>一份原值有两个使用者</title><desc>一份原值有两个使用者</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="35" y="79" width="160" height="65" rx="7" fill="#142F40" stroke="none" stroke-width="1.5"/>
+<text x="115.0" y="118.5" fill="#FFFFFF" text-anchor="middle" font-size="20" font-weight="600">原主人 u</text>
+<path d="M195 111 L243 111 L243 48 L295 48" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="304" y="14" width="160" height="68" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="384.0" y="55.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">本地读 2u</text>
+<path d="M475 48 L534 48" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="541" y="14" width="177" height="68" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="629.5" y="55.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">2 × 5 = 10</text>
+<path d="M722 48 L760 48 L760 110 L804 110" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M195 111 L243 111 L243 168 L295 168" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="304" y="134" width="160" height="68" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="384.0" y="175.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">对端读 3u</text>
+<path d="M475 168 L534 168" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="541" y="134" width="177" height="68" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="629.5" y="175.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">3 × 7 = 21</text>
+<path d="M722 168 L760 168 L760 110 L804 110" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="810" y="78" width="118" height="66" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="869.0" y="118.0" fill="#FFFFFF" text-anchor="middle" font-size="20" font-weight="600">合计 31</text>
+<path d="M28 226 L932 226" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="256" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">前向借走一个值，反向要归还的是这次使用产生的贡献。</text></svg>

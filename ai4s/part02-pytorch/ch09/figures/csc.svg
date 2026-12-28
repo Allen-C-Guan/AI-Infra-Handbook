@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="404" viewBox="0 0 960 404" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="404" fill="#ffffff"/><title>目的列与接收行</title><desc>目的列与接收行</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="208" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">原邻接　源行，目标列</text>
+<text x="119" y="72" fill="#647C86" text-anchor="middle" font-size="17" font-weight="500">0</text>
+<text x="66" y="121" fill="#647C86" text-anchor="middle" font-size="17" font-weight="500">0</text>
+<text x="179" y="72" fill="#647C86" text-anchor="middle" font-size="17" font-weight="500">1</text>
+<text x="66" y="181" fill="#647C86" text-anchor="middle" font-size="17" font-weight="500">1</text>
+<text x="239" y="72" fill="#647C86" text-anchor="middle" font-size="17" font-weight="500">2</text>
+<text x="66" y="241" fill="#647C86" text-anchor="middle" font-size="17" font-weight="500">2</text>
+<text x="299" y="72" fill="#647C86" text-anchor="middle" font-size="17" font-weight="500">3</text>
+<text x="66" y="301" fill="#647C86" text-anchor="middle" font-size="17" font-weight="500">3</text>
+<rect x="91" y="84" width="56" height="56" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="119.0" y="118.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="151" y="84" width="56" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="179.0" y="118.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">53</text>
+<rect x="211" y="84" width="56" height="56" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="239.0" y="118.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="271" y="84" width="56" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="299.0" y="118.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">61</text>
+<rect x="91" y="144" width="56" height="56" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="119.0" y="178.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="151" y="144" width="56" height="56" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="179.0" y="178.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="211" y="144" width="56" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="239.0" y="178.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">67</text>
+<rect x="271" y="144" width="56" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="299.0" y="178.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">59</text>
+<rect x="91" y="204" width="56" height="56" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="119.0" y="238.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="151" y="204" width="56" height="56" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="179.0" y="238.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="211" y="204" width="56" height="56" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="239.0" y="238.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="271" y="204" width="56" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="299.0" y="238.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">51</text>
+<rect x="91" y="264" width="56" height="56" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="119.0" y="298.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="151" y="264" width="56" height="56" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="179.0" y="298.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="211" y="264" width="56" height="56" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="239.0" y="298.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="271" y="264" width="56" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="299.0" y="298.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600"></text>
+<text x="688" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">转置后　目标行，源列</text>
+<text x="599" y="72" fill="#647C86" text-anchor="middle" font-size="17" font-weight="500">0</text>
+<text x="546" y="121" fill="#647C86" text-anchor="middle" font-size="17" font-weight="500">0</text>
+<text x="659" y="72" fill="#647C86" text-anchor="middle" font-size="17" font-weight="500">1</text>
+<text x="546" y="181" fill="#647C86" text-anchor="middle" font-size="17" font-weight="500">1</text>
+<text x="719" y="72" fill="#647C86" text-anchor="middle" font-size="17" font-weight="500">2</text>
+<text x="546" y="241" fill="#647C86" text-anchor="middle" font-size="17" font-weight="500">2</text>
+<text x="779" y="72" fill="#647C86" text-anchor="middle" font-size="17" font-weight="500">3</text>
+<text x="546" y="301" fill="#647C86" text-anchor="middle" font-size="17" font-weight="500">3</text>
+<rect x="571" y="84" width="56" height="56" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="599.0" y="118.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="631" y="84" width="56" height="56" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="659.0" y="118.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="691" y="84" width="56" height="56" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="719.0" y="118.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="751" y="84" width="56" height="56" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="779.0" y="118.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="571" y="144" width="56" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="599.0" y="178.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">53</text>
+<rect x="631" y="144" width="56" height="56" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="659.0" y="178.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="691" y="144" width="56" height="56" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="719.0" y="178.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="751" y="144" width="56" height="56" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="779.0" y="178.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="571" y="204" width="56" height="56" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="599.0" y="238.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="631" y="204" width="56" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="659.0" y="238.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">67</text>
+<rect x="691" y="204" width="56" height="56" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="719.0" y="238.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="751" y="204" width="56" height="56" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="779.0" y="238.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="571" y="264" width="56" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="599.0" y="298.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">61</text>
+<rect x="631" y="264" width="56" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="659.0" y="298.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">59</text>
+<rect x="691" y="264" width="56" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="719.0" y="298.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">51</text>
+<rect x="751" y="264" width="56" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="779.0" y="298.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600"></text>
+<path d="M358 202 L517 202" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="438" y="175" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">交换两轴</text>
+<path d="M28 350 L932 350" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="382" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">格内为边标识。目标 3 收到来自 0、1、2 的三条消息，两图的橙色区域表示同一组连接。</text></svg>

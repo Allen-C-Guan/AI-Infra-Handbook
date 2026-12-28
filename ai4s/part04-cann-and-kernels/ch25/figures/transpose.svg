@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="305" viewBox="0 0 960 305" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="305" fill="#ffffff"/><title>外层批次与头的轴位</title><desc>外层批次与头的轴位</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="212" y="26" width="132" height="54" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="278.0" y="59.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">N</text>
+<rect x="212" y="172" width="132" height="54" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="278.0" y="205.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">N</text>
+<path d="M278 86 L278 164" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="357" y="26" width="132" height="54" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="423.0" y="59.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">G</text>
+<rect x="357" y="172" width="132" height="54" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="423.0" y="205.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">G</text>
+<path d="M423 86 L423 164" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="502" y="26" width="132" height="54" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="568.0" y="59.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">I</text>
+<rect x="647" y="172" width="132" height="54" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="713.0" y="205.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">I</text>
+<path d="M568 86 L713 164" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="647" y="26" width="132" height="54" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="713.0" y="59.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">H</text>
+<rect x="502" y="172" width="132" height="54" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="568.0" y="205.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">H</text>
+<path d="M713 86 L568 164" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="792" y="26" width="132" height="54" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="858.0" y="59.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">D</text>
+<rect x="792" y="172" width="132" height="54" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="858.0" y="205.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">D</text>
+<path d="M858 86 L858 164" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="22" y="60" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">前一接口</text>
+<text x="22" y="206" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">后一接口</text>
+<path d="M28 251 L932 251" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="283" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">只有外层 N 为 1 时，后一接口才可省掉最前一维。交换中间两轴不保证连续。</text></svg>

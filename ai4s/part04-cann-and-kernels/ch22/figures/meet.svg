@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="294" viewBox="0 0 960 294" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="294" fill="#ffffff"/><title>两路必须在同一坐标相遇</title><desc>两路必须在同一坐标相遇</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="22" y="92" width="145" height="55" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="94.5" y="126.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">512 个位置</text>
+<path d="M168 119 L191 119 L191 49 L216 49" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M168 119 L191 119 L191 189 L216 189" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="222.0" y="24" width="166.33333333333334" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="305.1666666666667" y="55.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">变成 257 项</text>
+<rect x="412.33333333333337" y="24" width="166.33333333333334" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="495.50000000000006" y="55.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">混合前 16 项</text>
+<path d="M392.33333333333337 49.5 L407.33333333333337 49.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="602.6666666666667" y="24" width="166.33333333333334" height="51" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="685.8333333333334" y="55.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">恢复 512 点</text>
+<path d="M582.6666666666667 49.5 L597.6666666666667 49.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="222" y="164" width="547" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="495.5" y="196.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">局部更新　同一权重作用于全部 512 个位置</text>
+<path d="M771 49 L804 49 L804 119 L828 119" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M771 189 L804 189 L804 119 L828 119" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="834" y="92" width="99" height="55" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="883.5" y="126.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">相加</text>
+<path d="M28 240 L932 240" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="272" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两路最后都按位置和通道交付。保留几个频率只改变上方的一部分。</text></svg>

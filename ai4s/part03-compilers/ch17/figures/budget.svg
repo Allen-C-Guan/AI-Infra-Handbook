@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="380" fill="#ffffff"/><title>首调的容量判定</title><desc>首调的容量判定</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="94" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">原图</text>
+<rect x="168" y="62" width="647.0459733333333" height="42" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="276" y="90" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1552.9 MB</text>
+<text x="827.0459733333333" y="90" fill="#B04A21" text-anchor="start" font-size="17" font-weight="400">超出</text>
+<text x="28" y="163" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">提前投影</text>
+<rect x="168" y="131" width="518.992" height="42" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="276" y="159" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1245.6 MB</text>
+<text x="698.992" y="159" fill="#B04A21" text-anchor="start" font-size="17" font-weight="400">超出</text>
+<text x="28" y="232" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">八个块</text>
+<rect x="168" y="200" width="215.50357333333332" height="42" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="276" y="228" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">517.2 MB</text>
+<text x="395.5035733333333" y="228" fill="#096764" text-anchor="start" font-size="17" font-weight="400">通过</text>
+<path d="M501.3333333333333 39 L501.3333333333333 251" fill="none" stroke="#142F40" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="501.3333333333333" y="28" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">预算 800 MB</text>
+<rect x="168" y="265" width="78" height="38" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="207.0" y="289.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">1</text>
+<rect x="254" y="265" width="78" height="38" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="293.0" y="289.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">2</text>
+<rect x="340" y="265" width="78" height="38" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="379.0" y="289.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">3</text>
+<rect x="426" y="265" width="78" height="38" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="465.0" y="289.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">4</text>
+<rect x="512" y="265" width="78" height="38" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="551.0" y="289.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">5</text>
+<rect x="598" y="265" width="78" height="38" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="637.0" y="289.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">6</text>
+<rect x="684" y="265" width="78" height="38" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="723.0" y="289.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">7</text>
+<rect x="770" y="265" width="78" height="38" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="809.0" y="289.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">8</text>
+<path d="M28 326 L932 326" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="358" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">上图统一从首次图执行前计。下排每格 75000 条边，结果分批写回同一张完整输出。</text></svg>

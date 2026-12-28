@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="317" viewBox="0 0 960 317" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="317" fill="#ffffff"/><title>四个槽能承载不同数量的有效更新</title><desc>四个槽能承载不同数量的有效更新</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="22" y="88" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">阈值 0.2</text>
+<rect x="185" y="59" width="142" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="256.0" y="88.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">接收</text>
+<rect x="342" y="59" width="142" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="413.0" y="88.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">接收</text>
+<rect x="499" y="59" width="142" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="570.0" y="88.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">保持</text>
+<rect x="656" y="59" width="142" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="727.0" y="88.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">保持</text>
+<text x="865" y="89" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">2 步</text>
+<text x="22" y="150" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">阈值 0.4</text>
+<rect x="185" y="121" width="142" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="256.0" y="150.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">接收</text>
+<rect x="342" y="121" width="142" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="413.0" y="150.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">接收</text>
+<rect x="499" y="121" width="142" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="570.0" y="150.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">接收</text>
+<rect x="656" y="121" width="142" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="727.0" y="150.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">保持</text>
+<text x="865" y="151" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">3 步</text>
+<text x="22" y="212" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">阈值 0.95</text>
+<rect x="185" y="183" width="142" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="256.0" y="212.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">接收</text>
+<rect x="342" y="183" width="142" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="413.0" y="212.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">接收</text>
+<rect x="499" y="183" width="142" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="570.0" y="212.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">接收</text>
+<rect x="656" y="183" width="142" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="727.0" y="212.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">接收</text>
+<text x="865" y="213" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">4 步</text>
+<text x="256" y="33" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">槽 1</text>
+<text x="413" y="33" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">槽 2</text>
+<text x="570" y="33" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">槽 3</text>
+<text x="727" y="33" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">槽 4</text>
+<path d="M28 263 L932 263" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="295" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">有效步数占 9/12。保持状态的三个槽，不能仅凭掩码就认定其更新程序没有执行。</text></svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="519" viewBox="0 0 960 519" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="519" fill="#ffffff"/><title>按每端的常驻矩阵核算</title><desc>按每端的常驻矩阵核算</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="70" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">d</text>
+<text x="206" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">频率对</text>
+<text x="529" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">矩阵 MiB</text>
+<text x="837" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">归并输入项</text>
+<text x="65" y="91" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">1</text>
+<text x="208" y="91" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">1</text>
+<rect x="336" y="73" width="0.08984375" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="346.08984375" y="92" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">0.016</text>
+<text x="842" y="91" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">48</text>
+<text x="65" y="148" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">2</text>
+<text x="208" y="148" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">9</text>
+<rect x="336" y="130" width="0.80859375" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="346.80859375" y="149" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">0.141</text>
+<text x="842" y="148" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">432</text>
+<text x="65" y="205" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">4</text>
+<text x="208" y="205" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">49</text>
+<rect x="336" y="187" width="4.40234375" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="350.40234375" y="206" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">0.766</text>
+<text x="842" y="205" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">2,352</text>
+<text x="65" y="262" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">8</text>
+<text x="208" y="262" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">225</text>
+<rect x="336" y="244" width="20.21484375" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="366.21484375" y="263" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">3.516</text>
+<text x="842" y="262" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">10,800</text>
+<text x="65" y="319" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">16</text>
+<text x="208" y="319" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">961</text>
+<rect x="336" y="301" width="86.33984375" height="24" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="432.33984375" y="320" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">15.016</text>
+<text x="842" y="319" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">46,128</text>
+<text x="65" y="376" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">32</text>
+<text x="208" y="376" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">3969</text>
+<rect x="336" y="358" width="356.58984375" height="24" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="702.58984375" y="377" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">62.016</text>
+<text x="842" y="376" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">190,512</text>
+<text x="382" y="438" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">8 MiB</text>
+<path d="M382 284 L382 405" fill="none" stroke="#315C83" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M28 465 L932 465" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="497" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">按 FP32 实矩阵计。d 加到 16 就越过了 8 MiB，归并一列单独数实元素。</text></svg>

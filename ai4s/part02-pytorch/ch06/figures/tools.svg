@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="364" viewBox="0 0 960 364" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="364" fill="#ffffff"/><title>同一个请求两种观察</title><desc>同一个请求两种观察</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="30" y="111" width="165" height="50" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="112.5" y="142.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">函数式请求</text>
+<path d="M200 136 L285 58" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="294" y="33" width="185" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="386.5" y="64.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">模式</text>
+<path d="M484 57 L592 57" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="600" y="33" width="316" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="758.0" y="64.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">aten.index_add.default</text>
+<path d="M200 136 L285 205" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="294" y="180" width="185" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="386.5" y="211.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">CPU profiler</text>
+<path d="M481 205 L634 144" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="642" y="121" width="250" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="767.0" y="150.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">copy_</text>
+<path d="M481 205 L634 204" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="642" y="181" width="250" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="767.0" y="210.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">as_strided</text>
+<path d="M481 205 L634 264" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="642" y="241" width="250" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="767.0" y="270.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">scatter_add_</text>
+<text x="759" y="106" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">最外层</text>
+<path d="M28 310 L932 310" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="342" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">下方取 index_add 的直接子事件。采集分两次，同一份数值请求。</text></svg>

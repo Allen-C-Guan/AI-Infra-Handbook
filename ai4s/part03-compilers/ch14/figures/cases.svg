@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="358" viewBox="0 0 960 358" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="358" fill="#ffffff"/><title>把第三行单独拿出来验收</title><desc>把第三行单独拿出来验收</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="85.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">请求</text>
+<rect x="23" y="57" width="125" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="85.5" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">tail</text>
+<rect x="23" y="116" width="125" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="85.5" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">short</text>
+<rect x="23" y="175" width="125" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="85.5" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">wrong</text>
+<rect x="23" y="234" width="125" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="85.5" y="263.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">last</text>
+<text x="242.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">目的编号</text>
+<rect x="155" y="57" width="176" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="243.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">[0, 2, 2]</text>
+<rect x="155" y="116" width="176" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="243.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">[0, 2, 2]</text>
+<rect x="155" y="175" width="176" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="243.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">[0, 2, 2]</text>
+<rect x="155" y="234" width="176" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="243.0" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">[0, 2, 3]</text>
+<text x="457.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">段长</text>
+<rect x="338" y="57" width="240" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="458.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">[1, 0, 2, 0]</text>
+<rect x="338" y="116" width="240" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="458.0" y="145.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">[1, 0, 1, 0]</text>
+<rect x="338" y="175" width="240" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="458.0" y="204.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">[1, 0, 1, 1]</text>
+<rect x="338" y="234" width="240" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="458.0" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">[1, 0, 1, 1]</text>
+<text x="641.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">损失</text>
+<rect x="585" y="57" width="114" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="642.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">45</text>
+<rect x="585" y="116" width="114" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="642.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">45</text>
+<rect x="585" y="175" width="114" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="642.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">45</text>
+<rect x="585" y="234" width="114" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="642.0" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">35</text>
+<text x="817.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">最后一行梯度</text>
+<rect x="706" y="57" width="223" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="817.5" y="86.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">(4, 12)</text>
+<rect x="706" y="116" width="223" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="817.5" y="145.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">反向异常</text>
+<rect x="706" y="175" width="223" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="817.5" y="204.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">(0, 0)</text>
+<rect x="706" y="234" width="223" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="817.5" y="263.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">(−2, 4)</text>
+<path d="M28 304 L932 304" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="336" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">CPU 立即执行。固定上面三行的目的编号，只有第一份段长与投递顺序吻合。</text></svg>

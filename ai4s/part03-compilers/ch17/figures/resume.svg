@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="362" viewBox="0 0 960 362" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="362" fill="#ffffff"/><title>迁移一次 AdamW 状态</title><desc>迁移一次 AdamW 状态</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="27" y="54" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">旧权重</text>
+<rect x="169" y="24" width="173" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="255.5" y="54.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">列 0 至 47</text>
+<path d="M351 48 L397 48" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="402" y="24" width="165" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="484.5" y="54.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0 至 15</text>
+<rect x="580" y="24" width="165" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="662.5" y="54.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">16 至 31</text>
+<rect x="758" y="24" width="165" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="840.5" y="54.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">32 至 47</text>
+<text x="27" y="122" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">一阶统计</text>
+<rect x="169" y="92" width="173" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="255.5" y="122.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">列 0 至 47</text>
+<path d="M351 116 L397 116" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="402" y="92" width="165" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="484.5" y="122.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0 至 15</text>
+<rect x="580" y="92" width="165" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="662.5" y="122.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">16 至 31</text>
+<rect x="758" y="92" width="165" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="840.5" y="122.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">32 至 47</text>
+<text x="27" y="190" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">二阶统计</text>
+<rect x="169" y="160" width="173" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="255.5" y="190.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">列 0 至 47</text>
+<path d="M351 184 L397 184" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="402" y="160" width="165" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="484.5" y="190.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0 至 15</text>
+<rect x="580" y="160" width="165" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="662.5" y="190.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">16 至 31</text>
+<rect x="758" y="160" width="165" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="840.5" y="190.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">32 至 47</text>
+<text x="27" y="258" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">步数</text>
+<rect x="169" y="228" width="173" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="255.5" y="258.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">同一份步数</text>
+<path d="M351 252 L397 252" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="402" y="228" width="165" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="484.5" y="258.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">独立副本</text>
+<rect x="580" y="228" width="165" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="662.5" y="258.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">独立副本</text>
+<rect x="758" y="228" width="165" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="840.5" y="258.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">独立副本</text>
+<path d="M28 308 L932 308" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="340" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">步数要一致，但仍各有自己的存储。第一层后面的键名也要对应起来。</text></svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="458" viewBox="0 0 960 458" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="458" fill="#ffffff"/><title>损失列表为何留下这么多张量</title><desc>损失列表为何留下这么多张量</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="27" y="21" width="164" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="109.0" y="48.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">37 点</text>
+<rect x="30" y="93" width="158" height="125" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="109" y="208" fill="#315C83" text-anchor="middle" font-size="18" font-weight="500">保留关系</text>
+<path d="M109 224 L109 252" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="27" y="259" width="164" height="41" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="109.0" y="286.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">损失 0</text>
+<path d="M109 303 L482 337" fill="none" stroke="#647C86" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="211" y="21" width="164" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="293.0" y="48.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">37 点</text>
+<rect x="214" y="93" width="158" height="125" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="293" y="208" fill="#315C83" text-anchor="middle" font-size="18" font-weight="500">保留关系</text>
+<path d="M293 224 L293 252" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="211" y="259" width="164" height="41" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="293.0" y="286.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">损失 1</text>
+<path d="M293 303 L482 337" fill="none" stroke="#647C86" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="395" y="21" width="164" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="477.0" y="48.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">37 点</text>
+<rect x="398" y="93" width="158" height="125" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="477" y="208" fill="#315C83" text-anchor="middle" font-size="18" font-weight="500">保留关系</text>
+<path d="M477 224 L477 252" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="395" y="259" width="164" height="41" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="477.0" y="286.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">损失 2</text>
+<path d="M477 303 L482 337" fill="none" stroke="#647C86" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="579" y="21" width="164" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="661.0" y="48.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">37 点</text>
+<rect x="582" y="93" width="158" height="125" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="661" y="208" fill="#315C83" text-anchor="middle" font-size="18" font-weight="500">保留关系</text>
+<path d="M661 224 L661 252" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="579" y="259" width="164" height="41" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="661.0" y="286.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">损失 3</text>
+<path d="M661 303 L482 337" fill="none" stroke="#647C86" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="763" y="21" width="164" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="845.0" y="48.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">12 点</text>
+<rect x="766" y="177" width="158" height="41" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="845" y="208" fill="#315C83" text-anchor="middle" font-size="18" font-weight="500">保留关系</text>
+<path d="M845 224 L845 252" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="763" y="259" width="164" height="41" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="845.0" y="286.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">损失 4</text>
+<path d="M845 303 L482 337" fill="none" stroke="#647C86" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="329" y="342" width="307" height="42" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="482.5" y="369.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">最后统一反向</text>
+<path d="M28 404 L932 404" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="436" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">列表里是五个标量。只要还要沿它们求导，背后的依赖就仍可能持有存储。</text></svg>

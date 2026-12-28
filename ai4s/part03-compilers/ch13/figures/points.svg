@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="325" viewBox="0 0 960 325" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="325" fill="#ffffff"/><title>逐点求导看到的批长</title><desc>逐点求导看到的批长</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="21" y="87" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">全长后选择</text>
+<rect x="196" y="53" width="96" height="51" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="244.0" y="85.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">−1</text>
+<text x="244" y="129" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">点 0</text>
+<rect x="298" y="53" width="96" height="51" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="346.0" y="85.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<text x="346" y="129" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">点 1</text>
+<rect x="400" y="53" width="96" height="51" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="448.0" y="85.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<text x="448" y="129" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">点 2</text>
+<rect x="502" y="53" width="96" height="51" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="550.0" y="85.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<text x="550" y="129" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">点 3</text>
+<path d="M608 78 L671 78" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="675" y="53" width="246" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="798.0" y="85.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">(30.25 + 30.25) / 2</text>
+<text x="21" y="201" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">紧凑后求导</text>
+<rect x="196" y="167" width="96" height="51" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="244.0" y="199.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">−1</text>
+<text x="244" y="243" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">点 0</text>
+<rect x="298" y="167" width="96" height="51" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="346.0" y="199.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<text x="346" y="243" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">点 2</text>
+<path d="M608 192 L671 192" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="675" y="167" width="246" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="798.0" y="199.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">(30.25 + 30.25) / 2</text>
+<text x="386" y="27" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">送给逐点变换的坐标</text>
+<path d="M28 271 L932 271" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="303" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">绿色坐标贡献损失。两次交付相同，但左边进入逐点求导的批长分别为 4 和 2。</text></svg>

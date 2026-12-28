@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="322" viewBox="0 0 960 322" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="322" fill="#ffffff"/><title>三个时点</title><desc>三个时点</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="56" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">计算</text>
+<rect x="143" y="25" width="229" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="257.5" y="55.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">产生候选</text>
+<path d="M377 50 L377 88" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="28" y="120" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">状态</text>
+<rect x="377" y="89" width="151" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="452.5" y="119.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">认可后继</text>
+<path d="M533 114 L533 152" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="28" y="184" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">交付</text>
+<rect x="533" y="153" width="307" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="686.5" y="183.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">接收方确认</text>
+<path d="M143 223 L913 223" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="830" y="250" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="500">最后读者结束后可写</text>
+<path d="M28 268 L932 268" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="300" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">三条线可以分开。程序返回时，沿下方两条线再各走一次。</text></svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="240" fill="#ffffff"/><title>删除一个频率</title><desc>删除一个频率</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="95.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">恢复位置</text>
+<rect x="23" y="57" width="145" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="95.5" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="23" y="116" width="145" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="95.5" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<text x="329.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">原来的四份贡献</text>
+<rect x="175" y="57" width="309" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="329.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1，−i，−1，i</text>
+<rect x="175" y="116" width="309" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="329.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1，1，1，1</text>
+<text x="613.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">去掉第 1 份后求和</text>
+<rect x="491" y="57" width="245" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="613.5" y="86.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">i</text>
+<rect x="491" y="116" width="245" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="613.5" y="145.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<text x="836.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">除以四</text>
+<rect x="743" y="57" width="187" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="836.5" y="86.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">0.25i</text>
+<rect x="743" y="116" width="187" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="836.5" y="145.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">0.75</text>
+<path d="M28 186 L932 186" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="218" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">编号从 0 开始。删掉同一份，既可能少算实部，也可能破坏原先的相互抵消。</text></svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="299" viewBox="0 0 960 299" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="299" fill="#ffffff"/><title>谁的下标被省掉</title><desc>谁的下标被省掉</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="110.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">加性项</text>
+<rect x="23" y="57" width="175" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="110.5" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">第一份</text>
+<rect x="23" y="116" width="175" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="110.5" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">第二份</text>
+<rect x="23" y="175" width="175" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="110.5" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">相遇位置</text>
+<text x="273.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">批次</text>
+<rect x="205" y="57" width="137" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="273.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">n</text>
+<rect x="205" y="116" width="137" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="273.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">n</text>
+<rect x="205" y="175" width="137" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="273.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">n</text>
+<text x="426.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">固定端</text>
+<rect x="349" y="57" width="156" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="427.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">g</text>
+<rect x="349" y="116" width="156" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="427.0" y="145.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="349" y="175" width="156" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="427.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">g</text>
+<text x="579.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">头</text>
+<rect x="512" y="57" width="135" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="579.5" y="86.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="512" y="116" width="135" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="579.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">h</text>
+<rect x="512" y="175" width="135" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="579.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">h</text>
+<text x="722.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">查询</text>
+<rect x="654" y="57" width="137" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="722.5" y="86.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="654" y="116" width="137" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="722.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">i</text>
+<rect x="654" y="175" width="137" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="722.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">i</text>
+<text x="862.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">键</text>
+<rect x="798" y="57" width="130" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="863.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">j</text>
+<rect x="798" y="116" width="130" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="863.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">j</text>
+<rect x="798" y="175" width="130" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="863.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">j</text>
+<path d="M28 245 L932 245" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="277" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两个输入各自共享不同的轴。只要保留这两份描述，后端可以分别寻址。</text></svg>

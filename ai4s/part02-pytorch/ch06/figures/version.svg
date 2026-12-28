@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="318" viewBox="0 0 960 318" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="318" fill="#ffffff"/><title>地址仍然可读，版本却改变了</title><desc>地址仍然可读，版本却改变了</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="21" y="59" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">没有覆盖</text>
+<rect x="153.0" y="28" width="240.66666666666666" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="273.3333333333333" y="57.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">保留版本 0</text>
+<rect x="421.66666666666663" y="28" width="240.66666666666666" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="542.0" y="57.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">没有写入</text>
+<path d="M396.66666666666663 51 L418.66666666666663 51" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="690.3333333333333" y="28" width="240.66666666666666" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="810.6666666666666" y="57.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">读回版本 0</text>
+<path d="M665.3333333333333 51 L687.3333333333333 51" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="21" y="140" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">原值写回</text>
+<rect x="153.0" y="109" width="240.66666666666666" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="273.3333333333333" y="138.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">保留版本 0</text>
+<rect x="421.66666666666663" y="109" width="240.66666666666666" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="542.0" y="138.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">把 2 写成 2</text>
+<path d="M396.66666666666663 132 L418.66666666666663 132" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="690.3333333333333" y="109" width="240.66666666666666" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="810.6666666666666" y="138.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">读回版本 1</text>
+<path d="M665.3333333333333 132 L687.3333333333333 132" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="21" y="221" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">提前复制</text>
+<rect x="153.0" y="190" width="240.66666666666666" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="273.3333333333333" y="219.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">保留副本</text>
+<rect x="421.66666666666663" y="190" width="240.66666666666666" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="542.0" y="219.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">改写原件</text>
+<path d="M396.66666666666663 213 L418.66666666666663 213" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="690.3333333333333" y="190" width="240.66666666666666" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="810.6666666666666" y="219.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">副本仍为 0</text>
+<path d="M665.3333333333333 213 L687.3333333333333 213" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 264 L932 264" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="296" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">这里只看需要源消息梯度的训练请求。第二条路径在解包时失败。</text></svg>

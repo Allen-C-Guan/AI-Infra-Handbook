@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="368" viewBox="0 0 960 368" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="368" fill="#ffffff"/><title>配对原件与错误配对</title><desc>配对原件与错误配对</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="33" y="25" width="125" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="95.5" y="55.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">11</text>
+<rect x="309" y="25" width="125" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="371.5" y="55.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">10</text>
+<path d="M163 49 L303 49" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="527" y="25" width="125" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="589.5" y="55.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">11</text>
+<rect x="803" y="25" width="125" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="865.5" y="55.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">10</text>
+<path d="M657 49 L797 213" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="33" y="107" width="125" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="95.5" y="137.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">110</text>
+<rect x="309" y="107" width="125" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="371.5" y="137.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">100</text>
+<path d="M163 131 L303 131" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="527" y="107" width="125" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="589.5" y="137.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">110</text>
+<rect x="803" y="107" width="125" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="865.5" y="137.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">100</text>
+<path d="M657 131 L797 131" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="33" y="189" width="125" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="95.5" y="219.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1100</text>
+<rect x="309" y="189" width="125" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="371.5" y="219.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1000</text>
+<path d="M163 213 L303 213" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="527" y="189" width="125" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="589.5" y="219.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1100</text>
+<rect x="803" y="189" width="125" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="865.5" y="219.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">1000</text>
+<path d="M657 213 L797 49" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="229" y="288" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">每对 1.1 倍</text>
+<text x="731" y="288" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">错配时出现 110 倍</text>
+<path d="M28 314 L932 314" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="346" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">时间记录一项未变，只把右边一列的对应关系倒过来。</text></svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="265" viewBox="0 0 960 265" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="265" fill="#ffffff"/><title>两种改变评估能力的方式</title><desc>两种改变评估能力的方式</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="175.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M175.0 40 L175.0 202" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="299.8" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">6</text>
+<path d="M299.8 40 L299.8 202" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="424.6" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">12</text>
+<path d="M424.6 40 L424.6 202" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="549.4" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">18</text>
+<path d="M549.4 40 L549.4 202" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="674.2" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">24</text>
+<path d="M674.2 40 L674.2 202" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="778.2" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">29</text>
+<path d="M778.2 40 L778.2 202" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="882.2" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">34</text>
+<path d="M882.2 40 L882.2 202" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="30" y="29" fill="#445E6B" text-anchor="start" font-size="16" font-weight="600">秒</text>
+<text x="26" y="73" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">工作者 1</text>
+<rect x="175.0" y="50" width="208.0" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="279.0" y="73" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">0</text>
+<rect x="424.6" y="50" width="208.0" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="528.6" y="73" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">2</text>
+<rect x="674.2" y="50" width="208.0" height="34" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="778.2" y="73" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">4</text>
+<text x="26" y="125" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">工作者 2</text>
+<rect x="299.8" y="102" width="208.0" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="403.8" y="125" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">1</text>
+<rect x="549.4" y="102" width="208.0" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="653.4" y="125" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">3</text>
+<text x="26" y="177" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">服务减半</text>
+<rect x="175.0" y="154" width="104.0" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="227.0" y="177" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">0</text>
+<rect x="299.8" y="154" width="104.0" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="351.8" y="177" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">1</text>
+<rect x="424.6" y="154" width="104.0" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="476.6" y="177" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">2</text>
+<rect x="549.4" y="154" width="104.0" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="601.4" y="177" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">3</text>
+<rect x="674.2" y="154" width="104.0" height="34" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="726.2" y="177" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">4</text>
+<path d="M28 211 L932 211" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="243" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">前两行合起来是一套两人方案。第三行为另一个单人方案，服务时间减半。</text></svg>

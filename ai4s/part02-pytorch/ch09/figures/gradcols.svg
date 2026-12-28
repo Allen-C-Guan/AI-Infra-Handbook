@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="411" viewBox="0 0 960 411" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="411" fill="#ffffff"/><title>按输入列拆第一层权重</title><desc>按输入列拆第一层权重</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="155" y="29" width="98" height="68" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="204.0" y="70.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">边 4</text>
+<path d="M204.0 105 L211 158" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="261" y="29" width="290" height="68" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="406.0" y="70.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">源 16</text>
+<path d="M406.0 105 L437 158" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="559" y="29" width="290" height="68" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="704.0" y="70.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">目标 16</text>
+<path d="M704.0 105 L732 158" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="128" y="167" width="167" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="211.5" y="196.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">边投影</text>
+<path d="M211 219 L483 278" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="326" y="167" width="223" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="437.5" y="196.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">源投影</text>
+<path d="M437 219 L483 278" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="589" y="167" width="278" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="728.0" y="196.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">目标投影 + 偏置</text>
+<path d="M728 219 L483 278" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="24" y="29" width="113" height="68" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="80.5" y="69.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">12 行</text>
+<rect x="283" y="283" width="406" height="51" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="486.0" y="315.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">逐边相加，激活，交给两位读者</text>
+<path d="M28 357 L932 357" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="389" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每个输出通道都取三段权重，反向按同样的分列归还梯度。偏置只进入目标侧。</text></svg>

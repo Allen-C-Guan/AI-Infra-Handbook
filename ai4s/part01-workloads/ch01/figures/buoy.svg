@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="307" viewBox="0 0 960 307" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="307" fill="#ffffff"/><title>缺测时消失的不止一项乘积</title><desc>缺测时消失的不止一项乘积</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="27" y="50" fill="#142F40" text-anchor="start" font-size="20" font-weight="400">观测值</text>
+<rect x="213" y="18" width="136" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="281.0" y="48.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">10</text>
+<rect x="353" y="18" width="136" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="421.0" y="48.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">16</text>
+<rect x="493" y="18" width="136" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="561.0" y="48.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">28</text>
+<path d="M643 42 L681 42" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="690" y="18" width="234" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="807.0" y="49.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">三只都有效</text>
+<text x="27" y="128" fill="#142F40" text-anchor="start" font-size="20" font-weight="400">权重</text>
+<rect x="213" y="96" width="136" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="281.0" y="126.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="353" y="96" width="136" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="421.0" y="126.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1/2</text>
+<rect x="493" y="96" width="136" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="561.0" y="126.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1/4</text>
+<path d="M643 120 L681 120" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="690" y="96" width="234" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="807.0" y="127.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">总权重 7/4</text>
+<text x="27" y="206" fill="#142F40" text-anchor="start" font-size="20" font-weight="400">缺测后的权重</text>
+<rect x="213" y="174" width="136" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="281.0" y="204.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="353" y="174" width="136" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="421.0" y="204.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">去掉</text>
+<rect x="493" y="174" width="136" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="561.0" y="204.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1/4</text>
+<path d="M643 198 L681 198" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="690" y="174" width="234" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="807.0" y="205.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">总权重 5/4</text>
+<path d="M28 251 L932 251" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="286" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">只更新分子会得到约 9.714，低于最低有效观测 10。同步更新归一化分母后得到 13.6。</text></svg>

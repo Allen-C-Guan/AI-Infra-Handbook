@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="358" viewBox="0 0 960 358" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="358" fill="#ffffff"/><title>置换在不同阶段的计数</title><desc>置换在不同阶段的计数</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="141.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">分片与步体</text>
+<rect x="23" y="57" width="237" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="141.5" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">按批 · scan</text>
+<rect x="23" y="116" width="237" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="141.5" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">按空间 · scan</text>
+<rect x="23" y="175" width="237" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="141.5" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">按空间 · 四步</text>
+<rect x="23" y="234" width="237" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="141.5" y="263.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">按空间 · 展开</text>
+<text x="339.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">编译前</text>
+<rect x="267" y="57" width="145" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="339.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="267" y="116" width="145" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="339.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="267" y="175" width="145" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="339.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="267" y="234" width="145" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="339.5" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<text x="494.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">优化后</text>
+<rect x="419" y="57" width="151" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="494.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="419" y="116" width="151" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="494.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="419" y="175" width="151" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="494.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">4</text>
+<rect x="419" y="234" width="151" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="494.5" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">16</text>
+<text x="665.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">局部事件</text>
+<rect x="577" y="57" width="177" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="665.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="577" y="116" width="177" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="665.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">64</text>
+<rect x="577" y="175" width="177" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="665.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">64</text>
+<rect x="577" y="234" width="177" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="665.5" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">64</text>
+<text x="846.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">会合回调</text>
+<rect x="761" y="57" width="171" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="846.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="761" y="116" width="171" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="846.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">16</text>
+<rect x="761" y="175" width="171" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="846.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">16</text>
+<rect x="761" y="234" width="171" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="846.5" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">16</text>
+<path d="M28 304 L932 304" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="336" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">前三个数字分别来自可见的 HLO、优化后文本与实际时间线。仅涉及逻辑 CPU 分片。</text></svg>

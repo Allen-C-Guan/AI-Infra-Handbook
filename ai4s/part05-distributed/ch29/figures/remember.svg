@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="339" viewBox="0 0 960 339" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="339" fill="#ffffff"/><title>站在左端读 24</title><desc>站在左端读 24</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="33" y="29" width="234" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="150.0" y="59.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">右端算出 24</text>
+<rect x="33" y="195" width="234" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="150.0" y="225.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">提前借 16、16</text>
+<rect x="353" y="195" width="251" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="478.5" y="225.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">加上本端 80 算出 24</text>
+<rect x="677" y="107" width="244" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="799.0" y="137.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">左端读 24</text>
+<path d="M275 53 L794 53 L794 100" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="495" y="39" fill="#315C83" text-anchor="middle" font-size="18" font-weight="500">第一帧完成以后再送</text>
+<path d="M277 218 L344 218" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M611 219 L794 219 L794 163" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="484" y="164" fill="#142F40" text-anchor="middle" font-size="21" font-weight="600">两条路选一条</text>
+<path d="M28 285 L932 285" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="317" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">回程沿选中的那条路走。正式输出只计一次，每次使用都要留下自己的贡献。</text></svg>

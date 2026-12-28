@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="362" viewBox="0 0 960 362" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="362" fill="#ffffff"/><title>乙，四组分担第 0 行</title><desc>乙，四组分担第 0 行</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="89" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">行内组号</text>
+<text x="342" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">取边号，每次前进 4</text>
+<text x="644" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">第 0 列局部和</text>
+<text x="842" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">归并者</text>
+<circle cx="91" cy="76" r="17" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="91" y="82" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<path d="M115 76 L167 76" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="171" y="55" width="330" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="336.0" y="82.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0，4，8，…，60</text>
+<path d="M505 76 L550 76" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="554" y="55" width="165" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="636.5" y="82.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0.15625</text>
+<path d="M724 76 L767 163" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<circle cx="91" cy="134" r="17" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="91" y="140" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<path d="M115 134 L167 134" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="171" y="113" width="330" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="336.0" y="140.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1，5，9，…，61</text>
+<path d="M505 134 L550 134" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="554" y="113" width="165" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="636.5" y="140.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0.0234375</text>
+<path d="M724 134 L767 163" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<circle cx="91" cy="192" r="17" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="91" y="198" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<path d="M115 192 L167 192" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="171" y="171" width="330" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="336.0" y="198.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2，6，10，…，62</text>
+<path d="M505 192 L550 192" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="554" y="171" width="165" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="636.5" y="198.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<path d="M724 192 L767 163" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<circle cx="91" cy="250" r="17" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="91" y="256" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<path d="M115 250 L167 250" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="171" y="229" width="330" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="336.0" y="256.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">3，7，11，…，63</text>
+<path d="M505 250 L550 250" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="554" y="229" width="165" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="636.5" y="256.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">−0.046875</text>
+<path d="M724 250 L767 163" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="775" y="136" width="159" height="54" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="854.5" y="169.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">0.1328125</text>
+<path d="M28 308 L932 308" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="340" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第 0 组最后读四个值相加。每组的第 0 列都有 16 个乘积，别漏了同步。</text></svg>

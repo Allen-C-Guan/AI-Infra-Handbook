@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="323" viewBox="0 0 960 323" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="323" fill="#ffffff"/><title>行边界</title><desc>行边界</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="33" y="56" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">矩形第 0 行</text>
+<rect x="200" y="24" width="145" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="272.5" y="53.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">甲</text>
+<rect x="350" y="24" width="145" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="422.5" y="53.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">填充</text>
+<rect x="500" y="24" width="145" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="572.5" y="53.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">填充</text>
+<text x="33" y="126" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">矩形第 1 行</text>
+<rect x="200" y="94" width="145" height="46" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="272.5" y="123.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">乙 1</text>
+<rect x="350" y="94" width="145" height="46" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="422.5" y="123.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">乙 2</text>
+<rect x="500" y="94" width="145" height="46" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="572.5" y="123.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">乙 3</text>
+<text x="33" y="196" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">拼接</text>
+<rect x="200" y="164" width="145" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="272.5" y="193.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">甲</text>
+<rect x="350" y="164" width="145" height="46" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="422.5" y="193.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">乙 1</text>
+<rect x="500" y="164" width="145" height="46" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="572.5" y="193.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">乙 2</text>
+<rect x="650" y="164" width="145" height="46" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="722.5" y="193.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">乙 3</text>
+<text x="200" y="246" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">0</text>
+<text x="350" y="246" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">1</text>
+<text x="800" y="246" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">4</text>
+<path d="M28 269 L932 269" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="301" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">最后一行只保留有效值，仍需传入 0、1、4 三个边界。</text></svg>

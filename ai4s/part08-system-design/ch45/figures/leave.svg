@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="340" fill="#ffffff"/><title>依次遮去一个进程</title><desc>依次遮去一个进程</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="37" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">全部保留</text>
+<rect x="210" y="17" width="560.2802015484822" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="780.2802015484822" y="36" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">23.5</text>
+<text x="24" y="91" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">不计 451</text>
+<rect x="210" y="71" width="569.2923681946663" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="789.2923681946663" y="90" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">23.878</text>
+<text x="24" y="145" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">不计 452</text>
+<rect x="210" y="125" width="523.8023841710703" height="24" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="743.8023841710703" y="144" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">21.97</text>
+<text x="24" y="199" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">不计 453</text>
+<rect x="210" y="179" width="582.0" height="24" rx="2" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="802.0" y="198" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">24.411</text>
+<text x="24" y="253" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">不计 454</text>
+<rect x="210" y="233" width="561.2338699766498" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="781.2338699766498" y="252" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">23.54</text>
+<path d="M28 286 L932 286" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="318" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">单位为节省百分数。这个变式只检验敏感度，正式报告仍取四份。</text></svg>

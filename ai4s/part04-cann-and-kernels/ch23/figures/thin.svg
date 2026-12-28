@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="251" viewBox="0 0 960 251" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="251" fill="#ffffff"/><title>换一次中间宽度</title><desc>换一次中间宽度</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="23" y="71" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">中间 64</text>
+<rect x="184" y="32" width="554" height="29" rx="3" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="184" y="32" width="554.0" height="29" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="750" y="54" fill="#096764" text-anchor="start" font-size="18" font-weight="600">L   2097152</text>
+<rect x="184" y="67" width="554" height="29" rx="3" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="184" y="67" width="73.578125" height="29" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="750" y="89" fill="#315C83" text-anchor="start" font-size="18" font-weight="600">R   278528</text>
+<text x="23" y="153" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">中间 8</text>
+<rect x="184" y="114" width="554" height="29" rx="3" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="184" y="114" width="137.42635658914728" height="29" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="750" y="136" fill="#096764" text-anchor="start" font-size="18" font-weight="600">L   1048576</text>
+<rect x="184" y="149" width="554" height="29" rx="3" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="184" y="149" width="554.0" height="29" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="750" y="171" fill="#315C83" text-anchor="start" font-size="18" font-weight="600">R   4227072</text>
+<path d="M28 197 L932 197" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="229" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两组都有 1024 行，上组输入输出各 16 通道，下组各 64 通道。组内按乘积数比较。</text></svg>

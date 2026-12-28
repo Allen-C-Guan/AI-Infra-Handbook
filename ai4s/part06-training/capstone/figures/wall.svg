@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="351" viewBox="0 0 960 351" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="351" fill="#ffffff"/><title>真正通过验收的四种方案</title><desc>真正通过验收的四种方案</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="29" y="71" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">逐窗</text>
+<rect x="185" y="43" width="625.1515529999999" height="22" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="819.1515529999999" y="61" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">48.089</text>
+<rect x="185" y="70" width="609.9110810000001" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="803.9110810000001" y="88" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">46.916</text>
+<text x="29" y="133" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">合并</text>
+<rect x="185" y="105" width="487.144099" height="22" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="681.144099" y="123" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">37.473</text>
+<rect x="185" y="132" width="478.65988300000004" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="672.659883" y="150" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">36.820</text>
+<text x="29" y="195" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">手工重放</text>
+<rect x="185" y="167" width="495.873235" height="22" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="689.873235" y="185" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">38.144</text>
+<rect x="185" y="194" width="501.241377" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="695.241377" y="212" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">38.557</text>
+<text x="29" y="257" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">紧凑输入</text>
+<rect x="185" y="229" width="519.166882" height="22" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="713.166882" y="247" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">39.936</text>
+<rect x="185" y="256" width="497.18457099999995" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="691.184571" y="274" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">38.245</text>
+<rect x="222" y="8" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="250" y="23" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">种子 601</text>
+<rect x="506" y="8" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="534" y="23" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">种子 602</text>
+<path d="M28 297 L932 297" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="328" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每帧 65536 列。单位毫秒，读入到两项验证同时通过。</text></svg>

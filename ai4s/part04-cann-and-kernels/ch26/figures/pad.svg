@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="428" viewBox="0 0 960 428" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="428" fill="#ffffff"/><title>连续的八次 148 字节</title><desc>连续的八次 148 字节</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="239" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">GM 紧排的有效字节</text>
+<text x="696" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">UB 右补到 160 字节</text>
+<rect x="74" y="50" width="326" height="29" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="237.0" y="70.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">消息 40 · 148 B</text>
+<path d="M414 64 L504 64" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="517" y="50" width="302" height="29" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="668.0" y="70.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">1480 → 0</text>
+<rect x="824" y="50" width="87" height="29" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="867.5" y="70.1" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">+12 B</text>
+<rect x="74" y="84" width="326" height="29" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="237.0" y="104.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">消息 41 · 148 B</text>
+<path d="M414 98 L504 98" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="517" y="84" width="302" height="29" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="668.0" y="104.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">1517 → 40</text>
+<rect x="824" y="84" width="87" height="29" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="867.5" y="104.1" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">+12 B</text>
+<rect x="74" y="118" width="326" height="29" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="237.0" y="138.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">消息 42 · 148 B</text>
+<path d="M414 132 L504 132" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="517" y="118" width="302" height="29" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="668.0" y="138.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">1554 → 80</text>
+<rect x="824" y="118" width="87" height="29" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="867.5" y="138.1" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">+12 B</text>
+<rect x="74" y="152" width="326" height="29" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="237.0" y="172.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">消息 43 · 148 B</text>
+<path d="M414 166 L504 166" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="517" y="152" width="302" height="29" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="668.0" y="172.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">1591 → 120</text>
+<rect x="824" y="152" width="87" height="29" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="867.5" y="172.1" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">+12 B</text>
+<rect x="74" y="186" width="326" height="29" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="237.0" y="206.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">消息 44 · 148 B</text>
+<path d="M414 200 L504 200" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="517" y="186" width="302" height="29" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="668.0" y="206.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">1628 → 160</text>
+<rect x="824" y="186" width="87" height="29" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="867.5" y="206.1" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">+12 B</text>
+<rect x="74" y="220" width="326" height="29" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="237.0" y="240.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">消息 45 · 148 B</text>
+<path d="M414 234 L504 234" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="517" y="220" width="302" height="29" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="668.0" y="240.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">1665 → 200</text>
+<rect x="824" y="220" width="87" height="29" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="867.5" y="240.1" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">+12 B</text>
+<rect x="74" y="254" width="326" height="29" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="237.0" y="274.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">消息 46 · 148 B</text>
+<path d="M414 268 L504 268" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="517" y="254" width="302" height="29" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="668.0" y="274.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">1702 → 240</text>
+<rect x="824" y="254" width="87" height="29" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="867.5" y="274.1" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">+12 B</text>
+<rect x="74" y="288" width="326" height="29" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="237.0" y="308.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">消息 47 · 148 B</text>
+<path d="M414 302 L504 302" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="517" y="288" width="302" height="29" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="668.0" y="308.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">1739 → 280</text>
+<rect x="824" y="288" width="87" height="29" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="867.5" y="308.1" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">+12 B</text>
+<text x="240" y="354" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">8 × 148 = 1184 B</text>
+<text x="687" y="354" fill="#315C83" text-anchor="middle" font-size="19" font-weight="500">8 × 160 = 1280 B</text>
+<path d="M28 374 L932 374" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="406" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">右表箭头前后为元素偏移，补齐的 12 B 是三个 FP32。全局下一行仍只跨过 37 项。</text></svg>

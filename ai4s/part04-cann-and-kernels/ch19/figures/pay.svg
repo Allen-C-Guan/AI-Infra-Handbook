@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="416" viewBox="0 0 960 416" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="416" fill="#ffffff"/><title>一次建表什么时候回收</title><desc>一次建表什么时候回收</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M113 307.0 L859 307.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="104" y="313.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M113 243.31578947368422 L859 243.31578947368422" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="104" y="249.31578947368422" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">500</text>
+<path d="M113 179.63157894736844 L859 179.63157894736844" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="104" y="185.63157894736844" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">1000</text>
+<path d="M113 115.94736842105263 L859 115.94736842105263" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="104" y="121.94736842105263" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">1500</text>
+<path d="M113.0 307 L113.0 313" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="113.0" y="333" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M299.5 307 L299.5 313" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="299.5" y="333" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">1</text>
+<path d="M486.0 307 L486.0 313" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="486.0" y="333" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">2</text>
+<path d="M672.5 307 L672.5 313" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="672.5" y="333" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">3</text>
+<path d="M859.0 307 L859.0 313" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="859.0" y="333" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">4</text>
+<path d="M113 65 L113 307 L859 307" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M113.0 307.0 L299.5 262.57644210526314 L486.0 218.15288421052634 L672.5 173.72932631578948 L859.0 129.30576842105265" fill="none" stroke="#647C86" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="113.0" cy="307.0" r="4" fill="#647C86" stroke="none" stroke-width="2"/>
+<circle cx="299.5" cy="262.57644210526314" r="4" fill="#647C86" stroke="none" stroke-width="2"/>
+<circle cx="486.0" cy="218.15288421052634" r="4" fill="#647C86" stroke="none" stroke-width="2"/>
+<circle cx="672.5" cy="173.72932631578948" r="4" fill="#647C86" stroke="none" stroke-width="2"/>
+<circle cx="859.0" cy="129.30576842105265" r="4" fill="#647C86" stroke="none" stroke-width="2"/>
+<rect x="157" y="17" width="20" height="15" rx="2" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="185" y="32" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">原序</text>
+<path d="M113.0 288.2386315789474 L299.5 256.37105263157895 L486.0 224.50347368421052 L672.5 192.63589473684215 L859.0 160.76831578947372" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="113.0" cy="288.2386315789474" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="299.5" cy="256.37105263157895" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="486.0" cy="224.50347368421052" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="672.5" cy="192.63589473684215" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="859.0" cy="160.76831578947372" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<rect x="374" y="17" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="402" y="32" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">建一次</text>
+<path d="M113.0 307.0 L299.5 256.37105263157895 L486.0 205.7421052631579 L672.5 155.11315789473684 L859.0 104.48421052631579" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="113.0" cy="307.0" r="4" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="299.5" cy="256.37105263157895" r="4" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="486.0" cy="205.7421052631579" r="4" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="672.5" cy="155.11315789473684" r="4" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="859.0" cy="104.48421052631579" r="4" fill="#B04A21" stroke="none" stroke-width="2"/>
+<rect x="622" y="17" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="650" y="32" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">每步建</text>
+<path d="M28 362 L932 362" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="394" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">扣除共有的端点生成。横轴为已交付次数，纵轴微秒。线段按独立测量估算，尚未复验。</text></svg>

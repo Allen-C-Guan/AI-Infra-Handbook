@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="353" viewBox="0 0 960 353" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="353" fill="#ffffff"/><title>两问界定融合范围</title><desc>两问界定融合范围</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="26" y="104" width="165" height="56" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="108.5" y="138.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">一份偏置 B</text>
+<rect x="766" y="104" width="165" height="56" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="848.5" y="138.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">一份反馈 dB</text>
+<path d="M196 132 L320 52" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="326" y="27" width="108" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="380.0" y="58.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">组 0</text>
+<path d="M441 52 L497 52" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="504" y="27" width="127" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="567.5" y="58.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">−1</text>
+<path d="M637 52 L758 132" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M196 132 L320 132" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="326" y="107" width="108" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="380.0" y="138.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">组 1</text>
+<path d="M441 132 L497 132" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="504" y="107" width="127" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="567.5" y="138.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">−3</text>
+<path d="M637 132 L758 132" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M196 132 L320 212" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="326" y="187" width="108" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="380.0" y="218.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">组 2</text>
+<path d="M440 212 L496 212" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<rect x="504" y="187" width="127" height="50" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="567.5" y="218.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">缺测 · 0</text>
+<path d="M637 212 L758 132" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="167" y="277" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">哪一步首次要写出不同的值？</text>
+<text x="778" y="277" fill="#315C83" text-anchor="middle" font-size="19" font-weight="500">谁收齐同一地址的 −4？</text>
+<path d="M28 299 L932 299" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="331" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">左边决定何时需要展开，右边决定何时完成归并。冻结偏置时，右边这条反馈可以省去。</text></svg>

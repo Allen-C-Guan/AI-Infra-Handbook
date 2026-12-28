@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="346" viewBox="0 0 960 346" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="346" fill="#ffffff"/><title>一排八行的相位</title><desc>一排八行的相位</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="197" y="41" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">行 0</text>
+<rect x="155" y="60" width="84" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="197.0" y="88.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="155" y="121" width="84" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="197.0" y="149.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">4</text>
+<rect x="155" y="182" width="84" height="43" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="197.0" y="210.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<text x="197" y="266" fill="#096764" text-anchor="middle" font-size="22" font-weight="650">5</text>
+<text x="295" y="41" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">行 1</text>
+<rect x="253" y="60" width="84" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="295.0" y="88.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">20</text>
+<rect x="253" y="121" width="84" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="295.0" y="149.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<rect x="253" y="182" width="84" height="43" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="295.0" y="210.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<text x="295" y="266" fill="#096764" text-anchor="middle" font-size="22" font-weight="650">7</text>
+<text x="393" y="41" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">行 2</text>
+<rect x="351" y="60" width="84" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="393.0" y="88.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">8</text>
+<rect x="351" y="121" width="84" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="393.0" y="149.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<rect x="351" y="182" width="84" height="43" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="393.0" y="210.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<text x="393" y="266" fill="#096764" text-anchor="middle" font-size="22" font-weight="650">6</text>
+<text x="491" y="41" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">行 3</text>
+<rect x="449" y="60" width="84" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="491.0" y="88.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">28</text>
+<rect x="449" y="121" width="84" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="491.0" y="149.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<rect x="449" y="182" width="84" height="43" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="491.0" y="210.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<text x="491" y="266" fill="#096764" text-anchor="middle" font-size="22" font-weight="650">7</text>
+<text x="589" y="41" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">行 4</text>
+<rect x="547" y="60" width="84" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="589.0" y="88.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">16</text>
+<rect x="547" y="121" width="84" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="589.0" y="149.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<rect x="547" y="182" width="84" height="43" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="589.0" y="210.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<text x="589" y="266" fill="#096764" text-anchor="middle" font-size="22" font-weight="650">7</text>
+<text x="687" y="41" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">行 5</text>
+<rect x="645" y="60" width="84" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="687.0" y="88.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">4</text>
+<rect x="645" y="121" width="84" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="687.0" y="149.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<rect x="645" y="182" width="84" height="43" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="687.0" y="210.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<text x="687" y="266" fill="#096764" text-anchor="middle" font-size="22" font-weight="650">6</text>
+<text x="785" y="41" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">行 6</text>
+<rect x="743" y="60" width="84" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="785.0" y="88.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">24</text>
+<rect x="743" y="121" width="84" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="785.0" y="149.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<rect x="743" y="182" width="84" height="43" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="785.0" y="210.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<text x="785" y="266" fill="#096764" text-anchor="middle" font-size="22" font-weight="650">7</text>
+<text x="883" y="41" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">行 7</text>
+<rect x="841" y="60" width="84" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="883.0" y="88.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">12</text>
+<rect x="841" y="121" width="84" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="883.0" y="149.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<rect x="841" y="182" width="84" height="43" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="883.0" y="210.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<text x="883" y="266" fill="#096764" text-anchor="middle" font-size="22" font-weight="650">6</text>
+<text x="29" y="88" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">偏移 B</text>
+<text x="29" y="148" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">主体</text>
+<text x="29" y="208" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">尾段</text>
+<text x="29" y="268" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">合计</text>
+<path d="M28 292 L932 292" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="324" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每走一行，起点向后移 148 B。偏移只看除以 32 的余数，八行共请求 51 个扇区。</text></svg>

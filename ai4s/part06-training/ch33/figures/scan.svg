@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="288" viewBox="0 0 960 288" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="288" fill="#ffffff"/><title>查看和收下不是同一件事</title><desc>查看和收下不是同一件事</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="27" y="53" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">逐次查看</text>
+<rect x="165" y="22" width="91" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="210.5" y="51.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="261" y="22" width="91" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="306.5" y="51.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="357" y="22" width="91" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="402.5" y="51.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="453" y="22" width="91" height="46" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="498.5" y="51.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<rect x="549" y="22" width="91" height="46" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="594.5" y="51.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<rect x="645" y="22" width="91" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="690.5" y="51.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">4</text>
+<rect x="741" y="22" width="91" height="46" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="786.5" y="51.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<rect x="837" y="22" width="91" height="46" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="882.5" y="51.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<text x="27" y="125" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">正式交付</text>
+<rect x="165" y="94" width="91" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="210.5" y="123.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="261" y="94" width="91" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="306.5" y="123.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="357" y="94" width="91" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="402.5" y="123.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="453" y="94" width="91" height="46" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="498.5" y="123.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<rect x="549" y="94" width="91" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="594.5" y="123.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">4</text>
+<rect x="645" y="94" width="91" height="46" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="690.5" y="123.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<text x="28" y="195" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">小批边数</text>
+<rect x="165" y="163" width="195" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="262.5" y="192.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">10</text>
+<rect x="365" y="163" width="195" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="462.5" y="192.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<rect x="565" y="163" width="195" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="662.5" y="192.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">7</text>
+<path d="M28 234 L932 234" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="266" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">样本 3 和 5 因为会让前一批超额，各被预看两次。最终各自只被取用一次。</text></svg>

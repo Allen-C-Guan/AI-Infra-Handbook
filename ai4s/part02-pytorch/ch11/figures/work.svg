@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="299" viewBox="0 0 960 299" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="299" fill="#ffffff"/><title>按调用数与逐成员工作量分别计数</title><desc>按调用数与逐成员工作量分别计数</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="342" y="36" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">进入右端几次</text>
+<text x="23" y="88" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">分别求解</text>
+<rect x="194" y="63" width="168.35999999999999" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="373.36" y="87" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">122</text>
+<text x="23" y="146" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">合批默认</text>
+<rect x="194" y="121" width="133.85999999999999" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="338.86" y="145" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">97</text>
+<text x="23" y="204" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">合批最坏</text>
+<rect x="194" y="179" width="142.14" height="34" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="347.14" y="203" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">103</text>
+<text x="734" y="36" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">逐成员算了几份</text>
+<rect x="586" y="63" width="168.35999999999999" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="765.36" y="87" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">122</text>
+<rect x="586" y="121" width="267.71999999999997" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="864.72" y="145" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">194</text>
+<rect x="586" y="179" width="284.28" height="34" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="881.28" y="203" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">206</text>
+<path d="M28 245 L932 245" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="277" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">默认合批少调用 25 次，多做了 72 份成员工作。两列都没有给每份工作赋予时间。</text></svg>

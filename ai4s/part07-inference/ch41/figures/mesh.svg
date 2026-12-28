@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="364" viewBox="0 0 960 364" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="364" fill="#ffffff"/><title>三条有向边</title><desc>三条有向边</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="243" y="31" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">网格 A</text>
+<path d="M117.0 238.0 L364.0 238.0" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M389.0 216.0 L389.0 115.0" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M369.3494099453469 99.89213376900904 L117.3302159711967 226.75893889885336" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<circle cx="95" cy="238" r="18" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="95" y="244" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="500">0</text>
+<text x="95" y="286" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">(0, 0)</text>
+<circle cx="389" cy="238" r="18" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="389" y="244" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="500">1</text>
+<text x="389" y="286" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">(2, 0)</text>
+<circle cx="389" cy="90" r="18" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="389" y="96" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="500">2</text>
+<text x="389" y="61" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">(2, 1)</text>
+<text x="716" y="31" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">网格 B</text>
+<path d="M590.0 238.0 L690.0 238.0" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M730.5035267241564 222.39100710765206 L844.3823559952768 107.73749192312266" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M842.3494099453469 99.89213376900904 L590.3302159711967 226.75893889885336" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<circle cx="568" cy="238" r="18" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="568" y="244" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="500">0</text>
+<text x="568" y="286" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">(0, 0)</text>
+<circle cx="715" cy="238" r="18" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="715" y="244" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="500">1</text>
+<text x="715" y="286" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">(1, 0)</text>
+<circle cx="862" cy="90" r="18" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="862" y="96" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="500">2</text>
+<text x="862" y="61" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">(2, 1)</text>
+<path d="M28 310 L932 310" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="342" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">橙色两条边都经过移动的点 1。绿色边的两个端点保持原位。</text></svg>

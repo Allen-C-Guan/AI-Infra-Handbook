@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="387" viewBox="0 0 960 387" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="387" fill="#ffffff"/><title>让格点跟随最近的网格点</title><desc>让格点跟随最近的网格点</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="236" y="30" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">各自按经度归属</text>
+<rect x="20" y="54" width="211" height="191" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="235" y="54" width="220" height="191" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<circle cx="157" cy="90" r="25" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="157" y="96" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">M0</text>
+<circle cx="261" cy="107" r="25" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="261" y="113" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">M1</text>
+<circle cx="346" cy="202" r="25" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="346" y="208" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">M2</text>
+<circle cx="206" cy="176" r="24" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="206" y="182" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">G</text>
+<path d="M191.6435347555679 150.8029385505886 L171.3564652444321 115.1970614494114" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M224.07604807471716 153.32277605171845 L242.92395192528284 129.67722394828155" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="238" y="277" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">入口远端行 26000</text>
+<text x="238" y="310" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">出口远端行 1209</text>
+<text x="709" y="30" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">格点跟随代表</text>
+<rect x="493" y="54" width="211" height="191" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="708" y="54" width="220" height="191" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<circle cx="630" cy="90" r="25" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="630" y="96" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">M0</text>
+<circle cx="734" cy="107" r="25" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="734" y="113" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">M1</text>
+<circle cx="819" cy="202" r="25" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="819" y="208" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">M2</text>
+<circle cx="679" cy="176" r="24" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="679" y="182" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">G</text>
+<path d="M664.6435347555679 150.8029385505886 L644.3564652444321 115.1970614494114" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M697.0760480747172 153.32277605171845 L715.9239519252828 129.67722394828155" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="711" y="277" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">入口远端行 18570</text>
+<text x="711" y="310" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">出口远端行 1460</text>
+<path d="M28 333 L932 333" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="365" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">箭头只画一个 G 的入口。颜色表示主人。下方两行统计整张图。</text></svg>

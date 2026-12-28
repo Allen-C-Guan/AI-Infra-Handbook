@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="375" viewBox="0 0 960 375" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="375" fill="#ffffff"/><title>加入一段没有记录的等待</title><desc>加入一段没有记录的等待</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M191.0 46 L191.0 292" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="191.0" y="36" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M260.2 46 L260.2 292" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="260.2" y="36" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">4</text>
+<path d="M398.6 46 L398.6 292" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="398.6" y="36" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">12</text>
+<path d="M537.0 46 L537.0 292" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="537.0" y="36" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">20</text>
+<path d="M675.4000000000001 46 L675.4000000000001 292" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="675.4000000000001" y="36" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">28</text>
+<path d="M727.3000000000001 46 L727.3000000000001 292" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="727.3000000000001" y="36" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">31</text>
+<path d="M796.5 46 L796.5 292" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="796.5" y="36" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">35</text>
+<path d="M883.0 46 L883.0 292" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="883.0" y="36" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">40</text>
+<text x="22" y="93" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">A 与串行段</text>
+<rect x="191.0" y="68" width="68.19999999999999" height="36" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="225.1" y="91.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">准备</text>
+<rect x="260.2" y="68" width="448.8" height="36" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="484.6" y="91.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">A</text>
+<rect x="710.0" y="68" width="16.300000000000068" height="36" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="718.1500000000001" y="91.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">1</text>
+<rect x="796.5" y="68" width="85.5" height="36" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="839.25" y="91.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">回传等</text>
+<text x="22" y="151" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">B</text>
+<rect x="260.2" y="126" width="414.2000000000001" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="467.30000000000007" y="149.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">B</text>
+<text x="22" y="209" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">区间并集</text>
+<rect x="191.0" y="184" width="535.3000000000001" height="36" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="458.65000000000003" y="207.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">31</text>
+<rect x="796.5" y="184" width="85.5" height="36" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="839.25" y="207.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">5</text>
+<text x="22" y="267" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">首尾差</text>
+<rect x="191.0" y="242" width="691.0" height="36" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="536.5" y="265.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">40</text>
+<text x="761.9" y="211" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="500">空 4</text>
+<path d="M28 320 L932 320" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="353" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">前两行累积 60 毫秒，区间并集 36 毫秒。31 到 35 的空白仍然属于用户的等待。</text></svg>

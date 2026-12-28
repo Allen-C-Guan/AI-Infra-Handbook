@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="421" viewBox="0 0 960 421" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="421" fill="#ffffff"/><title>编译版应该和谁比较</title><desc>编译版应该和谁比较</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="26" y="15" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="54" y="30" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">第一次</text>
+<rect x="238" y="15" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="266" y="30" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">第二次</text>
+<text x="932" y="30" fill="#445E6B" text-anchor="end" font-size="18" font-weight="400">完整请求 · μs</text>
+<text x="25" y="98" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">即时分块</text>
+<rect x="201" y="49" width="286.08733789779035" height="27" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="499.08733789779035" y="69" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">1,809.50</text>
+<rect x="201" y="93" width="593.0" height="27" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="806.0" y="113" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">3,750.72</text>
+<text x="25" y="203" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">局部替换并编译</text>
+<rect x="201" y="154" width="122.05866073713848" height="27" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="335.0586607371385" y="174" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">772.02</text>
+<rect x="201" y="198" width="218.83349330261925" height="27" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="431.8334933026192" y="218" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">1,384.12</text>
+<text x="25" y="308" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">即时 SDPA</text>
+<rect x="201" y="259" width="68.2767708599949" height="27" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="281.2767708599949" y="279" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">431.85</text>
+<rect x="201" y="303" width="151.21284979950516" height="27" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="364.2128497995052" y="323" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">956.42</text>
+<path d="M28 367 L932 367" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="399" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">从转换失败到三次命中局部规则，数值通过。与同轮的即时 SDPA 比，时间仍较长。</text></svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="287" viewBox="0 0 960 287" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="287" fill="#ffffff"/><title>两个包装对象，共用还是隔离</title><desc>两个包装对象，共用还是隔离</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="110" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">共用代码</text>
+<text x="215" y="38" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="177" y="81" width="76" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="215.0" y="110.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">图 0</text>
+<text x="299" y="38" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="261" y="81" width="76" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="299.0" y="110.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">图 0</text>
+<text x="383" y="38" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="345" y="81" width="76" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="383.0" y="110.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">空</text>
+<text x="467" y="38" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<rect x="429" y="81" width="76" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="467.0" y="110.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">空</text>
+<text x="551" y="38" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">4</text>
+<rect x="513" y="81" width="76" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="551.0" y="110.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">空</text>
+<text x="635" y="38" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<rect x="597" y="81" width="76" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="635.0" y="110.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">空</text>
+<text x="719" y="38" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">6</text>
+<rect x="681" y="81" width="76" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="719.0" y="110.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">空</text>
+<text x="803" y="38" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="765" y="81" width="76" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="803.0" y="110.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">空</text>
+<text x="887" y="38" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="849" y="81" width="76" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="887.0" y="110.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">图 0</text>
+<text x="24" y="194" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">分开定义</text>
+<rect x="177" y="165" width="76" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="215.0" y="194.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">图 0</text>
+<rect x="261" y="165" width="76" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="299.0" y="194.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">图 0</text>
+<rect x="345" y="165" width="76" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="383.0" y="194.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">图 1</text>
+<rect x="429" y="165" width="76" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="467.0" y="194.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">图 1</text>
+<rect x="513" y="165" width="76" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="551.0" y="194.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">图 1</text>
+<rect x="597" y="165" width="76" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="635.0" y="194.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">图 1</text>
+<rect x="681" y="165" width="76" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="719.0" y="194.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">图 1</text>
+<rect x="765" y="165" width="76" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="803.0" y="194.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">图 1</text>
+<rect x="849" y="165" width="76" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="887.0" y="194.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">图 0</text>
+<text x="24" y="39" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">输入编号</text>
+<path d="M28 233 L932 233" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="265" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">限制为一份。绿色是动态入口，蓝色是常见尺寸入口。橙色请求仍能交付，未进入记录的执行器。</text></svg>

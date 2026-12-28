@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="299" viewBox="0 0 960 299" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="299" fill="#ffffff"/><title>同一初值走一步</title><desc>同一初值走一步</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="137.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">做法</text>
+<rect x="23" y="57" width="230" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="138.0" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">完整请求</text>
+<rect x="23" y="116" width="230" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="138.0" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">切断二阶</text>
+<rect x="23" y="175" width="230" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="138.0" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">整段检查点</text>
+<text x="367.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">损失值</text>
+<rect x="260" y="57" width="216" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="368.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1.955624</text>
+<rect x="260" y="116" width="216" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="368.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1.955624</text>
+<rect x="260" y="175" width="216" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="368.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1.955624</text>
+<text x="597.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">梯度相对误差</text>
+<rect x="483" y="57" width="229" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="597.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">参照</text>
+<rect x="483" y="116" width="229" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="597.5" y="145.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">0.48541</text>
+<rect x="483" y="175" width="229" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="597.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<text x="822.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">进入容量评审</text>
+<rect x="719" y="57" width="208" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="823.0" y="86.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">是</text>
+<rect x="719" y="116" width="208" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="823.0" y="145.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">否</text>
+<rect x="719" y="175" width="208" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="823.0" y="204.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">是</text>
+<path d="M28 245 L932 245" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="277" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">损失只显示到小数点后六位。实际逐个比较 721 项梯度和更新后的参数。</text></svg>

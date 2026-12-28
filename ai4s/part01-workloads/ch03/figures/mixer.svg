@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="356" viewBox="0 0 960 356" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="356" fill="#ffffff"/><title>批量增加时，每份输入承担多少权重</title><desc>批量增加时，每份输入承担多少权重</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="21" y="72" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">b = 4</text>
+<rect x="123" y="42" width="13.1072" height="52" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="136.1072" y="42" width="209.7152" height="52" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="345.8224" y="42" width="13.1072" height="52" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="373.9296" y="74" fill="#B04A21" text-anchor="start" font-size="20" font-weight="400">3.56</text>
+<text x="21" y="184" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">b = 64</text>
+<rect x="123" y="154" width="209.7152" height="52" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="332.7152" y="154" width="209.7152" height="52" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="542.4304" y="154" width="209.7152" height="52" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="767.1456" y="186" fill="#B04A21" text-anchor="start" font-size="20" font-weight="400">21.33</text>
+<rect x="120" y="249" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="148" y="264" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">输入或输出</text>
+<rect x="360" y="249" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="388" y="264" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">整批权重只读一次</text>
+<text x="705" y="264" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">数字为 FLOP/B</text>
+<path d="M28 301 L932 301" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="334" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">条长按接口字节假设绘制。交点为 20。第二行只有共享权重的条件成立时才越过它。</text></svg>

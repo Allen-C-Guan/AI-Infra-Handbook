@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="222" viewBox="0 0 960 222" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="222" fill="#ffffff"/><title>同一编号表上的返回与再次归约</title><desc>同一编号表上的返回与再次归约</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="87" y="40" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">求能量</text>
+<rect x="191" y="6" width="202" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="292.0" y="39.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">三条消息</text>
+<rect x="719" y="6" width="221" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="829.5" y="39.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">四行求和</text>
+<path d="M403 41 L710 41" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="550" y="30" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">index_add</text>
+<text x="87" y="116" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">求力</text>
+<rect x="191" y="82" width="202" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="292.0" y="115.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">三处读数</text>
+<rect x="719" y="82" width="221" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="829.5" y="115.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">四行上游</text>
+<path d="M710 117 L403 117" fill="none" stroke="#315C83" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="550" y="106" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">index_select</text>
+<text x="87" y="192" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">训练回传</text>
+<rect x="191" y="158" width="202" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="292.0" y="191.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">三份影响</text>
+<rect x="719" y="158" width="221" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="829.5" y="191.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">归还给各行</text>
+<path d="M403 193 L710 193" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="550" y="182" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">index_add</text></svg>

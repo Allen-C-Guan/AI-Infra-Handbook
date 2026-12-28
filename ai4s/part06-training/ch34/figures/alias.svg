@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="416" viewBox="0 0 960 416" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="416" fill="#ffffff"/><title>六个张量四种起始地址</title><desc>六个张量四种起始地址</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="34" y="12" width="170" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="119.0" y="39.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">原表</text>
+<path d="M211 33 L301 33" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="308" y="12" width="164" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="390.0" y="39.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">甲 + 0</text>
+<path d="M482 33 L626 145" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="34" y="68" width="170" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="119.0" y="95.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">转置</text>
+<path d="M211 89 L301 89" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="308" y="68" width="164" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="390.0" y="95.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">甲 + 0</text>
+<path d="M482 89 L626 145" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="34" y="124" width="170" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="119.0" y="151.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">切片</text>
+<path d="M211 145 L301 145" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="308" y="124" width="164" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="390.0" y="151.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">甲 + 32</text>
+<path d="M482 145 L626 145" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="34" y="180" width="170" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="119.0" y="207.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">断开梯度</text>
+<path d="M211 201 L301 201" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="308" y="180" width="164" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="390.0" y="207.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">甲 + 32</text>
+<path d="M482 201 L626 145" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="34" y="236" width="170" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="119.0" y="263.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">隔列</text>
+<path d="M211 257 L301 257" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="308" y="236" width="164" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="390.0" y="263.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">甲 + 4</text>
+<path d="M482 257 L626 145" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="34" y="292" width="170" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="119.0" y="319.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">连续副本</text>
+<path d="M211 313 L301 313" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="308" y="292" width="164" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="390.0" y="319.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">乙 + 0</text>
+<path d="M482 313 L626 313" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="636" y="79" width="277" height="130" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="774.5" y="150.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">甲　192 B</text>
+<rect x="636" y="285" width="277" height="56" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="774.5" y="319.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">乙　24 B</text>
+<path d="M28 362 L932 362" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="394" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">首地址按字节偏移。先回到底层存储，再按同一时刻的所有权去重。</text></svg>

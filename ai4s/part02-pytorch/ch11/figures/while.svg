@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="362" viewBox="0 0 960 362" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="362" fill="#ffffff"/><title>单个携带状态对应三项循环参数</title><desc>单个携带状态对应三项循环参数</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="22" y="61" width="200" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="122.0" y="91.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">份额 a</text>
+<rect x="258" y="61" width="200" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="358.0" y="91.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">保持</text>
+<path d="M228 85 L251 85" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="494" y="61" width="200" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="594.0" y="91.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">参与单步更新</text>
+<path d="M464 85 L487 85" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="730" y="61" width="200" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="830.0" y="91.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">同一份额</text>
+<path d="M700 85 L723 85" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="22" y="132" width="200" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="122.0" y="162.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">步号 i</text>
+<rect x="258" y="132" width="200" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="358.0" y="162.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">i &lt; 16</text>
+<path d="M228 156 L251 156" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="494" y="132" width="200" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="594.0" y="162.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">增加 1</text>
+<path d="M464 156 L487 156" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="730" y="132" width="200" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="830.0" y="162.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">新步号</text>
+<path d="M700 156 L723 156" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="22" y="203" width="200" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="122.0" y="233.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">四格状态</text>
+<rect x="258" y="203" width="200" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="358.0" y="233.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">保持</text>
+<path d="M228 227 L251 227" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="494" y="203" width="200" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="594.0" y="233.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">读入旧状态</text>
+<path d="M464 227 L487 227" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="730" y="203" width="200" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="830.0" y="233.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">新状态</text>
+<path d="M700 227 L723 227" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="122" y="33" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">入口</text>
+<text x="358" y="33" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">条件检查时</text>
+<text x="594" y="33" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">主体计算</text>
+<text x="830" y="33" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">下轮入口</text>
+<path d="M832 258 L832 288 L121 288 L121 259" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M28 308 L932 308" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="340" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">条件不再满足时，交给用户的是第三项。后续表示仍可能重新排列这些位置。</text></svg>

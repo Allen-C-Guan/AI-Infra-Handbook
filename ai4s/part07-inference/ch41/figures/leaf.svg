@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="273" viewBox="0 0 960 273" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="273" fill="#ffffff"/><title>新旧求导关系</title><desc>新旧求导关系</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="45" y="30" width="186" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="138.0" y="60.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">旧的 x 和 w</text>
+<path d="M240 54 L374 54" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="381" y="30" width="177" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="469.5" y="60.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">旧值 y</text>
+<rect x="730" y="30" width="193" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="826.5" y="60.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">新叶子</text>
+<path d="M567 54 L722 54" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="646" y="39" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="500">断开</text>
+<rect x="45" y="140" width="186" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="138.0" y="170.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">本次 x 和 w</text>
+<path d="M240 164 L374 164" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="381" y="140" width="177" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="469.5" y="170.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">重新求值</text>
+<path d="M571 164 L722 164" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="730" y="140" width="193" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="826.5" y="170.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">本次的梯度</text>
+<path d="M28 219 L932 219" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="251" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">旧值仍能读，但上面一行不通向这一次的输入。</text></svg>

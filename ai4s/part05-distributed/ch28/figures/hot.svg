@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="469" viewBox="0 0 960 469" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="469" fill="#ffffff"/><title>同样多的目标，改变需要交付的入边</title><desc>同样多的目标，改变需要交付的入边</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="26" y="85" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">flat</text>
+<rect x="196" y="100.0" width="151" height="10.0" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="271" y="135" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">8</text>
+<rect x="348" y="100.0" width="151" height="10.0" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="423" y="135" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">8</text>
+<rect x="500" y="100.0" width="151" height="10.0" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="575" y="135" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">8</text>
+<rect x="652" y="100.0" width="151" height="10.0" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="727" y="135" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">8</text>
+<text x="932" y="98" fill="#315C83" text-anchor="end" font-size="19" font-weight="600">65,536</text>
+<text x="26" y="210" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">hot</text>
+<rect x="196" y="155.0" width="151" height="80.0" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="271" y="260" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">64</text>
+<rect x="348" y="225.0" width="151" height="10.0" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="423" y="260" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">8</text>
+<rect x="500" y="225.0" width="151" height="10.0" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="575" y="260" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">8</text>
+<rect x="652" y="225.0" width="151" height="10.0" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="727" y="260" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">8</text>
+<text x="932" y="223" fill="#315C83" text-anchor="end" font-size="19" font-weight="600">180,224</text>
+<text x="26" y="335" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">matched</text>
+<rect x="196" y="332.5" width="151" height="27.5" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="271" y="385" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">22</text>
+<rect x="348" y="332.5" width="151" height="27.5" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="423" y="385" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">22</text>
+<rect x="500" y="332.5" width="151" height="27.5" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="575" y="385" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">22</text>
+<rect x="652" y="332.5" width="151" height="27.5" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="727" y="385" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">22</text>
+<text x="932" y="348" fill="#315C83" text-anchor="end" font-size="19" font-weight="600">180,224</text>
+<path d="M499 16 L499 398" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M28 415 L932 415" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="447" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">一格对应 2048 个目标，柱高为每点入度。虚线是按点数均分的切口，右边列边数合计。</text></svg>

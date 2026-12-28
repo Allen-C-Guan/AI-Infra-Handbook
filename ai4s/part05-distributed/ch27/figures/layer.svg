@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="327" viewBox="0 0 960 327" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="327" fill="#ffffff"/><title>逐格计算和跨位置读取的分界</title><desc>逐格计算和跨位置读取的分界</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="82.0" y="31" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">X</text>
+<rect x="45" y="53" width="74" height="29" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="45" y="87" width="74" height="29" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="45" y="121" width="74" height="29" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="45" y="155" width="74" height="29" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="45" y="189" width="74" height="29" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="82.0" y="252" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">16 列</text>
+<text x="315.0" y="31" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">Z</text>
+<rect x="214" y="53" width="202" height="29" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="214" y="87" width="202" height="29" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="214" y="121" width="202" height="29" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="214" y="155" width="202" height="29" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="214" y="189" width="202" height="29" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="315.0" y="252" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">256 列</text>
+<text x="633.0" y="31" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">更新后的 Z</text>
+<rect x="532" y="53" width="202" height="29" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="532" y="87" width="202" height="29" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="532" y="121" width="202" height="29" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="532" y="155" width="202" height="29" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="532" y="189" width="202" height="29" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="633.0" y="252" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">256 列</text>
+<text x="877.0" y="31" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">Y</text>
+<rect x="840" y="53" width="74" height="29" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="840" y="87" width="74" height="29" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="840" y="121" width="74" height="29" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="840" y="155" width="74" height="29" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="840" y="189" width="74" height="29" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="877.0" y="252" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">16 列</text>
+<path d="M124 135 L209 135" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M740 135 L835 135" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="165" y="112" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">U</text>
+<text x="785" y="112" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">V</text>
+<path d="M421 100 L526 135" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M421 134 L526 135" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M421 168 L526 135" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="470" y="67" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">邻域</text>
+<path d="M28 273 L932 273" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="305" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每个格点共享 U 和 V。更新时，中间一行要看旧表里相邻的三行。</text></svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="341" viewBox="0 0 960 341" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="341" fill="#ffffff"/><title>把三份验收放在不同接口</title><desc>把三份验收放在不同接口</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="24.0" y="56" width="199.0" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="123.5" y="90.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">数据重排</text>
+<rect x="259.0" y="56" width="199.0" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="358.5" y="90.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">最后一遍变换</text>
+<path d="M227.0 84.0 L254.0 84.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="494.0" y="56" width="199.0" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="593.5" y="90.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">按频率混合通道</text>
+<path d="M462.0 84.0 L489.0 84.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="729.0" y="56" width="199.0" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="828.5" y="90.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">逆变换与恢复</text>
+<path d="M697.0 84.0 L724.0 84.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M113 121 L113 173" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="31" y="181" width="164" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="113.0" y="211.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">位置标记</text>
+<text x="113" y="261" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">第几格</text>
+<path d="M369 121 L369 173" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="287" y="181" width="164" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="369.0" y="211.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">逐项复数</text>
+<text x="369" y="261" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">哪个方向</text>
+<path d="M843 121 L843 173" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="761" y="181" width="164" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="843.0" y="211.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">用户输出</text>
+<text x="843" y="261" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">交给谁</text>
+<path d="M28 287 L932 287" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="319" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">即使最后一步还原了输入，频率的读者也可能拿错值。</text></svg>

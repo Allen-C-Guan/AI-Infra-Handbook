@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="400" fill="#ffffff"/><title>改变点数时的时间与空间</title><desc>改变点数时的时间与空间</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M86 293.0 L416 293.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="77" y="299.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M86 223.33333333333331 L416 223.33333333333331" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="77" y="229.33333333333331" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">5</text>
+<path d="M86 153.66666666666666 L416 153.66666666666666" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="77" y="159.66666666666666" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">10</text>
+<path d="M86 84.0 L416 84.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="77" y="90.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">15</text>
+<path d="M86.0 293 L86.0 299" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="86.0" y="319" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">40</text>
+<path d="M227.42857142857142 293 L227.42857142857142 299" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="227.42857142857142" y="319" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">160</text>
+<path d="M416.0 293 L416.0 299" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="416.0" y="319" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">320</text>
+<path d="M86 84 L86 293 L416 293" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="253" y="54" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">峰值，十万 B</text>
+<path d="M86.0 267.39276266666667 L227.42857142857142 192.75468266666667 L416.0 93.23724266666667" fill="none" stroke="#315C83" stroke-width="3.1" stroke-linejoin="round"/>
+<circle cx="86.0" cy="267.39276266666667" r="5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="227.42857142857142" cy="192.75468266666667" r="5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="416.0" cy="93.23724266666667" r="5" fill="#315C83" stroke="none" stroke-width="2"/>
+<path d="M86.0 269.25871466666666 L227.42857142857142 268.45392533333336 L416.0 268.45392533333336" fill="none" stroke="#096764" stroke-width="3.1" stroke-linejoin="round"/>
+<circle cx="86.0" cy="269.25871466666666" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="227.42857142857142" cy="268.45392533333336" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="416.0" cy="268.45392533333336" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<path d="M558 293.0 L888 293.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="549" y="299.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M558 227.6875 L888 227.6875" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="549" y="233.6875" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">5</text>
+<path d="M558 162.375 L888 162.375" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="549" y="168.375" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">10</text>
+<path d="M558 97.0625 L888 97.0625" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="549" y="103.0625" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">15</text>
+<path d="M558.0 293 L558.0 299" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="558.0" y="319" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">40</text>
+<path d="M699.4285714285714 293 L699.4285714285714 299" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="699.4285714285714" y="319" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">160</text>
+<path d="M888.0 293 L888.0 299" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="888.0" y="319" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">320</text>
+<path d="M558 84 L558 293 L888 293" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="725" y="54" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">中位数，毫秒</text>
+<path d="M558.0 269.6416375 L699.4285714285714 265.756719375 L888.0 257.61447125" fill="none" stroke="#315C83" stroke-width="3.1" stroke-linejoin="round"/>
+<circle cx="558.0" cy="269.6416375" r="5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="699.4285714285714" cy="265.756719375" r="5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="888.0" cy="257.61447125" r="5" fill="#315C83" stroke="none" stroke-width="2"/>
+<path d="M558.0 249.12254000000001 L699.4285714285714 189.266638125 L888.0 99.21402437499998" fill="none" stroke="#096764" stroke-width="3.1" stroke-linejoin="round"/>
+<circle cx="558.0" cy="249.12254000000001" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="699.4285714285714" cy="189.266638125" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="888.0" cy="99.21402437499998" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<rect x="379" y="9" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="407" y="24" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">整批</text>
+<rect x="522" y="9" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="550" y="24" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">即时 37</text>
+<path d="M28 346 L932 346" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="378" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">横轴均为输入点数。第一进程二阶任务的三次观测之间只作连线，不外推到其他模型。</text></svg>

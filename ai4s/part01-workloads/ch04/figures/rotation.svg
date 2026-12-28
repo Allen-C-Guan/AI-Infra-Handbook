@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="320" fill="#ffffff"/><title>同样四个通道，谁会随转动而改变</title><desc>同样四个通道，谁会随转动而改变</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="26" y="73" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">原排列</text>
+<rect x="168" y="41" width="215" height="53" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="275.5" y="74.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">18.502020</text>
+<path d="M391 67 L605 67" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="495" y="51" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">一起转 90 度</text>
+<rect x="613" y="41" width="215" height="53" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="720.5" y="74.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">18.502020</text>
+<text x="855" y="73" fill="#096764" text-anchor="start" font-size="20" font-weight="400">不变</text>
+<text x="26" y="201" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">跨段错位</text>
+<rect x="168" y="169" width="215" height="53" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="275.5" y="202.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">19.486528</text>
+<path d="M391 195 L605 195" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="495" y="179" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">一起转 90 度</text>
+<rect x="613" y="169" width="215" height="53" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="720.5" y="202.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">19.158359</text>
+<text x="855" y="201" fill="#B04A21" text-anchor="start" font-size="20" font-weight="400">失配</text>
+<path d="M28 266 L932 266" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="298" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">错误路径里每份输入的长度都是 4。把标量和向量第一项对调，形状检查不会失败。</text></svg>

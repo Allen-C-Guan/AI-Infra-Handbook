@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="351" viewBox="0 0 960 351" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="351" fill="#ffffff"/><title>改写后真正相遇的空间</title><desc>改写后真正相遇的空间</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="22" y="48" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">点投影</text>
+<rect x="201" y="19" width="267" height="43" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="334.5" y="46.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">51.2 MB</text>
+<text x="22" y="101" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">沿边取回</text>
+<rect x="323" y="72" width="299" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="472.5" y="99.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">307.2 MB</text>
+<text x="22" y="154" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">边上结果</text>
+<rect x="401" y="125" width="503" height="43" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="652.5" y="152.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">307.2 MB</text>
+<text x="22" y="207" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">两份临时量</text>
+<rect x="411" y="178" width="162" height="43" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="492.0" y="205.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">2 × 65536 B</text>
+<text x="22" y="260" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">另一侧点投影</text>
+<rect x="591" y="231" width="278" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="730.0" y="258.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">复用点缓冲</text>
+<path d="M28 297 L932 297" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="329" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">横向为顺序示意。第四行表示峰值处的两笔短申请，其他时段也有同类申请。</text></svg>

@@ -1,0 +1,4 @@
+# CPython 3.12, Linux. Install the CPU torch wheel first.
+torch==2.10.0
+numpy==1.26.4
+PyYAML==6.0.3

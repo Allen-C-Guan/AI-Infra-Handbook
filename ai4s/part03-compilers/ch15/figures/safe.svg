@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="326" viewBox="0 0 960 326" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="326" fill="#ffffff"/><title>把无效槽放在寻址以前处理</title><desc>把无效槽放在寻址以前处理</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="19" y="59" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">源端</text>
+<rect x="149" y="27" width="178" height="53" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="238.0" y="60.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">−1</text>
+<rect x="417" y="27" width="213" height="53" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="523.5" y="60.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">选择 0</text>
+<rect x="721" y="27" width="206" height="53" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="824.0" y="60.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">读坐标 0</text>
+<path d="M330 53 L414 53" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M634 53 L719 53" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="19" y="139" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">目的端</text>
+<rect x="149" y="107" width="178" height="53" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="238.0" y="140.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">1007</text>
+<rect x="417" y="107" width="213" height="53" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="523.5" y="140.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">选择 0</text>
+<rect x="721" y="107" width="206" height="53" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="824.0" y="140.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">读写行 0</text>
+<path d="M330 133 L414 133" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M634 133 L719 133" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="19" y="219" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">贡献</text>
+<rect x="149" y="187" width="178" height="53" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="238.0" y="220.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">计算候选</text>
+<rect x="417" y="187" width="213" height="53" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="523.5" y="220.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">选择零值</text>
+<rect x="721" y="187" width="206" height="53" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="824.0" y="220.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">行 0 不变</text>
+<path d="M330 213 L414 213" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M634 213 L719 213" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 272 L932 272" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="304" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">八个物理节点的示例。前两次选择保护地址，第三次选择才阻止无效消息改变答案。</text></svg>

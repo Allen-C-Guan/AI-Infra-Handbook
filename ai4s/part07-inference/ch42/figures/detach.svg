@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="231" viewBox="0 0 960 231" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="231" fill="#ffffff"/><title>服务承诺只回到本次提交的初态。若还要回到上游模型，左端条件也要改变。</title><desc>服务承诺只回到本次提交的初态。若还要回到上游模型，左端条件也要改变。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="56" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">时间</text>
+<rect x="173.0" y="24" width="145.6" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="245.8" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">交来初态</text>
+<rect x="323.6" y="24" width="145.6" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="396.40000000000003" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">更新 1</text>
+<rect x="474.2" y="24" width="145.6" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="547.0" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">更新 2</text>
+<rect x="624.8" y="24" width="145.6" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="697.5999999999999" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">更新 3</text>
+<rect x="775.4" y="24" width="145.6" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="848.1999999999999" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">已取反馈</text>
+<text x="28" y="122" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">图边界</text>
+<rect x="173.0" y="90" width="145.6" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="245.8" y="120.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">可建新叶子</text>
+<rect x="323.6" y="90" width="145.6" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="396.40000000000003" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">保留</text>
+<rect x="474.2" y="90" width="145.6" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="547.0" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">保留</text>
+<rect x="624.8" y="90" width="145.6" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="697.5999999999999" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">保留</text>
+<rect x="775.4" y="90" width="145.6" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="848.1999999999999" y="120.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">交出数值</text>
+<path d="M28 177 L932 177" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="209" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">服务承诺只回到本次提交的初态。若还要回到上游模型，左端条件也要改变。</text></svg>

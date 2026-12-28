@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="353" viewBox="0 0 960 353" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="353" fill="#ffffff"/><title>只有两次完整分配</title><desc>只有两次完整分配</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="27" y="52" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">逻辑读取</text>
+<rect x="206" y="22" width="713" height="54" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="562.5" y="55.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">512 × 37 个 FP32 值　　 75776 B</text>
+<text x="27" y="153" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">实际新申请</text>
+<rect x="206" y="121" width="525" height="53" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="468.5" y="154.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">buf2　　 141 × 37　　 20868 B</text>
+<rect x="756" y="121" width="163" height="53" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="837.5" y="154.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">buf3　1184 B</text>
+<text x="27" y="249" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">引用已有空间</text>
+<rect x="206" y="218" width="342" height="53" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="377.0" y="251.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">buf0　从 0 开始　140 行</text>
+<rect x="555" y="218" width="176" height="53" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="643.0" y="251.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">buf1　5180</text>
+<rect x="756" y="218" width="163" height="53" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="837.5" y="251.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">buf4　复用</text>
+<path d="M319 180 L319 212" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M647 180 L647 212" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M840 180 L840 212" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 299 L932 299" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="331" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">下排长度为示意。偏移 5180 个元素对应 20720 字节，尾部还剩 148 字节。</text></svg>

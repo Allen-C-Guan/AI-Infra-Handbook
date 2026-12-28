@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="313" viewBox="0 0 960 313" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="313" fill="#ffffff"/><title>同一个静态目的地和一份独立副本</title><desc>同一个静态目的地和一份独立副本</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="125" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">交付方式</text>
+<text x="338" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">重放一完成</text>
+<text x="591" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">重放二完成</text>
+<text x="823" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">回读第一份</text>
+<rect x="32" y="56" width="181" height="50" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="122.5" y="87.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">借用地址</text>
+<rect x="248" y="56" width="180" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="338.0" y="87.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">S 里是甲</text>
+<rect x="501" y="56" width="180" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="591.0" y="87.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">S 里是乙</text>
+<rect x="733" y="56" width="180" height="50" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="823.0" y="87.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">读 S 得到乙</text>
+<path d="M431 81 L497 81" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M684 81 L730 81" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="32" y="141" width="181" height="50" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="122.5" y="172.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">复制给自己</text>
+<rect x="248" y="141" width="180" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="338.0" y="172.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">S 里是甲</text>
+<rect x="501" y="141" width="180" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="591.0" y="172.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">S 里是乙</text>
+<rect x="733" y="141" width="180" height="50" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="823.0" y="172.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">读 C 仍得甲</text>
+<path d="M431 166 L497 166" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M337 194 L337 228 L822 228 L822 195" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="419" y="207" width="320" height="39" rx="7" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<text x="580" y="234" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">第二轮写 S 前复制到 C</text>
+<path d="M28 259 L932 259" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="291" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">S 的地址始终有效。但要跨过下一次写入保留原值，需要另外的存储。</text></svg>

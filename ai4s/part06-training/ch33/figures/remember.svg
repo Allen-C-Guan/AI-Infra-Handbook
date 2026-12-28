@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="307" viewBox="0 0 960 307" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="307" fill="#ffffff"/><title>移动切分线，权重不动</title><desc>移动切分线，权重不动</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="25" y="52" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">方案 1</text>
+<rect x="160" y="24" width="144" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="232.0" y="54.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">6 · 1/4</text>
+<rect x="309" y="24" width="144" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="381.0" y="54.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">−3 · 1/4</text>
+<rect x="458" y="24" width="144" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="530.0" y="54.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">−3 · 1/4</text>
+<rect x="607" y="24" width="144" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="679.0" y="54.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">−3 · 1/4</text>
+<path d="M306 18 L306 79" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<rect x="771" y="24" width="158" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="850.0" y="54.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">梯度 0.75</text>
+<text x="25" y="124" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">方案 2</text>
+<rect x="160" y="96" width="144" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="232.0" y="126.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">6 · 1/4</text>
+<rect x="309" y="96" width="144" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="381.0" y="126.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">−3 · 1/4</text>
+<rect x="458" y="96" width="144" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="530.0" y="126.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">−3 · 1/4</text>
+<rect x="607" y="96" width="144" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="679.0" y="126.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">−3 · 1/4</text>
+<path d="M455 90 L455 151" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<rect x="771" y="96" width="158" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="850.0" y="126.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">梯度 0.75</text>
+<text x="25" y="196" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">方案 3</text>
+<rect x="160" y="168" width="144" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="232.0" y="198.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">6 · 1/4</text>
+<rect x="309" y="168" width="144" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="381.0" y="198.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">−3 · 1/4</text>
+<rect x="458" y="168" width="144" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="530.0" y="198.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">−3 · 1/4</text>
+<rect x="607" y="168" width="144" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="679.0" y="198.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">−3 · 1/4</text>
+<path d="M604 162 L604 223" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<rect x="771" y="168" width="158" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="850.0" y="198.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">梯度 0.75</text>
+<path d="M28 253 L932 253" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="285" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">把各端的未归一梯度加回去。让分界线动，不让任何一格偷偷增加权重。</text></svg>

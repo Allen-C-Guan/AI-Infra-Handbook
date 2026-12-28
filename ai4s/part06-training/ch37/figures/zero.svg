@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="346" viewBox="0 0 960 346" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="346" fill="#ffffff"/><title>把正式起点设为零</title><desc>把正式起点设为零</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="232" y="44" fill="#142F40" text-anchor="end" font-size="18" font-weight="600">−236180 ms</text>
+<circle cx="265" cy="38" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="301" y="45" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">初始化开始</text>
+<rect x="674" y="17" width="245" height="41" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="796.5" y="43.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">窗口外</text>
+<path d="M265 40 L265 90" fill="none" stroke="#647C86" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="232" y="97" fill="#142F40" text-anchor="end" font-size="18" font-weight="600">−2 ms</text>
+<circle cx="265" cy="91" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="301" y="98" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">初始化结束</text>
+<rect x="674" y="70" width="245" height="41" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="796.5" y="96.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">窗口外</text>
+<path d="M265 93 L265 143" fill="none" stroke="#647C86" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="232" y="150" fill="#142F40" text-anchor="end" font-size="18" font-weight="600">0 ms</text>
+<circle cx="265" cy="144" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="301" y="151" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">正式计时</text>
+<rect x="674" y="123" width="245" height="41" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="796.5" y="149.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">起点</text>
+<path d="M265 146 L265 196" fill="none" stroke="#647C86" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="232" y="203" fill="#142F40" text-anchor="end" font-size="18" font-weight="600">+10441 ms</text>
+<circle cx="265" cy="197" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="301" y="204" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">初次评估开始</text>
+<rect x="674" y="176" width="245" height="41" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="796.5" y="202.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">标号 0</text>
+<path d="M265 199 L265 249" fill="none" stroke="#647C86" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="232" y="256" fill="#142F40" text-anchor="end" font-size="18" font-weight="600">+17578 ms</text>
+<circle cx="265" cy="250" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="301" y="257" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">训练区间开始</text>
+<rect x="674" y="229" width="245" height="41" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="796.5" y="255.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">标号 10240</text>
+<path d="M28 292 L932 292" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="324" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">从初始化开始到起表长 236180 毫秒。初始化区间自身短 2 毫秒。</text></svg>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="372" viewBox="0 0 960 372" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="372" fill="#ffffff"/><title>按列抽取第一组</title><desc>按列抽取第一组</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="232" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">b=0</text>
+<text x="347" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">b=1</text>
+<text x="462" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">b=2</text>
+<text x="577" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">…</text>
+<text x="692" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">b=30</text>
+<text x="807" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">b=31</text>
+<text x="36" y="78" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">a = 0</text>
+<rect x="178" y="51" width="108" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="232.0" y="78.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="293" y="51" width="108" height="42" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="347.0" y="78.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="408" y="51" width="108" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="462.0" y="78.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="523" y="51" width="108" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="577.0" y="78.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">…</text>
+<rect x="638" y="51" width="108" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="692.0" y="78.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">30</text>
+<rect x="753" y="51" width="108" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="807.0" y="78.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">31</text>
+<text x="36" y="127" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">a = 1</text>
+<rect x="178" y="100" width="108" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="232.0" y="127.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">32</text>
+<rect x="293" y="100" width="108" height="42" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="347.0" y="127.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">33</text>
+<rect x="408" y="100" width="108" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="462.0" y="127.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">34</text>
+<rect x="523" y="100" width="108" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="577.0" y="127.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">…</text>
+<rect x="638" y="100" width="108" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="692.0" y="127.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">62</text>
+<rect x="753" y="100" width="108" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="807.0" y="127.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">63</text>
+<text x="36" y="176" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">a = 2</text>
+<rect x="178" y="149" width="108" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="232.0" y="176.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">64</text>
+<rect x="293" y="149" width="108" height="42" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="347.0" y="176.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">65</text>
+<rect x="408" y="149" width="108" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="462.0" y="176.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">66</text>
+<rect x="523" y="149" width="108" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="577.0" y="176.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">…</text>
+<rect x="638" y="149" width="108" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="692.0" y="176.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">94</text>
+<rect x="753" y="149" width="108" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="807.0" y="176.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">95</text>
+<text x="36" y="225" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">a = 14</text>
+<rect x="178" y="198" width="108" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="232.0" y="225.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">448</text>
+<rect x="293" y="198" width="108" height="42" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="347.0" y="225.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">449</text>
+<rect x="408" y="198" width="108" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="462.0" y="225.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">450</text>
+<rect x="523" y="198" width="108" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="577.0" y="225.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">…</text>
+<rect x="638" y="198" width="108" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="692.0" y="225.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">478</text>
+<rect x="753" y="198" width="108" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="807.0" y="225.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">479</text>
+<text x="36" y="274" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">a = 15</text>
+<rect x="178" y="247" width="108" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="232.0" y="274.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">480</text>
+<rect x="293" y="247" width="108" height="42" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="347.0" y="274.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">481</text>
+<rect x="408" y="247" width="108" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="462.0" y="274.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">482</text>
+<rect x="523" y="247" width="108" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="577.0" y="274.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">…</text>
+<rect x="638" y="247" width="108" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="692.0" y="274.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">510</text>
+<rect x="753" y="247" width="108" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="807.0" y="274.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">511</text>
+<path d="M28 318 L932 318" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="350" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">只画五行。每条线有 32 组这样的列，每组 16 个实数，八条线共 256 组。</text></svg>

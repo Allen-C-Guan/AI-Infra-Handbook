@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="344" viewBox="0 0 960 344" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="344" fill="#ffffff"/><title>两次加载覆盖的扇区</title><desc>两次加载覆盖的扇区</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="22" y="91" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">行 0</text>
+<rect x="152" y="59" width="119" height="47" rx="0" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="212" y="45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">扇区 0</text>
+<rect x="272" y="59" width="119" height="47" rx="0" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="332" y="45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">扇区 1</text>
+<rect x="392" y="59" width="119" height="47" rx="0" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="452" y="45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">扇区 2</text>
+<rect x="512" y="59" width="119" height="47" rx="0" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="572" y="45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">扇区 3</text>
+<rect x="632" y="59" width="119" height="47" rx="0" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="692" y="45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">扇区 4</text>
+<rect x="752" y="59" width="119" height="47" rx="0" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="812" y="45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">扇区 5</text>
+<rect x="152.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="167.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="182.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="197.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="212.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="227.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="242.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="257.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="272.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="287.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="302.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="317.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="332.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="347.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="362.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="377.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="392.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="407.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="422.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="437.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="452.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="467.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="482.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="497.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="512.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="527.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="542.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="557.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="572.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="587.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="602.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="617.5" y="63" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="632.5" y="63" width="14" height="39" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="647.5" y="63" width="14" height="39" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="662.5" y="63" width="14" height="39" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="677.5" y="63" width="14" height="39" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="692.5" y="63" width="14" height="39" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<path d="M152 53 L152 112" fill="none" stroke="#142F40" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M272 53 L272 112" fill="none" stroke="#142F40" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M392 53 L392 112" fill="none" stroke="#142F40" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M512 53 L512 112" fill="none" stroke="#142F40" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M632 53 L632 112" fill="none" stroke="#142F40" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M752 53 L752 112" fill="none" stroke="#142F40" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M872 53 L872 112" fill="none" stroke="#142F40" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="906" y="89" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">4 + 1</text>
+<text x="22" y="201" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">行 1</text>
+<rect x="152" y="169" width="119" height="47" rx="0" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="212" y="155" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">扇区 4</text>
+<rect x="272" y="169" width="119" height="47" rx="0" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="332" y="155" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">扇区 5</text>
+<rect x="392" y="169" width="119" height="47" rx="0" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="452" y="155" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">扇区 6</text>
+<rect x="512" y="169" width="119" height="47" rx="0" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="572" y="155" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">扇区 7</text>
+<rect x="632" y="169" width="119" height="47" rx="0" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="692" y="155" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">扇区 8</text>
+<rect x="752" y="169" width="119" height="47" rx="0" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="812" y="155" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">扇区 9</text>
+<rect x="227.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="242.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="257.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="272.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="287.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="302.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="317.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="332.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="347.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="362.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="377.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="392.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="407.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="422.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="437.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="452.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="467.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="482.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="497.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="512.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="527.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="542.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="557.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="572.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="587.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="602.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="617.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="632.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="647.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="662.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="677.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="692.5" y="173" width="14" height="39" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="707.5" y="173" width="14" height="39" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="722.5" y="173" width="14" height="39" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="737.5" y="173" width="14" height="39" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="752.5" y="173" width="14" height="39" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="767.5" y="173" width="14" height="39" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<path d="M152 163 L152 222" fill="none" stroke="#142F40" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M272 163 L272 222" fill="none" stroke="#142F40" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M392 163 L392 222" fill="none" stroke="#142F40" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M512 163 L512 222" fill="none" stroke="#142F40" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M632 163 L632 222" fill="none" stroke="#142F40" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M752 163 L752 222" fill="none" stroke="#142F40" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M872 163 L872 222" fill="none" stroke="#142F40" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="906" y="199" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">5 + 2</text>
+<rect x="150" y="254" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="178" y="269" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">前 32 列</text>
+<rect x="365" y="254" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="393" y="269" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">后 5 列</text>
+<rect x="551" y="254" width="20" height="15" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="579" y="269" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">本条边不用</text>
+<path d="M28 290 L932 290" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="322" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第 1 行起点在扇区内偏移 20 B。两条指令都要扇区 8。</text></svg>

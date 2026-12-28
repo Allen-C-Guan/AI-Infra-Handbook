@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="309" viewBox="0 0 960 309" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="309" fill="#ffffff"/><title>墙钟与选择点</title><desc>墙钟与选择点</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="32" y="63" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">预计到达</text>
+<text x="32" y="159" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">实际执行</text>
+<text x="191" y="35" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">A</text>
+<circle cx="191" cy="64" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<path d="M191 75 L191 199" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="191" y="229" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">0</text>
+<text x="354" y="35" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">B、M</text>
+<circle cx="354" cy="64" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<path d="M354 75 L354 199" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="354" y="229" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">250</text>
+<text x="517" y="35" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">D、X</text>
+<circle cx="517" cy="64" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<path d="M517 75 L517 199" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="517" y="229" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">500</text>
+<text x="680" y="35" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">F</text>
+<circle cx="680" cy="64" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<path d="M680 75 L680 199" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="680" y="229" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">750</text>
+<text x="843" y="35" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">G</text>
+<circle cx="843" cy="64" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<path d="M843 75 L843 199" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="843" y="229" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">1000</text>
+<rect x="199.39124" y="127" width="189.432732" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="294.10760600000003" y="156.95" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">A0,A1</text>
+<rect x="405.156572" y="127" width="153.012012" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="481.662578" y="156.95" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">B0,M0</text>
+<rect x="573.927424" y="127" width="141.615052" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="644.73495" y="156.95" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">D0</text>
+<rect x="728.765036" y="127" width="154.05521199999998" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="805.792642" y="156.95" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">M1,A0</text>
+<path d="M28 255 L932 255" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="287" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">下方是首组前四批，上方到达时刻以微秒标出。前一批结束后再看新工作。</text></svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="408" viewBox="0 0 960 408" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="408" fill="#ffffff"/><title>先后顺序在两组之间反转</title><desc>先后顺序在两组之间反转</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M115 63 L115 299 L873 299" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M115.0 281.8985507246377 L873.0 281.8985507246377" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="101" y="286.8985507246377" fill="#142F40" text-anchor="end" font-size="16" font-weight="400">256</text>
+<path d="M115.0 247.69565217391306 L873.0 247.69565217391306" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="101" y="252.69565217391306" fill="#142F40" text-anchor="end" font-size="16" font-weight="400">512</text>
+<path d="M115.0 213.4927536231884 L873.0 213.4927536231884" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="101" y="218.4927536231884" fill="#142F40" text-anchor="end" font-size="16" font-weight="400">1024</text>
+<path d="M115.0 179.28985507246378 L873.0 179.28985507246378" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="101" y="184.28985507246378" fill="#142F40" text-anchor="end" font-size="16" font-weight="400">2048</text>
+<path d="M115.0 145.08695652173913 L873.0 145.08695652173913" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="101" y="150.08695652173913" fill="#142F40" text-anchor="end" font-size="16" font-weight="400">4096</text>
+<path d="M115.0 110.8840579710145 L873.0 110.8840579710145" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="101" y="115.8840579710145" fill="#142F40" text-anchor="end" font-size="16" font-weight="400">8192</text>
+<path d="M115.0 76.68115942028987 L873.0 76.68115942028987" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="101" y="81.68115942028987" fill="#142F40" text-anchor="end" font-size="16" font-weight="400">16384</text>
+<text x="129.57692307692307" y="327" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">256</text>
+<text x="275.34615384615387" y="327" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">1024</text>
+<text x="421.11538461538464" y="327" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">2048</text>
+<text x="566.8846153846155" y="327" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">4096</text>
+<text x="712.6538461538462" y="327" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">12288</text>
+<text x="858.423076923077" y="327" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">32768</text>
+<path d="M129.57692307692307 283.92493402839807 L275.34615384615387 243.02418431981246 L421.11538461538464 216.12483224031345 L566.8846153846155 185.19713607340796 L712.6538461538462 128.65315737841854 L858.423076923077 78.09214416341882" fill="none" stroke="#315C83" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="129.57692307692307" cy="283.92493402839807" r="5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="275.34615384615387" cy="243.02418431981246" r="5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="421.11538461538464" cy="216.12483224031345" r="5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="566.8846153846155" cy="185.19713607340796" r="5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="712.6538461538462" cy="128.65315737841854" r="5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="858.423076923077" cy="78.09214416341882" r="5" fill="#315C83" stroke="none" stroke-width="2"/>
+<path d="M129.57692307692307 224.85362544528894 L275.34615384615387 217.28088315171397 L421.11538461538464 209.7326545846614 L566.8846153846155 195.7516305737459 L712.6538461538462 159.3454476611201 L858.423076923077 119.08028916579971" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="129.57692307692307" cy="224.85362544528894" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="275.34615384615387" cy="217.28088315171397" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="421.11538461538464" cy="209.7326545846614" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="566.8846153846155" cy="195.7516305737459" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="712.6538461538462" cy="159.3454476611201" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="858.423076923077" cy="119.08028916579971" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<rect x="116" y="21" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="144" y="36" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">编译原图</text>
+<rect x="340" y="21" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="368" y="36" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">提前投影</text>
+<text x="731" y="34" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">单次中位 μs · 纵轴每格翻倍</text>
+<path d="M28 354 L932 354" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="386" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">横轴为六个实测边数，等间距排样本。两条连线只帮助辨认次序，不用于插值。</text></svg>

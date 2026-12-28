@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="404" viewBox="0 0 960 404" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="404" fill="#ffffff"/><title>让位后的时刻差</title><desc>让位后的时刻差</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M672 13 L672 292" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round"/>
+<text x="22" y="63" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">首位普通</text>
+<rect x="672" y="21" width="135.63452700000005" height="18" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="817.634527" y="37" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">2152.929</text>
+<rect x="672" y="45" width="130.77035999999998" height="18" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="812.77036" y="61" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">2075.720</text>
+<rect x="672" y="69" width="132.47255700000005" height="18" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="814.472557" y="85" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">2102.739</text>
+<text x="22" y="155" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">第六位</text>
+<rect x="672" y="113" width="136.51343999999995" height="18" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="818.51344" y="129" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">2166.880</text>
+<rect x="672" y="137" width="134.249913" height="18" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="816.249913" y="153" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">2130.951</text>
+<rect x="672" y="161" width="135.740367" height="18" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="817.740367" y="177" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">2154.609</text>
+<text x="22" y="247" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">求解者</text>
+<rect x="297.54633299999995" y="205" width="374.45366700000005" height="18" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="287.54633299999995" y="221" fill="#142F40" text-anchor="end" font-size="16" font-weight="600">−5943.709</text>
+<rect x="314.48533199999997" y="229" width="357.51466800000003" height="18" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="304.48533199999997" y="245" fill="#142F40" text-anchor="end" font-size="16" font-weight="600">−5674.836</text>
+<rect x="221.23046399999998" y="253" width="450.769536" height="18" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="211.23046399999998" y="269" fill="#142F40" text-anchor="end" font-size="16" font-weight="600">−7155.072</text>
+<rect x="190" y="313" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="218" y="328" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">421</text>
+<rect x="425" y="313" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="453" y="328" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">422</text>
+<rect x="660" y="313" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="688" y="328" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">423</text>
+<path d="M28 350 L932 350" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="382" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">hard 减 yield，向右表示让位后提前，单位微秒。整段是否更快需要另查。</text></svg>

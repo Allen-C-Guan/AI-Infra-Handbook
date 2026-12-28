@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="329" viewBox="0 0 960 329" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="329" fill="#ffffff"/><title>哪位用户在等最后一批</title><desc>哪位用户在等最后一批</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="80" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">固定批</text>
+<text x="157" y="61" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">A1</text>
+<path d="M194 54 L690.1696850000001 54" fill="none" stroke="#096764" stroke-width="6" stroke-linejoin="round"/>
+<circle cx="690.1696850000001" cy="54" r="8" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="704.1696850000001" y="60" fill="#096764" text-anchor="start" font-size="17" font-weight="600">4314.5</text>
+<text x="157" y="105" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">B0</text>
+<path d="M194 98 L781.4617450000001 98" fill="none" stroke="#B04A21" stroke-width="6" stroke-linejoin="round"/>
+<circle cx="781.4617450000001" cy="98" r="8" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="795.4617450000001" y="104" fill="#B04A21" text-anchor="start" font-size="17" font-weight="600">5108.4</text>
+<text x="28" y="206" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">逐步补位</text>
+<text x="157" y="187" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">A1</text>
+<path d="M194 180 L783.4649300000001 180" fill="none" stroke="#096764" stroke-width="6" stroke-linejoin="round"/>
+<circle cx="783.4649300000001" cy="180" r="8" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="797.4649300000001" y="186" fill="#096764" text-anchor="start" font-size="17" font-weight="600">5125.8</text>
+<text x="157" y="231" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">B0</text>
+<path d="M194 224 L453.44805 224" fill="none" stroke="#B04A21" stroke-width="6" stroke-linejoin="round"/>
+<circle cx="453.44805" cy="224" r="8" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="467.44805" y="230" fill="#B04A21" text-anchor="start" font-size="17" font-weight="600">2256.1</text>
+<path d="M28 275 L932 275" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="307" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">以整场开始计的确认中位时刻，单位微秒。B0 在此处没有减去到达时间。</text></svg>

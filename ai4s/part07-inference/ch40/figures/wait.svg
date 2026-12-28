@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="231" viewBox="0 0 960 231" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="231" fill="#ffffff"/><title>首次开始之前等了零格，整个过程却多等了一格。</title><desc>首次开始之前等了零格，整个过程却多等了一格。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="56" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">时刻区间</text>
+<rect x="150.0" y="24" width="150.2" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="225.1" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0 到 1</text>
+<rect x="305.2" y="24" width="150.2" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="380.29999999999995" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">1 到 2</text>
+<rect x="460.4" y="24" width="150.2" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="535.5" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">2 到 3</text>
+<rect x="615.5999999999999" y="24" width="150.2" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="690.6999999999999" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">3 到 4</text>
+<rect x="770.8" y="24" width="150.2" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="845.9" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">4 到 5</text>
+<text x="28" y="122" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">A1</text>
+<rect x="150.0" y="90" width="150.2" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="225.1" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">第 1 帧</text>
+<rect x="305.2" y="90" width="150.2" height="48" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="380.29999999999995" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">中间等待</text>
+<rect x="460.4" y="90" width="150.2" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="535.5" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">第 2 帧</text>
+<rect x="615.5999999999999" y="90" width="150.2" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="690.6999999999999" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">第 3 帧</text>
+<rect x="770.8" y="90" width="150.2" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="845.9" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">第 4 帧</text>
+<path d="M28 177 L932 177" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="209" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">首次开始之前等了零格，整个过程却多等了一格。</text></svg>

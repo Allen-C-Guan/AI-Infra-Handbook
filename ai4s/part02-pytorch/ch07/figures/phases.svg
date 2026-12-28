@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="512" viewBox="0 0 960 512" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="512" fill="#ffffff"/><title>观察点和峰顶</title><desc>观察点和峰顶</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M123 342.0 L876 342.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="114" y="348.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M123 251.23076923076923 L876 251.23076923076923" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="114" y="257.2307692307692" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">200</text>
+<path d="M123 160.46153846153845 L876 160.46153846153845" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="114" y="166.46153846153845" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">400</text>
+<path d="M123 69.69230769230768 L876 69.69230769230768" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="114" y="75.69230769230768" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">600</text>
+<path d="M123 47 L123 342 L876 342" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M123.0 309.4683076923077 L311.25 250.2105230769231 L499.5 74.19083076923079 L687.75 75.3526769230769 L876.0 342.0" fill="none" stroke="#096764" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="123.0" cy="309.4683076923077" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="311.25" cy="250.2105230769231" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="499.5" cy="74.19083076923079" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="687.75" cy="75.3526769230769" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="876.0" cy="342.0" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<path d="M123.0 309.4683076923077 L311.25 250.2105230769231 L499.5 74.19083076923079 L687.75 251.37236923076924 L876.0 342.0" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<circle cx="123.0" cy="309.4683076923077" r="3" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="311.25" cy="250.2105230769231" r="3" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="499.5" cy="74.19083076923079" r="3" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="687.75" cy="251.37236923076924" r="3" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="876.0" cy="342.0" r="3" fill="#B04A21" stroke="none" stroke-width="2"/>
+<path d="M123.0 311.2110769230769 L687.75 310.63015384615386 L876.0 342.0" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<circle cx="123.0" cy="311.2110769230769" r="6" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="687.75" cy="310.63015384615386" r="6" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="876.0" cy="342.0" r="6" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="123.0" y="380" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">预测</text>
+<text x="311.25" y="380" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">求一阶</text>
+<text x="499.5" y="380" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">求二阶</text>
+<text x="687.75" y="380" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">损失</text>
+<text x="876.0" y="380" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">参数反向</text>
+<rect x="95" y="421" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="123" y="436" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">残差完整</text>
+<rect x="376" y="421" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="404" y="436" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">断曲率支路</text>
+<rect x="657" y="421" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="685" y="436" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">普通回归</text>
+<text x="30" y="487" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">纵轴为十进制 kB。前两条曲线到第二次求导仍重合。回归路径没有坐标求导。</text></svg>

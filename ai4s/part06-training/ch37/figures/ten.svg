@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="430" fill="#ffffff"/><title>十轮的正式耗时</title><desc>十轮的正式耗时</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="20" y="34" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">第 3 轮</text>
+<rect x="123" y="14" width="521.99875" height="24" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="654.99875" y="33" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">417599 ms</text>
+<text x="20" y="69" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">第 7 轮</text>
+<rect x="123" y="49" width="522.84" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="655.84" y="68" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">418272 ms</text>
+<text x="20" y="104" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">第 8 轮</text>
+<rect x="123" y="84" width="524.43875" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="657.43875" y="103" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">419551 ms</text>
+<text x="20" y="139" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">第 4 轮</text>
+<rect x="123" y="119" width="526.34375" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="659.34375" y="138" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">421075 ms</text>
+<text x="20" y="174" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">第 1 轮</text>
+<rect x="123" y="154" width="558.38" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="691.38" y="173" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">446704 ms</text>
+<text x="20" y="209" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">第 2 轮</text>
+<rect x="123" y="189" width="558.85625" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="691.85625" y="208" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">447085 ms</text>
+<text x="20" y="244" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">第 5 轮</text>
+<rect x="123" y="224" width="590.8275" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="723.8275" y="243" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">472662 ms</text>
+<text x="20" y="279" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">第 6 轮</text>
+<rect x="123" y="259" width="597.22125" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="730.22125" y="278" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">477777 ms</text>
+<text x="20" y="314" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">第 0 轮</text>
+<rect x="123" y="294" width="628.435" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="761.435" y="313" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">502748 ms</text>
+<text x="20" y="349" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">第 9 轮</text>
+<rect x="123" y="329" width="664.9325" height="24" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="797.9325" y="348" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">531946 ms</text>
+<path d="M28 376 L932 376" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="408" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">橙色为本次剔除的两个极值。保留下来的最慢结果是第 0 轮。</text></svg>

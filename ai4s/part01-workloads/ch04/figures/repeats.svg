@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="451" viewBox="0 0 960 451" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="451" fill="#ffffff"/><title>五次补测的配对差</title><desc>五次补测的配对差</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M621.0 62 L621.0 361" fill="none" stroke="#142F40" stroke-width="2" stroke-linejoin="round"/>
+<text x="28" y="92" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">进程 1</text>
+<rect x="621.0" y="66" width="98.08319999999993" height="20" rx="1.4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="729.0831999999999" y="83" fill="#096764" text-anchor="start" font-size="16" font-weight="400">+272.45</text>
+<rect x="207.40560000000005" y="90" width="413.59439999999995" height="20" rx="1.4" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="197.40560000000005" y="107" fill="#B04A21" text-anchor="end" font-size="16" font-weight="400">-1148.87</text>
+<text x="28" y="154" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">进程 2</text>
+<rect x="621.0" y="128" width="219.9528" height="20" rx="1.4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="850.9528" y="145" fill="#096764" text-anchor="start" font-size="16" font-weight="400">+610.98</text>
+<rect x="203.63280000000003" y="152" width="417.36719999999997" height="20" rx="1.4" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="193.63280000000003" y="169" fill="#B04A21" text-anchor="end" font-size="16" font-weight="400">-1159.35</text>
+<text x="28" y="216" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">进程 3</text>
+<rect x="621.0" y="190" width="124.53960000000001" height="20" rx="1.4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="755.5396000000001" y="207" fill="#096764" text-anchor="start" font-size="16" font-weight="400">+345.94</text>
+<rect x="621.0" y="214" width="1.2804000000000633" height="20" rx="1.4" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="632.2804000000001" y="231" fill="#B04A21" text-anchor="start" font-size="16" font-weight="400">+3.56</text>
+<text x="28" y="278" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">进程 4</text>
+<rect x="621.0" y="252" width="217.76160000000002" height="20" rx="1.4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="848.7616" y="269" fill="#096764" text-anchor="start" font-size="16" font-weight="400">+604.89</text>
+<rect x="193.9728" y="276" width="427.0272" height="20" rx="1.4" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="183.9728" y="293" fill="#B04A21" text-anchor="end" font-size="16" font-weight="400">-1186.19</text>
+<text x="28" y="340" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">进程 5</text>
+<rect x="621.0" y="314" width="215.11319999999998" height="20" rx="1.4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="846.1132" y="331" fill="#096764" text-anchor="start" font-size="16" font-weight="400">+597.54</text>
+<rect x="214.9968" y="338" width="406.0032" height="20" rx="1.4" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="204.9968" y="355" fill="#B04A21" text-anchor="end" font-size="16" font-weight="400">-1127.79</text>
+<rect x="101" y="19" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="129" y="34" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">每帧变化</text>
+<rect x="331" y="19" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="359" y="34" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">静态复用</text>
+<text x="621" y="36" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">0</text>
+<path d="M28 397 L932 397" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="429" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">原生索引加减去分段的同轮差，单位 µs。正数表示这次分段路线更快。</text></svg>

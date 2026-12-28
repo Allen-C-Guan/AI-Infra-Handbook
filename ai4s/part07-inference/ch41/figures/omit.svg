@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="360" fill="#ffffff"/><title>逐项删除条件</title><desc>逐项删除条件</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="33" y="47" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">漏 几何</text>
+<rect x="163" y="16" width="144" height="43" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="235.0" y="43.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">几何</text>
+<rect x="312" y="16" width="144" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="384.0" y="43.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">权重</text>
+<rect x="461" y="16" width="144" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="533.0" y="43.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">排列</text>
+<rect x="610" y="16" width="144" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="682.0" y="43.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">基底</text>
+<rect x="759" y="16" width="144" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="831.0" y="43.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">归一化</text>
+<text x="33" y="102" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">漏 权重</text>
+<rect x="163" y="71" width="144" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="235.0" y="98.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">几何</text>
+<rect x="312" y="71" width="144" height="43" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="384.0" y="98.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">权重</text>
+<rect x="461" y="71" width="144" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="533.0" y="98.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">排列</text>
+<rect x="610" y="71" width="144" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="682.0" y="98.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">基底</text>
+<rect x="759" y="71" width="144" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="831.0" y="98.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">归一化</text>
+<text x="33" y="157" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">漏 排列</text>
+<rect x="163" y="126" width="144" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="235.0" y="153.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">几何</text>
+<rect x="312" y="126" width="144" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="384.0" y="153.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">权重</text>
+<rect x="461" y="126" width="144" height="43" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="533.0" y="153.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">排列</text>
+<rect x="610" y="126" width="144" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="682.0" y="153.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">基底</text>
+<rect x="759" y="126" width="144" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="831.0" y="153.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">归一化</text>
+<text x="33" y="212" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">漏 基底</text>
+<rect x="163" y="181" width="144" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="235.0" y="208.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">几何</text>
+<rect x="312" y="181" width="144" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="384.0" y="208.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">权重</text>
+<rect x="461" y="181" width="144" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="533.0" y="208.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">排列</text>
+<rect x="610" y="181" width="144" height="43" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="682.0" y="208.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">基底</text>
+<rect x="759" y="181" width="144" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="831.0" y="208.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">归一化</text>
+<text x="33" y="267" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">漏 归一化</text>
+<rect x="163" y="236" width="144" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="235.0" y="263.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">几何</text>
+<rect x="312" y="236" width="144" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="384.0" y="263.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">权重</text>
+<rect x="461" y="236" width="144" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="533.0" y="263.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">排列</text>
+<rect x="610" y="236" width="144" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="682.0" y="263.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">基底</text>
+<rect x="759" y="236" width="144" height="43" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="831.0" y="263.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">归一化</text>
+<path d="M28 306 L932 306" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="338" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">橙色条件已改变，其他四项仍相同。省略这一个条件便会误用旧表。</text></svg>

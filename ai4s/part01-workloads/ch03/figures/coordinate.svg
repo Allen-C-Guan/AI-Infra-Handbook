@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="340" fill="#ffffff"/><title>坐标反向里的两次经过</title><desc>坐标反向里的两次经过</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="24.0" y="27" width="162.4" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="105.2" y="60.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">g，y</text>
+<rect x="209.4" y="27" width="162.4" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="290.6" y="60.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">双曲正切反向</text>
+<path d="M190.4 55.0 L204.4 55.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="394.8" y="27" width="162.4" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="60.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">中间量 t</text>
+<path d="M375.8 55.0 L389.8 55.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="580.2" y="27" width="162.4" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="661.4000000000001" y="60.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">乘 w</text>
+<path d="M561.2 55.0 L575.2 55.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="765.6" y="27" width="162.4" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="846.8000000000001" y="60.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">坐标梯度</text>
+<path d="M746.6 55.0 L760.6 55.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="481" y="119" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">写出 t，再将 t 读回</text>
+<path d="M387 86 L387 143" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M570 143 L570 86" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M28 157 L932 157" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="24.0" y="199" width="277.3333333333333" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="162.66666666666666" y="233.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">g，y，w</text>
+<rect x="337.3333333333333" y="199" width="277.3333333333333" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="233.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">内部完成两次运算</text>
+<path d="M305.3333333333333 227.0 L332.3333333333333 227.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="650.6666666666666" y="199" width="277.3333333333333" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="789.3333333333333" y="233.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">坐标梯度</text>
+<path d="M618.6666666666666 227.0 L645.6666666666666 227.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 285 L932 285" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="318" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">上路按每位置六次标量读写，下路按四次。真实流量还要查该层是否已经复用。</text></svg>

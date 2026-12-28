@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="297" viewBox="0 0 960 297" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="297" fill="#ffffff"/><title>深绿为借到的完整块，橙色部分要算。数字按第几个位置编号，点表示没有该位置。</title><desc>深绿为借到的完整块，橙色部分要算。数字按第几个位置编号，点表示没有该位置。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="56" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">长度 8</text>
+<rect x="152.0" y="24" width="81.0" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="192.5" y="54.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="238.0" y="24" width="81.0" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="278.5" y="54.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="324.0" y="24" width="81.0" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="364.5" y="54.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="410.0" y="24" width="81.0" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="450.5" y="54.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">4</text>
+<rect x="496.0" y="24" width="81.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="536.5" y="54.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">5</text>
+<rect x="582.0" y="24" width="81.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="622.5" y="54.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">6</text>
+<rect x="668.0" y="24" width="81.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="708.5" y="54.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">7</text>
+<rect x="754.0" y="24" width="81.0" height="48" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="794.5" y="54.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">8</text>
+<rect x="840.0" y="24" width="81.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="880.5" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">·</text>
+<text x="28" y="122" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">长度 9</text>
+<rect x="152.0" y="90" width="81.0" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="192.5" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="238.0" y="90" width="81.0" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="278.5" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="324.0" y="90" width="81.0" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="364.5" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="410.0" y="90" width="81.0" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="450.5" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">4</text>
+<rect x="496.0" y="90" width="81.0" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="536.5" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">5</text>
+<rect x="582.0" y="90" width="81.0" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="622.5" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">6</text>
+<rect x="668.0" y="90" width="81.0" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="708.5" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">7</text>
+<rect x="754.0" y="90" width="81.0" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="794.5" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">8</text>
+<rect x="840.0" y="90" width="81.0" height="48" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="880.5" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">9</text>
+<text x="28" y="188" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">上限为 5</text>
+<rect x="152.0" y="156" width="81.0" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="192.5" y="186.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="238.0" y="156" width="81.0" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="278.5" y="186.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="324.0" y="156" width="81.0" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="364.5" y="186.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="410.0" y="156" width="81.0" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="450.5" y="186.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">4</text>
+<rect x="496.0" y="156" width="81.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="536.5" y="186.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">5</text>
+<rect x="582.0" y="156" width="81.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="622.5" y="186.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">6</text>
+<rect x="668.0" y="156" width="81.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="708.5" y="186.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">7</text>
+<rect x="754.0" y="156" width="81.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="794.5" y="186.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">8</text>
+<rect x="840.0" y="156" width="81.0" height="48" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="880.5" y="186.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">9</text>
+<path d="M28 243 L932 243" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="275" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">深绿为借到的完整块，橙色部分要算。数字按第几个位置编号，点表示没有该位置。</text></svg>

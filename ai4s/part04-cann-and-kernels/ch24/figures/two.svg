@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="240" fill="#ffffff"/><title>两层的形状不能通用</title><desc>两层的形状不能通用</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="91.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">交互块</text>
+<rect x="23" y="57" width="137" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="91.5" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">第一层</text>
+<rect x="23" y="116" width="137" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="91.5" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">第二层</text>
+<text x="244.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">发送点行</text>
+<rect x="167" y="57" width="156" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="245.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">20 × 8</text>
+<rect x="167" y="116" width="156" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="245.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">20 × 32</text>
+<text x="389.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">方向</text>
+<rect x="330" y="57" width="119" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="389.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">20 × 4</text>
+<rect x="330" y="116" width="119" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="389.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">20 × 4</text>
+<text x="531.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">边权重</text>
+<rect x="456" y="57" width="151" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="531.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">20 × 16</text>
+<rect x="456" y="116" width="151" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="531.5" y="145.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">20 × 32</text>
+<text x="689.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">边结果</text>
+<rect x="614" y="57" width="152" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="690.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">20 × 32</text>
+<rect x="614" y="116" width="152" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="690.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">20 × 64</text>
+<text x="850.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">跳连结果</text>
+<rect x="773" y="57" width="156" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="851.0" y="86.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">5 × 32</text>
+<rect x="773" y="116" width="156" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="851.0" y="145.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">5 × 8</text>
+<path d="M28 186 L932 186" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="218" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">五个节点各收到四条边。第二层的权重宽度翻倍，两次张量积的输入和输出均须另审。</text></svg>

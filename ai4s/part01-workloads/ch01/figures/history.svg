@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="333" viewBox="0 0 960 333" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="333" fill="#ffffff"/><title>历史长度之外的规则</title><desc>历史长度之外的规则</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="32" y="89" fill="#142F40" text-anchor="start" font-size="21" font-weight="600">序列</text>
+<path d="M161 63 L161 36 L630 36 L630 63" fill="none" stroke="#096764" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<circle cx="161" cy="83" r="19" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="161" y="89" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">0</text>
+<path d="M228 63 L228 36 L630 36 L630 63" fill="none" stroke="#096764" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<circle cx="228" cy="83" r="19" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="228" y="89" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">1</text>
+<path d="M295 63 L295 36 L630 36 L630 63" fill="none" stroke="#096764" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<circle cx="295" cy="83" r="19" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="295" y="89" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">2</text>
+<path d="M362 63 L362 36 L630 36 L630 63" fill="none" stroke="#096764" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<circle cx="362" cy="83" r="19" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="362" y="89" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">3</text>
+<path d="M429 63 L429 36 L630 36 L630 63" fill="none" stroke="#096764" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<circle cx="429" cy="83" r="19" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="429" y="89" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">4</text>
+<path d="M496 63 L496 36 L630 36 L630 63" fill="none" stroke="#096764" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<circle cx="496" cy="83" r="19" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="496" y="89" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">5</text>
+<path d="M563 63 L563 36 L630 36 L630 63" fill="none" stroke="#096764" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<circle cx="563" cy="83" r="19" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="563" y="89" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">6</text>
+<circle cx="630" cy="83" r="19" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="630" y="89" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">7</text>
+<text x="696" y="70" fill="#142F40" text-anchor="start" font-size="20" font-weight="400">已知因果规则</text>
+<text x="696" y="103" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">本例读 7 份历史</text>
+<text x="32" y="232" fill="#142F40" text-anchor="start" font-size="21" font-weight="600">网格</text>
+<circle cx="161" cy="226" r="19" fill="#647C86" stroke="none" stroke-width="2"/>
+<text x="161" y="232" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">0</text>
+<path d="M228 206 L228 179 L630 179 L630 206" fill="none" stroke="#096764" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<circle cx="228" cy="226" r="19" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="228" y="232" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">1</text>
+<circle cx="295" cy="226" r="19" fill="#647C86" stroke="none" stroke-width="2"/>
+<text x="295" y="232" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">2</text>
+<circle cx="362" cy="226" r="19" fill="#647C86" stroke="none" stroke-width="2"/>
+<text x="362" y="232" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">3</text>
+<path d="M429 206 L429 179 L630 179 L630 206" fill="none" stroke="#096764" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<circle cx="429" cy="226" r="19" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="429" y="232" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">4</text>
+<path d="M496 206 L496 179 L630 179 L630 206" fill="none" stroke="#096764" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<circle cx="496" cy="226" r="19" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="496" y="232" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">5</text>
+<circle cx="563" cy="226" r="19" fill="#647C86" stroke="none" stroke-width="2"/>
+<text x="563" y="232" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">6</text>
+<circle cx="630" cy="226" r="19" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="630" y="232" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">7</text>
+<text x="696" y="213" fill="#142F40" text-anchor="start" font-size="20" font-weight="400">还得查连接表</text>
+<text x="696" y="246" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">本例读 3 位邻居</text>
+<path d="M28 277 L932 277" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="312" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">都看编号 7 这一个查询。上图只画已有历史，下图只画连到该节点的入边。</text></svg>

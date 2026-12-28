@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="322" viewBox="0 0 960 322" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="322" fill="#ffffff"/><title>载荷请求与解码量分列</title><desc>载荷请求与解码量分列</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="27" y="49" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">slab</text>
+<rect x="162" y="29" width="529.0" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="701.0" y="48" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">73,728 B</text>
+<text x="817" y="49" fill="#B04A21" text-anchor="start" font-size="19" font-weight="600">1 次</text>
+<text x="27" y="106" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">frame</text>
+<rect x="162" y="86" width="132.25" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="304.25" y="105" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">18,432 B</text>
+<text x="817" y="106" fill="#B04A21" text-anchor="start" font-size="19" font-weight="600">4 次</text>
+<text x="27" y="163" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">patch</text>
+<rect x="162" y="143" width="88.16666666666667" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="260.1666666666667" y="162" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">12,288 B</text>
+<text x="817" y="163" fill="#B04A21" text-anchor="start" font-size="19" font-weight="600">8 次</text>
+<text x="27" y="220" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">middle</text>
+<rect x="162" y="200" width="352.6666666666667" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="524.6666666666667" y="219" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">49,152 B</text>
+<text x="817" y="220" fill="#B04A21" text-anchor="start" font-size="19" font-weight="600">8 次</text>
+<path d="M28 268 L932 268" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="300" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">横条按完整解码字节画。请求条数单列，两种指标并不总会给出相同排序。</text></svg>

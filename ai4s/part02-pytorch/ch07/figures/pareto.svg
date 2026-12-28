@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="485" viewBox="0 0 960 485" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="485" fill="#ffffff"/><title>速度与容量的条件不同</title><desc>速度与容量的条件不同</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="260" y="35" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">时间 / 同尺寸原程序时间</text>
+<path d="M83 307.0 L458 307.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="74" y="313.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0.4</text>
+<path d="M83 237.8823529411765 L458 237.8823529411765" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="74" y="243.8823529411765" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0.6</text>
+<path d="M83 168.76470588235296 L458 168.76470588235296" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="74" y="174.76470588235296" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0.8</text>
+<path d="M83 99.64705882352942 L458 99.64705882352942" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="74" y="105.64705882352942" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">1</text>
+<path d="M83 72 L83 307 L458 307" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M83.0 99.64705882352942 L270.5 99.64705882352942 L458.0 99.64705882352942" fill="none" stroke="#315C83" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="83.0" cy="99.64705882352942" r="6" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="270.5" cy="99.64705882352942" r="6" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="458.0" cy="99.64705882352942" r="6" fill="#315C83" stroke="none" stroke-width="2"/>
+<path d="M83.0 258.28841129927787 L270.5 231.32703788117328 L458.0 161.3391831513701" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="83.0" cy="258.28841129927787" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="270.5" cy="231.32703788117328" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="458.0" cy="161.3391831513701" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<path d="M83.0 268.814598055485 L270.5 223.20061133634334 L458.0 135.3858341375644" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="83.0" cy="268.814598055485" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="270.5" cy="223.20061133634334" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="458.0" cy="135.3858341375644" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="83.0" y="342" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">16</text>
+<text x="270.5" y="342" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">160</text>
+<text x="458.0" y="342" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">1600</text>
+<text x="717" y="35" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">160 点保留量 / B</text>
+<rect x="545" y="91" width="271.9299539170507" height="33" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="545" y="85" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">590,088</text>
+<rect x="545" y="174" width="291.39170506912444" height="33" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="545" y="168" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">632,320</text>
+<rect x="545" y="257" width="376.9216589861751" height="33" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="545" y="251" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">817,920</text>
+<rect x="103" y="392" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="131" y="407" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">原始嵌套反向</text>
+<rect x="384" y="392" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="412" y="407" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">分别投影</text>
+<rect x="665" y="392" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="693" y="407" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">打包投影</text>
+<text x="30" y="464" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">左图按三档点数等距排列。两个图里，数值越小对各自目标越有利。</text></svg>

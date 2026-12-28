@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="394" viewBox="0 0 960 394" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="394" fill="#ffffff"/><title>把错误连线放回当前坐标系</title><desc>把错误连线放回当前坐标系</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="236" y="32" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">旧编号配当前坐标</text>
+<path d="M147 103 L258.1987724304199 264.97419929504395" fill="none" stroke="#B04A21" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="258.1987724304199" cy="264.97419929504395" r="4" fill="#B04A21" stroke="none" stroke-width="2"/>
+<path d="M147 103 L266.14363861083984 263.141254901886" fill="none" stroke="#B04A21" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="266.14363861083984" cy="263.141254901886" r="4" fill="#B04A21" stroke="none" stroke-width="2"/>
+<path d="M147 103 L266.14363861083984 265.0042486190796" fill="none" stroke="#B04A21" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="266.14363861083984" cy="265.0042486190796" r="4" fill="#B04A21" stroke="none" stroke-width="2"/>
+<path d="M147 103 L262.72254753112793 259.38741970062256" fill="none" stroke="#B04A21" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="262.72254753112793" cy="259.38741970062256" r="4" fill="#B04A21" stroke="none" stroke-width="2"/>
+<path d="M147 103 L250.2539577484131 262.9429473876953" fill="none" stroke="#B04A21" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="250.2539577484131" cy="262.9429473876953" r="4" fill="#B04A21" stroke="none" stroke-width="2"/>
+<path d="M147 103 L247.52253341674805 259.2836503982544" fill="none" stroke="#B04A21" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="247.52253341674805" cy="259.2836503982544" r="4" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="147" cy="103" r="7" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="147" y="87" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">1324</text>
+<text x="225" y="315" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">平方和  1.219045</text>
+<path d="M365 265 L408.2 265" fill="none" stroke="#142F40" stroke-width="3" stroke-linejoin="round"/>
+<text x="386.6" y="250" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">0.1</text>
+<text x="716" y="32" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">当前邻域，放大显示</text>
+<path d="M668 152 L626.3049654960632 226.949072599411" fill="none" stroke="#096764" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="626.3049654960632" cy="226.949072599411" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="617.3049654960632" y="231.949072599411" fill="#142F40" text-anchor="end" font-size="16" font-weight="400">1325</text>
+<path d="M668 152 L757.512312412262 151.4265604019165" fill="none" stroke="#096764" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="757.512312412262" cy="151.4265604019165" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="767.512312412262" y="156.4265604019165" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">1328</text>
+<path d="M668 152 L732.7412157058716 252.85282742977142" fill="none" stroke="#096764" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="732.7412157058716" cy="252.85282742977142" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="742.7412157058716" y="257.8528274297714" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">1354</text>
+<path d="M668 152 L712.5932602882385 96.64023888111115" fill="none" stroke="#096764" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="712.5932602882385" cy="96.64023888111115" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="722.5932602882385" y="101.64023888111115" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">1295</text>
+<path d="M668 152 L574.8051481246948 157.4443722963333" fill="none" stroke="#096764" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="574.8051481246948" cy="157.4443722963333" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="565.8051481246948" y="162.4443722963333" fill="#142F40" text-anchor="end" font-size="16" font-weight="400">1294</text>
+<path d="M668 152 L622.5368123054504 93.24772310256958" fill="none" stroke="#096764" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="622.5368123054504" cy="93.24772310256958" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="613.5368123054504" y="98.24772310256958" fill="#142F40" text-anchor="end" font-size="16" font-weight="400">1292</text>
+<circle cx="668" cy="152" r="7" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="633" y="138" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">1324</text>
+<text x="720" y="315" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">平方和  0.00211</text>
+<path d="M840 265 L888.2 265" fill="none" stroke="#142F40" stroke-width="3" stroke-linejoin="round"/>
+<text x="864.1" y="250" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">0.01</text>
+<path d="M465 53 L465 324" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M28 340 L932 340" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="372" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两个视图各自保持横纵比例，原点取接收者位置。旧编号的六个点远在当前邻域以外。</text></svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="346" viewBox="0 0 960 346" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="346" fill="#ffffff"/><title>累计收益覆盖准备时间</title><desc>累计收益覆盖准备时间</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M125 248.0 L867 248.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="116" y="254.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M125 174.07142857142856 L867 174.07142857142856" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="116" y="180.07142857142856" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">1000</text>
+<path d="M125 100.14285714285714 L867 100.14285714285714" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="116" y="106.14285714285714" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">2000</text>
+<path d="M125.0 248 L125.0 254" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="125.0" y="274" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M289.8888888888889 248 L289.8888888888889 254" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="289.8888888888889" y="274" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">10</text>
+<path d="M454.77777777777777 248 L454.77777777777777 254" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="454.77777777777777" y="274" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">20</text>
+<path d="M619.6666666666667 248 L619.6666666666667 254" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="619.6666666666667" y="274" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">30</text>
+<path d="M784.5555555555555 248 L784.5555555555555 254" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="784.5555555555555" y="274" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">40</text>
+<path d="M125 41 L125 248 L867 248" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M125.0 248.0 L867.0 49.65703571428574" fill="none" stroke="#096764" stroke-width="4" stroke-linejoin="round"/>
+<path d="M125.0 103.17030607142857 L867.0 103.17030607142857" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="152" y="89.17030607142857" fill="#B04A21" text-anchor="start" font-size="19" font-weight="600">准备 1959.049 μs</text>
+<circle cx="669.1333333333333" cy="102.54849285714289" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<path d="M669.1333333333333 111.54849285714289 L669.1333333333333 248.0" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="735.0888888888888" y="196.25" fill="#315C83" text-anchor="middle" font-size="18" font-weight="500">第 33 次</text>
+<path d="M28 292 L932 292" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="324" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">横轴是计划复用次数，斜线按每次典型节省量外推，纵轴为累计微秒。</text></svg>

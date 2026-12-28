@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="310" viewBox="0 0 960 310" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="310" fill="#ffffff"/><title>开头标记的两个用途</title><desc>开头标记的两个用途</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="22" y="49" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">排好序的键</text>
+<rect x="210.0" y="21" width="99.42857142857143" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="259.7142857142857" y="50.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">6</text>
+<rect x="313.42857142857144" y="21" width="99.42857142857143" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="363.14285714285717" y="50.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">7</text>
+<rect x="416.8571428571429" y="21" width="99.42857142857143" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="466.5714285714286" y="50.5" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">7</text>
+<rect x="520.2857142857142" y="21" width="99.42857142857143" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="569.9999999999999" y="50.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">10</text>
+<rect x="623.7142857142858" y="21" width="99.42857142857143" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="673.4285714285714" y="50.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">13</text>
+<rect x="727.1428571428571" y="21" width="99.42857142857143" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="776.8571428571428" y="50.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">16</text>
+<rect x="830.5714285714286" y="21" width="99.42857142857143" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="880.2857142857142" y="50.5" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">16</text>
+<text x="22" y="106" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">开头标记</text>
+<rect x="210.0" y="78" width="99.42857142857143" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="259.7142857142857" y="107.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">1</text>
+<rect x="313.42857142857144" y="78" width="99.42857142857143" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="363.14285714285717" y="107.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">1</text>
+<rect x="416.8571428571429" y="78" width="99.42857142857143" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="466.5714285714286" y="107.5" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">0</text>
+<rect x="520.2857142857142" y="78" width="99.42857142857143" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="569.9999999999999" y="107.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">1</text>
+<rect x="623.7142857142858" y="78" width="99.42857142857143" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="673.4285714285714" y="107.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">1</text>
+<rect x="727.1428571428571" y="78" width="99.42857142857143" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="776.8571428571428" y="107.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">1</text>
+<rect x="830.5714285714286" y="78" width="99.42857142857143" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="880.2857142857142" y="107.5" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">0</text>
+<text x="22" y="163" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">前缀和</text>
+<rect x="210.0" y="135" width="99.42857142857143" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="259.7142857142857" y="164.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">1</text>
+<rect x="313.42857142857144" y="135" width="99.42857142857143" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="363.14285714285717" y="164.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">2</text>
+<rect x="416.8571428571429" y="135" width="99.42857142857143" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="466.5714285714286" y="164.5" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">2</text>
+<rect x="520.2857142857142" y="135" width="99.42857142857143" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="569.9999999999999" y="164.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">3</text>
+<rect x="623.7142857142858" y="135" width="99.42857142857143" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="673.4285714285714" y="164.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">4</text>
+<rect x="727.1428571428571" y="135" width="99.42857142857143" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="776.8571428571428" y="164.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">5</text>
+<rect x="830.5714285714286" y="135" width="99.42857142857143" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="880.2857142857142" y="164.5" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">5</text>
+<text x="22" y="220" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">位置号</text>
+<rect x="210.0" y="192" width="99.42857142857143" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="259.7142857142857" y="221.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">0</text>
+<rect x="313.42857142857144" y="192" width="99.42857142857143" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="363.14285714285717" y="221.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">1</text>
+<rect x="416.8571428571429" y="192" width="99.42857142857143" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="466.5714285714286" y="221.5" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">1</text>
+<rect x="520.2857142857142" y="192" width="99.42857142857143" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="569.9999999999999" y="221.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">2</text>
+<rect x="623.7142857142858" y="192" width="99.42857142857143" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="673.4285714285714" y="221.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">3</text>
+<rect x="727.1428571428571" y="192" width="99.42857142857143" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="776.8571428571428" y="221.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">4</text>
+<rect x="830.5714285714286" y="192" width="99.42857142857143" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="880.2857142857142" y="221.5" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">4</text>
+<path d="M28 256 L932 256" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="288" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">遇到重复的第二项不再开组。用标记取唯一键，再将前缀和减一赋给所有项。</text></svg>

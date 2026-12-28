@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="280" fill="#ffffff"/><title>求解器的时间</title><desc>求解器的时间</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="32" y="66" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">尝试 1</text>
+<circle cx="217" cy="60" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<path d="M227 60 L757 60" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="6 5"/>
+<circle cx="767" cy="60" r="7" fill="#FFFFFF" stroke="#B04A21" stroke-width="2"/>
+<text x="797" y="66" fill="#B04A21" text-anchor="start" font-size="19" font-weight="600">拒绝 6</text>
+<text x="32" y="129" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">尝试 2</text>
+<circle cx="217" cy="123" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<path d="M227 123 L482 123" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<circle cx="492" cy="123" r="7" fill="#096764" stroke="#096764" stroke-width="2"/>
+<text x="522" y="129" fill="#096764" text-anchor="start" font-size="19" font-weight="600">接受 7</text>
+<text x="32" y="192" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">尝试 3</text>
+<circle cx="492" cy="186" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<path d="M502 186 L757 186" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<circle cx="767" cy="186" r="7" fill="#096764" stroke="#096764" stroke-width="2"/>
+<text x="797" y="192" fill="#096764" text-anchor="start" font-size="19" font-weight="600">接受 6</text>
+<text x="217" y="25" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">时刻 0</text>
+<text x="492" y="25" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">时刻 1</text>
+<text x="767" y="25" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">时刻 2</text>
+<path d="M28 226 L932 226" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="258" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第一次的空心点不能拿来作第二次的出发点。</text></svg>

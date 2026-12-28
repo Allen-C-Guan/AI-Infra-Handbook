@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="342" viewBox="0 0 960 342" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="342" fill="#ffffff"/><title>提交方案与规模</title><desc>提交方案与规模</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M130.0 233 L130.0 239" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="130.0" y="259" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M260.5 233 L260.5 239" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="260.5" y="259" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">100</text>
+<path d="M391.0 233 L391.0 239" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="391.0" y="259" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">200</text>
+<path d="M130 51 L130 233 L391 233" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="260.5" y="30" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">64 行，单次</text>
+<text x="121.0" y="80.75" fill="#142F40" text-anchor="end" font-size="18" font-weight="400">eager</text>
+<rect x="130.0" y="62.75" width="241.67295000000001" height="22" rx="3" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="377.67295" y="79.75" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">185.2</text>
+<text x="121.0" y="126.25" fill="#142F40" text-anchor="end" font-size="18" font-weight="400">reuse</text>
+<rect x="130.0" y="108.25" width="227.3571" height="22" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="363.3571" y="125.25" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">174.2</text>
+<text x="121.0" y="171.75" fill="#142F40" text-anchor="end" font-size="18" font-weight="400">replay</text>
+<rect x="130.0" y="153.75" width="50.803650000000005" height="22" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="186.80365" y="170.75" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">38.9</text>
+<text x="121.0" y="217.25" fill="#142F40" text-anchor="end" font-size="18" font-weight="400">owned</text>
+<rect x="130.0" y="199.25" width="89.78399999999999" height="22" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="225.784" y="216.25" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">68.8</text>
+<path d="M592.0 233 L592.0 239" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="592.0" y="259" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M722.5 233 L722.5 239" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="722.5" y="259" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">300</text>
+<path d="M853.0 233 L853.0 239" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="853.0" y="259" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">600</text>
+<path d="M592 51 L592 233 L853 233" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="722.5" y="30" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">65536 行，八次折算</text>
+<text x="583.0" y="80.75" fill="#142F40" text-anchor="end" font-size="18" font-weight="400">eager</text>
+<rect x="592.0" y="62.75" width="248.58455625" height="22" rx="3" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="846.58455625" y="79.75" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">571.5</text>
+<text x="583.0" y="126.25" fill="#142F40" text-anchor="end" font-size="18" font-weight="400">reuse</text>
+<rect x="592.0" y="108.25" width="246.36659999999995" height="22" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="844.3666" y="125.25" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">566.4</text>
+<text x="583.0" y="171.75" fill="#142F40" text-anchor="end" font-size="18" font-weight="400">replay</text>
+<rect x="592.0" y="153.75" width="243.24493125000004" height="22" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="841.24493125" y="170.75" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">559.2</text>
+<text x="583.0" y="217.25" fill="#142F40" text-anchor="end" font-size="18" font-weight="400">owned</text>
+<rect x="592.0" y="199.25" width="247.27683750000006" height="22" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="845.2768375" y="216.25" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">568.5</text>
+<path d="M28 288 L932 288" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="320" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">首轮每次完成时间，单位微秒。注意左右刻度。大图留给主机提交的改善空间小得多。</text></svg>

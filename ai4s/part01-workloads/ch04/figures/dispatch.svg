@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="388" viewBox="0 0 960 388" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="388" fill="#ffffff"/><title>真实 CPU 的子事件</title><desc>真实 CPU 的子事件</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="22" y="22" width="202" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="123.0" y="53.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">int64　α = 1</text>
+<path d="M231 46 L282 46" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="289" y="22" width="225" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="401.5" y="53.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">index_add_</text>
+<path d="M523 46 L598 46" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="607" y="22" width="311" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="762.5" y="53.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">scatter_add_ × 1</text>
+<rect x="22" y="100" width="202" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="123.0" y="131.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">int64　α = 2</text>
+<path d="M231 124 L282 124" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="289" y="100" width="225" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="401.5" y="131.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">index_add_</text>
+<path d="M523 124 L598 124" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="607" y="100" width="311" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="762.5" y="131.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">select × 2</text>
+<rect x="22" y="178" width="202" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="123.0" y="209.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">int32　α = 1</text>
+<path d="M231 202 L282 202" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="289" y="178" width="225" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="401.5" y="209.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">index_add_</text>
+<path d="M523 202 L598 202" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="607" y="178" width="311" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="762.5" y="209.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">select × 2</text>
+<rect x="22" y="256" width="202" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="123.0" y="287.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">int32　α = 2</text>
+<path d="M231 280 L282 280" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="289" y="256" width="225" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="401.5" y="287.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">index_add_</text>
+<path d="M523 280 L598 280" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="607" y="256" width="311" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="762.5" y="287.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">select × 2</text>
+<path d="M28 334 L932 334" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="366" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">其余参数相同。仅显示为区分两种路径而查找的事件，select 指两次切片准备。</text></svg>

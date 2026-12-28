@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="360" fill="#ffffff"/><title>四条消息如何改变两行</title><desc>四条消息如何改变两行</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="209" y="36" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">底表</text>
+<rect x="132" y="73" width="77" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="170.5" y="105.85" fill="#096764" text-anchor="middle" font-size="21" font-weight="600">10</text>
+<rect x="213" y="73" width="77" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="251.5" y="105.85" fill="#096764" text-anchor="middle" font-size="21" font-weight="600">20</text>
+<rect x="132" y="166" width="77" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="170.5" y="198.85" fill="#315C83" text-anchor="middle" font-size="21" font-weight="600">7</text>
+<rect x="213" y="166" width="77" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="251.5" y="198.85" fill="#315C83" text-anchor="middle" font-size="21" font-weight="600">11</text>
+<text x="509" y="36" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">收到第一条</text>
+<rect x="432" y="73" width="77" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="470.5" y="105.85" fill="#096764" text-anchor="middle" font-size="21" font-weight="600">16</text>
+<rect x="513" y="73" width="77" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="551.5" y="105.85" fill="#096764" text-anchor="middle" font-size="21" font-weight="600">21</text>
+<path d="M298 101 L426 101" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="361" y="86" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">+ (6, 1)</text>
+<rect x="432" y="166" width="77" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="470.5" y="198.85" fill="#315C83" text-anchor="middle" font-size="21" font-weight="600">9</text>
+<rect x="513" y="166" width="77" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="551.5" y="198.85" fill="#315C83" text-anchor="middle" font-size="21" font-weight="600">15</text>
+<path d="M298 194 L426 194" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="361" y="179" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">+ (2, 4)</text>
+<text x="809" y="36" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">再收一条</text>
+<rect x="732" y="73" width="77" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="770.5" y="105.85" fill="#096764" text-anchor="middle" font-size="21" font-weight="600">16</text>
+<rect x="813" y="73" width="77" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="851.5" y="105.85" fill="#096764" text-anchor="middle" font-size="21" font-weight="600">18</text>
+<path d="M598 101 L726 101" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="661" y="86" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">+ (0, −3)</text>
+<rect x="732" y="166" width="77" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="770.5" y="198.85" fill="#315C83" text-anchor="middle" font-size="21" font-weight="600">4</text>
+<rect x="813" y="166" width="77" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="851.5" y="198.85" fill="#315C83" text-anchor="middle" font-size="21" font-weight="600">18</text>
+<path d="M598 194 L726 194" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="661" y="179" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">+ (−5, 3)</text>
+<text x="34" y="105" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">行 2</text>
+<text x="34" y="198" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">行 3</text>
+<text x="37" y="269" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">行 4</text>
+<rect x="132" y="236" width="77" height="50" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="170.5" y="268.0" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">8</text>
+<rect x="213" y="236" width="77" height="50" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="251.5" y="268.0" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">9</text>
+<path d="M298 261 L720 261" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="732" y="236" width="77" height="50" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="770.5" y="268.0" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">8</text>
+<rect x="813" y="236" width="77" height="50" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="851.5" y="268.0" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">9</text>
+<path d="M28 306 L932 306" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="338" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第 4 行没有消息，仍要从旧值完整保留。前两行也不变。</text></svg>

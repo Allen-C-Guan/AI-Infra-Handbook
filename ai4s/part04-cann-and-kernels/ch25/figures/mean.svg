@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="299" viewBox="0 0 960 299" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="299" fill="#ffffff"/><title>合并时要带走两份和</title><desc>合并时要带走两份和</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="99.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">块</text>
+<rect x="23" y="57" width="154" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="100.0" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">第 0 块</text>
+<rect x="23" y="116" width="154" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="100.0" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">第 1 块</text>
+<rect x="23" y="175" width="154" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="100.0" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">合并</text>
+<text x="302.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">未归一化权重</text>
+<rect x="184" y="57" width="238" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="303.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1、2</text>
+<rect x="184" y="116" width="238" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="303.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">4</text>
+<rect x="184" y="175" width="238" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="303.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1、2、4</text>
+<text x="512.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">分母</text>
+<rect x="429" y="57" width="167" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="512.5" y="86.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="429" y="116" width="167" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="512.5" y="145.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">4</text>
+<rect x="429" y="175" width="167" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="512.5" y="204.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">7</text>
+<text x="677.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">分子</text>
+<rect x="603" y="57" width="149" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="677.5" y="86.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">12</text>
+<rect x="603" y="116" width="149" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="677.5" y="145.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">44</text>
+<rect x="603" y="175" width="149" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="677.5" y="204.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">56</text>
+<text x="843.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">局部答案</text>
+<rect x="759" y="57" width="170" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="844.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">4</text>
+<rect x="759" y="116" width="170" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="844.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">11</text>
+<rect x="759" y="175" width="170" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="844.0" y="204.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">8</text>
+<path d="M28 245 L932 245" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="277" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">4 和 11 再取平均得到 7.5。丢掉两块权重之和以后，局部答案不能直接合并。</text></svg>

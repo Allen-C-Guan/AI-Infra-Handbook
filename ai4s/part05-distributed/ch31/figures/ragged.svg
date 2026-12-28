@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="325" viewBox="0 0 960 325" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="325" fill="#ffffff"/><title>不均匀交换的两个偏移</title><desc>不均匀交换的两个偏移</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="26" y="36" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">0 号发出</text>
+<text x="193" y="36" fill="#445E6B" text-anchor="start" font-size="18" font-weight="600">先留 4 项，再发出 9 项，随后才轮到 2 号</text>
+<rect x="26" y="51" width="52" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="52.0" y="78.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">100</text>
+<rect x="83" y="51" width="52" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="109.0" y="78.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">101</text>
+<rect x="140" y="51" width="52" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="166.0" y="78.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">102</text>
+<rect x="197" y="51" width="52" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="223.0" y="78.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">103</text>
+<rect x="254" y="51" width="52" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="280.0" y="78.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">104</text>
+<rect x="311" y="51" width="52" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="337.0" y="78.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">105</text>
+<rect x="368" y="51" width="52" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="394.0" y="78.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">106</text>
+<rect x="425" y="51" width="52" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="451.0" y="78.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">107</text>
+<rect x="482" y="51" width="52" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="508.0" y="78.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">108</text>
+<rect x="539" y="51" width="52" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="565.0" y="78.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">109</text>
+<rect x="596" y="51" width="52" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="622.0" y="78.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">110</text>
+<rect x="653" y="51" width="52" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="679.0" y="78.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">111</text>
+<rect x="710" y="51" width="52" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="736.0" y="78.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">112</text>
+<rect x="767" y="51" width="52" height="43" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="793.0" y="78.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">113</text>
+<rect x="824" y="51" width="52" height="43" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="850.0" y="78.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">114</text>
+<rect x="881" y="51" width="52" height="43" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="907.0" y="78.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">115</text>
+<path d="M794 97 L794 124 L49 124 L49 152" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="194" y="151" fill="#445E6B" text-anchor="start" font-size="17" font-weight="600">2 号收到的 29 项，下面按来源画出连续区间</text>
+<rect x="26" y="162" width="89" height="52" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="70.5" y="193.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">113…115</text>
+<text x="72.5" y="246" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">3 项</text>
+<rect x="119" y="162" width="306" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="272.0" y="193.6" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">206 到 215</text>
+<text x="274.0" y="246" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">10 项</text>
+<rect x="429" y="162" width="120" height="52" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="489.0" y="193.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">308…311</text>
+<text x="491.0" y="246" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">自留</text>
+<rect x="553" y="162" width="368" height="52" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="737.0" y="193.6" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">400 到 411</text>
+<text x="739.0" y="246" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">12 项</text>
+<path d="M28 271 L932 271" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="303" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">接收区从下标 13 开始是自己的四项。因此分配要算 29，远端交付只算 25。</text></svg>

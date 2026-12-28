@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="318" viewBox="0 0 960 318" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="318" fill="#ffffff"/><title>字段交换</title><desc>字段交换</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="95.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">提交次序</text>
+<text x="242.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">进程 0</text>
+<text x="391.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">进程 1</text>
+<text x="540.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">进程 2</text>
+<text x="689.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">进程 3</text>
+<text x="846.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">求和</text>
+<rect x="26" y="72" width="139" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="95.5" y="102.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">第 0 次</text>
+<rect x="171" y="72" width="143" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="242.5" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">A · 100</text>
+<rect x="320" y="72" width="143" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="391.5" y="102.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">B · 2007</text>
+<rect x="469" y="72" width="143" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="540.5" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">A · 300</text>
+<rect x="618" y="72" width="143" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="689.5" y="102.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">A · 400</text>
+<rect x="767" y="72" width="159" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="846.5" y="102.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">2807</text>
+<rect x="26" y="132" width="139" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="95.5" y="162.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">第 1 次</text>
+<rect x="171" y="132" width="143" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="242.5" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">B · 1007</text>
+<rect x="320" y="132" width="143" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="391.5" y="162.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">A · 200</text>
+<rect x="469" y="132" width="143" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="540.5" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">B · 3007</text>
+<rect x="618" y="132" width="143" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="689.5" y="162.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">B · 4007</text>
+<rect x="767" y="132" width="159" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="846.5" y="162.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">8221</text>
+<rect x="26" y="192" width="139" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="95.5" y="222.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">合计</text>
+<rect x="171" y="192" width="143" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="242.5" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1107</text>
+<rect x="320" y="192" width="143" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="391.5" y="222.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">2207</text>
+<rect x="469" y="192" width="143" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="540.5" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">3307</text>
+<rect x="618" y="192" width="143" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="689.5" y="222.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">4407</text>
+<rect x="767" y="192" width="159" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="846.5" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">11028</text>
+<path d="M28 264 L932 264" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="296" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">仅 1 号交换。按列求和与按行求和的总数都没变。</text></svg>

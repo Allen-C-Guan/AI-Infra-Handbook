@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="319" viewBox="0 0 960 319" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="319" fill="#ffffff"/><title>一份查询和它的第 2 个候选</title><desc>一份查询和它的第 2 个候选</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M144.21 217.0 L386.79 217.0" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M127.05000000000001 198.63 L247.95 68.37" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M403.84 198.63 L282.15999999999997 68.37" fill="none" stroke="#315C83" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<circle cx="110" cy="217" r="24" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="110" y="223" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<circle cx="421" cy="217" r="24" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="421" y="223" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<circle cx="265" cy="50" r="24" fill="#142F40" stroke="none" stroke-width="2"/>
+<text x="265" y="56" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<text x="265" y="206" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">查询 Q[0, 1]</text>
+<text x="29" y="114" fill="#096764" text-anchor="start" font-size="19" font-weight="600">K、V</text>
+<text x="400" y="114" fill="#315C83" text-anchor="start" font-size="19" font-weight="600">B[1, 2]</text>
+<rect x="501.0" y="29" width="204.5" height="51" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="603.25" y="60.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">固定端与查询端</text>
+<rect x="732.5" y="29" width="204.5" height="51" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="834.75" y="60.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">Q 来自 (0, 1)</text>
+<path d="M709.5 54.5 L727.5 54.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="501.0" y="105" width="204.5" height="51" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="603.25" y="136.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">固定端与候选端</text>
+<rect x="732.5" y="105" width="204.5" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="834.75" y="136.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">K、V 来自 (0, 2)</text>
+<path d="M709.5 130.5 L727.5 130.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="501.0" y="181" width="204.5" height="51" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="603.25" y="212.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">查询端与候选端</text>
+<rect x="732.5" y="181" width="204.5" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="834.75" y="212.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">B 来自 (1, 2)</text>
+<path d="M709.5 206.5 L727.5 206.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 265 L932 265" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="297" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">固定 g=0，更新 i=1。让 j 沿着所有候选移动，B 只跟着 i 与 j 变。</text></svg>

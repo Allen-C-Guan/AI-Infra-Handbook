@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="213" viewBox="0 0 960 213" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="213" fill="#ffffff"/><title>恢复后的覆盖范围</title><desc>恢复后的覆盖范围</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="175.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M175.0 40 L175.0 150" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="254.671682626539" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">80</text>
+<path d="M254.671682626539 40 L254.671682626539 150" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="350.2777017783858" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">176</text>
+<path d="M350.2777017783858 40 L350.2777017783858 150" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="563.3994528043776" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">390</text>
+<path d="M563.3994528043776 40 L563.3994528043776 150" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="772.5376196990424" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">600</text>
+<path d="M772.5376196990424 40 L772.5376196990424 150" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="903.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">731</text>
+<path d="M903.0 40 L903.0 150" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="30" y="29" fill="#445E6B" text-anchor="start" font-size="16" font-weight="600">位置</text>
+<text x="26" y="73" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">正常</text>
+<rect x="175.0" y="50" width="79.671682626539" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="214.8358413132695" y="73" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">5 步</text>
+<rect x="254.671682626539" y="50" width="648.328317373461" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="578.8358413132695" y="73" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">41 步</text>
+<text x="26" y="125" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">误从 176 取</text>
+<rect x="175.0" y="102" width="79.671682626539" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="214.8358413132695" y="125" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">5 步</text>
+<rect x="254.671682626539" y="102" width="95.6060191518468" height="34" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="302.4746922024624" y="125" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">漏掉</text>
+<rect x="350.2777017783858" y="102" width="552.7222982216142" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="626.6388508891929" y="125" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">35 步</text>
+<path d="M28 159 L932 159" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="191" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两个迭代器都能到达末尾，参数真正接触过的样本相差六批。</text></svg>

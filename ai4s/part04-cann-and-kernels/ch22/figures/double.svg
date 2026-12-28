@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="266" viewBox="0 0 960 266" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="266" fill="#ffffff"/><title>一对频率怎样归还贡献</title><desc>一对频率怎样归还贡献</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="29" y="76" width="151" height="56" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="104.5" y="110.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">虚部 c</text>
+<path d="M181 104 L213 104 L213 54 L247 54" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="253.0" y="30" width="193.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="349.5" y="60.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">第 1 项乘 i</text>
+<rect x="485.0" y="30" width="193.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="581.5" y="60.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">−0.5c</text>
+<path d="M450.0 54.0 L480.0 54.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M680 54 L717 54 L717 104 L749 104" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M181 104 L213 104 L213 156 L247 156" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="253.0" y="132" width="193.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="349.5" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">第 3 项乘 −i</text>
+<rect x="485.0" y="132" width="193.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="581.5" y="162.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">−0.5c</text>
+<path d="M450.0 156.0 L480.0 156.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M680 156 L717 156 L717 104 L749 104" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="756" y="76" width="171" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="841.5" y="110.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">合计 −c</text>
+<path d="M28 212 L932 212" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="244" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第 1 个网格点反馈为 1。对同一个 c 的两份贡献都应记入导数。</text></svg>

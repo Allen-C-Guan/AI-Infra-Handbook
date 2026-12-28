@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="363" viewBox="0 0 960 363" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="363" fill="#ffffff"/><title>依次读起点、拒步、接受和收件。接受与可见之间可能有延迟。</title><desc>依次读起点、拒步、接受和收件。接受与可见之间可能有延迟。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="56" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">尝试</text>
+<rect x="158.0" y="24" width="187.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="251.5" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">未发</text>
+<rect x="350.0" y="24" width="187.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="443.5" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="542.0" y="24" width="187.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="635.5" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="734.0" y="24" width="187.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="827.5" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<text x="28" y="122" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">版本</text>
+<rect x="158.0" y="90" width="187.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="251.5" y="120.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="350.0" y="90" width="187.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="443.5" y="120.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="542.0" y="90" width="187.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="635.5" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="734.0" y="90" width="187.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="827.5" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<text x="28" y="188" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">演化时刻</text>
+<rect x="158.0" y="156" width="187.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="251.5" y="186.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="350.0" y="156" width="187.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="443.5" y="186.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="542.0" y="156" width="187.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="635.5" y="186.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0.125</text>
+<rect x="734.0" y="156" width="187.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="827.5" y="186.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0.125</text>
+<text x="28" y="254" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">收到帧数</text>
+<rect x="158.0" y="222" width="187.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="251.5" y="252.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="350.0" y="222" width="187.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="443.5" y="252.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="542.0" y="222" width="187.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="635.5" y="252.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="734.0" y="222" width="187.0" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="827.5" y="252.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<path d="M28 309 L932 309" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="341" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">依次读起点、拒步、接受和收件。接受与可见之间可能有延迟。</text></svg>

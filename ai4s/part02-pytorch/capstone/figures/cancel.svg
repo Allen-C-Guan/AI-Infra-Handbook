@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="167" viewBox="0 0 960 167" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="167" fill="#ffffff"/><title>分开的贡献和总数</title><desc>分开的贡献和总数</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="71" y="44" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">完整</text>
+<rect x="152" y="9" width="305.3333333333333" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="304.66666666666663" y="43.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">第 1 步　−4/9</text>
+<rect x="461.3333333333333" y="9" width="305.3333333333333" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="614.0" y="43.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">第 2 步　−4/9</text>
+<text x="793" y="44" fill="#142F40" text-anchor="start" font-size="24" font-weight="400">=  −8/9</text>
+<text x="71" y="135" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">摘掉历史</text>
+<rect x="152" y="100" width="460.0" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="382.0" y="134.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">第 1 步　−2/3</text>
+<rect x="616.0" y="100" width="150.66666666666666" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="691.3333333333334" y="134.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">第 2 步　−2/9</text>
+<text x="793" y="135" fill="#142F40" text-anchor="start" font-size="24" font-weight="400">=  −8/9</text>
+<path d="M461 68 L461 95" fill="none" stroke="#647C86" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/></svg>

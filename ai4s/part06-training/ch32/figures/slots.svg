@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="308" viewBox="0 0 960 308" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="308" fill="#ffffff"/><title>槽 0 的三个等待</title><desc>槽 0 的三个等待</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="27" y="22" width="226" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="140.0" y="52.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">旧复制读 H0</text>
+<path d="M262 46 L359 46" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="368" y="22" width="215" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="475.5" y="52.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">先等旧复制</text>
+<path d="M592 46 L697 46" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="706" y="22" width="224" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="818.0" y="52.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">CPU 写 H0</text>
+<rect x="27" y="94" width="226" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="140.0" y="124.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">旧计算读 D0</text>
+<path d="M262 118 L359 118" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="368" y="94" width="215" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="475.5" y="124.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">先等旧计算</text>
+<path d="M592 118 L697 118" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="706" y="94" width="224" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="818.0" y="124.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">复制覆盖 D0</text>
+<rect x="27" y="166" width="226" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="140.0" y="196.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">新复制写 D0</text>
+<path d="M262 190 L359 190" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="368" y="166" width="215" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="475.5" y="196.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">先等新复制</text>
+<path d="M592 190 L697 190" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="706" y="166" width="224" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="818.0" y="196.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">新计算读 D0</text>
+<path d="M28 254 L932 254" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="286" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">先只用一个槽检查时间顺序，再用两个槽轮换。第一次发生覆盖是第 2 批，编号从 0 开始。</text></svg>

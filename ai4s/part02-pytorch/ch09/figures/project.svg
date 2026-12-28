@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="387" viewBox="0 0 960 387" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="387" fill="#ffffff"/><title>线性结果的复用</title><desc>线性结果的复用</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="20" y="80" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">先取后投影</text>
+<rect x="193" y="55" width="148" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="267.0" y="84.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">一个源行</text>
+<path d="M344 77 L632 32" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="638" y="12" width="243" height="40" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="759.5" y="38.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">投影到边 0</text>
+<path d="M344 77 L632 78" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="638" y="58" width="243" height="40" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="759.5" y="84.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">投影到边 1</text>
+<path d="M344 77 L632 124" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="638" y="104" width="243" height="40" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="759.5" y="130.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">投影到边 2</text>
+<text x="20" y="235" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">先投影后取</text>
+<rect x="193" y="210" width="148" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="267.0" y="239.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">一个源行</text>
+<path d="M345 233 L406 233" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="410" y="210" width="154" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="487.0" y="239.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">投影一次</text>
+<path d="M566 232 L632 187" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="638" y="167" width="243" height="40" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="759.5" y="193.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">读取到边 0</text>
+<path d="M566 232 L632 233" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="638" y="213" width="243" height="40" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="759.5" y="239.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">读取到边 1</text>
+<path d="M566 232 L632 279" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="638" y="259" width="243" height="40" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="759.5" y="285.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">读取到边 2</text>
+<path d="M28 333 L932 333" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="365" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">线性层对同一来源用相同权重，重复发送时可以复用。每条消息仍然有自己的边特征。</text></svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="319" viewBox="0 0 960 319" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="319" fill="#ffffff"/><title>先问这一格缺谁</title><desc>先问这一格缺谁</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="31" y="33" width="260" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="161.0" y="64.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">四份参数贡献</text>
+<path d="M302 57 L389 57" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="397" y="33" width="149" height="49" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="471.5" y="65.2" fill="#FFFFFF" text-anchor="middle" font-size="22" font-weight="600">1000</text>
+<path d="M557 57 L633 57" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="641" y="33" width="278" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="780.0" y="64.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">更新参数</text>
+<rect x="31" y="109" width="260" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="161.0" y="140.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">上一端的原值</text>
+<path d="M302 133 L389 133" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="397" y="109" width="149" height="49" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="471.5" y="141.2" fill="#FFFFFF" text-anchor="middle" font-size="22" font-weight="600">200</text>
+<path d="M557 133 L633 133" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="641" y="109" width="278" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="780.0" y="140.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">本地边缘计算</text>
+<rect x="31" y="185" width="260" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="161.0" y="216.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">第 0 端第 8 项</text>
+<path d="M302 209 L389 209" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="397" y="185" width="149" height="49" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="471.5" y="217.2" fill="#FFFFFF" text-anchor="middle" font-size="22" font-weight="600">108</text>
+<path d="M557 209 L633 209" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="641" y="185" width="278" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="780.0" y="216.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">另一方向变换</text>
+<path d="M28 265 L932 265" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="297" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">站在 2 号的第一格。向左问来源，向右追到最后一个真正等它的人。</text></svg>

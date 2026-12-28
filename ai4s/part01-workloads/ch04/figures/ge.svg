@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="462" viewBox="0 0 960 462" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="462" fill="#ffffff"/><title>单项转换结果，从输入往后查</title><desc>单项转换结果，从输入往后查</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="25" y="22" width="198" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="124.0" y="52.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">Data　原表</text>
+<path d="M230 45 L332 45" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="340" y="22" width="198" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="439.0" y="52.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">TensorMove</text>
+<path d="M546 45 L700 158" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="25" y="98" width="198" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="124.0" y="128.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">Data_1　索引</text>
+<path d="M230 121 L332 121" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="340" y="98" width="198" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="439.0" y="128.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">Cast</text>
+<path d="M546 121 L700 158" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="25" y="174" width="198" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="124.0" y="204.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">Data_2　消息</text>
+<path d="M230 197 L332 197" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="340" y="174" width="198" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="439.0" y="204.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">BroadcastTo</text>
+<path d="M546 197 L700 158" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="25" y="250" width="198" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="124.0" y="280.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">缩放</text>
+<path d="M230 273 L332 273" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="340" y="250" width="198" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="439.0" y="280.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">Const</text>
+<path d="M546 273 L700 158" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="708" y="130" width="222" height="55" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="819.0" y="164.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">InplaceIndexAdd</text>
+<rect x="27" y="337" width="183" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="118.5" y="364.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">两份 Shape</text>
+<path d="M216 358 L256 358" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="264" y="337" width="150" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="339.0" y="364.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">Gather</text>
+<path d="M420 358 L464 358" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="471" y="337" width="131" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="536.5" y="364.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">Pack</text>
+<path d="M536 333 L607 302 L607 223 L544 202" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="6 5"/>
+<path d="M28 408 L932 408" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="440" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">虚线表示尺寸输入。图仅保留主要依赖，完整节点与输入名称保存在 ge64 中。</text></svg>

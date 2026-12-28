@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="299" viewBox="0 0 960 299" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="299" fill="#ffffff"/><title>核名相同仍需要提交清单</title><desc>核名相同仍需要提交清单</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="101.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">提交项</text>
+<rect x="23" y="57" width="158" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="102.0" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">whole</text>
+<rect x="23" y="116" width="158" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="102.0" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">rotate</text>
+<rect x="23" y="175" width="158" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="102.0" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">split</text>
+<text x="311.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">第一份任务</text>
+<rect x="188" y="57" width="247" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="311.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">ReceiverTree</text>
+<rect x="188" y="116" width="247" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="311.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">ReceiverTree</text>
+<rect x="188" y="175" width="247" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="311.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">ReceiverTree</text>
+<text x="562.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">紧接的合并</text>
+<rect x="442" y="57" width="242" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="563.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">无</text>
+<rect x="442" y="116" width="242" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="563.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">无</text>
+<rect x="442" y="175" width="242" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="563.0" y="204.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">JoinFour</text>
+<text x="809.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">能否只靠核名</text>
+<rect x="691" y="57" width="238" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="810.0" y="86.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">不能</text>
+<rect x="691" y="116" width="238" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="810.0" y="145.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">不能</text>
+<rect x="691" y="175" width="238" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="810.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">还要检查顺序</text>
+<path d="M28 245 L932 245" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="277" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">按程序等待并核对 7 轮 × 3 分布 × 9 项 = 189 项。不可将所有同名条目合并。</text></svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="286" viewBox="0 0 960 286" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="286" fill="#ffffff"/><title>同一份交付的两个前驱</title><desc>同一份交付的两个前驱</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="23" y="29" width="160" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="103.0" y="63.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">海面状态</text>
+<path d="M191 57 L232 57" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="241" y="29" width="240" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="361.0" y="63.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">A　预测  [4, 6, 8]</text>
+<path d="M489 57 L558 115" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="23" y="145" width="160" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="103.0" y="179.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">新测站读数</text>
+<path d="M191 173 L232 173" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="241" y="145" width="240" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="361.0" y="179.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">B　订正  [−1, 2, 1]</text>
+<path d="M489 173 L558 115" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="565" y="87" width="126" height="56" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="628.0" y="121.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">逐格相加</text>
+<path d="M700 115 L743 115" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="751" y="87" width="176" height="56" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="839.0" y="122.7" fill="#FFFFFF" text-anchor="middle" font-size="22" font-weight="600">[3, 8, 9]</text>
+<path d="M28 231 L932 231" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="264" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">这里的订正量只依赖观测与已有几何。若必须拿到预测才能生成它，先改依赖图。</text></svg>

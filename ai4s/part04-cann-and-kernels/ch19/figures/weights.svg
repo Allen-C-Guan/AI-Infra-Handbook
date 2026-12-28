@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="476" viewBox="0 0 960 476" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="476" fill="#ffffff"/><title>权重梯度还给谁</title><desc>权重梯度还给谁</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="95.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">原边 e</text>
+<rect x="23" y="57" width="145" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="95.5" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="23" y="116" width="145" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="95.5" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="23" y="175" width="145" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="95.5" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="23" y="234" width="145" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="95.5" y="263.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="23" y="293" width="145" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="95.5" y="322.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">4</text>
+<rect x="23" y="352" width="145" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="95.5" y="381.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">5</text>
+<text x="283.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">收到 H 的位置</text>
+<rect x="175" y="57" width="218" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="284.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="175" y="116" width="218" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="284.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="175" y="175" width="218" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="284.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="175" y="234" width="218" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="284.0" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="175" y="293" width="218" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="284.0" y="322.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">4</text>
+<rect x="175" y="352" width="218" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="284.0" y="381.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">5</text>
+<text x="536.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">局部权重梯度所在 k</text>
+<rect x="400" y="57" width="273" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="536.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="400" y="116" width="273" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="536.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="400" y="175" width="273" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="536.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="400" y="234" width="273" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="536.5" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="400" y="293" width="273" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="536.5" y="322.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">5</text>
+<rect x="400" y="352" width="273" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="536.5" y="381.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">4</text>
+<text x="799.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">按 inv[e] 读回</text>
+<rect x="680" y="57" width="239" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="799.5" y="86.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">−4</text>
+<rect x="680" y="116" width="239" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="799.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">33</text>
+<rect x="680" y="175" width="239" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="799.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">6</text>
+<rect x="680" y="234" width="239" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="799.5" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">27</text>
+<rect x="680" y="293" width="239" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="799.5" y="322.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">99</text>
+<rect x="680" y="352" width="239" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="799.5" y="381.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">22</text>
+<path d="M28 422 L932 422" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="454" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">局部顺序是 27、33、−4、6、22、99。用原始参数向量接收每一项。</text></svg>

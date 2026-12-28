@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="266" viewBox="0 0 960 266" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="266" fill="#ffffff"/><title>每端都拿到两行，却只借一行</title><desc>每端都拿到两行，却只借一行</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="25" y="63" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">0 号</text>
+<rect x="127" y="31" width="170" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="212.0" y="61.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">末行送出 2</text>
+<path d="M303 55 L354 55" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="359" y="31" width="94" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="406.0" y="60.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="458" y="31" width="94" height="46" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="505.0" y="60.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">8</text>
+<path d="M563 55 L619 55" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="626" y="31" width="136" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="694.0" y="61.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">右补 8</text>
+<path d="M770 55 L800 55" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="806" y="31" width="127" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="869.5" y="61.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">交三格</text>
+<text x="25" y="168" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">1 号</text>
+<rect x="127" y="136" width="170" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="212.0" y="166.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">首行送出 8</text>
+<path d="M303 160 L354 160" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="359" y="136" width="94" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="406.0" y="165.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="458" y="136" width="94" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="505.0" y="165.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">8</text>
+<path d="M563 160 L619 160" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="626" y="136" width="136" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="694.0" y="166.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">左补 2</text>
+<path d="M770 160 L800 160" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="806" y="136" width="127" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="869.5" y="166.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">交两格</text>
+<path d="M28 212 L932 212" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="244" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">深色为要借用的位置。收集区顺序相同，读取下标分别为 1 和 0。</text></svg>

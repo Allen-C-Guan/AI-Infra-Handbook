@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="497" viewBox="0 0 960 497" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="497" fill="#ffffff"/><title>拼接路径中具名存储的寿命</title><desc>拼接路径中具名存储的寿命</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="203" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">进入</text>
+<text x="203" y="409" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">216</text>
+<text x="314" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">左端</text>
+<text x="314" y="409" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">288</text>
+<text x="425" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">右端</text>
+<text x="425" y="409" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">360</text>
+<text x="536" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">拼接</text>
+<text x="536" y="409" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">504</text>
+<text x="647" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">投影</text>
+<text x="647" y="409" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">432</text>
+<text x="758" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">归并</text>
+<text x="758" y="409" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">336</text>
+<text x="869" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">返回</text>
+<text x="869" y="409" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">264</text>
+<text x="32" y="87" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">X</text>
+<text x="65" y="87" fill="#445E6B" text-anchor="start" font-size="16" font-weight="400">48 B</text>
+<rect x="153" y="65" width="768" height="27" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="32" y="125" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">I</text>
+<text x="65" y="125" fill="#445E6B" text-anchor="start" font-size="16" font-weight="400">96 B</text>
+<rect x="153" y="103" width="768" height="27" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="32" y="163" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">W</text>
+<text x="65" y="163" fill="#445E6B" text-anchor="start" font-size="16" font-weight="400">72 B</text>
+<rect x="153" y="141" width="768" height="27" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="32" y="201" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">L</text>
+<text x="65" y="201" fill="#445E6B" text-anchor="start" font-size="16" font-weight="400">72 B</text>
+<rect x="264" y="179" width="324" height="27" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="32" y="239" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">R</text>
+<text x="65" y="239" fill="#445E6B" text-anchor="start" font-size="16" font-weight="400">72 B</text>
+<rect x="375" y="217" width="213" height="27" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="32" y="277" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">C</text>
+<text x="65" y="277" fill="#445E6B" text-anchor="start" font-size="16" font-weight="400">144 B</text>
+<rect x="486" y="255" width="213" height="27" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="32" y="315" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">M</text>
+<text x="65" y="315" fill="#445E6B" text-anchor="start" font-size="16" font-weight="400">72 B</text>
+<rect x="597" y="293" width="213" height="27" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="32" y="353" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">Y</text>
+<text x="65" y="353" fill="#445E6B" text-anchor="start" font-size="16" font-weight="400">48 B</text>
+<rect x="708" y="331" width="213" height="27" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<path d="M536 48 L536 383" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="25" y="409" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">合计 / B</text>
+<path d="M28 442 L932 442" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="475" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每个观察点只计当时仍在的具名存储。三份基础对象占 216 B。</text></svg>

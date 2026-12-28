@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="311" viewBox="0 0 960 311" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="311" fill="#ffffff"/><title>同样五个边界，删除空行后的大小</title><desc>同样五个边界，删除空行后的大小</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="21" y="23" width="216" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="129.0" y="54.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">(0, 1, 1, 3, 3)</text>
+<rect x="278" y="23" width="97" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="326.5" y="54.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1 条</text>
+<rect x="384" y="23" width="97" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="432.5" y="54.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">空</text>
+<rect x="490" y="23" width="97" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="538.5" y="54.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2 条</text>
+<rect x="596" y="23" width="97" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="644.5" y="54.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">空</text>
+<path d="M714 47 L759 47" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="767" y="23" width="152" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="843.0" y="54.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">2 行</text>
+<rect x="21" y="104" width="216" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="129.0" y="135.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">(0, 1, 2, 2, 3)</text>
+<rect x="278" y="104" width="97" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="326.5" y="135.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1 条</text>
+<rect x="384" y="104" width="97" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="432.5" y="135.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1 条</text>
+<rect x="490" y="104" width="97" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="538.5" y="135.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">空</text>
+<rect x="596" y="104" width="97" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="644.5" y="135.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1 条</text>
+<path d="M714 128 L759 128" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="767" y="104" width="152" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="843.0" y="135.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">3 行</text>
+<rect x="21" y="185" width="216" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="129.0" y="216.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">(0, 0, 0, 0, 3)</text>
+<rect x="278" y="185" width="97" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="326.5" y="216.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">空</text>
+<rect x="384" y="185" width="97" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="432.5" y="216.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">空</text>
+<rect x="490" y="185" width="97" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="538.5" y="216.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">空</text>
+<rect x="596" y="185" width="97" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="644.5" y="216.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">3 条</text>
+<path d="M714 209 L759 209" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="767" y="185" width="152" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="843.0" y="216.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">1 行</text>
+<path d="M28 257 L932 257" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="289" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">左边长度都相同。压缩后的行数，等于中间四段中长度大于零的段数。</text></svg>

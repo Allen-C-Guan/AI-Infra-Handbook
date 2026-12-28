@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="365" viewBox="0 0 960 365" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="365" fill="#ffffff"/><title>同样的排序建议，费用由谁承担</title><desc>同样的排序建议，费用由谁承担</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="279" y="35" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">宽度 16</text>
+<path d="M218 55 L218 267" fill="none" stroke="#142F40" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="15" y="116" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">已排好</text>
+<rect x="218" y="94" width="2.6247000000000074" height="36" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="232.62470000000002" y="120" fill="#096764" text-anchor="start" font-size="19" font-weight="400">+6.73</text>
+<text x="15" y="217" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">现场排</text>
+<rect x="106.85" y="195" width="111.15" height="36" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="145.425" y="183" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="400">-285.00</text>
+<text x="218" y="285" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<text x="687" y="35" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">宽度 64</text>
+<path d="M626 55 L626 267" fill="none" stroke="#142F40" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="626" y="94" width="65.74619999999997" height="36" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="703.7461999999999" y="120" fill="#096764" text-anchor="start" font-size="19" font-weight="400">+168.58</text>
+<rect x="568.1630000000002" y="195" width="57.83699999999972" height="36" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="580.0815000000001" y="183" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="400">-148.30</text>
+<text x="626" y="285" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M28 310 L932 310" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="343" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">首轮配对差中位数为乱序基线减去候选，单位为微秒。每次包含完整八步和规定的输出。</text></svg>

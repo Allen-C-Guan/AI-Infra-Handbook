@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="330" fill="#ffffff"/><title>三步更新</title><desc>三步更新</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="25" y="48" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">第 0 步</text>
+<path d="M131 42 L711 42" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M183.0 42 L657.0 42" fill="none" stroke="#647C86" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="183.0" cy="42" r="10" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="657.0" cy="42" r="10" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="750" y="48" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">间距 2.0</text>
+<text x="25" y="112" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">第 1 步</text>
+<path d="M131 106 L711 106" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M301.5 106 L538.5 106" fill="none" stroke="#647C86" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="301.5" cy="106" r="10" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="538.5" cy="106" r="10" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="750" y="112" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">间距 1.0</text>
+<text x="25" y="176" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">第 2 步</text>
+<path d="M131 170 L711 170" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M360.75 170 L479.25 170" fill="none" stroke="#647C86" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="360.75" cy="170" r="10" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="479.25" cy="170" r="10" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="750" y="176" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">间距 0.5</text>
+<text x="25" y="240" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">第 3 步</text>
+<path d="M131 234 L711 234" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M390.375 234 L449.625 234" fill="none" stroke="#647C86" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="390.375" cy="234" r="10" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="449.625" cy="234" r="10" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="750" y="240" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">间距 0.25</text>
+<path d="M420 16 L420 261" fill="none" stroke="#B04A21" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M28 276 L932 276" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="308" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">中心始终为 2。末态的间距是初始间距的八分之一。</text></svg>

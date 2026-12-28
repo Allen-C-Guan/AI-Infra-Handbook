@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="240" fill="#ffffff"/><title>源代码多写三项的两个结局</title><desc>源代码多写三项的两个结局</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="104.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">写入行</text>
+<rect x="23" y="57" width="164" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="105.0" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">第 0 行</text>
+<rect x="23" y="116" width="164" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="105.0" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">第 7 行</text>
+<text x="299.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">合法首尾</text>
+<rect x="194" y="57" width="211" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="299.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0 … 36</text>
+<rect x="194" y="116" width="211" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="299.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">259 … 295</text>
+<text x="540.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">多写三项</text>
+<rect x="412" y="57" width="257" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="540.5" y="86.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">37，38，39</text>
+<rect x="412" y="116" width="257" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="540.5" y="145.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">296，297，298</text>
+<text x="801.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">破坏的对象</text>
+<rect x="676" y="57" width="252" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="802.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">邻居的开头</text>
+<rect x="676" y="116" width="252" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="802.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">末尾的保护区</text>
+<path d="M28 186 L932 186" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="218" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">即使后一次写入遮住了邻居的损坏，最后三项也已经超出了结果范围。</text></svg>

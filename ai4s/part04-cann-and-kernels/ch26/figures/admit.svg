@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="330" fill="#ffffff"/><title>合法性先于程序选择</title><desc>合法性先于程序选择</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="20" y="100.0" width="180" height="56" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="110.0" y="134.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">dispatch</text>
+<path d="M202 128.0 L223 128.0 L223 49 L247 49" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="250.0" y="25" width="210.0" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="355.0" y="55.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">边界倒退</text>
+<rect x="487.0" y="25" width="210.0" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="592.0" y="55.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">输入无效</text>
+<path d="M464.0 49.5 L482.0 49.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="724.0" y="25" width="210.0" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="829.0" y="55.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">停止</text>
+<path d="M701.0 49.5 L719.0 49.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M202 128.0 L223 128.0 L223 128 L247 128" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="250.0" y="104" width="210.0" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="355.0" y="134.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">38 列合法</text>
+<rect x="487.0" y="104" width="210.0" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="592.0" y="134.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">超出模板</text>
+<path d="M464.0 128.5 L482.0 128.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="724.0" y="104" width="210.0" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="829.0" y="134.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">通用路径</text>
+<path d="M701.0 128.5 L719.0 128.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M202 128.0 L223 128.0 L223 207 L247 207" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="250.0" y="183" width="210.0" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="355.0" y="213.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">37 列合格</text>
+<rect x="487.0" y="183" width="210.0" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="592.0" y="213.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">核布局与计划</text>
+<path d="M464.0 207.5 L482.0 207.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="724.0" y="183" width="210.0" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="829.0" y="213.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">进入窄接口</text>
+<path d="M701.0 207.5 L719.0 207.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 276 L932 276" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="308" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">后备路线也要满足实际设备、类型与求导条件。执行失败不能在这一层静默吞掉。</text></svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="462" viewBox="0 0 960 462" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="462" fill="#ffffff"/><title>第一组单卡，微秒。向左代表多等，向右代表少等。</title><desc>第一组单卡，微秒。向左代表多等，向右代表少等。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="19" y="42" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">A 的节约</text>
+<rect x="317.0" y="20" width="240.0" height="27" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="308.0" y="42" fill="#142F40" text-anchor="end" font-size="18" font-weight="600">-14243</text>
+<text x="19" y="97" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">B 的节约</text>
+<rect x="557" y="75" width="134.30260478831707" height="27" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="700.302604788317" y="97" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">+7970.3</text>
+<text x="19" y="152" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">C 的节约</text>
+<rect x="526.5378782559854" y="130" width="30.462121744014603" height="27" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="517.5378782559854" y="152" fill="#142F40" text-anchor="end" font-size="18" font-weight="600">-1807.8</text>
+<text x="19" y="207" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">D 的节约</text>
+<rect x="526.5446184090431" y="185" width="30.45538159095696" height="27" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="517.5446184090431" y="207" fill="#142F40" text-anchor="end" font-size="18" font-weight="600">-1807.4</text>
+<text x="19" y="262" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">E 的节约</text>
+<rect x="557" y="240" width="31.156357508951764" height="27" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="597.1563575089517" y="262" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">+1849</text>
+<text x="19" y="317" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">F 的节约</text>
+<rect x="557" y="295" width="201.72772590044232" height="27" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="767.7277259004424" y="317" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">+11971.7</text>
+<text x="19" y="372" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">G 的节约</text>
+<rect x="557" y="350" width="60.83999157480868" height="27" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="626.8399915748087" y="372" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">+3610.6</text>
+<path d="M557 10 L557 389" fill="none" stroke="#142F40" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M28 408 L932 408" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="440" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第一组单卡，微秒。向左代表多等，向右代表少等。</text></svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="444" viewBox="0 0 960 444" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="444" fill="#ffffff"/><title>左斜率 −48，右斜率 16。横跨两边的割线斜率为 −16。</title><desc>左斜率 −48，右斜率 16。横跨两边的割线斜率为 −16。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M91 263.1111111111111 L901 263.1111111111111" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="269.1111111111111" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">10</text>
+<path d="M91 207.33333333333331 L901 207.33333333333331" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="213.33333333333331" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">20</text>
+<path d="M91 151.55555555555554 L901 151.55555555555554" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="157.55555555555554" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">30</text>
+<path d="M91 95.77777777777777 L901 95.77777777777777" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="101.77777777777777" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">40</text>
+<path d="M91 40.0 L901 40.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="46.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">50</text>
+<path d="M91.0 291 L91.0 297" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="91.0" y="317" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">3.25</text>
+<path d="M253.0 291 L253.0 297" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="253.0" y="317" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">3.5</text>
+<path d="M415.0 291 L415.0 297" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="415.0" y="317" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">3.75</text>
+<path d="M577.0 291 L577.0 297" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="577.0" y="317" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">4</text>
+<path d="M739.0 291 L739.0 297" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="739.0" y="317" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">4.25</text>
+<path d="M901.0 291 L901.0 297" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="901.0" y="317" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">4.5</text>
+<path d="M91 40 L91 291 L901 291" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M577.0 40 L577.0 291" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M91.0 69.28333333333333 L253.0 136.21666666666667 L415.0 203.15 L577.0 270.0833333333333 L739.0 247.77222222222224 L901.0 225.4611111111111" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="91.0" cy="69.28333333333333" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="253.0" cy="136.21666666666667" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="415.0" cy="203.15" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="577.0" cy="270.0833333333333" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="739.0" cy="247.77222222222224" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="901.0" cy="225.4611111111111" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<rect x="103" y="352" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="131" y="367" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">周期读数</text>
+<path d="M415.0 203.15 L739.0 247.77222222222224" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="415.0" cy="203.15" r="4" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="739.0" cy="247.77222222222224" r="4" fill="#B04A21" stroke="none" stroke-width="2"/>
+<rect x="387" y="352" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="415" y="367" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">跨缝割线</text>
+<path d="M28 390 L932 390" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="422" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">左斜率 −48，右斜率 16。横跨两边的割线斜率为 −16。</text></svg>

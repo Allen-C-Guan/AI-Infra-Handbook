@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="400" fill="#ffffff"/><title>沿训练轴找一次更新，沿时间轴追一个状态</title><desc>沿训练轴找一次更新，沿时间轴追一个状态</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="118" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">更新轮次</text>
+<text x="393" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">初态</text>
+<text x="585" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">一步标签</text>
+<text x="782" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">更新结果</text>
+<rect x="32" y="54" width="170" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="117.0" y="84.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">第 1 轮</text>
+<rect x="312.0" y="54" width="160.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="392.0" y="84.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">训练场 12 张</text>
+<rect x="508.0" y="54" width="160.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="588.0" y="84.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">模板监督</text>
+<path d="M476.0 78.0 L503.0 78.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="704.0" y="54" width="160.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="784.0" y="84.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">新参数</text>
+<path d="M672.0 78.0 L699.0 78.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M117 103 L117 116" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="32" y="118" width="170" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="117.0" y="148.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">第 2 轮</text>
+<rect x="312.0" y="118" width="160.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="392.0" y="148.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">训练场 12 张</text>
+<rect x="508.0" y="118" width="160.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="588.0" y="148.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">模板监督</text>
+<path d="M476.0 142.0 L503.0 142.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="704.0" y="118" width="160.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="784.0" y="148.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">新参数</text>
+<path d="M672.0 142.0 L699.0 142.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M117 167 L117 180" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)" stroke-dasharray="6 5"/>
+<rect x="32" y="182" width="170" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="117.0" y="212.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">第 32 轮</text>
+<rect x="312.0" y="182" width="160.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="392.0" y="212.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">训练场 12 张</text>
+<rect x="508.0" y="182" width="160.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="588.0" y="212.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">模板监督</text>
+<path d="M476.0 206.0 L503.0 206.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="704.0" y="182" width="160.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="784.0" y="212.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">新参数</text>
+<path d="M672.0 206.0 L699.0 206.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 251 L932 251" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="36" y="305" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">锁第 32 轮参数</text>
+<rect x="250.0" y="274" width="142.5" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="321.25" y="304.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">留出初态</text>
+<rect x="428.5" y="274" width="142.5" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="499.75" y="304.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">第 1 帧</text>
+<path d="M396.5 298.0 L423.5 298.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="607.0" y="274" width="142.5" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="678.25" y="304.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">第 2 帧</text>
+<path d="M575.0 298.0 L602.0 298.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="785.5" y="274" width="142.5" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="856.75" y="304.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">… 第 32 帧</text>
+<path d="M753.5 298.0 L780.5 298.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 346 L932 346" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="378" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">同一训练集反复用于一步监督。留出场沿另一条轴从头向前推。</text></svg>

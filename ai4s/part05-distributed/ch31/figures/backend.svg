@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="258" viewBox="0 0 960 258" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="258" fill="#ffffff"/><title>同一个目标布局</title><desc>同一个目标布局</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="103.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">转换</text>
+<text x="280.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">上层希望</text>
+<text x="509.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">本机 Gloo 路径</text>
+<text x="786.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">本机 HCCL 路径</text>
+<rect x="26" y="72" width="155" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="103.5" y="102.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">P → S(0)</text>
+<rect x="187" y="72" width="186" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="280.0" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">分行求和</text>
+<rect x="379" y="72" width="261" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="509.5" y="102.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">完整求和后切行</text>
+<rect x="646" y="72" width="280" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="786.0" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">HcclReduceScatter</text>
+<rect x="26" y="132" width="155" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="103.5" y="162.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">S(0) → S(1)</text>
+<rect x="187" y="132" width="186" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="280.0" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">换成列</text>
+<rect x="379" y="132" width="261" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="509.5" y="162.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">收齐行再切列</text>
+<rect x="646" y="132" width="280" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="786.0" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">HcclAlltoAll</text>
+<path d="M28 204 L932 204" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="236" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">对齐的是交到手的那一行或一列。后端标记由实际记录抽取。</text></svg>

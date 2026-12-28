@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="375" viewBox="0 0 960 375" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="375" fill="#ffffff"/><title>权重梯度要算哪些坐标</title><desc>权重梯度要算哪些坐标</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="212" y="36" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">COO 路径</text>
+<rect x="109" y="52" width="38" height="38" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="128.0" y="76.6" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="151" y="52" width="38" height="38" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="170.0" y="76.6" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="193" y="52" width="38" height="38" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="212.0" y="76.6" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="235" y="52" width="38" height="38" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="254.0" y="76.6" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="277" y="52" width="38" height="38" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="296.0" y="76.6" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="109" y="94" width="38" height="38" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="128.0" y="118.6" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="151" y="94" width="38" height="38" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="170.0" y="118.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="193" y="94" width="38" height="38" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="212.0" y="118.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="235" y="94" width="38" height="38" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="254.0" y="118.6" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="277" y="94" width="38" height="38" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="296.0" y="118.6" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="109" y="136" width="38" height="38" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="128.0" y="160.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="151" y="136" width="38" height="38" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="170.0" y="160.6" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="193" y="136" width="38" height="38" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="212.0" y="160.6" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="235" y="136" width="38" height="38" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="254.0" y="160.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="277" y="136" width="38" height="38" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="296.0" y="160.6" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="109" y="178" width="38" height="38" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="128.0" y="202.6" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="151" y="178" width="38" height="38" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="170.0" y="202.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="193" y="178" width="38" height="38" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="212.0" y="202.6" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="235" y="178" width="38" height="38" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="254.0" y="202.6" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="277" y="178" width="38" height="38" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="296.0" y="202.6" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="109" y="220" width="38" height="38" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="128.0" y="244.6" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="151" y="220" width="38" height="38" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="170.0" y="244.6" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="193" y="220" width="38" height="38" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="212.0" y="244.6" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="235" y="220" width="38" height="38" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="254.0" y="244.6" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="277" y="220" width="38" height="38" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="296.0" y="244.6" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<text x="212" y="292" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">先得到完整乘积</text>
+<path d="M339 151 L378 151" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="389" y="109" width="72" height="86" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="425.0" y="158.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">5 项</text>
+<text x="677" y="36" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">CSR 路径</text>
+<rect x="574" y="52" width="38" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="593.0" y="76.6" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">·</text>
+<rect x="616" y="52" width="38" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="635.0" y="76.6" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">·</text>
+<rect x="658" y="52" width="38" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="677.0" y="76.6" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">·</text>
+<rect x="700" y="52" width="38" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="719.0" y="76.6" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">·</text>
+<rect x="742" y="52" width="38" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="761.0" y="76.6" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">·</text>
+<rect x="574" y="94" width="38" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="593.0" y="118.6" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">·</text>
+<rect x="616" y="94" width="38" height="38" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="635.0" y="118.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="658" y="94" width="38" height="38" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="677.0" y="118.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="700" y="94" width="38" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="719.0" y="118.6" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">·</text>
+<rect x="742" y="94" width="38" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="761.0" y="118.6" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">·</text>
+<rect x="574" y="136" width="38" height="38" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="593.0" y="160.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="616" y="136" width="38" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="635.0" y="160.6" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">·</text>
+<rect x="658" y="136" width="38" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="677.0" y="160.6" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">·</text>
+<rect x="700" y="136" width="38" height="38" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="719.0" y="160.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="742" y="136" width="38" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="761.0" y="160.6" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">·</text>
+<rect x="574" y="178" width="38" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="593.0" y="202.6" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">·</text>
+<rect x="616" y="178" width="38" height="38" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="635.0" y="202.6" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">算</text>
+<rect x="658" y="178" width="38" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="677.0" y="202.6" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">·</text>
+<rect x="700" y="178" width="38" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="719.0" y="202.6" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">·</text>
+<rect x="742" y="178" width="38" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="761.0" y="202.6" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">·</text>
+<rect x="574" y="220" width="38" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="593.0" y="244.6" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">·</text>
+<rect x="616" y="220" width="38" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="635.0" y="244.6" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">·</text>
+<rect x="658" y="220" width="38" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="677.0" y="244.6" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">·</text>
+<rect x="700" y="220" width="38" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="719.0" y="244.6" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">·</text>
+<rect x="742" y="220" width="38" height="38" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="761.0" y="244.6" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">·</text>
+<text x="677" y="292" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">只在指定位置取点积</text>
+<path d="M804 151 L843 151" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="854" y="109" width="72" height="86" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="890.0" y="158.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">5 项</text>
+<path d="M28 321 L932 321" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="353" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">用五点画出乘法的两条反向路径。即使只算五项，交给构造器以后仍可能展开。</text></svg>

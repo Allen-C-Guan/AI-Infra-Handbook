@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="321" viewBox="0 0 960 321" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="321" fill="#ffffff"/><title>五批的等待和重叠</title><desc>五批的等待和重叠</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M115.0 46 L115.0 243" fill="none" stroke="#C9D6D9" stroke-width="1" stroke-linejoin="round"/>
+<text x="115.0" y="32" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">0</text>
+<path d="M163.9 46 L163.9 243" fill="none" stroke="#C9D6D9" stroke-width="1" stroke-linejoin="round"/>
+<text x="163.9" y="32" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">3</text>
+<path d="M245.4 46 L245.4 243" fill="none" stroke="#C9D6D9" stroke-width="1" stroke-linejoin="round"/>
+<text x="245.4" y="32" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">8</text>
+<path d="M326.9 46 L326.9 243" fill="none" stroke="#C9D6D9" stroke-width="1" stroke-linejoin="round"/>
+<text x="326.9" y="32" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">13</text>
+<path d="M392.1 46 L392.1 243" fill="none" stroke="#C9D6D9" stroke-width="1" stroke-linejoin="round"/>
+<text x="392.1" y="32" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">17</text>
+<path d="M457.3 46 L457.3 243" fill="none" stroke="#C9D6D9" stroke-width="1" stroke-linejoin="round"/>
+<text x="457.3" y="32" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">21</text>
+<path d="M522.5 46 L522.5 243" fill="none" stroke="#C9D6D9" stroke-width="1" stroke-linejoin="round"/>
+<text x="522.5" y="32" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">25</text>
+<path d="M571.4000000000001 46 L571.4000000000001 243" fill="none" stroke="#C9D6D9" stroke-width="1" stroke-linejoin="round"/>
+<text x="571.4000000000001" y="32" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">28</text>
+<path d="M636.6 46 L636.6 243" fill="none" stroke="#C9D6D9" stroke-width="1" stroke-linejoin="round"/>
+<text x="636.6" y="32" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">32</text>
+<path d="M701.8000000000001 46 L701.8000000000001 243" fill="none" stroke="#C9D6D9" stroke-width="1" stroke-linejoin="round"/>
+<text x="701.8000000000001" y="32" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">36</text>
+<path d="M767.0 46 L767.0 243" fill="none" stroke="#C9D6D9" stroke-width="1" stroke-linejoin="round"/>
+<text x="767.0" y="32" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">40</text>
+<path d="M832.2 46 L832.2 243" fill="none" stroke="#C9D6D9" stroke-width="1" stroke-linejoin="round"/>
+<text x="832.2" y="32" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">44</text>
+<path d="M897.4000000000001 46 L897.4000000000001 243" fill="none" stroke="#C9D6D9" stroke-width="1" stroke-linejoin="round"/>
+<text x="897.4000000000001" y="32" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">48</text>
+<text x="37" y="95" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">读</text>
+<text x="37" y="160" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">算</text>
+<text x="37" y="225" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">写</text>
+<rect x="115.0" y="63" width="47.900000000000006" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="138.95" y="92.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="163.9" y="128" width="80.5" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="204.15" y="157.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="245.4" y="193" width="64.20000000000002" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="277.5" y="222.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="163.9" y="63" width="47.900000000000006" height="46" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="187.85000000000002" y="92.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="245.4" y="128" width="80.49999999999997" height="46" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="285.65" y="157.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="326.9" y="193" width="64.20000000000005" height="46" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="359.0" y="222.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="245.4" y="63" width="47.900000000000006" height="46" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="269.35" y="92.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="326.9" y="128" width="80.50000000000006" height="46" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="367.15" y="157.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="408.40000000000003" y="193" width="64.19999999999999" height="46" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="440.5" y="222.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="326.9" y="63" width="47.900000000000034" height="46" rx="7" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="350.85" y="92.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<rect x="408.40000000000003" y="128" width="80.5" height="46" rx="7" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="448.65000000000003" y="157.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<rect x="489.90000000000003" y="193" width="64.19999999999999" height="46" rx="7" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="522.0" y="222.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<rect x="408.40000000000003" y="63" width="47.89999999999998" height="46" rx="7" fill="#142F40" stroke="none" stroke-width="1.5"/>
+<text x="432.35" y="92.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">4</text>
+<rect x="489.90000000000003" y="128" width="80.50000000000006" height="46" rx="7" fill="#142F40" stroke="none" stroke-width="1.5"/>
+<text x="530.1500000000001" y="157.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">4</text>
+<rect x="571.4000000000001" y="193" width="64.19999999999993" height="46" rx="7" fill="#142F40" stroke="none" stroke-width="1.5"/>
+<text x="603.5" y="222.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">4</text>
+<path d="M245.4 42 L245.4 245" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M28 267 L932 267" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="299" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">时刻 8 开始读第 2 批，同时算第 1 批、写第 0 批。五批共用 32 格。</text></svg>

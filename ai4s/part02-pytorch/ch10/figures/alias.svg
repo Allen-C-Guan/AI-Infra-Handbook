@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="365" viewBox="0 0 960 365" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="365" fill="#ffffff"/><title>同一数值，两种共享关系</title><desc>同一数值，两种共享关系</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="39" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">共用底层存储</text>
+<rect x="28" y="73" width="92" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="74.0" y="103.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">输入</text>
+<path d="M124 97 L194 137" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="203" y="113" width="76" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="241.0" y="143.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">7</text>
+<rect x="28" y="156" width="92" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="74.0" y="186.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">输出</text>
+<path d="M124 180 L194 137" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="329" y="114" width="115" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="386.5" y="143.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">输出加 6</text>
+<rect x="28" y="245" width="415" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="235.5" y="274.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">输入 13　　输出 13</text>
+<text x="494" y="39" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">输出单独分配</text>
+<rect x="494" y="73" width="92" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="540.0" y="103.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">输入</text>
+<path d="M590 97 L660 97" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="669" y="73" width="76" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="707.0" y="103.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">7</text>
+<rect x="494" y="156" width="92" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="540.0" y="186.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">输出</text>
+<path d="M590 180 L660 180" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="669" y="156" width="76" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="707.0" y="186.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">7</text>
+<rect x="795" y="114" width="115" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="852.5" y="143.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">输出加 6</text>
+<rect x="494" y="245" width="415" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="701.5" y="274.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">输入 7　　输出 13</text>
+<path d="M473 24 L473 293" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M28 311 L932 311" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="343" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">后续写入破坏了谁的旧值？非空的单项行能把隐蔽的共享变成可观测差异。</text></svg>

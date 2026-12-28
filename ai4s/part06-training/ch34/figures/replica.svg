@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="387" viewBox="0 0 960 387" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="387" fill="#ffffff"/><title>同样把两行交给损失</title><desc>同样把两行交给损失</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="26" y="85" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">先切输入</text>
+<rect x="185" y="43" width="158" height="27" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="264.0" y="62.1" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">位置 0</text>
+<rect x="435" y="43" width="181" height="27" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="525.5" y="62.1" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">4 个通道</text>
+<rect x="185" y="74" width="158" height="27" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="264.0" y="93.1" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">位置 1</text>
+<rect x="435" y="74" width="181" height="27" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="525.5" y="93.1" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">4 个通道</text>
+<path d="M350 71 L428 71" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M625 71 L715 71" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="727" y="43" width="187" height="57" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="820.5" y="78.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">读 32 B</text>
+<text x="26" y="228" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">只切输出</text>
+<rect x="185" y="186" width="158" height="27" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="264.0" y="205.1" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">位置 0</text>
+<rect x="435" y="186" width="181" height="27" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="525.5" y="205.1" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">4 个通道</text>
+<rect x="185" y="217" width="158" height="27" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="264.0" y="236.1" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">位置 1</text>
+<rect x="435" y="217" width="181" height="27" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="525.5" y="236.1" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">4 个通道</text>
+<rect x="185" y="248" width="158" height="27" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="264.0" y="267.1" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">位置 2</text>
+<rect x="435" y="248" width="181" height="27" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="525.5" y="267.1" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">4 个通道</text>
+<rect x="185" y="279" width="158" height="27" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="264.0" y="298.1" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">位置 3</text>
+<rect x="435" y="279" width="181" height="27" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="525.5" y="298.1" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">4 个通道</text>
+<path d="M350 214 L428 214" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M625 214 L715 214" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="727" y="186" width="187" height="57" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="820.5" y="221.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">读 32 B</text>
+<text x="701" y="284" fill="#B04A21" text-anchor="start" font-size="18" font-weight="600">底下仍有 64 B</text>
+<path d="M28 333 L932 333" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="365" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">以进程 0 为例。蓝色两行只在复制整张输入的版本中生成。</text></svg>

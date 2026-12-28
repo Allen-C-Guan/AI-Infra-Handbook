@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="363" viewBox="0 0 960 363" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="363" fill="#ffffff"/><title>同一输入规模的三次测量</title><desc>同一输入规模的三次测量</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="21" y="70" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">32 列两步</text>
+<path d="M202 64 L905 64" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<circle cx="279.89574999999996" cy="44" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="292.89574999999996" y="50" fill="#096764" text-anchor="start" font-size="16" font-weight="600">−39.11</text>
+<circle cx="251.65324999999999" cy="64" r="7" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="264.65324999999996" y="70" fill="#315C83" text-anchor="start" font-size="16" font-weight="600">−47.80</text>
+<circle cx="266.1125" cy="84" r="7" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="279.1125" y="90" fill="#B04A21" text-anchor="start" font-size="16" font-weight="600">−43.35</text>
+<text x="21" y="147" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">32 列八步</text>
+<path d="M202 141 L905 141" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<circle cx="600.765" cy="121" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="613.765" y="127" fill="#096764" text-anchor="start" font-size="16" font-weight="600">+59.62</text>
+<circle cx="809.3825000000002" cy="141" r="7" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="822.3825000000002" y="147" fill="#315C83" text-anchor="start" font-size="16" font-weight="600">+123.81</text>
+<circle cx="583.3775" cy="161" r="7" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="596.3775" y="167" fill="#B04A21" text-anchor="start" font-size="16" font-weight="600">+54.27</text>
+<text x="21" y="224" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">大输入八步</text>
+<path d="M202 218 L905 218" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<circle cx="444.7" cy="198" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="457.7" y="204" fill="#096764" text-anchor="start" font-size="16" font-weight="600">+11.60</text>
+<circle cx="656.9574999999999" cy="218" r="7" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="669.9574999999999" y="224" fill="#315C83" text-anchor="start" font-size="16" font-weight="600">+76.91</text>
+<circle cx="434.36499999999995" cy="238" r="7" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="447.36499999999995" y="244" fill="#B04A21" text-anchor="start" font-size="16" font-weight="600">+8.42</text>
+<path d="M407.0 23 L407.0 249" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<rect x="215" y="272" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="243" y="287" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">记录 381</text>
+<rect x="420" y="272" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="448" y="287" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">记录 382</text>
+<rect x="625" y="272" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="653" y="287" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">记录 383</text>
+<path d="M28 309 L932 309" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="341" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">零线向右是整段图先交付。点为同轮差值的中位数，单位微秒。</text></svg>

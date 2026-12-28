@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="365" viewBox="0 0 960 365" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="365" fill="#ffffff"/><title>在两端按次序摆放消息批次</title><desc>在两端按次序摆放消息批次</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="21" y="62" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">固定</text>
+<text x="95" y="39" fill="#445E6B" text-anchor="start" font-size="17" font-weight="600">0 号</text>
+<rect x="176" y="19" width="372" height="32" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="362.0" y="40.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">8</text>
+<text x="556" y="41" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">8</text>
+<text x="95" y="78" fill="#445E6B" text-anchor="start" font-size="17" font-weight="600">1 号</text>
+<rect x="176" y="58" width="278" height="32" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="315.0" y="79.95" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">6</text>
+<rect x="458" y="58" width="372" height="32" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="644.0" y="79.95" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">8</text>
+<text x="838" y="80" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">14</text>
+<text x="21" y="157" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">成本</text>
+<text x="95" y="134" fill="#445E6B" text-anchor="start" font-size="17" font-weight="600">0 号</text>
+<rect x="176" y="114" width="466" height="32" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="409.0" y="135.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">10</text>
+<text x="650" y="136" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">10</text>
+<text x="95" y="173" fill="#445E6B" text-anchor="start" font-size="17" font-weight="600">1 号</text>
+<rect x="176" y="153" width="231" height="32" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="291.5" y="174.95" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">5</text>
+<rect x="411" y="153" width="325" height="32" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="573.5" y="174.95" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">7</text>
+<text x="744" y="175" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">12</text>
+<text x="21" y="252" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">分桶</text>
+<text x="95" y="229" fill="#445E6B" text-anchor="start" font-size="17" font-weight="600">0 号</text>
+<rect x="176" y="209" width="137" height="32" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="244.5" y="230.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">3</text>
+<rect x="317" y="209" width="184" height="32" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="409.0" y="230.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">4</text>
+<rect x="505" y="209" width="325" height="32" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="667.5" y="230.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">7</text>
+<text x="838" y="231" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">14</text>
+<text x="95" y="268" fill="#445E6B" text-anchor="start" font-size="17" font-weight="600">1 号</text>
+<rect x="176" y="248" width="372" height="32" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="362.0" y="269.95" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">8</text>
+<text x="556" y="270" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">8</text>
+<path d="M28 311 L932 311" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="343" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">长条中的数字表示各批边数单位。每端末尾是累计工作量，所有方案合计 22。</text></svg>

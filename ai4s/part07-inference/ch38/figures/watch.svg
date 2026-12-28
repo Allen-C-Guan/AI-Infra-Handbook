@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="291" viewBox="0 0 960 291" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="291" fill="#ffffff"/><title>同轮计时</title><desc>同轮计时</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="70" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">direct</text>
+<rect x="155" y="36" width="571.524" height="44" rx="0" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="726.524" y="36" width="92.91999999999996" height="44" rx="0" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="440.762" y="64" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="500">返回 142.881</text>
+<text x="831.444" y="66" fill="#B04A21" text-anchor="start" font-size="19" font-weight="600">166.111</text>
+<text x="28" y="160" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">runner</text>
+<rect x="155" y="126" width="400.2" height="44" rx="0" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="555.2" y="126" width="95.12" height="44" rx="0" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="355.1" y="154" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="500">返回 100.050</text>
+<text x="662.3199999999999" y="156" fill="#B04A21" text-anchor="start" font-size="19" font-weight="600">123.830</text>
+<rect x="156" y="198" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="184" y="213" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">主机返回前</text>
+<rect x="409" y="198" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="437" y="213" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">继续等到同步完成</text>
+<path d="M28 237 L932 237" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="269" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第一轮，单位微秒。两个端点之间的差不能用来估计整段设备忙时。</text></svg>
