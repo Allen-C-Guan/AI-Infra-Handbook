@@ -1,0 +1,38 @@
+{
+  "commit": "f102bd8578f182d8352fe251d4102dfaacfeaf5c",
+  "committed": "2026-12-01T16:29:04Z",
+  "files": {
+    "mujoco_warp/_src/collision_driver.py": {
+      "git": "096dc0ab97122b98c2007025a5a175bd1935b2ee",
+      "lines": 1308,
+      "sha256": "18892b24b1935ad846386875dbb8fed905418855a21554a3734a2ab53b438a7c"
+    },
+    "mujoco_warp/_src/constraint.py": {
+      "git": "88607a3263c1d535bd84b70f50866397a7e49ce2",
+      "lines": 6603,
+      "sha256": "1ea5bd8436b7ec001c787f28f82ad811e815bdc7d1dd9a40d36d268563081448"
+    },
+    "mujoco_warp/_src/forward.py": {
+      "git": "ec31de2f172242a71e3a492afac60d13e7e1b526",
+      "lines": 4038,
+      "sha256": "66c8be5fc4e39c67f83a01a95ed7f67b42b10e4f5bde91429112fa943c883cac"
+    },
+    "mujoco_warp/_src/io.py": {
+      "git": "e66f4d38e7eb442a6c3f2f0e40fbf62c0feedb4b",
+      "lines": 4374,
+      "sha256": "20235e726c179aaa569ac654901b959b404ffac4fd0205922bd7b75b7a746afc"
+    },
+    "mujoco_warp/_src/solver.py": {
+      "git": "ac227871d50af44e7d9f2088adc434359cfa1496",
+      "lines": 7533,
+      "sha256": "b1be0ec2b079dec0893ae5bb4c912b57a1a3a630f84a035ad95872cde6769874"
+    },
+    "mujoco_warp/_src/types.py": {
+      "git": "785c83d98b2b234ad5b86ccc6138ed8407a3c696",
+      "lines": 3237,
+      "sha256": "3fee8bd30508ef1916a952c29809d3daf78e8623f0d69124f88323726b777c1a"
+    }
+  },
+  "repo": "google-deepmind/mujoco_warp",
+  "tree": "f102bd8578f182d8352fe251d4102dfaacfeaf5c"
+}

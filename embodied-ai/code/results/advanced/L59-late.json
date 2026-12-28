@@ -1,0 +1,23 @@
+{
+  "old": [
+    "weak",
+    "closing"
+  ],
+  "new": [
+    "review",
+    "closing_only"
+  ],
+  "revoked": [
+    "1283",
+    "A",
+    "mixed",
+    "mixed_view",
+    "policy_v1",
+    "train_v1"
+  ],
+  "retained": [
+    "1287",
+    "B",
+    "B_only"
+  ]
+}

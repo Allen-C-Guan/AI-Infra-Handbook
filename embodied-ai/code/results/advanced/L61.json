@@ -1,0 +1,2138 @@
+{
+  "probes": [
+    [
+      14.0,
+      0.014000000000000012,
+      false,
+      false
+    ],
+    [
+      11.0,
+      0.01100000000000001,
+      true,
+      true
+    ],
+    [
+      12.5,
+      0.012500000000000011,
+      false,
+      false
+    ],
+    [
+      11.75,
+      0.01175000000000001,
+      true,
+      true
+    ],
+    [
+      12.125,
+      0.012125000000000025,
+      false,
+      false
+    ],
+    [
+      11.9375,
+      0.011937500000000018,
+      true,
+      true
+    ],
+    [
+      12.03125,
+      0.012031250000000021,
+      false,
+      false
+    ],
+    [
+      11.984375,
+      0.01198437500000002,
+      true,
+      true
+    ],
+    [
+      12.0078125,
+      0.01200781250000002,
+      false,
+      false
+    ],
+    [
+      11.99609375,
+      0.01199609375000002,
+      true,
+      true
+    ]
+  ],
+  "equal": [
+    [
+      61110,
+      -0.126,
+      -0.138,
+      0.01200000000000001,
+      false
+    ],
+    [
+      61129,
+      -0.138,
+      -0.15,
+      0.011999999999999983,
+      true
+    ],
+    [
+      61317,
+      -0.139,
+      -0.151,
+      0.011999999999999983,
+      true
+    ]
+  ],
+  "rows": [
+    {
+      "k": 0,
+      "seed": 61000,
+      "scene": [
+        -131,
+        135,
+        95,
+        0
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 541,
+      "error": 4.8303324728937724e-08,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61001,
+      "scene": [
+        -161,
+        156,
+        171,
+        -5
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 645,
+      "error": 0.005000000013973632,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61002,
+      "scene": [
+        -141,
+        131,
+        130,
+        2
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 619,
+      "error": 0.001999999986026346,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61003,
+      "scene": [
+        -171,
+        158,
+        55,
+        5
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 567,
+      "error": 0.0049999516966752755,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61004,
+      "scene": [
+        -187,
+        150,
+        55,
+        -6
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 582,
+      "error": 0.006000048170982708,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61005,
+      "scene": [
+        -145,
+        156,
+        130,
+        3
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 633,
+      "error": 0.002999999986026375,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61006,
+      "scene": [
+        -185,
+        134,
+        171,
+        -4
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 649,
+      "error": 0.0040000000139304714,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61007,
+      "scene": [
+        -126,
+        180,
+        171,
+        -4
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 642,
+      "error": 0.004000000013973631,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61008,
+      "scene": [
+        -154,
+        152,
+        130,
+        4
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 635,
+      "error": 0.003999999986026376,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61009,
+      "scene": [
+        -163,
+        132,
+        55,
+        1
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 553,
+      "error": 0.0009999520216421587,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61010,
+      "scene": [
+        -153,
+        125,
+        55,
+        -1
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 545,
+      "error": 0.0010000481377467063,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61011,
+      "scene": [
+        -181,
+        112,
+        55,
+        5
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 549,
+      "error": 0.004999951696675428,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61012,
+      "scene": [
+        -173,
+        144,
+        130,
+        2
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 642,
+      "error": 0.001999999986070561,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61013,
+      "scene": [
+        -139,
+        138,
+        95,
+        -3
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 545,
+      "error": 0.003000048303324704,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61014,
+      "scene": [
+        -128,
+        173,
+        95,
+        -6
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 560,
+      "error": 0.006000048153987858,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61015,
+      "scene": [
+        -187,
+        187,
+        95,
+        2
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 592,
+      "error": 0.001999951696675273,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61016,
+      "scene": [
+        -135,
+        183,
+        130,
+        2
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 644,
+      "error": 0.001999999986026374,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61017,
+      "scene": [
+        -116,
+        185,
+        95,
+        3
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 566,
+      "error": 0.0029999516966752737,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61018,
+      "scene": [
+        -122,
+        138,
+        95,
+        -6
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 542,
+      "error": 0.006000048303324734,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61019,
+      "scene": [
+        -166,
+        120,
+        95,
+        -2
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 549,
+      "error": 0.002000048303324578,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61020,
+      "scene": [
+        -139,
+        151,
+        95,
+        -4
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 552,
+      "error": 0.004000048303324705,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61021,
+      "scene": [
+        -131,
+        142,
+        95,
+        2
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 545,
+      "error": 0.0019999518675078154,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61022,
+      "scene": [
+        -174,
+        160,
+        171,
+        -6
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 654,
+      "error": 0.006000000013973633,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61023,
+      "scene": [
+        -170,
+        200,
+        95,
+        6
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 587,
+      "error": 0.005999951696675249,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61024,
+      "scene": [
+        -116,
+        136,
+        95,
+        -2
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 542,
+      "error": 0.0020000483033247307,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61025,
+      "scene": [
+        -165,
+        154,
+        130,
+        -4
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 646,
+      "error": 0.0040000000139304714,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61026,
+      "scene": [
+        -176,
+        170,
+        171,
+        -6
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 660,
+      "error": 0.006000000013973633,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61027,
+      "scene": [
+        -128,
+        186,
+        171,
+        -4
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 645,
+      "error": 0.004000000013973631,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61028,
+      "scene": [
+        -191,
+        192,
+        55,
+        0
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 601,
+      "error": 4.818612797663491e-08,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61029,
+      "scene": [
+        -139,
+        183,
+        95,
+        3
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 565,
+      "error": 0.002999951839922327,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61030,
+      "scene": [
+        -171,
+        155,
+        55,
+        -5
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 571,
+      "error": 0.005000048165727411,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 0,
+      "seed": 61031,
+      "scene": [
+        -121,
+        117,
+        55,
+        -3
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 532,
+      "error": 0.0030000481096922327,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61100,
+      "scene": [
+        -136,
+        139,
+        95,
+        -7
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 546,
+      "error": 0.007000048303324735,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61101,
+      "scene": [
+        -158,
+        179,
+        95,
+        -3
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 575,
+      "error": 0.0030000483033247316,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61102,
+      "scene": [
+        -177,
+        202,
+        130,
+        -6
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 677,
+      "error": 0.006000000013937357,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61103,
+      "scene": [
+        -180,
+        126,
+        171,
+        -6
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 641,
+      "error": 0.006000000013973633,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61104,
+      "scene": [
+        -137,
+        125,
+        55,
+        4
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 536,
+      "error": 0.003999951696675427,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61105,
+      "scene": [
+        -174,
+        114,
+        55,
+        -2
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 550,
+      "error": 0.002000048303324578,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61106,
+      "scene": [
+        -164,
+        191,
+        55,
+        5
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 580,
+      "error": 0.0049999516966752755,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61107,
+      "scene": [
+        -178,
+        200,
+        55,
+        9
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 590,
+      "error": 0.008999951818800311,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61108,
+      "scene": [
+        -124,
+        121,
+        130,
+        -11
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 613,
+      "error": 0.011000000013973638,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61109,
+      "scene": [
+        -127,
+        172,
+        55,
+        0
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 560,
+      "error": 4.814965678945349e-08,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61110,
+      "scene": [
+        -138,
+        172,
+        171,
+        12
+      ],
+      "grasp": false,
+      "success": false,
+      "steps": 638,
+      "error": 0.31,
+      "peak": false,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61111,
+      "scene": [
+        -159,
+        160,
+        95,
+        -4
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 567,
+      "error": 0.004000048162007358,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61112,
+      "scene": [
+        -187,
+        139,
+        95,
+        -2
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 572,
+      "error": 0.0020000483033247307,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61113,
+      "scene": [
+        -175,
+        149,
+        171,
+        11
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 641,
+      "error": 0.010999999986070902,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61114,
+      "scene": [
+        -136,
+        150,
+        95,
+        9
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 549,
+      "error": 0.008999951863538469,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61115,
+      "scene": [
+        -170,
+        119,
+        55,
+        1
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 549,
+      "error": 0.0009999516966754246,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61116,
+      "scene": [
+        -187,
+        157,
+        130,
+        -4
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 662,
+      "error": 0.004000000013973631,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61117,
+      "scene": [
+        -128,
+        127,
+        95,
+        5
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 537,
+      "error": 0.004999951696675428,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61118,
+      "scene": [
+        -123,
+        162,
+        95,
+        -6
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 555,
+      "error": 0.006000048145088699,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61119,
+      "scene": [
+        -144,
+        136,
+        130,
+        -9
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 629,
+      "error": 0.009000000013925508,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61120,
+      "scene": [
+        -150,
+        161,
+        55,
+        8
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 557,
+      "error": 0.007999951848149361,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61121,
+      "scene": [
+        -164,
+        146,
+        95,
+        -2
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 561,
+      "error": 0.0020000483033247307,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61122,
+      "scene": [
+        -176,
+        135,
+        130,
+        10
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 635,
+      "error": 0.009999999986072566,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61123,
+      "scene": [
+        -119,
+        181,
+        55,
+        -6
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 564,
+      "error": 0.006000048303324762,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61124,
+      "scene": [
+        -144,
+        126,
+        55,
+        9
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 537,
+      "error": 0.008999951874527498,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61125,
+      "scene": [
+        -130,
+        149,
+        130,
+        -5
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 627,
+      "error": 0.005000000013973632,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61126,
+      "scene": [
+        -162,
+        162,
+        171,
+        -6
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 649,
+      "error": 0.006000000013973633,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61127,
+      "scene": [
+        -188,
+        199,
+        95,
+        4
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 597,
+      "error": 0.003999951813872027,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61128,
+      "scene": [
+        -172,
+        119,
+        130,
+        0
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 630,
+      "error": 1.3925777198053879e-11,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61129,
+      "scene": [
+        -150,
+        202,
+        130,
+        12
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 654,
+      "error": 0.011999999986026355,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61130,
+      "scene": [
+        -177,
+        167,
+        95,
+        -5
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 580,
+      "error": 0.005000048173475241,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 1,
+      "seed": 61131,
+      "scene": [
+        -152,
+        184,
+        171,
+        8
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 648,
+      "error": 0.00799999998602638,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61200,
+      "scene": [
+        -158,
+        136,
+        95,
+        15
+      ],
+      "grasp": false,
+      "success": false,
+      "steps": 545,
+      "error": 0.29400000000000004,
+      "peak": false,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61201,
+      "scene": [
+        -136,
+        159,
+        171,
+        -8
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 636,
+      "error": 0.0080000000139277,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61202,
+      "scene": [
+        -127,
+        132,
+        95,
+        -9
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 539,
+      "error": 0.009000048303324737,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61203,
+      "scene": [
+        -179,
+        195,
+        55,
+        7
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 589,
+      "error": 0.006999951819535055,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61204,
+      "scene": [
+        -149,
+        196,
+        55,
+        -15
+      ],
+      "grasp": false,
+      "success": false,
+      "steps": 585,
+      "error": 0.345,
+      "peak": false,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61205,
+      "scene": [
+        -155,
+        181,
+        55,
+        5
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 571,
+      "error": 0.00499995183427257,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61206,
+      "scene": [
+        -188,
+        161,
+        95,
+        0
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 582,
+      "error": 4.817347523666804e-08,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61207,
+      "scene": [
+        -147,
+        130,
+        130,
+        14
+      ],
+      "grasp": false,
+      "success": false,
+      "steps": 618,
+      "error": 0.277,
+      "peak": false,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61208,
+      "scene": [
+        -143,
+        202,
+        171,
+        11
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 653,
+      "error": 0.010999999986026354,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61209,
+      "scene": [
+        -118,
+        129,
+        171,
+        16
+      ],
+      "grasp": false,
+      "success": false,
+      "steps": 618,
+      "error": 0.247,
+      "peak": false,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61210,
+      "scene": [
+        -134,
+        141,
+        95,
+        13
+      ],
+      "grasp": false,
+      "success": false,
+      "steps": 544,
+      "error": 0.275,
+      "peak": false,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61211,
+      "scene": [
+        -162,
+        169,
+        95,
+        -16
+      ],
+      "grasp": false,
+      "success": false,
+      "steps": 579,
+      "error": 0.331,
+      "peak": false,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61212,
+      "scene": [
+        -187,
+        170,
+        130,
+        18
+      ],
+      "grasp": false,
+      "success": false,
+      "steps": 654,
+      "error": 0.357,
+      "peak": false,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61213,
+      "scene": [
+        -154,
+        156,
+        55,
+        -7
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 564,
+      "error": 0.007000048159094774,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61214,
+      "scene": [
+        -138,
+        131,
+        130,
+        -4
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 621,
+      "error": 0.004000000013922672,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61215,
+      "scene": [
+        -188,
+        196,
+        171,
+        0
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 678,
+      "error": 1.3973627810415223e-11,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61216,
+      "scene": [
+        -136,
+        180,
+        130,
+        -1
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 643,
+      "error": 0.0010000000139297749,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61217,
+      "scene": [
+        -115,
+        187,
+        171,
+        6
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 646,
+      "error": 0.0059999999860263775,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61218,
+      "scene": [
+        -186,
+        154,
+        130,
+        -2
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 657,
+      "error": 0.0020000000139736296,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61219,
+      "scene": [
+        -123,
+        179,
+        95,
+        10
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 563,
+      "error": 0.00999995169667528,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61220,
+      "scene": [
+        -126,
+        184,
+        55,
+        3
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 566,
+      "error": 0.00299995184601215,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61221,
+      "scene": [
+        -134,
+        152,
+        171,
+        18
+      ],
+      "grasp": false,
+      "success": false,
+      "steps": 628,
+      "error": 0.28600000000000003,
+      "peak": false,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61222,
+      "scene": [
+        -170,
+        196,
+        130,
+        14
+      ],
+      "grasp": false,
+      "success": false,
+      "steps": 660,
+      "error": 0.366,
+      "peak": false,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61223,
+      "scene": [
+        -119,
+        117,
+        130,
+        -3
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 612,
+      "error": 0.0030000000139153993,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61224,
+      "scene": [
+        -140,
+        170,
+        55,
+        -15
+      ],
+      "grasp": false,
+      "success": false,
+      "steps": 568,
+      "error": 0.31000000000000005,
+      "peak": false,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61225,
+      "scene": [
+        -129,
+        186,
+        171,
+        0
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 646,
+      "error": 1.3929413178459527e-11,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61226,
+      "scene": [
+        -129,
+        139,
+        55,
+        17
+      ],
+      "grasp": false,
+      "success": false,
+      "steps": 543,
+      "error": 0.268,
+      "peak": false,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61227,
+      "scene": [
+        -120,
+        176,
+        130,
+        -18
+      ],
+      "grasp": false,
+      "success": false,
+      "steps": 641,
+      "error": 0.296,
+      "peak": false,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61228,
+      "scene": [
+        -128,
+        174,
+        171,
+        0
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 639,
+      "error": 1.3973627810415223e-11,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61229,
+      "scene": [
+        -133,
+        121,
+        95,
+        -5
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 535,
+      "error": 0.005000048124003759,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61230,
+      "scene": [
+        -130,
+        198,
+        55,
+        14
+      ],
+      "grasp": false,
+      "success": false,
+      "steps": 572,
+      "error": 0.328,
+      "peak": false,
+      "hit": false
+    },
+    {
+      "k": 2,
+      "seed": 61231,
+      "scene": [
+        -190,
+        193,
+        130,
+        14
+      ],
+      "grasp": false,
+      "success": false,
+      "steps": 669,
+      "error": 0.383,
+      "peak": false,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61300,
+      "scene": [
+        -137,
+        166,
+        55,
+        20
+      ],
+      "grasp": false,
+      "success": false,
+      "steps": 557,
+      "error": 0.30300000000000005,
+      "peak": false,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61301,
+      "scene": [
+        -181,
+        178,
+        130,
+        21
+      ],
+      "grasp": false,
+      "success": false,
+      "steps": 653,
+      "error": 0.359,
+      "peak": false,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61302,
+      "scene": [
+        -142,
+        127,
+        130,
+        11
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 616,
+      "error": 0.010999999986026271,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61303,
+      "scene": [
+        -119,
+        123,
+        130,
+        -21
+      ],
+      "grasp": false,
+      "success": false,
+      "steps": 616,
+      "error": 0.242,
+      "peak": false,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61304,
+      "scene": [
+        -184,
+        140,
+        130,
+        -8
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 654,
+      "error": 0.008000000013973635,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61305,
+      "scene": [
+        -149,
+        132,
+        171,
+        4
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 623,
+      "error": 0.003999999986076502,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61306,
+      "scene": [
+        -146,
+        117,
+        130,
+        4
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 614,
+      "error": 0.003999999986080124,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61307,
+      "scene": [
+        -120,
+        196,
+        55,
+        -10
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 571,
+      "error": 0.010000048303324738,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61308,
+      "scene": [
+        -181,
+        155,
+        130,
+        -4
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 655,
+      "error": 0.004000000013973631,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61309,
+      "scene": [
+        -191,
+        202,
+        55,
+        19
+      ],
+      "grasp": false,
+      "success": false,
+      "steps": 592,
+      "error": 0.393,
+      "peak": false,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61310,
+      "scene": [
+        -121,
+        182,
+        95,
+        20
+      ],
+      "grasp": false,
+      "success": false,
+      "steps": 565,
+      "error": 0.303,
+      "peak": false,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61311,
+      "scene": [
+        -165,
+        175,
+        95,
+        -14
+      ],
+      "grasp": false,
+      "success": false,
+      "steps": 582,
+      "error": 0.33999999999999997,
+      "peak": false,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61312,
+      "scene": [
+        -140,
+        117,
+        171,
+        3
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 611,
+      "error": 0.0029999999860262916,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61313,
+      "scene": [
+        -153,
+        192,
+        171,
+        -24
+      ],
+      "grasp": false,
+      "success": false,
+      "steps": 669,
+      "error": 0.345,
+      "peak": false,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61314,
+      "scene": [
+        -179,
+        140,
+        171,
+        6
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 641,
+      "error": 0.005999999986070925,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61315,
+      "scene": [
+        -149,
+        114,
+        130,
+        -1
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 616,
+      "error": 0.001000000013973712,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61316,
+      "scene": [
+        -170,
+        181,
+        130,
+        -6
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 663,
+      "error": 0.006000000013934553,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61317,
+      "scene": [
+        -151,
+        133,
+        95,
+        12
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 541,
+      "error": 0.011999951696675407,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61318,
+      "scene": [
+        -166,
+        196,
+        55,
+        0
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 586,
+      "error": 4.8303324728937724e-08,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61319,
+      "scene": [
+        -172,
+        142,
+        55,
+        9
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 558,
+      "error": 0.008999951847073945,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61320,
+      "scene": [
+        -178,
+        157,
+        171,
+        -3
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 653,
+      "error": 0.0030000000139736305,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61321,
+      "scene": [
+        -183,
+        133,
+        55,
+        -6
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 569,
+      "error": 0.006000048303324734,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61322,
+      "scene": [
+        -132,
+        186,
+        55,
+        -13
+      ],
+      "grasp": false,
+      "success": false,
+      "steps": 571,
+      "error": 0.318,
+      "peak": false,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61323,
+      "scene": [
+        -173,
+        133,
+        171,
+        9
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 633,
+      "error": 0.00899999998607326,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61324,
+      "scene": [
+        -155,
+        192,
+        55,
+        5
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 576,
+      "error": 0.0049999516966752755,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61325,
+      "scene": [
+        -156,
+        119,
+        95,
+        -21
+      ],
+      "grasp": false,
+      "success": false,
+      "steps": 553,
+      "error": 0.275,
+      "peak": false,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61326,
+      "scene": [
+        -151,
+        113,
+        171,
+        18
+      ],
+      "grasp": false,
+      "success": false,
+      "steps": 609,
+      "error": 0.264,
+      "peak": false,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61327,
+      "scene": [
+        -150,
+        204,
+        95,
+        -3
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 584,
+      "error": 0.003000048176668796,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61328,
+      "scene": [
+        -143,
+        123,
+        95,
+        7
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 535,
+      "error": 0.006999951875996169,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61329,
+      "scene": [
+        -153,
+        153,
+        55,
+        9
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 554,
+      "error": 0.00899995185146224,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61330,
+      "scene": [
+        -118,
+        127,
+        55,
+        5
+      ],
+      "grasp": true,
+      "success": true,
+      "steps": 537,
+      "error": 0.004999951696675414,
+      "peak": true,
+      "hit": false
+    },
+    {
+      "k": 3,
+      "seed": 61331,
+      "scene": [
+        -184,
+        181,
+        55,
+        20
+      ],
+      "grasp": false,
+      "success": false,
+      "steps": 578,
+      "error": 0.365,
+      "peak": false,
+      "hit": false
+    }
+  ],
+  "model": "3f71604b5c85b1525c78bb47fcb1037689d6100754e030fa416dd4de37d37b77"
+}

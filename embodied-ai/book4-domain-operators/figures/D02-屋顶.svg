@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="505" viewBox="0 0 960 505" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="505" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">复制与矩阵乘提供的两条经验参考线</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">横纵轴均采用对数刻度</text>
+<path d="M120.0 82 L120.0 406" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="120.0" y="434" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">1</text>
+<path d="M244.0 82 L244.0 406" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="244.0" y="434" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">4</text>
+<path d="M368.0 82 L368.0 406" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="368.0" y="434" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">16</text>
+<path d="M492.0 82 L492.0 406" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="492.0" y="434" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">64</text>
+<path d="M616.0 82 L616.0 406" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="616.0" y="434" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">256</text>
+<path d="M740.0 82 L740.0 406" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="740.0" y="434" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">1024</text>
+<path d="M864.0 82 L864.0 406" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="864.0" y="434" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">4096</text>
+<path d="M118 405.0 L868 405.0" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="102" y="411.0" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">2</text>
+<path d="M118 327.0 L868 327.0" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="102" y="333.0" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">8</text>
+<path d="M118 249.0 L868 249.0" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="102" y="255.0" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">32</text>
+<path d="M118 171.0 L868 171.0" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="102" y="177.0" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">128</text>
+<path d="M118 93.0 L868 93.0" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="102" y="99.0" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">512</text>
+<text x="76" y="76" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">TFLOP/s</text>
+<text x="865" y="478" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">按最低载荷算的强度    /    FLOP 每字节</text>
+<path d="M120.0 377.5487882590754 L556.8878698211321 102.73222498449235" fill="none" stroke="#006F68" stroke-width="3"/>
+<path d="M556.8878698211321 102.73222498449235 L864.0 102.73222498449235" fill="none" stroke="#006F68" stroke-width="3"/>
+<rect x="647.3229686235146" y="105.63891909714965" width="10" height="10" rx="5" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<rect x="646.9686187504833" y="106.3658832270238" width="10" height="10" rx="5" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<rect x="603.6406199585974" y="110.99182409671039" width="10" height="10" rx="5" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<rect x="473.3936038825601" y="137.7717721683041" width="10" height="10" rx="5" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="489.3936038825601" y="138.7717721683041" text-anchor="start" font-size="16" fill="#AF431E" font-weight="normal">M = 56</text>
+<rect x="750.2740512106042" y="101.75164681173726" width="10" height="10" rx="5" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<rect x="708.6199742237345" y="101.09680346726998" width="10" height="10" rx="5" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<rect x="648.549053331528" y="104.77755281958235" width="10" height="10" rx="5" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<rect x="545.2446434546209" y="109.60718534071805" width="10" height="10" rx="5" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<rect x="781.7380435892974" y="98.71016250185681" width="10" height="10" rx="5" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<rect x="647.146020885593" y="105.27946334687118" width="10" height="10" rx="5" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="656.146020885593" y="145.27946334687118" text-anchor="start" font-size="16" fill="#AF431E" font-weight="normal">M = 440</text>
+<rect x="658.8409810227961" y="104.9019982300403" width="10" height="10" rx="5" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<rect x="300.7606141112922" y="239.5197703148077" width="10" height="10" rx="5" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="316.7606141112922" y="240.5197703148077" text-anchor="start" font-size="16" fill="#AF431E" font-weight="normal">M = 8</text>
+<rect x="114.97004170410625" y="355.78844366102584" width="10" height="10" rx="5" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="130.97004170410625" y="356.78844366102584" text-anchor="start" font-size="16" fill="#AF431E" font-weight="normal">M = 1</text>
+<text x="865" y="205" text-anchor="end" font-size="17" fill="#006F68" font-weight="normal">沿斜线向右</text>
+<text x="865" y="232" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">同一字节贡献更多计算</text>
+<text x="865" y="297" text-anchor="end" font-size="17" fill="#AF431E" font-weight="normal">红点为反复用同一块权重的实测</text>
+<text x="865" y="324" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">部分点高于大块复制推得的斜线</text>
+</svg>

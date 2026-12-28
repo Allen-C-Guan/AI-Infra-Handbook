@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="481" viewBox="0 0 960 481" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="481" rx="12" fill="#f6f9fa"/>
+<text x="32" y="38" text-anchor="start" font-size="23" fill="#102e43" font-weight="bold">完成同样多的学习批，困难任务还剩几份</text>
+<text x="28" y="106" text-anchor="start" font-size="18" fill="#102e43" font-weight="bold">不设上限</text>
+<rect x="260" y="82" width="399" height="33" rx="3" fill="#e5eef8" stroke="#225183" stroke-width="1.7"/>
+<rect x="659" y="82" width="154" height="33" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="922" y="106" text-anchor="end" font-size="18" fill="#102e43" font-weight="normal">22 / 79</text>
+<text x="28" y="174" text-anchor="start" font-size="18" fill="#102e43" font-weight="bold">有界，固定轮询</text>
+<rect x="260" y="150" width="539" height="33" rx="3" fill="#e5eef8" stroke="#225183" stroke-width="1.7"/>
+<rect x="799" y="150" width="14" height="33" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="922" y="174" text-anchor="end" font-size="18" fill="#102e43" font-weight="normal">2 / 79</text>
+<text x="28" y="242" text-anchor="start" font-size="18" fill="#102e43" font-weight="bold">有界，先处理早完成者</text>
+<rect x="260" y="218" width="371" height="33" rx="3" fill="#e5eef8" stroke="#225183" stroke-width="1.7"/>
+<rect x="631" y="218" width="182" height="33" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="922" y="242" text-anchor="end" font-size="18" fill="#102e43" font-weight="normal">26 / 79</text>
+<text x="28" y="310" text-anchor="start" font-size="18" fill="#102e43" font-weight="bold">版本差不超过 2</text>
+<rect x="260" y="286" width="546" height="33" rx="3" fill="#e5eef8" stroke="#225183" stroke-width="1.7"/>
+<rect x="806" y="286" width="7" height="33" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="922" y="310" text-anchor="end" font-size="18" fill="#102e43" font-weight="normal">1 / 79</text>
+<text x="28" y="378" text-anchor="start" font-size="18" fill="#102e43" font-weight="bold">版本差不超过 1</text>
+<rect x="260" y="354" width="441" height="33" rx="3" fill="#e5eef8" stroke="#225183" stroke-width="1.7"/>
+<text x="922" y="378" text-anchor="end" font-size="18" fill="#102e43" font-weight="normal">0 / 63</text>
+<text x="33" y="452" text-anchor="start" font-size="17" fill="#405C73" font-weight="normal">浅蓝是简单组，橙色是困难组。右侧为困难组数 / 总完成组数。教学模拟窗口为 2.4 秒。</text>
+</svg>

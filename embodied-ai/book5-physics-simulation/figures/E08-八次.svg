@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="409" viewBox="0 0 960 409" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="409" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">一次反馈延迟，八条结束时刻</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">每行一个初态，单位为控制周期</text>
+<text x="224" y="89" text-anchor="middle" font-size="17" fill="#102e43" font-weight="bold">及时反馈</text>
+<text x="76" y="131" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">0</text>
+<rect x="122" y="115" width="180" height="20" rx="2" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="122" y="115" width="180.0" height="20" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="313" y="131" text-anchor="start" font-size="15" fill="#102e43" font-weight="normal">200</text>
+<text x="76" y="160" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">1</text>
+<rect x="122" y="144" width="180" height="20" rx="2" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="122" y="144" width="180.0" height="20" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="313" y="160" text-anchor="start" font-size="15" fill="#102e43" font-weight="normal">200</text>
+<text x="76" y="189" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">2</text>
+<rect x="122" y="173" width="180" height="20" rx="2" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="122" y="173" width="180.0" height="20" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="313" y="189" text-anchor="start" font-size="15" fill="#102e43" font-weight="normal">200</text>
+<text x="76" y="218" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">3</text>
+<rect x="122" y="202" width="180" height="20" rx="2" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="122" y="202" width="180.0" height="20" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="313" y="218" text-anchor="start" font-size="15" fill="#102e43" font-weight="normal">200</text>
+<text x="76" y="247" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">4</text>
+<rect x="122" y="231" width="180" height="20" rx="2" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="122" y="231" width="180.0" height="20" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="313" y="247" text-anchor="start" font-size="15" fill="#102e43" font-weight="normal">200</text>
+<text x="76" y="276" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">5</text>
+<rect x="122" y="260" width="180" height="20" rx="2" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="122" y="260" width="180.0" height="20" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="313" y="276" text-anchor="start" font-size="15" fill="#102e43" font-weight="normal">200</text>
+<text x="76" y="305" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">6</text>
+<rect x="122" y="289" width="180" height="20" rx="2" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="122" y="289" width="180.0" height="20" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="313" y="305" text-anchor="start" font-size="15" fill="#102e43" font-weight="normal">200</text>
+<text x="76" y="334" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">7</text>
+<rect x="122" y="318" width="180" height="20" rx="2" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="122" y="318" width="180.0" height="20" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="313" y="334" text-anchor="start" font-size="15" fill="#102e43" font-weight="normal">200</text>
+<text x="494" y="89" text-anchor="middle" font-size="17" fill="#102e43" font-weight="bold">延迟三周期</text>
+<rect x="392" y="115" width="180" height="20" rx="2" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="392" y="115" width="135.9" height="20" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="583" y="131" text-anchor="start" font-size="15" fill="#102e43" font-weight="normal">151</text>
+<rect x="392" y="144" width="180" height="20" rx="2" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="392" y="144" width="113.4" height="20" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="583" y="160" text-anchor="start" font-size="15" fill="#102e43" font-weight="normal">126</text>
+<rect x="392" y="173" width="180" height="20" rx="2" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="392" y="173" width="180.0" height="20" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="583" y="189" text-anchor="start" font-size="15" fill="#102e43" font-weight="normal">200</text>
+<rect x="392" y="202" width="180" height="20" rx="2" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="392" y="202" width="97.2" height="20" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="583" y="218" text-anchor="start" font-size="15" fill="#102e43" font-weight="normal">108</text>
+<rect x="392" y="231" width="180" height="20" rx="2" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="392" y="231" width="119.7" height="20" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="583" y="247" text-anchor="start" font-size="15" fill="#102e43" font-weight="normal">133</text>
+<rect x="392" y="260" width="180" height="20" rx="2" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="392" y="260" width="120.60000000000001" height="20" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="583" y="276" text-anchor="start" font-size="15" fill="#102e43" font-weight="normal">134</text>
+<rect x="392" y="289" width="180" height="20" rx="2" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="392" y="289" width="104.4" height="20" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="583" y="305" text-anchor="start" font-size="15" fill="#102e43" font-weight="normal">116</text>
+<rect x="392" y="318" width="180" height="20" rx="2" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="392" y="318" width="116.10000000000001" height="20" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="583" y="334" text-anchor="start" font-size="15" fill="#102e43" font-weight="normal">129</text>
+<text x="764" y="89" text-anchor="middle" font-size="17" fill="#102e43" font-weight="bold">密集脚垫与延迟</text>
+<rect x="662" y="115" width="180" height="20" rx="2" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="662" y="115" width="138.6" height="20" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="853" y="131" text-anchor="start" font-size="15" fill="#102e43" font-weight="normal">154</text>
+<rect x="662" y="144" width="180" height="20" rx="2" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="662" y="144" width="111.60000000000001" height="20" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="853" y="160" text-anchor="start" font-size="15" fill="#102e43" font-weight="normal">124</text>
+<rect x="662" y="173" width="180" height="20" rx="2" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="662" y="173" width="132.3" height="20" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="853" y="189" text-anchor="start" font-size="15" fill="#102e43" font-weight="normal">147</text>
+<rect x="662" y="202" width="180" height="20" rx="2" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="662" y="202" width="113.4" height="20" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="853" y="218" text-anchor="start" font-size="15" fill="#102e43" font-weight="normal">126</text>
+<rect x="662" y="231" width="180" height="20" rx="2" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="662" y="231" width="119.7" height="20" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="853" y="247" text-anchor="start" font-size="15" fill="#102e43" font-weight="normal">133</text>
+<rect x="662" y="260" width="180" height="20" rx="2" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="662" y="260" width="117.9" height="20" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="853" y="276" text-anchor="start" font-size="15" fill="#102e43" font-weight="normal">131</text>
+<rect x="662" y="289" width="180" height="20" rx="2" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="662" y="289" width="105.3" height="20" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="853" y="305" text-anchor="start" font-size="15" fill="#102e43" font-weight="normal">117</text>
+<rect x="662" y="318" width="180" height="20" rx="2" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="662" y="318" width="102.60000000000001" height="20" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="853" y="334" text-anchor="start" font-size="15" fill="#102e43" font-weight="normal">114</text>
+<text x="901" y="380" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">一周期 10 毫秒。绿色走满两秒，橙色按约定提前终止。</text>
+</svg>

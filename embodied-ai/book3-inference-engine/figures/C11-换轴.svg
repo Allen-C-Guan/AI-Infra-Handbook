@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="413" viewBox="0 0 960 413" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="413" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">换一根轴来分工</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">两位参与者  /  颜色标明数据来自哪个位置段</text>
+<text x="156" y="94" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">按位置分</text>
+<text x="156" y="133" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">rank 0</text>
+<rect x="52" y="143" width="102" height="66" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="103.0" y="182.0" text-anchor="middle" font-size="15" fill="white" font-weight="normal">前段 · 头组 0</text>
+<rect x="157" y="143" width="102" height="66" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="208.0" y="182.0" text-anchor="middle" font-size="15" fill="white" font-weight="normal">前段 · 头组 1</text>
+<text x="156" y="248" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">rank 1</text>
+<rect x="52" y="258" width="102" height="66" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="103.0" y="297.0" text-anchor="middle" font-size="15" fill="white" font-weight="normal">后段 · 头组 0</text>
+<rect x="157" y="258" width="102" height="66" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="208.0" y="297.0" text-anchor="middle" font-size="15" fill="white" font-weight="normal">后段 · 头组 1</text>
+<text x="472" y="94" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">按头分</text>
+<text x="472" y="133" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">rank 0</text>
+<rect x="368" y="143" width="207" height="32" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="471.5" y="165.0" text-anchor="middle" font-size="15" fill="white" font-weight="normal">前段 · 头组 0</text>
+<rect x="368" y="177" width="207" height="32" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="471.5" y="199.0" text-anchor="middle" font-size="15" fill="white" font-weight="normal">后段 · 头组 0</text>
+<text x="472" y="248" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">rank 1</text>
+<rect x="368" y="258" width="207" height="32" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="471.5" y="280.0" text-anchor="middle" font-size="15" fill="white" font-weight="normal">前段 · 头组 1</text>
+<rect x="368" y="292" width="207" height="32" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="471.5" y="314.0" text-anchor="middle" font-size="15" fill="white" font-weight="normal">后段 · 头组 1</text>
+<text x="792" y="94" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">按位置还原</text>
+<text x="792" y="133" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">rank 0</text>
+<rect x="688" y="143" width="102" height="66" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="739.0" y="182.0" text-anchor="middle" font-size="15" fill="white" font-weight="normal">前段 · 头组 0</text>
+<rect x="793" y="143" width="102" height="66" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="844.0" y="182.0" text-anchor="middle" font-size="15" fill="white" font-weight="normal">前段 · 头组 1</text>
+<text x="792" y="248" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">rank 1</text>
+<rect x="688" y="258" width="102" height="66" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="739.0" y="297.0" text-anchor="middle" font-size="15" fill="white" font-weight="normal">后段 · 头组 0</text>
+<rect x="793" y="258" width="102" height="66" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="844.0" y="297.0" text-anchor="middle" font-size="15" fill="white" font-weight="normal">后段 · 头组 1</text>
+<text x="316" y="203" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">交换</text>
+<path d="M277 222 L351 222" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M351 222 L341.2430558494279 216.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M351 222 L341.2430558494279 227.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<text x="632" y="203" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">送回</text>
+<path d="M593 222 L667 222" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M667 222 L657.2430558494278 216.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M667 222 L657.2430558494278 227.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<text x="914" y="375" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">中间每张卡都有全部 96 个位置，只负责 4 个查询头和 1 个键值头。</text>
+</svg>

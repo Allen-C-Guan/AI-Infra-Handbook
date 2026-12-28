@@ -1,0 +1,63 @@
+{
+  "bucket": {
+    "instant_ok": {
+      "version": 5,
+      "probe": [
+        1.0,
+        2.0,
+        4.0
+      ]
+    },
+    "instant_cut": {
+      "version": null,
+      "probe": [
+        1.0,
+        2.0,
+        2.0
+      ]
+    },
+    "staged_ok": {
+      "version": 5,
+      "probe": [
+        1.0,
+        1.0,
+        4.0
+      ]
+    },
+    "staged_cut": {
+      "version": null,
+      "probe": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "patch": [
+    {
+      "version": 1,
+      "changed": 0,
+      "payload_tensor_bytes": 8
+    },
+    {
+      "version": 2,
+      "changed": 1,
+      "payload_tensor_bytes": 22
+    },
+    {
+      "version": 3,
+      "changed": 16,
+      "payload_tensor_bytes": 112
+    },
+    {
+      "version": 4,
+      "changed": 256,
+      "payload_tensor_bytes": 1552
+    },
+    {
+      "version": 5,
+      "changed": 512,
+      "payload_tensor_bytes": 3096
+    }
+  ]
+}

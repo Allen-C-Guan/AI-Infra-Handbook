@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="442" viewBox="0 0 960 442" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="442" rx="12" fill="#f6f9fa"/>
+<text x="32" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">一分奖励如何抵达下一次选择</text>
+<text x="925" y="42" text-anchor="end" font-size="18" fill="#405C73" font-weight="normal">同步采样示例</text>
+<rect x="30" y="96" width="184" height="94" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="122.0" y="136.42000000000002" text-anchor="middle" font-size="21" fill="#225183" font-weight="bold">环境</text>
+<text x="122.0" y="168.38" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">观测与初态</text>
+<rect x="265" y="96" width="201" height="94" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="365.5" y="136.42000000000002" text-anchor="middle" font-size="21" fill="#006F68" font-weight="bold">采样器</text>
+<text x="365.5" y="168.38" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">策略版本 v</text>
+<rect x="531" y="96" width="167" height="94" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="614.5" y="136.42000000000002" text-anchor="middle" font-size="21" fill="#225183" font-weight="bold">环境推进</text>
+<text x="614.5" y="168.38" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">命令与反馈</text>
+<rect x="747" y="96" width="182" height="94" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="838.0" y="136.42000000000002" text-anchor="middle" font-size="21" fill="#AF431E" font-weight="bold">经验记录</text>
+<text x="838.0" y="168.38" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">末次奖励 +1</text>
+<path d="M214 143 L260 143" fill="none" stroke="#405C73" stroke-width="2.5"/>
+<path d="M260 143 L250.24305584942786 137.92042906904368" fill="none" stroke="#405C73" stroke-width="2.5"/>
+<path d="M260 143 L250.24305584942786 148.07957093095632" fill="none" stroke="#405C73" stroke-width="2.5"/>
+<path d="M466 143 L526 143" fill="none" stroke="#405C73" stroke-width="2.5"/>
+<path d="M526 143 L516.2430558494278 137.92042906904368" fill="none" stroke="#405C73" stroke-width="2.5"/>
+<path d="M526 143 L516.2430558494278 148.07957093095632" fill="none" stroke="#405C73" stroke-width="2.5"/>
+<path d="M698 143 L742 143" fill="none" stroke="#405C73" stroke-width="2.5"/>
+<path d="M742 143 L732.2430558494278 137.92042906904368" fill="none" stroke="#405C73" stroke-width="2.5"/>
+<path d="M742 143 L732.2430558494278 148.07957093095632" fill="none" stroke="#405C73" stroke-width="2.5"/>
+<path d="M838 190 L838 272" fill="none" stroke="#AF431E" stroke-width="2.5"/>
+<path d="M838 272 L843.0795709309563 262.2430558494279" fill="none" stroke="#AF431E" stroke-width="2.5"/>
+<path d="M838 272 L832.9204290690437 262.2430558494279" fill="none" stroke="#AF431E" stroke-width="2.5"/>
+<rect x="722" y="278" width="207" height="94" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="825.5" y="318.42" text-anchor="middle" font-size="21" fill="#AF431E" font-weight="bold">训练器</text>
+<text x="825.5" y="350.38" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">计算学习信号</text>
+<rect x="475" y="278" width="190" height="94" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="570.0" y="318.42" text-anchor="middle" font-size="21" fill="#006F68" font-weight="bold">参数更新</text>
+<text x="570.0" y="350.38" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">得到 v + 1</text>
+<rect x="258" y="278" width="167" height="94" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="341.5" y="318.42" text-anchor="middle" font-size="21" fill="#006F68" font-weight="bold">发布与加载</text>
+<text x="341.5" y="350.38" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">检查版本</text>
+<rect x="30" y="278" width="172" height="94" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="116.0" y="318.42" text-anchor="middle" font-size="21" fill="#225183" font-weight="bold">新一次选择</text>
+<text x="116.0" y="350.38" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">验证行为</text>
+<path d="M722 325 L670 325" fill="none" stroke="#405C73" stroke-width="2.5"/>
+<path d="M670 325 L679.7569441505722 330.0795709309563" fill="none" stroke="#405C73" stroke-width="2.5"/>
+<path d="M670 325 L679.7569441505722 319.9204290690437" fill="none" stroke="#405C73" stroke-width="2.5"/>
+<path d="M475 325 L430 325" fill="none" stroke="#405C73" stroke-width="2.5"/>
+<path d="M430 325 L439.7569441505721 330.0795709309563" fill="none" stroke="#405C73" stroke-width="2.5"/>
+<path d="M430 325 L439.7569441505721 319.9204290690437" fill="none" stroke="#405C73" stroke-width="2.5"/>
+<path d="M258 325 L207 325" fill="none" stroke="#405C73" stroke-width="2.5"/>
+<path d="M207 325 L216.75694415057214 330.0795709309563" fill="none" stroke="#405C73" stroke-width="2.5"/>
+<path d="M207 325 L216.75694415057214 319.9204290690437" fill="none" stroke="#405C73" stroke-width="2.5"/>
+<path d="M612 190 L612 224" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M612 224 L122 224" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M122 224 L122 194" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M122 194 L116.92042906904369 203.75694415057214" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M122 194 L127.07957093095631 203.75694415057214" fill="none" stroke="#225183" stroke-width="2"/>
+<text x="370" y="250" text-anchor="middle" font-size="17" fill="#225183" font-weight="normal">任务继续时，返回下一份观测</text>
+<text x="480" y="415" text-anchor="middle" font-size="19" fill="#102e43" font-weight="normal">上排沿着一次尝试行进。下排把一批经历变成下一轮的决策依据。</text>
+</svg>

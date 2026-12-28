@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="391" viewBox="0 0 960 391" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="391" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">离伸直只差一点时，关节速度会有多大</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">保持末端向右每秒 0.01 米</text>
+<text x="44" y="123" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">π / 2  弧度</text>
+<rect x="198" y="101" width="67.97423688644389" height="34" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="279.9742368864439" y="124" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">0.0333 rad/s</text>
+<text x="44" y="182" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">0.1  弧度</text>
+<rect x="198" y="160" width="229.54230089682537" height="34" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="441.5423008968254" y="183" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">0.5831 rad/s</text>
+<text x="44" y="241" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">0.01  弧度</text>
+<rect x="198" y="219" width="359.56891436695327" height="34" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="571.5689143669533" y="242" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">5.8333 rad/s</text>
+<text x="44" y="300" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">0.001  弧度</text>
+<rect x="198" y="278" width="489.56918052717253" height="34" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="701.5691805271725" y="301" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">58.3333 rad/s</text>
+<text x="894" y="356" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">条形按对数刻度绘出，起点为 0.01 rad/s。读数是肘关节速度的绝对值。</text>
+</svg>

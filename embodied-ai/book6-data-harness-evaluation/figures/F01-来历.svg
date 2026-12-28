@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="427" viewBox="0 0 960 427" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="427" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">一条示范能留下几份材料</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">每条线表示由上一份记录得到</text>
+<rect x="314" y="78" width="332" height="66" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="480.0" y="118.22" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">轨迹 1283   ·   135 步</text>
+<rect x="52" y="199" width="244" height="56" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="174.0" y="234.22" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">窗口 [48, 56)</text>
+<path d="M480 145 L174 198" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M174 198 L184.480694821736 201.33991557582465" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M174 198 L182.74691862674445 191.32981150662806" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="357" y="199" width="244" height="56" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="479.0" y="234.22" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">窗口 [52, 60)</text>
+<path d="M480 145 L479 198" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M479 198 L484.262727538418 188.34061602086464" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M479 198 L474.1053935138472 188.1489682090803" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="662" y="199" width="244" height="56" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="784.0" y="234.22" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">窗口 [56, 64)</text>
+<path d="M480 145 L784 198" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M784 198 L775.2604645535409 191.3201407065653" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M784 198 L773.5156173418483 201.3283209396703" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="54" y="324" width="239" height="54" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="173.5" y="358.22" text-anchor="middle" font-size="19" fill="#AF431E" font-weight="bold">外部画面</text>
+<path d="M479 256 L174 323" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M174 323 L184.61957476587898 325.86786188508205" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M174 323 L182.43986664713333 315.9453100012399" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="359" y="324" width="239" height="54" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="478.5" y="358.22" text-anchor="middle" font-size="19" fill="#AF431E" font-weight="bold">腕部画面</text>
+<path d="M479 256 L479 323" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M479 323 L484.0795709309563 313.2430558494279" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M479 323 L473.9204290690437 313.2430558494279" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="664" y="324" width="239" height="54" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="783.5" y="358.22" text-anchor="middle" font-size="19" fill="#AF431E" font-weight="bold">合爪事件标注</text>
+<path d="M479 256 L784 323" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M784 323 L775.5601333528666 315.9453100012399" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M784 323 L773.380425234121 325.86786188508205" fill="none" stroke="#405C73" stroke-width="2"/>
+</svg>

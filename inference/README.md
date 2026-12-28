@@ -1,6 +1,6 @@
 # 推理与 vLLM 系列：从系统原理到运行现场
 
-[← AI Infra 一本通](../README.md) · [模型系列](../models/README.md) · [AI 编译器系列](../compilers/README.md)
+[← AI Infra 一本通](../README.md) · [模型系列](../models/README.md) · [AI 编译器系列](../compilers/README.md) · [AI4S Infra 系列](../ai4s/README.md) · [具身智能系列](../embodied-ai/README.md)
 
 模型的一次前向只是起点。服务系统还需要组织请求、管理缓存、安排执行，并在延迟、吞吐与资源约束之间作出选择。这三册依次回答：推理为什么有这些约束，vLLM 如何组织系统，源码如何把设计变成运行行为。
 

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="376" viewBox="0 0 960 376" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="376" rx="12" fill="#f6f9fa"/>
+<text x="32" y="39" text-anchor="start" font-size="23" fill="#102e43" font-weight="bold">一次长请求，改变后面几帧的采用时刻</text>
+<text x="925" y="38" text-anchor="end" font-size="18" fill="#405C73" font-weight="normal">单位  ms</text>
+<path d="M264.4 88 L264.4 320" fill="none" stroke="#c4d6dc" stroke-width="1.6" stroke-dasharray="5 5"/>
+<text x="264.4" y="77" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">70</text>
+<path d="M350.4 88 L350.4 320" fill="none" stroke="#c4d6dc" stroke-width="1.6" stroke-dasharray="5 5"/>
+<text x="350.4" y="77" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">120</text>
+<path d="M436.4 88 L436.4 320" fill="none" stroke="#c4d6dc" stroke-width="1.6" stroke-dasharray="5 5"/>
+<text x="436.4" y="77" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">170</text>
+<path d="M522.4 88 L522.4 320" fill="none" stroke="#c4d6dc" stroke-width="1.6" stroke-dasharray="5 5"/>
+<text x="522.4" y="77" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">220</text>
+<path d="M608.4 88 L608.4 320" fill="none" stroke="#c4d6dc" stroke-width="1.6" stroke-dasharray="5 5"/>
+<text x="608.4" y="77" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">270</text>
+<path d="M694.4 88 L694.4 320" fill="none" stroke="#c4d6dc" stroke-width="1.6" stroke-dasharray="5 5"/>
+<text x="694.4" y="77" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">320</text>
+<path d="M780.4 88 L780.4 320" fill="none" stroke="#c4d6dc" stroke-width="1.6" stroke-dasharray="5 5"/>
+<text x="780.4" y="77" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">370</text>
+<path d="M866.4 88 L866.4 320" fill="none" stroke="#c4d6dc" stroke-width="1.6" stroke-dasharray="5 5"/>
+<text x="866.4" y="77" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">420</text>
+<text x="36" y="124" text-anchor="start" font-size="20" fill="#102e43" font-weight="normal">观测 0</text>
+<rect x="144.0" y="103" width="0.0" height="28" rx="1" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<rect x="144.0" y="103" width="103.2" height="28" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="195.6" y="123" text-anchor="middle" font-size="17" fill="white" font-weight="bold">60</text>
+<path d="M247.2 117 L264.4 117" fill="none" stroke="#225183" stroke-width="2"/>
+<circle cx="264.4" cy="117" r="6" fill="#225183"/>
+<text x="274.4" y="123" text-anchor="start" font-size="18" fill="#225183" font-weight="bold">70</text>
+<text x="36" y="182" text-anchor="start" font-size="20" fill="#102e43" font-weight="normal">观测 1</text>
+<rect x="316.0" y="161" width="0.0" height="28" rx="1" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<rect x="316.0" y="161" width="326.8" height="28" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="479.4" y="181" text-anchor="middle" font-size="17" fill="white" font-weight="bold">190</text>
+<path d="M642.8 175 L694.4 175" fill="none" stroke="#225183" stroke-width="2"/>
+<circle cx="694.4" cy="175" r="6" fill="#225183"/>
+<text x="704.4" y="181" text-anchor="start" font-size="18" fill="#225183" font-weight="bold">220</text>
+<text x="36" y="240" text-anchor="start" font-size="20" fill="#102e43" font-weight="normal">观测 2</text>
+<rect x="488.0" y="219" width="154.8" height="28" rx="1" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<rect x="642.8" y="219" width="103.2" height="28" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="694.4" y="239" text-anchor="middle" font-size="17" fill="white" font-weight="bold">60</text>
+<path d="M746.0 233 L780.4 233" fill="none" stroke="#225183" stroke-width="2"/>
+<circle cx="780.4" cy="233" r="6" fill="#225183"/>
+<text x="790.4" y="239" text-anchor="start" font-size="18" fill="#225183" font-weight="bold">170</text>
+<text x="36" y="298" text-anchor="start" font-size="20" fill="#102e43" font-weight="normal">观测 3</text>
+<rect x="660.0" y="277" width="86.0" height="28" rx="1" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<rect x="746.0" y="277" width="103.2" height="28" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="797.6" y="297" text-anchor="middle" font-size="17" fill="white" font-weight="bold">60</text>
+<path d="M849.2 291 L866.4 291" fill="none" stroke="#225183" stroke-width="2"/>
+<circle cx="866.4" cy="291" r="6" fill="#225183"/>
+<text x="876.4" y="297" text-anchor="start" font-size="18" fill="#225183" font-weight="bold">120</text>
+<rect x="130" y="340" width="25" height="15" rx="1" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="166" y="354" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">排队</text>
+<rect x="345" y="340" width="25" height="15" rx="1" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="381" y="354" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">处理时长</text>
+<rect x="560" y="340" width="25" height="15" rx="1" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="596" y="354" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">等待时隙</text>
+<text x="918" y="354" text-anchor="end" font-size="17" fill="#225183" font-weight="normal">圆点旁标观测年龄</text>
+</svg>

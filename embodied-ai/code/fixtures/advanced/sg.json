@@ -1,0 +1,88 @@
+{
+  "commit": "79da21d7a67308e4b59b0821f6dee61ca393f0e2",
+  "committed": "2026-12-15T12:34:39Z",
+  "files": {
+    "python/sglang/srt/entrypoints/engine.py": {
+      "git": "81a0a5ee3008c91998c71c757a36313b81786500",
+      "lines": 2252,
+      "sha256": "332ca32117836463fd2328c4c2d27c4d8ba4a34604e94de85f4783f4bc313a6e"
+    },
+    "python/sglang/srt/managers/mm_cache_proof.py": {
+      "git": "02a763dbdd759d20446601a95be9dc652994edac",
+      "lines": 98,
+      "sha256": "d7df69df870c76de98f6d664cc303ec376d0dc2a9e93d21bb70bcc9042bca945"
+    },
+    "python/sglang/srt/managers/req.py": {
+      "git": "3925be27ac434e747516028d7e7b8987f9afd54b",
+      "lines": 1782,
+      "sha256": "72f26df367fa1768e31d0617bd23ad4906e30351d5d692dd9a3b1d11a74ff53d"
+    },
+    "python/sglang/srt/managers/schedule_batch.py": {
+      "git": "55d696bcef0197f9fd0733762ec4586fd449cf34",
+      "lines": 2199,
+      "sha256": "a64c7167fa641b6c25d8970bb89218243a9f42eeaa110d1e8f29f76dd7de0a7e"
+    },
+    "python/sglang/srt/managers/schedule_policies/rankers/lpm.py": {
+      "git": "375242f728a338ffdc2cfd95b1b045fb81ea483b",
+      "lines": 44,
+      "sha256": "6ba100fd96c7ad47e489c7a6ed6fccc79f801c876e6489ce3ff7e1f34e50f49e"
+    },
+    "python/sglang/srt/managers/scheduler.py": {
+      "git": "71dd503d9b9b3a4324fd777ed0381d16380e2414",
+      "lines": 8248,
+      "sha256": "2c52820e4a069145f730efb808356bed03ea16fb7197cebb556d4dd46815626b"
+    },
+    "python/sglang/srt/managers/scheduler_components/prefill_admission.py": {
+      "git": "fd3a1c053fe40730a66cb494948721e79eaec410",
+      "lines": 1735,
+      "sha256": "fe52f8b92ba5c2abcf0e94e523c8ac2621dfb95c30ded91476697c7076371e0a"
+    },
+    "python/sglang/srt/managers/tokenizer_manager.py": {
+      "git": "c0eed33d847c89454b72a691229f07b7ac4b6d36",
+      "lines": 5808,
+      "sha256": "df256c27da82c58c62626c382f9940a20f9b1be4f4b212055bc3d88936b9736a"
+    },
+    "python/sglang/srt/managers/tp_worker.py": {
+      "git": "a0492994e91a6f79317ec8f2f484eb1fa77b2f84",
+      "lines": 863,
+      "sha256": "248d1e07513a6ad21271077c2d1dd1aa7b145af035d8cf642b9fcfae824e3f4f"
+    },
+    "python/sglang/srt/mem_cache/base_prefix_cache.py": {
+      "git": "5b1d83199a385f78e128ee6efca69dd789ed5eef",
+      "lines": 1003,
+      "sha256": "346ebc39516fe9b75d2cff6b810304aea27e3cca9c39597c940f9c7faa89d10c"
+    },
+    "python/sglang/srt/mem_cache/memory_pool.py": {
+      "git": "9d14d186c3bfa098ada53780b5806ec8a67a23e0",
+      "lines": 7222,
+      "sha256": "5d2cd4bc00031bb4ef3defb07ae2625ed82e27becce56b248601e166e776ac42"
+    },
+    "python/sglang/srt/mem_cache/radix_cache.py": {
+      "git": "77681d75194e0f3755168344e77b99094a45dacc",
+      "lines": 922,
+      "sha256": "82cf08fa087bfe91a9302f5ab63f1c6d3b0925a35105491abcbaaa2bcf0b5d18"
+    },
+    "python/sglang/srt/mem_cache/utils.py": {
+      "git": "480b06adcb854d07047bf2b9b928fd5ba629358b",
+      "lines": 261,
+      "sha256": "e0afe9272b80679f15d42c1cd0061d94149882de8a805843c43a5deec99080ff"
+    },
+    "python/sglang/srt/model_executor/model_runner.py": {
+      "git": "c766f4aae4f4b4fd85ca19b764b530326b390276",
+      "lines": 3131,
+      "sha256": "e14af0ef9444451a0a4ec02fb8bdc045d8428e2eccd7f26ce4d49ffb4202e175"
+    },
+    "python/sglang/srt/multimodal/cache/prefix_identity.py": {
+      "git": "4bf2d81eb4b0f12c8a55e86a1700d36c0a4a1906",
+      "lines": 127,
+      "sha256": "9030b44717a94cc82d419d8e7313dc8ce806cfb686083633a65e377e3294e344"
+    },
+    "sgl-router/src/policies/cache_aware.rs": {
+      "git": "9084c9227966ac71a245d1be5dab2f780e499432",
+      "lines": 251,
+      "sha256": "78cae4442bb58a08b37af37931bef44addcde84bef65e9ed532bf60dfbc0dcc0"
+    }
+  },
+  "repo": "sgl-project/sglang",
+  "tree": "79da21d7a67308e4b59b0821f6dee61ca393f0e2"
+}

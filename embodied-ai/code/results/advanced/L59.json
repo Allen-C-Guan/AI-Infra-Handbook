@@ -1,0 +1,294 @@
+{
+  "revisions": {
+    "lerobot": "a1aaacb7f6cd6ee5fb43120f673cebb0cfea7dd4",
+    "HuggingFaceVLA": "86958911c0f959db2bbbdb107eb3e17c5f9c798e"
+  },
+  "episodes": [
+    {
+      "e": 1283,
+      "task": 38,
+      "instruction": "pick up the black bowl from table center and place it on the plate",
+      "start": 222995,
+      "length": 135,
+      "video": 500,
+      "metadata": "89913ca788f1e3f30fffac7e7e67372381b2eff05b2c0f69d8569c52ef05c1b3",
+      "images": [
+        "0dea3af1c2835df2a9017f389f532d03e39295799e8fd498c1c80128ec4a748e",
+        "79491138f3ab140b66cc4e4e96700dd28ae9ec27c07f81d824146a6035a4b52d"
+      ]
+    },
+    {
+      "e": 1284,
+      "task": 31,
+      "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "start": 223130,
+      "length": 149,
+      "video": 635,
+      "metadata": "51d004296200439c5b640d9acf1a43891bb6a98e2fc16f356d7b8eeaa516d835",
+      "images": [
+        "50c86beaa6e6d4eda93500922d9cb3c28a24486793ad331964c758026e5704d8",
+        "34233685f5eb6d8d7bd884be866ecb6a06dd8eecf199f47434e32c23746442d2"
+      ]
+    },
+    {
+      "e": 1285,
+      "task": 36,
+      "instruction": "pick up the black bowl next to the plate and place it on the plate",
+      "start": 223279,
+      "length": 125,
+      "video": 784,
+      "metadata": "cf27d737bba0bf2c467aed58cd3edbc0be4cbdaf5cae7608825e80d597d9c2dc",
+      "images": [
+        "e9bd1a414e8fd152cfc9d8e4e57f507f4837e412db5c1937f4e75229e95c6284",
+        "1e096e2495b41c36facaecb7044571280ed50997f2db4474b870246590925fd8"
+      ]
+    },
+    {
+      "e": 1286,
+      "task": 37,
+      "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+      "start": 223404,
+      "length": 132,
+      "video": 909,
+      "metadata": "75db87369b54fcd0833c15ef3c83e48634268b09bbc65343ba3717da2ae700b3",
+      "images": [
+        "c73c51e85a23ae1eb5677f1a0a47841599de7a726745f78c9e17d3f270448ac2",
+        "80c3f2d0da6300a7036a5b4159f7f1ffbb34265b6b7ec40dff0e7ba3155f0fb6"
+      ]
+    },
+    {
+      "e": 1287,
+      "task": 38,
+      "instruction": "pick up the black bowl from table center and place it on the plate",
+      "start": 223536,
+      "length": 100,
+      "video": 1041,
+      "metadata": "50de3ab4f07c6a557434a932386e2c3f4d0092faadd894dfb4fb93226310698e",
+      "images": [
+        "5cdce5c20cb3bf53796e65b321607d12bbc015575234a9b2aa9fd04344dcda71",
+        "e6c9ba979528e23490526c5034534e0b0b2239ebb2991a1bcb1cda088a21d678"
+      ]
+    },
+    {
+      "e": 1288,
+      "task": 32,
+      "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+      "start": 223636,
+      "length": 86,
+      "video": 1141,
+      "metadata": "6ffd9d8ea5771b258545d01d6a7de36f510315eb1baecca8fac7e0f942278eae",
+      "images": [
+        "8e9f4365a91215b03811033d00a34e77c467778e5f3c42f5f146ada0930e2fc6",
+        "1b24cf8e23759b4c2da30ef003c77f1a88cba2f6e4bdd4343548508911a65920"
+      ]
+    },
+    {
+      "e": 1289,
+      "task": 38,
+      "instruction": "pick up the black bowl from table center and place it on the plate",
+      "start": 223722,
+      "length": 120,
+      "video": 1227,
+      "metadata": "35162766a929bb1fd3e7fc221f75f8d16c59f5a421fcbac61fa1c06c7efb8d10",
+      "images": [
+        "f35cb4c6241b8121acb8f3899107288942ecfe3b62e73272a7ee2b453e157767",
+        "2e28134c2483b122338e6233eaedc5a93a6969ccadc53c364d072c98efd20f7a"
+      ]
+    },
+    {
+      "e": 1290,
+      "task": 39,
+      "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+      "start": 223842,
+      "length": 164,
+      "video": 1347,
+      "metadata": "d5c186c6c7eabd9376e03808d74f673c0733a71c50faf89fc6f6935aff3f51f1",
+      "images": [
+        "0986867df4d14fa39b33bba26d8362759832ccb36293f8f7aa77bba2fc0c0a59",
+        "765ec6ba4347a93c3ddbd3bc970133f1cb08846979129d24caddf6c80317e6f1"
+      ]
+    },
+    {
+      "e": 1291,
+      "task": 30,
+      "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+      "start": 224006,
+      "length": 125,
+      "video": 1511,
+      "metadata": "1e3072a924d1750a43ffa3933c0621ea2489687e97723b949f810cea101af784",
+      "images": [
+        "397975152562125e3d0657f9ce1e5dc1519c63733afc412b4f3fba81c5c45f7f",
+        "f935b5da49ddea74dd3e6fea64ecebd4682de5110f2de32fed2539596fd86630"
+      ]
+    },
+    {
+      "e": 1292,
+      "task": 30,
+      "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+      "start": 224131,
+      "length": 157,
+      "video": 1636,
+      "metadata": "8f22a732ea2549c72ce9ea73d6b49e0cb65610d076f464626fd663ddd3628715",
+      "images": [
+        "2674bf754da12e16e9a2f908f1a0c918d1c8e0b023ff0eac899fb9cc82d5666a",
+        "a4a6f15d17c4eb9454ddedcd38c88cca031f08e07ed61faecf7db0db40808d3a"
+      ]
+    },
+    {
+      "e": 1293,
+      "task": 36,
+      "instruction": "pick up the black bowl next to the plate and place it on the plate",
+      "start": 224288,
+      "length": 121,
+      "video": 1793,
+      "metadata": "5789b2985c94dfe8e52f35f5ca63a241b65715325d92f78f8a584efcc4e08e3f",
+      "images": [
+        "77d23e5a03560a37b60d4c22e3a55bcf3f23db5c9e3fc1a2ec324b7862ffc250",
+        "2f589bf1ca73708b13ca6a9ddb30a707bf36a31929979ccdcb8040a8a26f203b"
+      ]
+    },
+    {
+      "e": 1294,
+      "task": 37,
+      "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+      "start": 224409,
+      "length": 120,
+      "video": 1914,
+      "metadata": "3bf59ba49b475600808385e6e0dd49c68e854eeac53e4c774f3da348ddca22a4",
+      "images": [
+        "698d3b3e3e5b66a030e91665b95d69de85346d1d8e9214168b971ef9e2d2dc7f",
+        "7afa479a24cb42ddc73592f5733ddf49548814e11063740ddaa17c86cb8ff89b"
+      ]
+    },
+    {
+      "e": 1295,
+      "task": 39,
+      "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+      "start": 224529,
+      "length": 137,
+      "video": 2034,
+      "metadata": "9a7a91bcf400d141286ab8382f8d421809752d893eca2a6718efa5350a8fa99b",
+      "images": [
+        "9e63909855135a99a712990fa2ec5e8847ed167e30935bfac52353076f129332",
+        "95d7f31a9ca16b0cb304a334bbd8a4d55b5d4cc2ccaceb923c32a09a0e3cb31a"
+      ]
+    },
+    {
+      "e": 1296,
+      "task": 39,
+      "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+      "start": 224666,
+      "length": 135,
+      "video": 2171,
+      "metadata": "8f8a3ffcaefa0163d6cbaffe3ffe415482c9c1cc1e0341b68bf4b563666d0cca",
+      "images": [
+        "3218e590a6bb4dede09a8b41b86ae7531f82ef781afc166fb9a7856e664f8192",
+        "feb6ab0fd85ccb30e6e963a9450c6e637ce0f918d2cf60fd3d6628927f8bc699"
+      ]
+    },
+    {
+      "e": 1297,
+      "task": 37,
+      "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+      "start": 224801,
+      "length": 116,
+      "video": 2306,
+      "metadata": "f713baf999f9d467092cd2118831cbe18a6ca063be1156152940b71bb3505a13",
+      "images": [
+        "f7d852ad80bdf743d05af46769ac28fd5c29ed211d184a48d3bd74f428d1485d",
+        "11cc0b236d8f2d5c5a4fbe802808a064812638c544de3eec85e1c39b7c0234f5"
+      ]
+    },
+    {
+      "e": 1298,
+      "task": 31,
+      "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "start": 224917,
+      "length": 131,
+      "video": 2422,
+      "metadata": "419a71cd22168a3d0692bf9d0dcc68197e3c8e169745fa647544385daa91638c",
+      "images": [
+        "852d8dac32577ac0d5fd18be1c98cfe856361e78d0ae465fd30722779eb70bdf",
+        "628430713642e08c35cdb220ccaa8a185b4f0f51dde269c67bfd1ada96cc7883"
+      ]
+    }
+  ],
+  "summary": {
+    "steps": 2053,
+    "windows": 986,
+    "window_hash": "af8c9df198663533a51907b0d524b6b749d6243835857ae5f10003f3a5c7a4ed",
+    "splits": {
+      "row": {
+        "train": 740,
+        "test": 246,
+        "common": [
+          1283,
+          1284,
+          1285,
+          1286,
+          1287,
+          1288,
+          1289,
+          1290,
+          1291,
+          1292,
+          1293,
+          1294,
+          1295,
+          1296,
+          1297,
+          1298
+        ],
+        "families": [
+          30,
+          31,
+          32,
+          36,
+          37,
+          38,
+          39
+        ],
+        "sibling": 190,
+        "overlap": 244
+      },
+      "episode": {
+        "train": 738,
+        "test": 248,
+        "common": [],
+        "families": [
+          31,
+          37,
+          39
+        ],
+        "sibling": 0,
+        "overlap": 0
+      },
+      "task": {
+        "train": 674,
+        "test": 312,
+        "common": [],
+        "families": [],
+        "sibling": 0,
+        "overlap": 0
+      }
+    },
+    "dependents": 64,
+    "e09": {
+      "arm": {
+        "attempts": 8,
+        "files": 8,
+        "starts": 1
+      },
+      "balance": {
+        "attempts": 24,
+        "files": 1,
+        "starts": 8
+      },
+      "nav": {
+        "attempts": 8,
+        "files": 1,
+        "starts": 8
+      }
+    }
+  }
+}

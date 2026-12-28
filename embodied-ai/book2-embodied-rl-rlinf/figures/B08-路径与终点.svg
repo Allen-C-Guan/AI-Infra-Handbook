@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="417" viewBox="0 0 960 417" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="417" rx="12" fill="#f6f9fa"/>
+<text x="30" y="40" text-anchor="start" font-size="23" fill="#102e43" font-weight="bold">一个观测到的动作，两条可能的生成路径</text>
+<rect x="33" y="157" width="137" height="94" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="101.5" y="197.42000000000002" text-anchor="middle" font-size="21" fill="#225183" font-weight="bold">条件</text>
+<text x="101.5" y="229.38" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">同一输入</text>
+<rect x="350" y="65" width="184" height="84" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="442.0" y="101.12" text-anchor="middle" font-size="21" fill="#006F68" font-weight="bold">路径 0</text>
+<text x="442.0" y="129.68" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">旧 0.50  新 0.25</text>
+<rect x="350" y="266" width="184" height="84" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="442.0" y="302.12" text-anchor="middle" font-size="21" fill="#AF431E" font-weight="bold">路径 1</text>
+<text x="442.0" y="330.68" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">旧 0.50  新 0.75</text>
+<rect x="777" y="153" width="148" height="100" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="851.0" y="196.0" text-anchor="middle" font-size="21" fill="#225183" font-weight="bold">动作 1</text>
+<text x="851.0" y="230.0" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">0.50 → 0.45</text>
+<path d="M177 203 L344 107" fill="none" stroke="#006F68" stroke-width="2.4"/>
+<path d="M344 107 L333.0095724941508 107.45880631934786" fill="none" stroke="#006F68" stroke-width="2.4"/>
+<path d="M344 107 L338.072620438208 116.26640013869736" fill="none" stroke="#006F68" stroke-width="2.4"/>
+<path d="M539 107 L771 165" fill="none" stroke="#006F68" stroke-width="2.4"/>
+<path d="M771 165 L762.7663507186414 157.70568580937288" fill="none" stroke="#006F68" stroke-width="2.4"/>
+<path d="M771 165 L760.3023968973297 167.5615010946199" fill="none" stroke="#006F68" stroke-width="2.4"/>
+<text x="649" y="88" text-anchor="middle" font-size="18" fill="#006F68" font-weight="normal">旧 0.8　新 0.6</text>
+<text x="650" y="193" text-anchor="middle" font-size="18" fill="#006F68" font-weight="bold">0.40 → 0.15</text>
+<path d="M177 203 L344 308" fill="none" stroke="#AF431E" stroke-width="2.4"/>
+<path d="M344 308 L338.4437816877838 298.50640015236615" fill="none" stroke="#AF431E" stroke-width="2.4"/>
+<path d="M344 308 L333.03632080295694 307.10683794061464" fill="none" stroke="#AF431E" stroke-width="2.4"/>
+<path d="M539 308 L771 236" fill="none" stroke="#AF431E" stroke-width="2.4"/>
+<path d="M771 236 L760.175911721094 234.0406345592387" fill="none" stroke="#AF431E" stroke-width="2.4"/>
+<path d="M771 236 L763.1870733927427 243.7432666123292" fill="none" stroke="#AF431E" stroke-width="2.4"/>
+<text x="649" y="338" text-anchor="middle" font-size="18" fill="#AF431E" font-weight="normal">旧 0.2　新 0.4</text>
+<text x="650" y="242" text-anchor="middle" font-size="18" fill="#AF431E" font-weight="bold">0.10 → 0.30</text>
+<text x="476" y="391" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">右侧斜线旁标出条件概率和联合概率。终点只记录动作，故需加总两条路径。</text>
+</svg>

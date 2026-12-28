@@ -1,0 +1,63 @@
+{
+  "commit": "e65892af04c629b86d4d9b47d1d0e5e7b10e7ac8",
+  "committed": "2026-12-15T12:40:43Z",
+  "files": {
+    "pyproject.toml": {
+      "git": "a24c4f67c9578e38403be8bc4c32b65997858d74",
+      "lines": 123,
+      "sha256": "f9b90bc82571049983fc60a2c15291d3428dc3675baea5009ef86d346067ae7b"
+    },
+    "setup.py": {
+      "git": "e0fe54de68196588a6cc2c6e52d484099cfd8c2d",
+      "lines": 518,
+      "sha256": "215ac26e26e5c583c14660b587de14246667cdf2e743344605e372daee474b04"
+    },
+    "vllm_ascend/__init__.py": {
+      "git": "3b0dd0e8c64bf8277665176d00d73ccb9a7db202",
+      "lines": 120,
+      "sha256": "910c07ed56e085e792efcec88c0a820f350974edf19faf00c94ca67f9b752d0a"
+    },
+    "vllm_ascend/attention/attention_v1.py": {
+      "git": "0b61da32fb16741b9ad9153cc32f7d114068c50f",
+      "lines": 1967,
+      "sha256": "3dc5607663be489f33593ec03cb0b706942465334a014d466070c3b7ddd51d2a"
+    },
+    "vllm_ascend/compilation/acl_graph.py": {
+      "git": "94405a516b8e30d72a144947852b1bc914e41e57",
+      "lines": 300,
+      "sha256": "afec1f2b45d06f6cd3f23c3e47c86cd75c4aba4e78bd36924e9ba338945ee4cc"
+    },
+    "vllm_ascend/ops/layernorm.py": {
+      "git": "e141be7a3ae1e39ae12402fdec397c0ab0d1e2ce",
+      "lines": 255,
+      "sha256": "09221138bd32441c177b65f62fb5440da5098de11cfba818fd5f74e6264b2354"
+    },
+    "vllm_ascend/ops/register_custom_ops.py": {
+      "git": "ee3953199a27cd600cc477a388ccebb773416d64",
+      "lines": 332,
+      "sha256": "6621baa50a68928b0e355015718f3c57414d79fdf9c8338f82c9633da05b94f1"
+    },
+    "vllm_ascend/ops/rotary_embedding.py": {
+      "git": "c6e3809ff2fec978b38cf910a6fae72cf7b75e0e",
+      "lines": 829,
+      "sha256": "3584fdad6d64984ecd022b77735b5765805597738f9f0481ee5a86650d116b8b"
+    },
+    "vllm_ascend/platform.py": {
+      "git": "372bb4b41c19242ec6336ef537dd3277b1cfe607",
+      "lines": 2722,
+      "sha256": "db1affcab68b97bd8f7bd51f5918521a00a0e15666180a21189c708938ed043e"
+    },
+    "vllm_ascend/utils.py": {
+      "git": "b9c71c369af9673bcdaa038a16c5f3acf6cb868a",
+      "lines": 2264,
+      "sha256": "f745ec2eead11f158c1f1415622f2e231adf984374ea812daba2e1f5ee091622"
+    },
+    "vllm_ascend/worker/worker.py": {
+      "git": "2a91091b489e6b1f02a4deecc2fa3fb0391f28dd",
+      "lines": 1814,
+      "sha256": "ea18d20597e3ba69567c916b62f39cdb2d8251f06e99358eddbf4febae1c90a7"
+    }
+  },
+  "repo": "vllm-project/vllm-ascend",
+  "tree": "e65892af04c629b86d4d9b47d1d0e5e7b10e7ac8"
+}

@@ -1,0 +1,78 @@
+{
+  "commit": "5f8f684f55b62afb460944ca4ff07548071a7415",
+  "committed": "2026-12-14T04:14:50Z",
+  "files": {
+    "Cargo.toml": {
+      "git": "f139b8259847c1520f97f06817a80c864ee0eef5",
+      "lines": 67,
+      "sha256": "c4f01112a1c80509b28fdac58915223deaf22890b46986c8f079f048469ac35c"
+    },
+    "README.md": {
+      "git": "2890b35c9dbafa6333e1fbf895e57881b0271972",
+      "lines": 849,
+      "sha256": "796045400aa7a56da2612c99270e9e233f1b02dd573e4db30c66533d4da54cd9"
+    },
+    "crates/apxinf-model/src/cpu_pi05/config.rs": {
+      "git": "21dc3be72b482912ca0533d29259b19ff29e68a4",
+      "lines": 364,
+      "sha256": "e437bfeaec07c801a86d2f6f81e2e09908db4cb7e52e82602a75aad8d28366a9"
+    },
+    "crates/apxinf-model/src/cpu_pi05/model.rs": {
+      "git": "7a45e52dde8aaddd8d2ba1262bcb8a5a0b0b90a6",
+      "lines": 406,
+      "sha256": "a05ad719c507ac858ada9ae448c418b190c6ab44ada203aca941f2beb964ea4e"
+    },
+    "crates/apxinf-model/src/cpu_pi05/runner.rs": {
+      "git": "31c26d3e99ffb9dc5c45f2ca5334b399a3ba3360",
+      "lines": 281,
+      "sha256": "8b3bf44ffd90e22c0c85bbec1f3c1a0a20f409d2c44349ea141f321bd919fc4a"
+    },
+    "crates/apxinf-model/src/pi05/model_runner/prepare.rs": {
+      "git": "837d13fff4935dd0d9f50716f433e501b0045687",
+      "lines": 417,
+      "sha256": "25f04fea80a4d50b5809219044d32cce1abde09d9a933826692dc8ed60e872ae"
+    },
+    "crates/apxinf-model/src/pi05/model_runner/runner.rs": {
+      "git": "7e3109fcf80714376586b2f18adf2a85dfffb440",
+      "lines": 899,
+      "sha256": "6f57274e933e8b5e09f062a8230f77e723b7c4c08d87b76f7af8ebcc838ceeb2"
+    },
+    "crates/apxinf-model/tests/cpu_pi05.rs": {
+      "git": "6e913698cc07363ab7504af27705e0c52058a467",
+      "lines": 269,
+      "sha256": "1ee1f9ba42a9d48b4cbc9483680b123dae0ccc056c58d32d0dc6949efec44dab"
+    },
+    "crates/apxinf-model/tests/fixtures/pi05_cpu/README.md": {
+      "git": "425c3583f1cf3e30ca746b6e32985f402bf5525d",
+      "lines": 46,
+      "sha256": "34700ff72365d65636bf106b8b8605fa539f86719058f736c736d0bd9b658e63"
+    },
+    "crates/apxinf-model/tests/fixtures/pi05_cpu/cases.json": {
+      "git": "23e62a5c14b6e5294eefa8a6b337560673f76c5d",
+      "lines": 1,
+      "sha256": "fa88567b975665c44dd767c92f361c18437b40e63b4553582290f68e542e599f"
+    },
+    "crates/apxinf-model/tests/fixtures/pi05_cpu/config.json": {
+      "git": "513bf9ac40c12b647dcc9ecba5dd6113c0ceb0cb",
+      "lines": 1,
+      "sha256": "62f4f183cf3597ac44146eda5d12842abb7453bf77a5d1525a95eac82e28863a"
+    },
+    "doc/pi05-cpu-reference.md": {
+      "git": "8efecafb3acbca63befca080a5f03f975c8fffb8",
+      "lines": 346,
+      "sha256": "b0d72088930c4e8d7c3e8cabe83ab619a52ceddefd7531e174dc28aaa0bf59a9"
+    },
+    "python/apxinf/apxinf/policies/impls/pi05.py": {
+      "git": "3a274de189ae1f2cf5bb775eb59dd220a38d666b",
+      "lines": 984,
+      "sha256": "48aec2b4c2f846844c8ec7fa385fe1948c2a8920e687ca2c82a2bd6ec90ff45f"
+    },
+    "python/apxinf/examples/pi05policy_infer.py": {
+      "git": "97c865bd5991f492cbeb3e143b23e88f5871dc97",
+      "lines": 67,
+      "sha256": "9eb96d100220cac8f5bc10e67f27e0fe2f036b673ed2efefbc632deac3a78ecf"
+    }
+  },
+  "repo": "infinigence/ApxInf",
+  "tree": "5f8f684f55b62afb460944ca4ff07548071a7415"
+}

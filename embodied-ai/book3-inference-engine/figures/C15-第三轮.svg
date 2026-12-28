@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="372" viewBox="0 0 960 372" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="372" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">相同输入，第三轮以后才暴露错误</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">每轮不合格的调用数，阈值 0.0001</text>
+<text x="42" y="134" text-anchor="start" font-size="19" fill="#102e43" font-weight="normal">普通单条</text>
+<text x="248" y="83" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">轮 1</text>
+<rect x="185" y="99" width="128" height="52" rx="6" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="248" y="132" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">0 / 8</text>
+<text x="396" y="83" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">轮 2</text>
+<rect x="333" y="99" width="128" height="52" rx="6" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="396" y="132" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">0 / 8</text>
+<text x="544" y="83" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">轮 3</text>
+<rect x="481" y="99" width="128" height="52" rx="6" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="544" y="132" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">0 / 8</text>
+<text x="692" y="83" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">轮 4</text>
+<rect x="629" y="99" width="128" height="52" rx="6" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="692" y="132" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">0 / 8</text>
+<text x="840" y="83" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">轮 5</text>
+<rect x="777" y="99" width="128" height="52" rx="6" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="840" y="132" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">0 / 8</text>
+<text x="42" y="207" text-anchor="start" font-size="19" fill="#102e43" font-weight="normal">单条图</text>
+<rect x="185" y="172" width="128" height="52" rx="6" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="248" y="205" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">0 / 8</text>
+<rect x="333" y="172" width="128" height="52" rx="6" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="396" y="205" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">0 / 8</text>
+<rect x="481" y="172" width="128" height="52" rx="6" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="544" y="205" text-anchor="middle" font-size="19" fill="white" font-weight="bold">6 / 8</text>
+<rect x="629" y="172" width="128" height="52" rx="6" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="692" y="205" text-anchor="middle" font-size="19" fill="white" font-weight="bold">8 / 8</text>
+<rect x="777" y="172" width="128" height="52" rx="6" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="840" y="205" text-anchor="middle" font-size="19" fill="white" font-weight="bold">8 / 8</text>
+<text x="42" y="280" text-anchor="start" font-size="19" fill="#102e43" font-weight="normal">双条图</text>
+<rect x="185" y="245" width="128" height="52" rx="6" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="248" y="278" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">0 / 4</text>
+<rect x="333" y="245" width="128" height="52" rx="6" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="396" y="278" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">0 / 4</text>
+<rect x="481" y="245" width="128" height="52" rx="6" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="544" y="278" text-anchor="middle" font-size="19" fill="white" font-weight="bold">4 / 4</text>
+<rect x="629" y="245" width="128" height="52" rx="6" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="692" y="278" text-anchor="middle" font-size="19" fill="white" font-weight="bold">4 / 4</text>
+<rect x="777" y="245" width="128" height="52" rx="6" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="840" y="278" text-anchor="middle" font-size="19" fill="white" font-weight="bold">4 / 4</text>
+<text x="904" y="338" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">显式保留掩码并在轮间回收主机对象后，右边各项不合格数都降到 0。</text>
+</svg>

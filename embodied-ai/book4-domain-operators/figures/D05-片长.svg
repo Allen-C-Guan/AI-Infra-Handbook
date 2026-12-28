@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="414" viewBox="0 0 960 414" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="414" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">同是 16 777 219 个数，为什么加一个槽还不够</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">32 块  ·  每次平均微秒的中位数</text>
+<rect x="208" y="74" width="21" height="17" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="238" y="89" text-anchor="start" font-size="17" fill="#225183" font-weight="normal">单缓冲</text>
+<rect x="357" y="74" width="21" height="17" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="387" y="89" text-anchor="start" font-size="17" fill="#006F68" font-weight="normal">双缓冲</text>
+<text x="886" y="89" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">同图横轴为线性刻度</text>
+<text x="35" y="144" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">片长 256</text>
+<rect x="170" y="120" width="643.889009375" height="20" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="825.889009375" y="136" text-anchor="start" font-size="16" fill="#225183" font-weight="normal">852.83</text>
+<rect x="170" y="145" width="331.5452734375" height="20" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="513.5452734375" y="161" text-anchor="start" font-size="16" fill="#006F68" font-weight="normal">439.13</text>
+<text x="35" y="206" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">片长 1024</text>
+<rect x="170" y="182" width="151.88122656250002" height="20" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="333.88122656250005" y="198" text-anchor="start" font-size="16" fill="#225183" font-weight="normal">201.17</text>
+<rect x="170" y="207" width="80.77792187499999" height="20" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="262.777921875" y="223" text-anchor="start" font-size="16" fill="#006F68" font-weight="normal">106.99</text>
+<text x="35" y="268" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">片长 4096</text>
+<rect x="170" y="244" width="52.746423437500006" height="20" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="234.7464234375" y="260" text-anchor="start" font-size="16" fill="#225183" font-weight="normal">69.86</text>
+<rect x="170" y="269" width="29.75738125" height="20" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="211.75738125" y="285" text-anchor="start" font-size="16" fill="#006F68" font-weight="normal">39.41</text>
+<text x="35" y="330" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">片长 8192</text>
+<rect x="170" y="306" width="49.020262499999994" height="20" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="231.0202625" y="322" text-anchor="start" font-size="16" fill="#225183" font-weight="normal">64.93</text>
+<rect x="170" y="331" width="32.4359796875" height="20" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="214.4359796875" y="347" text-anchor="start" font-size="16" fill="#006F68" font-weight="normal">42.96</text>
+<text x="902" y="391" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">框架三步同口径用 57.78 微秒。两种缓冲都可能跑在它后面。</text>
+</svg>

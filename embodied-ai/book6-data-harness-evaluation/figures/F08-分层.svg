@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="440" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">同一批 32 次尝试，哪一层出现了变化</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">数字为每 8 项中的通过数</text>
+<text x="112" y="94" text-anchor="middle" font-size="18" fill="#405C73" font-weight="normal">改动</text>
+<text x="269" y="94" text-anchor="middle" font-size="18" fill="#405C73" font-weight="normal">普通</text>
+<text x="407" y="94" text-anchor="middle" font-size="18" fill="#405C73" font-weight="normal">偏差</text>
+<text x="545" y="94" text-anchor="middle" font-size="18" fill="#405C73" font-weight="normal">高墙</text>
+<text x="683" y="94" text-anchor="middle" font-size="18" fill="#405C73" font-weight="normal">双重</text>
+<text x="845" y="94" text-anchor="middle" font-size="18" fill="#405C73" font-weight="normal">合计</text>
+<text x="112" y="135" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">原方案</text>
+<rect x="209" y="109" width="120" height="38" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="209" y="109" width="120" height="38" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="269" y="134" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">8</text>
+<rect x="347" y="109" width="120" height="38" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="407" y="134" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">0</text>
+<rect x="485" y="109" width="120" height="38" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="545" y="134" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">0</text>
+<rect x="623" y="109" width="120" height="38" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="683" y="134" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">0</text>
+<text x="845" y="135" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">8</text>
+<text x="112" y="183" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">只改提示</text>
+<rect x="209" y="157" width="120" height="38" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="209" y="157" width="120" height="38" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="269" y="182" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">8</text>
+<rect x="347" y="157" width="120" height="38" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="347" y="157" width="30" height="38" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="407" y="182" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">2</text>
+<rect x="485" y="157" width="120" height="38" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="545" y="182" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">0</text>
+<rect x="623" y="157" width="120" height="38" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="683" y="182" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">0</text>
+<text x="845" y="183" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">10</text>
+<text x="112" y="231" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">只查记忆</text>
+<rect x="209" y="205" width="120" height="38" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="209" y="205" width="105" height="38" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="269" y="230" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">7</text>
+<rect x="347" y="205" width="120" height="38" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="347" y="205" width="90" height="38" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="407" y="230" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">6</text>
+<rect x="485" y="205" width="120" height="38" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="545" y="230" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">0</text>
+<rect x="623" y="205" width="120" height="38" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="683" y="230" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">0</text>
+<text x="845" y="231" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">13</text>
+<text x="112" y="279" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">只换技能</text>
+<rect x="209" y="253" width="120" height="38" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="209" y="253" width="120" height="38" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="269" y="278" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">8</text>
+<rect x="347" y="253" width="120" height="38" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="407" y="278" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">0</text>
+<rect x="485" y="253" width="120" height="38" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="485" y="253" width="120" height="38" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="545" y="278" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">8</text>
+<rect x="623" y="253" width="120" height="38" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="683" y="278" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">0</text>
+<text x="845" y="279" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">16</text>
+<text x="112" y="327" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">反向记忆</text>
+<rect x="209" y="301" width="120" height="38" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="209" y="301" width="105" height="38" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="269" y="326" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">7</text>
+<rect x="347" y="301" width="120" height="38" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="407" y="326" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">0</text>
+<rect x="485" y="301" width="120" height="38" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="545" y="326" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">0</text>
+<rect x="623" y="301" width="120" height="38" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="683" y="326" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">0</text>
+<text x="845" y="327" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">7</text>
+<text x="112" y="375" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">记忆和技能</text>
+<rect x="209" y="349" width="120" height="38" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="209" y="349" width="105" height="38" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="269" y="374" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">7</text>
+<rect x="347" y="349" width="120" height="38" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="347" y="349" width="90" height="38" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="407" y="374" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">6</text>
+<rect x="485" y="349" width="120" height="38" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="485" y="349" width="105" height="38" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="545" y="374" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">7</text>
+<rect x="623" y="349" width="120" height="38" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="623" y="349" width="90" height="38" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="683" y="374" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">6</text>
+<text x="845" y="375" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">26</text>
+<text x="28" y="420" text-anchor="start" font-size="16" fill="#405C73" font-weight="normal">最后一行救回原先的 19 项，也让原本成功的 1 项失败。</text>
+</svg>

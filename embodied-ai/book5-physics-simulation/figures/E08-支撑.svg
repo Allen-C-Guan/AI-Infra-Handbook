@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="407" viewBox="0 0 960 407" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="407" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">什么位置能由这些接触共同支撑</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">从上方看两只脚，示意静止时的平地支撑</text>
+<rect x="84" y="108" width="102" height="166" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="312" y="108" width="102" height="166" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="94" y="117" width="310" height="148" rx="0" fill="none" stroke="#006F68" stroke-width="2"/>
+<circle cx="94" cy="117" r="5" fill="#006F68"/>
+<circle cx="176" cy="117" r="5" fill="#006F68"/>
+<circle cx="322" cy="117" r="5" fill="#006F68"/>
+<circle cx="404" cy="117" r="5" fill="#006F68"/>
+<circle cx="94" cy="265" r="5" fill="#006F68"/>
+<circle cx="176" cy="265" r="5" fill="#006F68"/>
+<circle cx="322" cy="265" r="5" fill="#006F68"/>
+<circle cx="404" cy="265" r="5" fill="#006F68"/>
+<circle cx="249" cy="183" r="8" fill="#AF431E"/>
+<text x="249" y="211" text-anchor="middle" font-size="16" fill="#AF431E" font-weight="normal">质心投影</text>
+<text x="249" y="312" text-anchor="middle" font-size="18" fill="#102e43" font-weight="bold">双脚有支撑</text>
+<rect x="544" y="108" width="102" height="166" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="772" y="108" width="102" height="166" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="554" y="117" width="82" height="148" rx="0" fill="none" stroke="#006F68" stroke-width="2"/>
+<circle cx="554" cy="117" r="5" fill="#006F68"/>
+<circle cx="636" cy="117" r="5" fill="#006F68"/>
+<circle cx="554" cy="265" r="5" fill="#006F68"/>
+<circle cx="636" cy="265" r="5" fill="#006F68"/>
+<circle cx="709" cy="183" r="8" fill="#AF431E"/>
+<text x="709" y="211" text-anchor="middle" font-size="16" fill="#AF431E" font-weight="normal">质心投影</text>
+<text x="709" y="312" text-anchor="middle" font-size="18" fill="#102e43" font-weight="bold">只有一脚有支撑</text>
+<text x="891" y="372" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">绿色轮廓是支撑点的凸包。脚仍在原处，不代表还有来自那只脚的支撑。</text>
+</svg>

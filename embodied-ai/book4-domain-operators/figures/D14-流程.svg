@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="377" viewBox="0 0 960 377" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="377" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">同一份场景怎样到达屏幕</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">上行处理几何位置，下行决定一个像素最终收到什么</text>
+<rect x="36" y="88" width="264" height="93" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="168.0" y="127.945" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">观察与裁剪</text>
+<text x="168.0" y="155.495" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">坐标、近远面</text>
+<path d="M300 134 L345 134" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M345 134 L335.2430558494279 128.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M345 134 L335.2430558494279 139.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="346" y="88" width="264" height="93" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="478.0" y="127.945" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">投影与覆盖</text>
+<text x="478.0" y="155.495" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">屏幕位置与范围</text>
+<path d="M610 134 L655 134" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M655 134 L645.2430558494278 128.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M655 134 L645.2430558494278 139.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="656" y="88" width="264" height="93" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="788.0" y="127.945" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">登记屏幕块</text>
+<text x="788.0" y="155.495" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">一个图元可去多块</text>
+<rect x="656" y="234" width="264" height="93" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="788.0" y="273.94500000000005" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">排序与取片</text>
+<text x="788.0" y="301.495" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">按块与深度遍历</text>
+<path d="M656 280 L611 280" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M611 280 L620.7569441505722 285.0795709309563" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M611 280 L620.7569441505722 274.9204290690437" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="346" y="234" width="264" height="93" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="478.0" y="273.94500000000005" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">逐像素判断</text>
+<text x="478.0" y="301.495" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">覆盖测试、遮挡</text>
+<path d="M346 280 L301 280" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M301 280 L310.7569441505721 285.0795709309563" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M301 280 L310.7569441505721 274.9204290690437" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="36" y="234" width="264" height="93" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="168.0" y="273.94500000000005" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">合成输出</text>
+<text x="168.0" y="301.495" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">颜色、深度或标签</text>
+<path d="M787 182 L787 233" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M787 233 L792.0795709309563 223.24305584942786" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M787 233 L781.9204290690437 223.24305584942786" fill="none" stroke="#405C73" stroke-width="2"/>
+</svg>

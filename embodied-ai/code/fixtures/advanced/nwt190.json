@@ -1,0 +1,43 @@
+{
+  "commit": "56dd2bfd51de05685693de631222687bfb5676ea",
+  "committed": "2026-12-10T14:57:33Z",
+  "files": {
+    "newton/_src/sim/builder.py": {
+      "git": "cf3487c42c9a107c5eef99d493395035d4e50377",
+      "lines": 18694,
+      "sha256": "0174279c650875feb7f1ddea846ebc0fb2434fd236e5e6ccf7007ece5ea99ee8"
+    },
+    "newton/_src/sim/collide.py": {
+      "git": "0084d356778fa1376aea08580986485c13fb4ebb",
+      "lines": 3930,
+      "sha256": "4baac50a19670a6ed5ec2e36c67128c54df7de5e3d7162b1f4f3f7f5025fe207"
+    },
+    "newton/_src/sim/contacts.py": {
+      "git": "8f96c74eaabd24b9a15216d2a99efef036f828f6",
+      "lines": 537,
+      "sha256": "8a84bedb5f2a8138560481fb27f902f84e8b8041c881e2c3c1b45e209ed7291b"
+    },
+    "newton/_src/sim/model.py": {
+      "git": "d4c6f1a0398d0c305d191c2b4f6e8204524e81a8",
+      "lines": 3461,
+      "sha256": "8102d2b7978610fa5faceb8aadad0c96e1b3b93d31e31ced4c5eb548b7db4389"
+    },
+    "newton/_src/sim/state.py": {
+      "git": "b7a51a4208ab97c31c400dfdaaecfc3d09653fc9",
+      "lines": 230,
+      "sha256": "acc56207755df23228643023569b0c9c16ba44208758045477d047355c8d9013"
+    },
+    "newton/_src/solvers/mujoco/solver_mujoco.py": {
+      "git": "39639a42776b1f952718acb98062d0b26ffbab44",
+      "lines": 12618,
+      "sha256": "cab5adebd5de2a5c2d192c41ba78ad38433420675f7873dcb14155a90cbc4cfa"
+    },
+    "newton/_src/solvers/xpbd/solver_xpbd.py": {
+      "git": "6db1de2cb4157380eb6c54a0acd650ce394d045f",
+      "lines": 1455,
+      "sha256": "f5a68f0faa83488bc6535373e6cc7af22d084afa6e14d0a72f4eda3bbd25f8c3"
+    }
+  },
+  "repo": "newton-physics/newton",
+  "tree": "56dd2bfd51de05685693de631222687bfb5676ea"
+}

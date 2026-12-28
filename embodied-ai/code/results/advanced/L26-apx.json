@@ -1,0 +1,49 @@
+{
+  "rev": "5f8f684f55b62afb460944ca4ff07548071a7415",
+  "cargo": "cargo 1.95.0 (f2d3ce0bd 2026-03-21)",
+  "integration": {
+    "cmd": [
+      "cargo",
+      "test",
+      "--locked",
+      "-p",
+      "apxinf-model",
+      "--test",
+      "cpu_pi05"
+    ],
+    "passed": [
+      "cpu_checkpoint_matches_independent_reference",
+      "cpu_rejects_invalid_variants_and_requests",
+      "eager_cpu_loads_and_executes_without_cuda",
+      "prepared_cpu_is_eager_rebinds_inputs_and_retains_model",
+      "rgb_layout_and_patch_input_are_equivalent"
+    ],
+    "summary": "test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s"
+  },
+  "library": {
+    "cmd": [
+      "cargo",
+      "test",
+      "--locked",
+      "-p",
+      "apxinf-model",
+      "--lib",
+      "cpu_pi05::"
+    ],
+    "passed": [
+      "cpu_pi05::config::tests::counts_real_cameras_and_ignores_empty_ones",
+      "cpu_pi05::config::tests::parses_lerobot_aliases",
+      "cpu_pi05::config::tests::rejects_invalid_horizon",
+      "cpu_pi05::config::tests::time_embedding_matches_its_endpoints",
+      "cpu_pi05::model::tests::intermediate_stages_match_independent_reference",
+      "cpu_pi05::weights::tests::gemma_norm_offset_is_finalized_once",
+      "cpu_pi05::weights::tests::missing_key_names_the_checkpoint_tensor",
+      "cpu_pi05::weights::tests::norm_offset_upcasts_bf16_before_adding_one",
+      "cpu_pi05::weights::tests::normalizes_lerobot_model_namespace",
+      "cpu_pi05::weights::tests::synthetic_weights_are_deterministic",
+      "cpu_pi05::weights::tests::synthetic_weights_pass_shape_validation",
+      "cpu_pi05::weights::tests::transpose_f32_is_physical"
+    ],
+    "summary": "test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 172 filtered out; finished in 0.01s"
+  }
+}

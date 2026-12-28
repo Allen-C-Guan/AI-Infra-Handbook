@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="401" viewBox="0 0 960 401" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="401" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">在策略的哪一站先出现差异</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">轨迹 1283，第 55 帧，平面存储合批对照</text>
+<rect x="40" y="90" width="266" height="89" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="173.0" y="127.945" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">像素</text>
+<text x="173.0" y="155.495" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">两路 512 × 512 × 3</text>
+<path d="M308 134 L338 134" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M338 134 L328.2430558494279 128.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M338 134 L328.2430558494279 139.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<text x="173" y="228" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">不相等的项数</text>
+<rect x="60" y="251" width="226" height="28" rx="2" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="60" y="251" width="70.67069244384766" height="28" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="173" y="319" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">491838 / 1572864</text>
+<rect x="343" y="90" width="266" height="89" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="476.0" y="127.945" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">视觉向量</text>
+<text x="476.0" y="155.495" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">128 × 960</text>
+<path d="M611 134 L641 134" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M641 134 L631.2430558494278 128.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M641 134 L631.2430558494278 139.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<text x="476" y="228" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">不相等的项数</text>
+<rect x="363" y="251" width="226" height="28" rx="2" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="363" y="251" width="219.27591145833333" height="28" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="476" y="319" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">119224 / 122880</text>
+<rect x="646" y="90" width="266" height="89" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="779.0" y="127.945" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">动作块</text>
+<text x="779.0" y="155.495" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">50 × 7</text>
+<text x="779" y="228" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">不相等的项数</text>
+<rect x="666" y="251" width="226" height="28" rx="2" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="666" y="251" width="226.0" height="28" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="779" y="319" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">350 / 350</text>
+<text x="912" y="369" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">每一站比较同一对程序的对应元素。计数说明差异的范围，不能代替误差幅度。</text>
+</svg>

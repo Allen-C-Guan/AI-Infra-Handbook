@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="354" viewBox="0 0 960 354" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="354" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">同一个起点，两个不同的动作来源</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">训练家族 0，低墙偏差，横坐标单位为毫米</text>
+<rect x="25" y="87" width="184" height="66" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="117.0" y="126.84" text-anchor="middle" font-size="18" fill="#AF431E" font-weight="bold">原策略</text>
+<path d="M209 120 L263 120" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M263 120 L253.24305584942786 114.92042906904369" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M263 120 L253.24305584942786 125.07957093095631" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="266" y="87" width="184" height="66" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="358.0" y="126.84" text-anchor="middle" font-size="18" fill="#AF431E" font-weight="bold">选择 −170</text>
+<path d="M450 120 L504 120" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M504 120 L494.2430558494279 114.92042906904369" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M504 120 L494.2430558494279 125.07957093095631" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="507" y="87" width="184" height="66" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="599.0" y="126.84" text-anchor="middle" font-size="18" fill="#AF431E" font-weight="bold">未能附着</text>
+<path d="M691 120 L745 120" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M745 120 L735.2430558494278 114.92042906904369" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M745 120 L735.2430558494278 125.07957093095631" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="748" y="87" width="184" height="66" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="840.0" y="126.84" text-anchor="middle" font-size="18" fill="#AF431E" font-weight="bold">诊断材料</text>
+<rect x="25" y="215" width="184" height="66" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="117.0" y="254.84" text-anchor="middle" font-size="18" fill="#006F68" font-weight="bold">教师复位重做</text>
+<path d="M209 248 L263 248" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M263 248 L253.24305584942786 242.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M263 248 L253.24305584942786 253.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="266" y="215" width="184" height="66" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="358.0" y="254.84" text-anchor="middle" font-size="18" fill="#006F68" font-weight="bold">选择 −191</text>
+<path d="M450 248 L504 248" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M504 248 L494.2430558494279 242.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M504 248 L494.2430558494279 253.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="507" y="215" width="184" height="66" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="599.0" y="254.84" text-anchor="middle" font-size="18" fill="#006F68" font-weight="bold">放置通过</text>
+<path d="M691 248 L745 248" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M745 248 L735.2430558494278 242.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M745 248 L735.2430558494278 253.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="748" y="215" width="184" height="66" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="840.0" y="254.84" text-anchor="middle" font-size="18" fill="#006F68" font-weight="bold">纠偏标签 −21</text>
+<path d="M118 155 L118 212" fill="none" stroke="#405C73" stroke-width="1.4" stroke-dasharray="4 4"/>
+<text x="160" y="190" text-anchor="start" font-size="17" fill="#405C73" font-weight="normal">重置后重新观测，不能把两次接成一次环境转移</text>
+<text x="28" y="324" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">两行都可追溯。只让教师的抓点进入第一种监督损失。</text>
+</svg>

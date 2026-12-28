@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="352" viewBox="0 0 960 352" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="352" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">两份结果的时间应当怎么比</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">950DT  /  本地 SmolVLA，毫秒</text>
+<text x="40" y="148" text-anchor="start" font-size="20" fill="#102e43" font-weight="bold">分别调用</text>
+<rect x="157" y="120" width="335.385758" height="40" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<rect x="494.385758" y="120" width="333.22361199999995" height="40" rx="3" fill="#607e9b" stroke="none" stroke-width="1.7"/>
+<text x="492.385758" y="111" text-anchor="middle" font-size="17" fill="#225183" font-weight="normal">甲  197.29</text>
+<text x="837.6093699999999" y="147" text-anchor="start" font-size="19" fill="#225183" font-weight="normal">394.48</text>
+<text x="176" y="147" text-anchor="start" font-size="18" fill="white" font-weight="normal">先完成甲</text>
+<text x="515.385758" y="147" text-anchor="start" font-size="18" fill="white" font-weight="normal">再完成乙</text>
+<text x="40" y="243" text-anchor="start" font-size="20" fill="#102e43" font-weight="bold">同时成批</text>
+<rect x="157" y="215" width="365.098375" height="40" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="532.098375" y="242" text-anchor="start" font-size="19" fill="#006F68" font-weight="normal">214.76</text>
+<text x="176" y="242" text-anchor="start" font-size="18" fill="white" font-weight="normal">甲与乙共同返回</text>
+<text x="920" y="314" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">上行用同轮两次独立窗口之和的中位数，分界处取甲的中位数。</text>
+</svg>

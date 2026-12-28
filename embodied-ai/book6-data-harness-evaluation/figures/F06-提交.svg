@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="368" viewBox="0 0 960 368" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="368" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">收不到确认的两次提交</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">新建连接查询持久记录，决定下一步</text>
+<rect x="44" y="78" width="233" height="86" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="160.5" y="127.84" text-anchor="middle" font-size="18" fill="#006F68" font-weight="bold">提交前断开</text>
+<rect x="358" y="78" width="241" height="86" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="478.5" y="114.445" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">只见序号 0 至 8</text>
+<text x="478.5" y="141.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">补交第 9 项</text>
+<rect x="679" y="78" width="237" height="86" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="797.5" y="128.22" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">只存一次 9</text>
+<path d="M278 121 L357 121" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M357 121 L347.2430558494279 115.92042906904369" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M357 121 L347.2430558494279 126.07957093095631" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M601 121 L678 121" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M678 121 L668.2430558494278 115.92042906904369" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M678 121 L668.2430558494278 126.07957093095631" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="44" y="215" width="233" height="86" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="160.5" y="264.84" text-anchor="middle" font-size="18" fill="#225183" font-weight="bold">已提交，确认前断开</text>
+<rect x="358" y="215" width="241" height="86" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="478.5" y="251.44500000000002" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">已见序号 0 至 19</text>
+<text x="478.5" y="278.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">核对摘要后返回</text>
+<rect x="679" y="215" width="237" height="86" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="797.5" y="265.22" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">只存一次 19</text>
+<path d="M278 258 L357 258" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M357 258 L347.2430558494279 252.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M357 258 L347.2430558494279 263.0795709309563" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M601 258 L678 258" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M678 258 L668.2430558494278 252.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M678 258 L668.2430558494278 263.0795709309563" fill="none" stroke="#405C73" stroke-width="2"/>
+<text x="907" y="340" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">稳定身份相同但内容摘要不同，应当报告冲突，不能直接覆盖。</text>
+</svg>

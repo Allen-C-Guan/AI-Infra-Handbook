@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="434" viewBox="0 0 960 434" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="434" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">压缩树上的分叉如何出现</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">方框里写的是相邻边上的一段历史</text>
+<text x="172" y="85" text-anchor="middle" font-size="18" fill="#102e43" font-weight="bold">第一次插入</text>
+<circle cx="172" cy="112" r="7" fill="#405C73"/>
+<path d="M172 121 L172 151" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M172 151 L177.07957093095632 141.24305584942786" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M172 151 L166.92042906904368 141.24305584942786" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="88" y="156" width="168" height="58" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="172.0" y="192.22" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">a b c d e f</text>
+<text x="172" y="260" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">一段，六个位置</text>
+<text x="482" y="85" text-anchor="middle" font-size="18" fill="#102e43" font-weight="bold">第二次插入</text>
+<circle cx="482" cy="112" r="7" fill="#405C73"/>
+<path d="M482 121 L482 151" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M482 151 L487.0795709309563 141.24305584942786" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M482 151 L476.9204290690437 141.24305584942786" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="424" y="156" width="116" height="53" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="482.0" y="189.72" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">a b c</text>
+<path d="M482 211 L407 262" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M407 262 L417.9245693362462 260.71400434777195" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M407 262 L412.21198205839454 252.3131407038724" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="352" y="266" width="110" height="54" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="407.0" y="300.22" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">d e f</text>
+<text x="407" y="354" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">甲</text>
+<path d="M482 211 L559 262" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M559 262 L553.6704499139531 252.37732387117194" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M559 262 L548.0605813596507 260.84712541394225" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="504" y="266" width="110" height="54" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="559.0" y="300.22" text-anchor="middle" font-size="19" fill="#AF431E" font-weight="bold">g h i</text>
+<text x="559" y="354" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">乙</text>
+<text x="792" y="85" text-anchor="middle" font-size="18" fill="#102e43" font-weight="bold">删除甲后查询</text>
+<circle cx="792" cy="112" r="7" fill="#405C73"/>
+<path d="M792 121 L792 151" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M792 151 L797.0795709309563 141.24305584942786" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M792 151 L786.9204290690437 141.24305584942786" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="734" y="156" width="116" height="53" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="792.0" y="189.72" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">a b c</text>
+<path d="M792 212 L792 241" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M792 241 L797.0795709309563 231.24305584942786" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M792 241 L786.9204290690437 231.24305584942786" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="734" y="245" width="116" height="46" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="792.0" y="275.22" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">g h</text>
+<path d="M792 293 L792 318" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M792 318 L797.0795709309563 308.2430558494279" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M792 318 L786.9204290690437 308.2430558494279" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="734" y="322" width="116" height="43" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="792.0" y="350.72" text-anchor="middle" font-size="19" fill="#AF431E" font-weight="bold">i</text>
+<text x="917" y="405" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">查询 a b c g h z 在第五个位置停止，原来的 g h i 被分为两段</text>
+</svg>

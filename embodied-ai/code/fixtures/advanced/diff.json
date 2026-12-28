@@ -1,0 +1,23 @@
+{
+  "commit": "a83cd629b88fae29b533e7eb52909a3a669ae506",
+  "committed": "2026-12-15T05:21:28Z",
+  "files": {
+    "src/diffusers/models/autoencoders/autoencoder_kl_cosmos.py": {
+      "git": "362df0bd96a22a69baf9e893d4fa0f0e35c9ed7a",
+      "lines": 1106,
+      "sha256": "4e6c138ae975564510b14ad87618b5eefe24f55393cd4bf14704b8d9c458c42c"
+    },
+    "src/diffusers/models/autoencoders/autoencoder_kl_wan.py": {
+      "git": "dd6dfa8c7fe81f4b96daf6c9e584498ff273ba4b",
+      "lines": 1444,
+      "sha256": "c769a689d47deed33b07bc19727185b238f31a978aec5f8301abcc3236222fb7"
+    },
+    "src/diffusers/schedulers/scheduling_unipc_multistep.py": {
+      "git": "5c2cbcc13ff1139fa49b88cfde739013153e93b7",
+      "lines": 1300,
+      "sha256": "5bfe1dcf55ebea6dbbf624d3af676b2529b81fbcaf493150d562ec9e1aba3872"
+    }
+  },
+  "repo": "huggingface/diffusers",
+  "tree": "a83cd629b88fae29b533e7eb52909a3a669ae506"
+}

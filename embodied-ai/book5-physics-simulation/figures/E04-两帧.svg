@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="382" viewBox="0 0 960 382" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="382" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">一次返回要把两幅观测分别交给谁</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">同一个槽位，回合身份已经改变</text>
+<rect x="40" y="141" width="204" height="83" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="142.0" y="175.945" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">旧回合上一帧</text>
+<text x="142.0" y="203.495" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">回合 8，步 12</text>
+<rect x="334" y="141" width="219" height="83" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="443.5" y="175.945" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">旧回合末观测</text>
+<text x="443.5" y="203.495" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">回合 8，步 13</text>
+<rect x="670" y="141" width="241" height="83" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="790.5" y="175.945" text-anchor="middle" font-size="19" fill="#AF431E" font-weight="bold">新回合起点</text>
+<text x="790.5" y="203.495" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">回合 9，步 0</text>
+<path d="M244 182 L333 182" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M333 182 L323.2430558494279 176.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M333 182 L323.2430558494279 187.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M554 182 L669 182" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M669 182 L659.2430558494278 176.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M669 182 L659.2430558494278 187.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<text x="289" y="168" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">推进</text>
+<text x="609" y="168" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">重置</text>
+<path d="M448 141 L448 91" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M448 91 L442.9204290690437 100.75694415057212" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M448 91 L453.0795709309563 100.75694415057212" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M791 225 L791 275" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M791 275 L796.0795709309563 265.2430558494279" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M791 275 L785.9204290690437 265.2430558494279" fill="none" stroke="#AF431E" stroke-width="2"/>
+<text x="448" y="78" text-anchor="middle" font-size="17" fill="#006F68" font-weight="bold">旧转移的后继与最后一帧记录</text>
+<text x="791" y="305" text-anchor="middle" font-size="17" fill="#AF431E" font-weight="bold">下一次策略调用</text>
+<text x="44" y="348" text-anchor="start" font-size="16" fill="#405C73" font-weight="normal">若复用同一块存储，必须在重置覆盖以前保存旧图像或延长它的有效期。</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="412" viewBox="0 0 960 412" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="412" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">只改相邻调用之间是否重复用权重</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">每轮 32 次，10 轮中位数，单位为微秒</text>
+<rect x="50" y="75" width="22" height="16" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="87" y="90" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">重复一份</text>
+<rect x="271" y="75" width="22" height="16" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="308" y="90" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">轮换十六份</text>
+<text x="39" y="148" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">M = 1    展开</text>
+<rect x="215" y="121" width="83.95200222730637" height="21" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="309.95200222730637" y="137" text-anchor="start" font-size="16" fill="#006F68" font-weight="normal">20.99</text>
+<rect x="215" y="146" width="125.42987614870071" height="21" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="351.4298761487007" y="162" text-anchor="start" font-size="16" fill="#AF431E" font-weight="normal">31.36</text>
+<text x="39" y="216" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">M = 56    展开</text>
+<rect x="215" y="189" width="97.00668975710869" height="21" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="323.0066897571087" y="205" text-anchor="start" font-size="16" fill="#006F68" font-weight="normal">24.25</text>
+<rect x="215" y="214" width="136.00243628025055" height="21" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="362.00243628025055" y="230" text-anchor="start" font-size="16" fill="#AF431E" font-weight="normal">34.00</text>
+<text x="39" y="284" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">M = 440    展开</text>
+<rect x="215" y="257" width="423.0080097913742" height="21" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="649.0080097913742" y="273" text-anchor="start" font-size="16" fill="#006F68" font-weight="normal">105.75</text>
+<rect x="215" y="282" width="427.545502781868" height="21" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="653.545502781868" y="298" text-anchor="start" font-size="16" fill="#AF431E" font-weight="normal">106.89</text>
+<text x="39" y="352" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">M = 440    回投</text>
+<rect x="215" y="325" width="453.4466862678528" height="21" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="679.4466862678528" y="341" text-anchor="start" font-size="16" fill="#006F68" font-weight="normal">113.36</text>
+<rect x="215" y="350" width="606.2077283859253" height="21" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="832.2077283859253" y="366" text-anchor="start" font-size="16" fill="#AF431E" font-weight="normal">151.55</text>
+</svg>

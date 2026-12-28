@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="365" viewBox="0 0 960 365" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="365" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">从同一层取出查询、键、值和掩码</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">OFT 首层，单次设备分配增量峰值</text>
+<text x="35" y="134" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">只做前向</text>
+<rect x="182" y="91" width="422.41201171874997" height="32" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="629.4120117187499" y="113" text-anchor="start" font-size="17" fill="#225183" font-weight="normal">98.24 MiB    281.54 μs</text>
+<rect x="182" y="133" width="106.89531249999999" height="32" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="313.8953125" y="155" text-anchor="start" font-size="17" fill="#006F68" font-weight="normal">24.86 MiB    43.90 μs</text>
+<text x="35" y="252" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">前向和反向</text>
+<rect x="182" y="209" width="484.289599609375" height="32" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="691.289599609375" y="231" text-anchor="start" font-size="17" fill="#225183" font-weight="normal">112.63 MiB    671.58 μs</text>
+<rect x="182" y="251" width="266.308154296875" height="32" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="473.308154296875" y="273" text-anchor="start" font-size="17" fill="#006F68" font-weight="normal">61.93 MiB    178.35 μs</text>
+<text x="896" y="335" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">蓝色为原调用，绿色为融合入口。掩码格式已各自备好，微秒数另用七轮计时。</text>
+</svg>

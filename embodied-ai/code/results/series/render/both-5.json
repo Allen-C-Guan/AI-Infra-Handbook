@@ -1,0 +1,131 @@
+{
+  "member": 5,
+  "mode": "both",
+  "blocks": [
+    {
+      "j": 0,
+      "env_s": 4.720792050007731,
+      "max_pixel_diff": 0,
+      "mae": 0.0,
+      "state_error": 0.0,
+      "eef_error": 0.0,
+      "events_equal": true,
+      "m": 8
+    },
+    {
+      "j": 1,
+      "env_s": 4.71926285000518,
+      "max_pixel_diff": 0,
+      "mae": 0.0,
+      "state_error": 0.0,
+      "eef_error": 0.0,
+      "events_equal": true,
+      "m": 8
+    },
+    {
+      "j": 2,
+      "env_s": 4.668428079690784,
+      "max_pixel_diff": 0,
+      "mae": 0.0,
+      "state_error": 0.0,
+      "eef_error": 0.0,
+      "events_equal": true,
+      "m": 8
+    },
+    {
+      "j": 3,
+      "env_s": 4.597860760055482,
+      "max_pixel_diff": 0,
+      "mae": 0.0,
+      "state_error": 0.0,
+      "eef_error": 0.0,
+      "events_equal": true,
+      "m": 8
+    },
+    {
+      "j": 4,
+      "env_s": 4.433210649993271,
+      "max_pixel_diff": 0,
+      "mae": 0.0,
+      "state_error": 0.0,
+      "eef_error": 0.0,
+      "events_equal": true,
+      "m": 8
+    },
+    {
+      "j": 5,
+      "env_s": 4.519658240024,
+      "max_pixel_diff": 0,
+      "mae": 0.0,
+      "state_error": 0.0,
+      "eef_error": 0.0,
+      "events_equal": true,
+      "m": 8
+    },
+    {
+      "j": 6,
+      "env_s": 4.620550400111824,
+      "max_pixel_diff": 0,
+      "mae": 0.0,
+      "state_error": 0.0,
+      "eef_error": 0.0,
+      "events_equal": true,
+      "m": 8
+    },
+    {
+      "j": 7,
+      "env_s": 4.721616550348699,
+      "max_pixel_diff": 0,
+      "mae": 0.0,
+      "state_error": 0.0,
+      "eef_error": 0.0,
+      "events_equal": true,
+      "m": 8
+    },
+    {
+      "j": 8,
+      "env_s": 4.931472569704056,
+      "max_pixel_diff": 0,
+      "mae": 0.0,
+      "state_error": 0.0,
+      "eef_error": 0.0,
+      "events_equal": true,
+      "m": 8
+    },
+    {
+      "j": 9,
+      "env_s": 5.06100213015452,
+      "max_pixel_diff": 0,
+      "mae": 0.0,
+      "state_error": 0.0,
+      "eef_error": 0.0,
+      "events_equal": true,
+      "m": 8
+    },
+    {
+      "j": 10,
+      "env_s": 4.877874070312828,
+      "max_pixel_diff": 0,
+      "mae": 0.0,
+      "state_error": 0.0,
+      "eef_error": 0.0,
+      "events_equal": true,
+      "m": 8
+    },
+    {
+      "j": 11,
+      "env_s": 1.7739833598025143,
+      "max_pixel_diff": 0,
+      "mae": 0.0,
+      "state_error": 0.0,
+      "eef_error": 0.0,
+      "events_equal": true,
+      "m": 3
+    }
+  ],
+  "seconds": 53.64571171021089,
+  "draws": null,
+  "skips": null,
+  "pixel": 0,
+  "state": 0.0
+}

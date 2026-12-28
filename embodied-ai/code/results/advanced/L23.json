@@ -1,0 +1,22 @@
+{
+  "states": [
+    "used",
+    "expired",
+    "cancelled",
+    "expired",
+    "cancelled"
+  ],
+  "applied": [
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "malformed": 3,
+  "returned_order": [
+    "right",
+    "left"
+  ],
+  "accepted": "left"
+}

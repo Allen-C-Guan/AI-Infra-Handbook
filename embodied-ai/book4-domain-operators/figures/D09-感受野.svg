@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="380" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">因果卷积用到的历史会逐层变长</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">两层核长 3、步幅 2，均以最右端为当前时刻</text>
+<text x="38" y="122" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">底层输入</text>
+<rect x="177" y="98" width="42" height="39" rx="6" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<text x="198" y="124" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">0</text>
+<rect x="262" y="98" width="42" height="39" rx="6" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<text x="283" y="124" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">1</text>
+<rect x="347" y="98" width="42" height="39" rx="6" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="368" y="124" text-anchor="middle" font-size="17" fill="white" font-weight="normal">2</text>
+<rect x="432" y="98" width="42" height="39" rx="6" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="453" y="124" text-anchor="middle" font-size="17" fill="white" font-weight="normal">3</text>
+<rect x="517" y="98" width="42" height="39" rx="6" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="538" y="124" text-anchor="middle" font-size="17" fill="white" font-weight="normal">4</text>
+<rect x="602" y="98" width="42" height="39" rx="6" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="623" y="124" text-anchor="middle" font-size="17" fill="white" font-weight="normal">5</text>
+<rect x="687" y="98" width="42" height="39" rx="6" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="708" y="124" text-anchor="middle" font-size="17" fill="white" font-weight="normal">6</text>
+<rect x="772" y="98" width="42" height="39" rx="6" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="793" y="124" text-anchor="middle" font-size="17" fill="white" font-weight="normal">7</text>
+<rect x="857" y="98" width="42" height="39" rx="6" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="878" y="124" text-anchor="middle" font-size="17" fill="white" font-weight="normal">8</text>
+<text x="38" y="215" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">第一层</text>
+<path d="M198 137 L198 191" fill="none" stroke="#c4d6dc" stroke-width="1.5"/>
+<rect x="177" y="191" width="42" height="39" rx="6" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<text x="198" y="217" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">0</text>
+<path d="M368 137 L368 191" fill="none" stroke="#c4d6dc" stroke-width="1.5"/>
+<path d="M283 137 L368 191" fill="none" stroke="#c4d6dc" stroke-width="1.5"/>
+<path d="M198 137 L368 191" fill="none" stroke="#c4d6dc" stroke-width="1.5"/>
+<rect x="347" y="191" width="42" height="39" rx="6" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<text x="368" y="217" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">2</text>
+<path d="M538 137 L538 191" fill="none" stroke="#006F68" stroke-width="1.5"/>
+<path d="M453 137 L538 191" fill="none" stroke="#006F68" stroke-width="1.5"/>
+<path d="M368 137 L538 191" fill="none" stroke="#006F68" stroke-width="1.5"/>
+<rect x="517" y="191" width="42" height="39" rx="6" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="538" y="217" text-anchor="middle" font-size="17" fill="white" font-weight="normal">4</text>
+<path d="M708 137 L708 191" fill="none" stroke="#006F68" stroke-width="1.5"/>
+<path d="M623 137 L708 191" fill="none" stroke="#006F68" stroke-width="1.5"/>
+<path d="M538 137 L708 191" fill="none" stroke="#006F68" stroke-width="1.5"/>
+<rect x="687" y="191" width="42" height="39" rx="6" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="708" y="217" text-anchor="middle" font-size="17" fill="white" font-weight="normal">6</text>
+<path d="M878 137 L878 191" fill="none" stroke="#006F68" stroke-width="1.5"/>
+<path d="M793 137 L878 191" fill="none" stroke="#006F68" stroke-width="1.5"/>
+<path d="M708 137 L878 191" fill="none" stroke="#006F68" stroke-width="1.5"/>
+<rect x="857" y="191" width="42" height="39" rx="6" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="878" y="217" text-anchor="middle" font-size="17" fill="white" font-weight="normal">8</text>
+<text x="38" y="308" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">第二层</text>
+<path d="M878 230 L878 284" fill="none" stroke="#006F68" stroke-width="1.5"/>
+<path d="M708 230 L878 284" fill="none" stroke="#006F68" stroke-width="1.5"/>
+<path d="M538 230 L878 284" fill="none" stroke="#006F68" stroke-width="1.5"/>
+<rect x="857" y="284" width="42" height="39" rx="6" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="878" y="310" text-anchor="middle" font-size="17" fill="white" font-weight="normal">8</text>
+<text x="905" y="358" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">追到最左端是源帧 2，最后一项依赖从 2 到 8 的七帧。</text>
+</svg>

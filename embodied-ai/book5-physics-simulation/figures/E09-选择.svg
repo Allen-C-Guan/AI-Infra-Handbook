@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="425" viewBox="0 0 960 425" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="425" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">多付一份设备预留，还是增加环境并发</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">推演    ·    一批 8 条相同放碗输入</text>
+<text x="142" y="95" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">主机数 / 卡数</text>
+<text x="420" y="95" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">到全部交齐 / 秒</text>
+<text x="799" y="95" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">单位模拟秒成本</text>
+<text x="49" y="152" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">1 / 1</text>
+<rect x="241" y="131" width="349.92057198467666" height="29" rx="2" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="603.9205719846766" y="151" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">74.45</text>
+<text x="802" y="151" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">18.383</text>
+<text x="49" y="202" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">4 / 1</text>
+<rect x="241" y="181" width="91.44370224508457" height="29" rx="2" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="345.4437022450846" y="201" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">19.46</text>
+<text x="802" y="201" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">6.405</text>
+<text x="49" y="252" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">4 / 2</text>
+<rect x="241" y="231" width="90.18331644651481" height="29" rx="2" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="344.1833164465148" y="251" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">19.19</text>
+<text x="802" y="251" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">10.528</text>
+<text x="49" y="302" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">4 / 1，预测减半</text>
+<rect x="241" y="281" width="89.90380911652464" height="29" rx="2" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="343.90380911652466" y="301" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">19.13</text>
+<text x="802" y="301" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">6.297</text>
+<text x="49" y="352" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">8 / 1</text>
+<rect x="241" y="331" width="52.889219898637386" height="29" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="306.8892198986374" y="351" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">11.25</text>
+<text x="802" y="351" text-anchor="middle" font-size="18" fill="#006F68" font-weight="normal">4.940</text>
+<text x="896" y="395" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">假定主机工作者与设备的每秒价格比为 1 比 8，资源从开始预留到全批结束。</text>
+</svg>

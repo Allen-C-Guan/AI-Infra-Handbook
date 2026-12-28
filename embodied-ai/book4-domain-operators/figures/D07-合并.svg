@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="405" viewBox="0 0 960 405" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="405" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">把左块的两笔账换到同一尺度</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">分母 ℓ 与带权分子 u 一起换算</text>
+<rect x="48" y="84" width="303" height="79" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="199.5" y="116.945" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">左块   m = ln 2</text>
+<text x="199.5" y="144.495" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">ℓ = 1.5     u = 6</text>
+<rect x="603" y="84" width="303" height="79" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="754.5" y="116.945" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">右块   m = ln 4</text>
+<text x="754.5" y="144.495" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">ℓ = 1.25     u = 9.25</text>
+<path d="M199 164 L199 224" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M199 224 L204.07957093095632 214.24305584942786" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M199 224 L193.92042906904368 214.24305584942786" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M754 164 L754 224" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M754 224 L759.0795709309563 214.24305584942786" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M754 224 L748.9204290690437 214.24305584942786" fill="none" stroke="#225183" stroke-width="2"/>
+<text x="217" y="199" text-anchor="start" font-size="17" fill="#006F68" font-weight="normal">同乘 1/2</text>
+<text x="778" y="199" text-anchor="start" font-size="17" fill="#225183" font-weight="normal">同乘 1</text>
+<rect x="48" y="225" width="303" height="50" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="199.5" y="257.22" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">0.75    和    3</text>
+<rect x="603" y="225" width="303" height="50" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="754.5" y="257.22" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">1.25    和    9.25</text>
+<path d="M200 276 L365 319" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M365 319 L356.83938712670346 311.6240663281055" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M365 319 L354.2774227462009 321.4548598811968" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M754 276 L594 319" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M594 319 L604.7409498359376 321.3731828041413" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M594 319 L602.1042407435014 311.56217222763445" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="284" y="323" width="396" height="55" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="482.0" y="357.34" text-anchor="middle" font-size="18" fill="#AF431E" font-weight="bold">(3 + 9.25) / (0.75 + 1.25) = 6.125</text>
+</svg>

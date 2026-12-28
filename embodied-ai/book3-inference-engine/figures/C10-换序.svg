@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="383" viewBox="0 0 960 383" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="383" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">同一张 950DT 上互换两个请求的次序</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">实测中位数  /  ms</text>
+<text x="32" y="168" text-anchor="start" font-size="19" fill="#102e43" font-weight="normal">甲先完成</text>
+<rect x="159.0" y="143" width="233.46561280000003" height="40" rx="2" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="276.7328064" y="169" text-anchor="middle" font-size="17" fill="white" font-weight="normal">甲前三轮及前缀</text>
+<rect x="394.46561280000003" y="143" width="298.6577568" height="40" rx="2" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="544.7944912" y="169" text-anchor="middle" font-size="17" fill="white" font-weight="normal">甲后七轮</text>
+<rect x="695.1233696" y="143" width="190.24753279999993" height="40" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="791.247136" y="169" text-anchor="middle" font-size="17" fill="white" font-weight="normal">乙</text>
+<text x="695.1233696" y="206" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">197.1</text>
+<text x="887.3709024" y="206" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">267.8</text>
+<text x="32" y="277" text-anchor="start" font-size="19" fill="#102e43" font-weight="normal">甲中途让出</text>
+<rect x="159.0" y="252" width="233.51307680000002" height="40" rx="2" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="276.7565384" y="278" text-anchor="middle" font-size="17" fill="white" font-weight="normal">甲前三轮及前缀</text>
+<rect x="394.5130768" y="252" width="190.22710560000007" height="40" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="490.62662960000006" y="278" text-anchor="middle" font-size="17" fill="white" font-weight="normal">乙</text>
+<rect x="586.7401824000001" y="252" width="299.0429631999999" height="40" rx="2" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="737.2616640000001" y="278" text-anchor="middle" font-size="17" fill="white" font-weight="normal">甲后七轮</text>
+<text x="586.7401824000001" y="315" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">157.3</text>
+<text x="887.7831456" y="315" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">267.9</text>
+<path d="M395 112 L395 303" fill="none" stroke="#AF431E" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="395" y="95" text-anchor="middle" font-size="18" fill="#AF431E" font-weight="normal">甲完成第三轮，乙到达</text>
+<text x="915" y="355" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">示意分段按中位数排列，乙的时延从虚线开始计算。</text>
+</svg>

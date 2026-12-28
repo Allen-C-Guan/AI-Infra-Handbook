@@ -1,0 +1,203 @@
+{
+  "gateway": {
+    "meta": {
+      "mode": "eval",
+      "batch_size": 2,
+      "stage_id": 3,
+      "reset": true
+    },
+    "state": {
+      "batch_size": 2,
+      "requested_action_horizon": 8
+    },
+    "errors": {
+      "missing": "Expected an actions field, got response keys [].",
+      "short": "Expected PhyAI action shape (2, 8, 7), got (2, 7, 7).",
+      "nan": "Expected finite PhyAI actions, got NaN or infinity.",
+      "training": "Expected mode='eval', got 'train'."
+    },
+    "swapped_first": 2.0
+  },
+  "oft_max": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "smolvla_stale": 12,
+  "schedules": {
+    "1": [
+      {
+        "arrival": 0,
+        "size": 1,
+        "start": 0,
+        "end": 6,
+        "latency": 6
+      },
+      {
+        "arrival": 1,
+        "size": 1,
+        "start": 6,
+        "end": 12,
+        "latency": 11
+      },
+      {
+        "arrival": 2,
+        "size": 1,
+        "start": 12,
+        "end": 18,
+        "latency": 16
+      },
+      {
+        "arrival": 11,
+        "size": 1,
+        "start": 18,
+        "end": 24,
+        "latency": 13
+      },
+      {
+        "arrival": 13,
+        "size": 1,
+        "start": 24,
+        "end": 30,
+        "latency": 17
+      },
+      {
+        "arrival": 30,
+        "size": 1,
+        "start": 30,
+        "end": 36,
+        "latency": 6
+      },
+      {
+        "arrival": 31,
+        "size": 1,
+        "start": 36,
+        "end": 42,
+        "latency": 11
+      },
+      {
+        "arrival": 34,
+        "size": 1,
+        "start": 42,
+        "end": 48,
+        "latency": 14
+      }
+    ],
+    "2": [
+      {
+        "arrival": 0,
+        "size": 2,
+        "start": 1,
+        "end": 9,
+        "latency": 9
+      },
+      {
+        "arrival": 1,
+        "size": 2,
+        "start": 1,
+        "end": 9,
+        "latency": 8
+      },
+      {
+        "arrival": 2,
+        "size": 1,
+        "start": 9,
+        "end": 15,
+        "latency": 13
+      },
+      {
+        "arrival": 11,
+        "size": 2,
+        "start": 15,
+        "end": 23,
+        "latency": 12
+      },
+      {
+        "arrival": 13,
+        "size": 2,
+        "start": 15,
+        "end": 23,
+        "latency": 10
+      },
+      {
+        "arrival": 30,
+        "size": 2,
+        "start": 31,
+        "end": 39,
+        "latency": 9
+      },
+      {
+        "arrival": 31,
+        "size": 2,
+        "start": 31,
+        "end": 39,
+        "latency": 8
+      },
+      {
+        "arrival": 34,
+        "size": 1,
+        "start": 40,
+        "end": 46,
+        "latency": 12
+      }
+    ],
+    "4": [
+      {
+        "arrival": 0,
+        "size": 3,
+        "start": 6,
+        "end": 16,
+        "latency": 16
+      },
+      {
+        "arrival": 1,
+        "size": 3,
+        "start": 6,
+        "end": 16,
+        "latency": 15
+      },
+      {
+        "arrival": 2,
+        "size": 3,
+        "start": 6,
+        "end": 16,
+        "latency": 14
+      },
+      {
+        "arrival": 11,
+        "size": 2,
+        "start": 17,
+        "end": 25,
+        "latency": 14
+      },
+      {
+        "arrival": 13,
+        "size": 2,
+        "start": 17,
+        "end": 25,
+        "latency": 12
+      },
+      {
+        "arrival": 30,
+        "size": 3,
+        "start": 36,
+        "end": 46,
+        "latency": 16
+      },
+      {
+        "arrival": 31,
+        "size": 3,
+        "start": 36,
+        "end": 46,
+        "latency": 15
+      },
+      {
+        "arrival": 34,
+        "size": 3,
+        "start": 36,
+        "end": 46,
+        "latency": 12
+      }
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="438" viewBox="0 0 960 438" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="438" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">从一次调用退回第一处分歧</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">同一输入，分别保留中间结果</text>
+<text x="136" y="100" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">观察</text>
+<rect x="37" y="125" width="192" height="65" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="133.0" y="163.96" text-anchor="middle" font-size="17" fill="#006F68" font-weight="bold">参考 · 相同</text>
+<path d="M231 158 L259 158" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M259 158 L249.24305584942786 152.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M259 158 L249.24305584942786 163.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="37" y="222" width="192" height="65" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="133.0" y="260.96" text-anchor="middle" font-size="17" fill="#006F68" font-weight="bold">候选 · 相同</text>
+<path d="M231 255 L259 255" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M259 255 L249.24305584942786 249.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M259 255 L249.24305584942786 260.0795709309563" fill="none" stroke="#405C73" stroke-width="2"/>
+<text x="136" y="327" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">相机与词元</text>
+<text x="364" y="100" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">残差加法</text>
+<rect x="265" y="125" width="192" height="65" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="361.0" y="163.96" text-anchor="middle" font-size="17" fill="#006F68" font-weight="bold">参考 · 相同</text>
+<path d="M459 158 L487 158" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M487 158 L477.2430558494279 152.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M487 158 L477.2430558494279 163.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="265" y="222" width="192" height="65" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="361.0" y="260.96" text-anchor="middle" font-size="17" fill="#006F68" font-weight="bold">候选 · 相同</text>
+<path d="M459 255 L487 255" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M487 255 L477.2430558494279 249.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M487 255 L477.2430558494279 260.0795709309563" fill="none" stroke="#405C73" stroke-width="2"/>
+<text x="364" y="327" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">两边形状</text>
+<text x="592" y="100" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">归一化</text>
+<rect x="493" y="125" width="192" height="65" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="589.0" y="163.96" text-anchor="middle" font-size="17" fill="#225183" font-weight="bold">乘以 1 + w</text>
+<path d="M687 158 L715 158" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M715 158 L705.2430558494278 152.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M715 158 L705.2430558494278 163.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="493" y="222" width="192" height="65" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="589.0" y="260.96" text-anchor="middle" font-size="17" fill="#AF431E" font-weight="bold">误乘以 w</text>
+<path d="M687 255 L715 255" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M715 255 L705.2430558494278 249.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M715 255 L705.2430558494278 260.0795709309563" fill="none" stroke="#405C73" stroke-width="2"/>
+<text x="592" y="327" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">有效权重</text>
+<text x="820" y="100" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">动作头</text>
+<rect x="721" y="125" width="192" height="65" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="817.0" y="163.96" text-anchor="middle" font-size="17" fill="#225183" font-weight="bold">参考输出</text>
+<rect x="721" y="222" width="192" height="65" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="817.0" y="260.96" text-anchor="middle" font-size="17" fill="#AF431E" font-weight="bold">输出不同</text>
+<text x="820" y="327" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">逐位置分数</text>
+<path d="M473 80 L473 350" fill="none" stroke="#AF431E" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="476" y="391" text-anchor="middle" font-size="19" fill="#AF431E" font-weight="bold">先固定残差，独立检查右边的第一个算子</text>
+</svg>

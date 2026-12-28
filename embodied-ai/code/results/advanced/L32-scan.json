@@ -1,0 +1,102 @@
+{
+  "packages": {
+    "torch": "2.10.0+cpu",
+    "torch-npu": "2.10.0.post7",
+    "torchvision": "0.25.0+cpu",
+    "vllm": "0.30.0+empty",
+    "vllm-ascend": "0.30.0rc2.dev219+g3dda2fc79",
+    "transformers": "5.14.1",
+    "triton": "3.6.0"
+  },
+  "python": "3.12.13",
+  "host": "aarch64",
+  "sources": {
+    "vla": {
+      "sha": "1396b9fab7aecddd10006c33c47a487ffdcb54b4",
+      "file": "src/lerobot/policies/smolvla/modeling_smolvla.py",
+      "rows": [
+        [
+          165,
+          "torch.zeros",
+          "explicit"
+        ],
+        [
+          431,
+          "torch.ones",
+          "explicit"
+        ],
+        [
+          522,
+          "torch.full",
+          "explicit"
+        ],
+        [
+          588,
+          "torch.tensor",
+          "default"
+        ],
+        [
+          593,
+          "torch.tensor",
+          "default"
+        ],
+        [
+          659,
+          "torch.tensor",
+          "explicit"
+        ],
+        [
+          700,
+          "torch.ones",
+          "explicit"
+        ],
+        [
+          707,
+          "torch.tensor",
+          "explicit"
+        ],
+        [
+          752,
+          "torch.ones",
+          "explicit"
+        ],
+        [
+          759,
+          "torch.tensor",
+          "explicit"
+        ],
+        [
+          839,
+          "torch.tensor",
+          "explicit"
+        ]
+      ]
+    },
+    "ascent": {
+      "sha": "e65892af04c629b86d4d9b47d1d0e5e7b10e7ac8",
+      "file": "vllm_ascend/ops/layernorm.py",
+      "rows": [
+        [
+          71,
+          "torch.zeros",
+          "default"
+        ],
+        [
+          103,
+          "torch_npu.npu_add_rms_norm",
+          "fused"
+        ],
+        [
+          108,
+          "torch_npu.npu_rms_norm",
+          "fused"
+        ],
+        [
+          124,
+          "torch_npu.npu_add_rms_norm",
+          "fused"
+        ]
+      ]
+    }
+  }
+}

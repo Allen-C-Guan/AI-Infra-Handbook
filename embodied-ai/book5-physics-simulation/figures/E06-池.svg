@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="378" viewBox="0 0 960 378" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="378" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">四间房，三种数组组织</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">图中数字表示世界编号</text>
+<rect x="42" y="99" width="169" height="66" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="126.5" y="139.22" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">模型参数</text>
+<rect x="42" y="195" width="169" height="66" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="126.5" y="235.22" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">运行状态</text>
+<text x="244" y="127" text-anchor="start" font-size="17" fill="#405C73" font-weight="normal">共享</text>
+<text x="243" y="222" text-anchor="start" font-size="17" fill="#405C73" font-weight="normal">各一行</text>
+<rect x="331" y="195" width="98" height="66" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="380" y="234" text-anchor="middle" font-size="22" fill="#225183" font-weight="normal">0</text>
+<rect x="433" y="195" width="98" height="66" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="482" y="234" text-anchor="middle" font-size="22" fill="#225183" font-weight="normal">1</text>
+<rect x="535" y="195" width="98" height="66" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="584" y="234" text-anchor="middle" font-size="22" fill="#225183" font-weight="normal">2</text>
+<rect x="637" y="195" width="98" height="66" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="686" y="234" text-anchor="middle" font-size="22" fill="#225183" font-weight="normal">3</text>
+<rect x="331" y="99" width="405" height="66" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="534" y="139" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">共同的几何与结构</text>
+<rect x="331" y="284" width="64" height="55" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="363" y="319" text-anchor="middle" font-size="20" fill="#AF431E" font-weight="bold">0</text>
+<rect x="399" y="284" width="64" height="55" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="431" y="319" text-anchor="middle" font-size="20" fill="#AF431E" font-weight="bold">2</text>
+<rect x="467" y="284" width="64" height="55" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="499" y="319" text-anchor="middle" font-size="20" fill="#AF431E" font-weight="bold">2</text>
+<rect x="535" y="284" width="64" height="55" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="567" y="319" text-anchor="middle" font-size="20" fill="#AF431E" font-weight="bold">3</text>
+<rect x="603" y="284" width="64" height="55" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="635" y="319" text-anchor="middle" font-size="20" fill="#AF431E" font-weight="bold">3</text>
+<rect x="671" y="284" width="64" height="55" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="703" y="319" text-anchor="middle" font-size="20" fill="#AF431E" font-weight="bold">3</text>
+<text x="45" y="321" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">共享的接触表</text>
+<text x="243" y="321" text-anchor="start" font-size="17" fill="#405C73" font-weight="normal">带归属</text>
+<text x="764" y="224" text-anchor="start" font-size="17" fill="#405C73" font-weight="normal">按世界索引</text>
+<text x="764" y="316" text-anchor="start" font-size="16" fill="#405C73" font-weight="normal">世界 1 暂无接触</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="458" viewBox="0 0 960 458" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="458" rx="12" fill="#f6f9fa"/>
+<text x="33" y="40" text-anchor="start" font-size="23" fill="#102e43" font-weight="bold">同样的 16 MiB，一轮要发起多少次广播</text>
+<path d="M195 85 L195 380" fill="none" stroke="#c4d6dc" stroke-width="1.5"/>
+<text x="195" y="404" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">0</text>
+<path d="M407 85 L407 380" fill="none" stroke="#c4d6dc" stroke-width="1.5"/>
+<text x="407" y="404" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">1</text>
+<path d="M619 85 L619 380" fill="none" stroke="#c4d6dc" stroke-width="1.5"/>
+<text x="619" y="404" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">2</text>
+<path d="M831 85 L831 380" fill="none" stroke="#c4d6dc" stroke-width="1.5"/>
+<text x="831" y="404" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">3</text>
+<text x="34" y="122" text-anchor="start" font-size="18" fill="#102e43" font-weight="bold">16 MiB</text>
+<text x="185" y="122" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">× 1</text>
+<rect x="195" y="99" width="95.41272211074829" height="33" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<path d="M288.4453629255295 116 L292.0684413909912 116" fill="none" stroke="#102e43" stroke-width="3"/>
+<text x="312.4127221107483" y="122" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">0.450</text>
+<text x="34" y="195" text-anchor="start" font-size="18" fill="#102e43" font-weight="bold">4 MiB</text>
+<text x="185" y="195" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">× 4</text>
+<rect x="195" y="172" width="104.8509601354599" height="33" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<path d="M298.3605979681015 189 L301.41763854026794 189" fill="none" stroke="#102e43" stroke-width="3"/>
+<text x="321.8509601354599" y="195" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">0.495</text>
+<text x="34" y="268" text-anchor="start" font-size="18" fill="#102e43" font-weight="bold">1 MiB</text>
+<text x="185" y="268" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">× 16</text>
+<rect x="195" y="245" width="180.37171816825867" height="33" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<path d="M371.106285572052 262 L393.9047553539276 262" fill="none" stroke="#102e43" stroke-width="3"/>
+<text x="397.37171816825867" y="268" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">0.851</text>
+<text x="34" y="341" text-anchor="start" font-size="18" fill="#102e43" font-weight="bold">0.25 MiB</text>
+<text x="185" y="341" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">× 64</text>
+<rect x="195" y="318" width="660.3884935379028" height="33" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<path d="M844.5849599838257 335 L867.6865844726562 335" fill="none" stroke="#102e43" stroke-width="3"/>
+<text x="877.3884935379028" y="341" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">3.115</text>
+<text x="922" y="438" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">横轴为毫秒，条长为中位数，线段表示九次测量的最小至最大值。</text>
+</svg>

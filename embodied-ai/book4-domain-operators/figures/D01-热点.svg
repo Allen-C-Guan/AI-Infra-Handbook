@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="442" viewBox="0 0 960 442" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="442" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">次数几乎相同，设备时间相差十倍</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">单次 OpenVLA-OFT 调用，带形状采集</text>
+<text x="35" y="108" text-anchor="start" font-size="19" fill="#102e43" font-weight="normal">线性层矩阵乘</text>
+<text x="260" y="108" text-anchor="end" font-size="19" fill="#006F68" font-weight="bold">432 次</text>
+<rect x="294" y="84" width="484.21298400000006" height="36" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="790.212984" y="108" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">20.176 ms</text>
+<text x="35" y="176" text-anchor="start" font-size="19" fill="#102e43" font-weight="normal">指定类型转换</text>
+<text x="260" y="176" text-anchor="end" font-size="19" fill="#AF431E" font-weight="bold">429 次</text>
+<rect x="294" y="152" width="46.143024" height="36" rx="4" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="352.14302399999997" y="176" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">1.923 ms</text>
+<path d="M35 220 L920 220" fill="none" stroke="#c4d6dc" stroke-width="2"/>
+<text x="35" y="263" text-anchor="start" font-size="20" fill="#102e43" font-weight="bold">沿调用层次重分组</text>
+<text x="918" y="263" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">主干的 32 次注意力共发出 576 项设备工作</text>
+<rect x="36" y="289" width="244.4" height="48" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="159.2" y="320" text-anchor="middle" font-size="16" fill="white" font-weight="normal">转换 160</text>
+<rect x="282.4" y="289" width="145.84" height="48" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="356.32" y="320" text-anchor="middle" font-size="16" fill="white" font-weight="normal">转置 96</text>
+<rect x="430.24" y="289" width="96.56" height="48" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="479.52" y="320" text-anchor="middle" font-size="16" fill="white" font-weight="normal">矩阵乘 64</text>
+<rect x="528.8" y="289" width="392.24" height="48" rx="3" fill="#405C73" stroke="none" stroke-width="1.7"/>
+<text x="725.92" y="320" text-anchor="middle" font-size="16" fill="white" font-weight="normal">其他 256</text>
+<text x="36" y="390" text-anchor="start" font-size="17" fill="#405C73" font-weight="normal">上半图按持续时间计，下半图按事件数计。160 次转换已经包含在上半图的 429 次中。</text>
+</svg>

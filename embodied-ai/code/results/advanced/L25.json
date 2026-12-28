@@ -1,0 +1,396 @@
+{
+  "source": {
+    "history": [
+      {
+        "tag": "insert A",
+        "free": 6,
+        "protected": 0,
+        "leaves": [
+          "abcdef"
+        ]
+      },
+      {
+        "tag": "pin A",
+        "free": 0,
+        "protected": 6,
+        "leaves": []
+      },
+      {
+        "tag": "insert B",
+        "free": 3,
+        "protected": 6,
+        "leaves": [
+          "ghi"
+        ]
+      },
+      {
+        "tag": "pin B",
+        "free": 0,
+        "protected": 9,
+        "leaves": []
+      },
+      {
+        "tag": "release A",
+        "free": 3,
+        "protected": 6,
+        "leaves": [
+          "def"
+        ]
+      },
+      {
+        "tag": "delete A",
+        "free": 0,
+        "protected": 6,
+        "leaves": []
+      },
+      {
+        "tag": "split B",
+        "free": 0,
+        "protected": 6,
+        "leaves": []
+      },
+      {
+        "tag": "release B",
+        "free": 6,
+        "protected": 0,
+        "leaves": [
+          "i"
+        ]
+      }
+    ],
+    "shared": 3,
+    "prefix": [
+      0,
+      1,
+      2,
+      9,
+      10
+    ],
+    "media": {
+      "raw": 7,
+      "page4": 4,
+      "tail": 0,
+      "no_media": 12
+    }
+  },
+  "routes": {
+    "queue": {
+      "hits": 10,
+      "routes": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "last": 42,
+      "mean": 14.666666666666666,
+      "worst": 22,
+      "rows": [
+        {
+          "a": 0,
+          "r": 0,
+          "hit": true,
+          "d": 5,
+          "lat": 5
+        },
+        {
+          "a": 2,
+          "r": 1,
+          "hit": false,
+          "d": 17,
+          "lat": 15
+        },
+        {
+          "a": 4,
+          "r": 0,
+          "hit": true,
+          "d": 10,
+          "lat": 6
+        },
+        {
+          "a": 6,
+          "r": 0,
+          "hit": true,
+          "d": 15,
+          "lat": 9
+        },
+        {
+          "a": 8,
+          "r": 0,
+          "hit": true,
+          "d": 20,
+          "lat": 12
+        },
+        {
+          "a": 10,
+          "r": 1,
+          "hit": false,
+          "d": 32,
+          "lat": 22
+        },
+        {
+          "a": 12,
+          "r": 0,
+          "hit": true,
+          "d": 25,
+          "lat": 13
+        },
+        {
+          "a": 14,
+          "r": 0,
+          "hit": true,
+          "d": 30,
+          "lat": 16
+        },
+        {
+          "a": 16,
+          "r": 0,
+          "hit": true,
+          "d": 35,
+          "lat": 19
+        },
+        {
+          "a": 18,
+          "r": 1,
+          "hit": true,
+          "d": 37,
+          "lat": 19
+        },
+        {
+          "a": 20,
+          "r": 0,
+          "hit": true,
+          "d": 40,
+          "lat": 20
+        },
+        {
+          "a": 22,
+          "r": 1,
+          "hit": true,
+          "d": 42,
+          "lat": 20
+        }
+      ]
+    },
+    "hit": {
+      "hits": 12,
+      "routes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "last": 60,
+      "mean": 21.5,
+      "worst": 38,
+      "rows": [
+        {
+          "a": 0,
+          "r": 0,
+          "hit": true,
+          "d": 5,
+          "lat": 5
+        },
+        {
+          "a": 2,
+          "r": 0,
+          "hit": true,
+          "d": 10,
+          "lat": 8
+        },
+        {
+          "a": 4,
+          "r": 0,
+          "hit": true,
+          "d": 15,
+          "lat": 11
+        },
+        {
+          "a": 6,
+          "r": 0,
+          "hit": true,
+          "d": 20,
+          "lat": 14
+        },
+        {
+          "a": 8,
+          "r": 0,
+          "hit": true,
+          "d": 25,
+          "lat": 17
+        },
+        {
+          "a": 10,
+          "r": 0,
+          "hit": true,
+          "d": 30,
+          "lat": 20
+        },
+        {
+          "a": 12,
+          "r": 0,
+          "hit": true,
+          "d": 35,
+          "lat": 23
+        },
+        {
+          "a": 14,
+          "r": 0,
+          "hit": true,
+          "d": 40,
+          "lat": 26
+        },
+        {
+          "a": 16,
+          "r": 0,
+          "hit": true,
+          "d": 45,
+          "lat": 29
+        },
+        {
+          "a": 18,
+          "r": 0,
+          "hit": true,
+          "d": 50,
+          "lat": 32
+        },
+        {
+          "a": 20,
+          "r": 0,
+          "hit": true,
+          "d": 55,
+          "lat": 35
+        },
+        {
+          "a": 22,
+          "r": 0,
+          "hit": true,
+          "d": 60,
+          "lat": 38
+        }
+      ]
+    },
+    "finish": {
+      "hits": 10,
+      "routes": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "last": 50,
+      "mean": 17,
+      "worst": 28,
+      "rows": [
+        {
+          "a": 0,
+          "r": 0,
+          "hit": true,
+          "d": 5,
+          "lat": 5
+        },
+        {
+          "a": 2,
+          "r": 0,
+          "hit": true,
+          "d": 10,
+          "lat": 8
+        },
+        {
+          "a": 4,
+          "r": 0,
+          "hit": true,
+          "d": 15,
+          "lat": 11
+        },
+        {
+          "a": 6,
+          "r": 0,
+          "hit": true,
+          "d": 20,
+          "lat": 14
+        },
+        {
+          "a": 8,
+          "r": 1,
+          "hit": false,
+          "d": 23,
+          "lat": 15
+        },
+        {
+          "a": 10,
+          "r": 0,
+          "hit": true,
+          "d": 25,
+          "lat": 15
+        },
+        {
+          "a": 12,
+          "r": 0,
+          "hit": true,
+          "d": 30,
+          "lat": 18
+        },
+        {
+          "a": 14,
+          "r": 0,
+          "hit": true,
+          "d": 35,
+          "lat": 21
+        },
+        {
+          "a": 16,
+          "r": 1,
+          "hit": false,
+          "d": 38,
+          "lat": 22
+        },
+        {
+          "a": 18,
+          "r": 0,
+          "hit": true,
+          "d": 40,
+          "lat": 22
+        },
+        {
+          "a": 20,
+          "r": 0,
+          "hit": true,
+          "d": 45,
+          "lat": 25
+        },
+        {
+          "a": 22,
+          "r": 0,
+          "hit": true,
+          "d": 50,
+          "lat": 28
+        }
+      ]
+    }
+  }
+}

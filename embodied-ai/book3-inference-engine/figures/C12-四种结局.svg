@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="391" viewBox="0 0 960 391" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="391" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">同一组参数，四种更新结局</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">测试插件 y = ax + b  /  检查输入 1 和 2</text>
+<text x="39" y="104" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">未写即取消</text>
+<rect x="242" y="75" width="193" height="44" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="338.5" y="103.46" text-anchor="middle" font-size="17" fill="#225183" font-weight="bold">a = 2，b = 3</text>
+<text x="469" y="104" text-anchor="start" font-size="18" fill="#405C73" font-weight="normal">已提交 7</text>
+<rect x="592" y="75" width="147" height="44" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="665.5" y="103.46" text-anchor="middle" font-size="17" fill="#006F68" font-weight="bold">可以服务</text>
+<text x="826" y="104" text-anchor="middle" font-size="17" fill="#006F68" font-weight="normal">[5, 7]</text>
+<text x="39" y="170" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">写入 a 后取消</text>
+<rect x="242" y="141" width="193" height="44" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="338.5" y="169.46" text-anchor="middle" font-size="17" fill="#225183" font-weight="bold">a = 4，b = 3</text>
+<text x="469" y="170" text-anchor="start" font-size="18" fill="#405C73" font-weight="normal">已提交 7</text>
+<rect x="592" y="141" width="147" height="44" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="665.5" y="169.46" text-anchor="middle" font-size="17" fill="#AF431E" font-weight="bold">拒绝服务</text>
+<text x="826" y="170" text-anchor="middle" font-size="17" fill="#AF431E" font-weight="normal">无输出</text>
+<text x="39" y="236" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">缺项校验失败</text>
+<rect x="242" y="207" width="193" height="44" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="338.5" y="235.46" text-anchor="middle" font-size="17" fill="#225183" font-weight="bold">a = 4，b = 3</text>
+<text x="469" y="236" text-anchor="start" font-size="18" fill="#405C73" font-weight="normal">已提交 7</text>
+<rect x="592" y="207" width="147" height="44" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="665.5" y="235.46" text-anchor="middle" font-size="17" fill="#AF431E" font-weight="bold">拒绝服务</text>
+<text x="826" y="236" text-anchor="middle" font-size="17" fill="#AF431E" font-weight="normal">无输出</text>
+<text x="39" y="302" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">完整提交</text>
+<rect x="242" y="273" width="193" height="44" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="338.5" y="301.46" text-anchor="middle" font-size="17" fill="#225183" font-weight="bold">a = 4，b = 1</text>
+<text x="469" y="302" text-anchor="start" font-size="18" fill="#405C73" font-weight="normal">已提交 8</text>
+<rect x="592" y="273" width="147" height="44" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="665.5" y="301.46" text-anchor="middle" font-size="17" fill="#006F68" font-weight="bold">可以服务</text>
+<text x="826" y="302" text-anchor="middle" font-size="17" fill="#006F68" font-weight="normal">[5, 9]</text>
+<text x="913" y="361" text-anchor="end" font-size="17" fill="#AF431E" font-weight="normal">中间两行仍报告版本 7，但参数已不能代表版本 7。</text>
+</svg>

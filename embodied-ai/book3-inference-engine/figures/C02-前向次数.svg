@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="490" viewBox="0 0 960 490" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="490" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">两种动作生成的工作次序</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">单个请求  /  方格表示调用关系</text>
+<text x="32" y="92" text-anchor="start" font-size="21" fill="#225183" font-weight="bold">OpenVLA-OFT    ·    本书的离散采样分支</text>
+<rect x="34" y="115" width="196" height="77" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="132.0" y="146.945" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">主视角</text>
+<text x="132.0" y="174.495" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">256 个视觉位置</text>
+<path d="M233 154 L261 154" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M261 154 L251.24305584942786 148.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M261 154 L251.24305584942786 159.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="265" y="115" width="196" height="77" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="363.0" y="146.945" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">语言主干</text>
+<text x="363.0" y="174.495" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">440 个输入位置</text>
+<path d="M464 154 L492 154" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M492 154 L482.2430558494279 148.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M492 154 L482.2430558494279 159.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="496" y="115" width="196" height="77" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="594.0" y="146.945" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">并行取分</text>
+<text x="594.0" y="174.495" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">56 个动作位置</text>
+<path d="M695 154 L723 154" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M723 154 L713.2430558494278 148.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M723 154 L713.2430558494278 159.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="727" y="115" width="196" height="77" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="825.0" y="146.945" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">解码</text>
+<text x="825.0" y="174.495" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">8 步 × 7 维</text>
+<text x="32" y="248" text-anchor="start" font-size="21" fill="#006F68" font-weight="bold">SmolVLA    ·    固定噪声的一次整块预测</text>
+<rect x="34" y="273" width="229" height="75" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="148.5" y="303.94500000000005" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">两路视觉与指令</text>
+<text x="148.5" y="331.495" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">加上状态，共 177 位</text>
+<path d="M266 311 L290 311" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M290 311 L280.2430558494279 305.9204290690437" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M290 311 L280.2430558494279 316.0795709309563" fill="none" stroke="#006F68" stroke-width="2"/>
+<rect x="294" y="273" width="242" height="75" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="415.0" y="303.94500000000005" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">前缀计算一次</text>
+<text x="415.0" y="331.495" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">各轮读取同一份条件</text>
+<path d="M414 348 L414 364" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M245 364 L636 364" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M245 364 L245 387" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M245 387 L250.07957093095632 377.2430558494279" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M245 387 L239.92042906904368 377.2430558494279" fill="none" stroke="#006F68" stroke-width="2"/>
+<rect x="225" y="391" width="39" height="42" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="244" y="418" text-anchor="middle" font-size="16" fill="white" font-weight="normal">1</text>
+<path d="M288 364 L288 387" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M288 387 L293.0795709309563 377.2430558494279" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M288 387 L282.9204290690437 377.2430558494279" fill="none" stroke="#006F68" stroke-width="2"/>
+<rect x="268" y="391" width="39" height="42" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="287" y="418" text-anchor="middle" font-size="16" fill="white" font-weight="normal">2</text>
+<path d="M331 364 L331 387" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M331 387 L336.0795709309563 377.2430558494279" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M331 387 L325.9204290690437 377.2430558494279" fill="none" stroke="#006F68" stroke-width="2"/>
+<rect x="311" y="391" width="39" height="42" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="330" y="418" text-anchor="middle" font-size="16" fill="white" font-weight="normal">3</text>
+<path d="M374 364 L374 387" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M374 387 L379.0795709309563 377.2430558494279" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M374 387 L368.9204290690437 377.2430558494279" fill="none" stroke="#006F68" stroke-width="2"/>
+<rect x="354" y="391" width="39" height="42" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="373" y="418" text-anchor="middle" font-size="16" fill="white" font-weight="normal">4</text>
+<path d="M417 364 L417 387" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M417 387 L422.0795709309563 377.2430558494279" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M417 387 L411.9204290690437 377.2430558494279" fill="none" stroke="#006F68" stroke-width="2"/>
+<rect x="397" y="391" width="39" height="42" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="416" y="418" text-anchor="middle" font-size="16" fill="white" font-weight="normal">5</text>
+<path d="M460 364 L460 387" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M460 387 L465.0795709309563 377.2430558494279" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M460 387 L454.9204290690437 377.2430558494279" fill="none" stroke="#006F68" stroke-width="2"/>
+<rect x="440" y="391" width="39" height="42" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="459" y="418" text-anchor="middle" font-size="16" fill="white" font-weight="normal">6</text>
+<path d="M503 364 L503 387" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M503 387 L508.0795709309563 377.2430558494279" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M503 387 L497.9204290690437 377.2430558494279" fill="none" stroke="#006F68" stroke-width="2"/>
+<rect x="483" y="391" width="39" height="42" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="502" y="418" text-anchor="middle" font-size="16" fill="white" font-weight="normal">7</text>
+<path d="M546 364 L546 387" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M546 387 L551.0795709309563 377.2430558494279" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M546 387 L540.9204290690437 377.2430558494279" fill="none" stroke="#006F68" stroke-width="2"/>
+<rect x="526" y="391" width="39" height="42" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="545" y="418" text-anchor="middle" font-size="16" fill="white" font-weight="normal">8</text>
+<path d="M589 364 L589 387" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M589 387 L594.0795709309563 377.2430558494279" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M589 387 L583.9204290690437 377.2430558494279" fill="none" stroke="#006F68" stroke-width="2"/>
+<rect x="569" y="391" width="39" height="42" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="588" y="418" text-anchor="middle" font-size="16" fill="white" font-weight="normal">9</text>
+<path d="M632 364 L632 387" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M632 387 L637.0795709309563 377.2430558494279" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M632 387 L626.9204290690437 377.2430558494279" fill="none" stroke="#006F68" stroke-width="2"/>
+<rect x="612" y="391" width="39" height="42" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="631" y="418" text-anchor="middle" font-size="16" fill="white" font-weight="normal">10</text>
+<rect x="34" y="390" width="152" height="45" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="110.0" y="419.72" text-anchor="middle" font-size="19" fill="#AF431E" font-weight="bold">起始噪声</text>
+<path d="M190 412 L221 412" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M221 412 L211.24305584942786 406.9204290690437" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M221 412 L211.24305584942786 417.0795709309563" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M660 412 L692 412" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M692 412 L682.2430558494278 406.9204290690437" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M692 412 L682.2430558494278 417.0795709309563" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="696" y="376" width="229" height="72" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="810.5" y="405.44500000000005" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">裁成 7 维</text>
+<text x="810.5" y="432.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">50 个动作位置</text>
+<text x="445" y="464" text-anchor="middle" font-size="17" fill="#006F68" font-weight="normal">连续十轮，每轮一起改写整块</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="369" viewBox="0 0 960 369" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="369" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">两层颜色在黑背景上合成</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">红色不透明度 0.6，蓝色不透明度 0.5</text>
+<text x="40" y="137" text-anchor="start" font-size="20" fill="#102e43" font-weight="normal">红在前</text>
+<rect x="150" y="99" width="443.0" height="60" rx="2" fill="#b74737" stroke="none" stroke-width="1.7"/>
+<text x="372.0" y="137" text-anchor="middle" font-size="18" fill="white" font-weight="normal">红  0.6</text>
+<rect x="594.0" y="99" width="147.0" height="60" rx="2" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="668.0" y="137" text-anchor="middle" font-size="18" fill="white" font-weight="normal">蓝  0.2</text>
+<rect x="742.0" y="99" width="147.0" height="60" rx="2" fill="#405C73" stroke="none" stroke-width="1.7"/>
+<text x="816.0" y="137" text-anchor="middle" font-size="18" fill="white" font-weight="normal">背景  0.2</text>
+<text x="40" y="246" text-anchor="start" font-size="20" fill="#102e43" font-weight="normal">蓝在前</text>
+<rect x="150" y="208" width="369.0" height="60" rx="2" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="335.0" y="246" text-anchor="middle" font-size="18" fill="white" font-weight="normal">蓝  0.5</text>
+<rect x="520.0" y="208" width="221.0" height="60" rx="2" fill="#b74737" stroke="none" stroke-width="1.7"/>
+<text x="631.0" y="246" text-anchor="middle" font-size="18" fill="white" font-weight="normal">红  0.3</text>
+<rect x="742.0" y="208" width="147.0" height="60" rx="2" fill="#405C73" stroke="none" stroke-width="1.7"/>
+<text x="816.0" y="246" text-anchor="middle" font-size="18" fill="white" font-weight="normal">背景  0.2</text>
+<text x="900" y="328" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">剩余透射率相同，前景红蓝各占的份量不同。</text>
+</svg>

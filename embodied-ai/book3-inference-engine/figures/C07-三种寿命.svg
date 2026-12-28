@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="405" viewBox="0 0 960 405" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="405" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">把工作放到它最后一次发生变化的地方</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">三类可复用对象  /  同一条策略调用</text>
+<text x="33" y="118" text-anchor="start" font-size="19" fill="#102e43" font-weight="bold">配置或权重变化</text>
+<rect x="228" y="76" width="281" height="74" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="368.5" y="106.445" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">时间与调制表</text>
+<text x="368.5" y="133.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">求解时刻、投影参数</text>
+<path d="M518 112 L572 112" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M572 112 L562.2430558494278 106.92042906904369" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M572 112 L562.2430558494278 117.07957093095631" fill="none" stroke="#225183" stroke-width="2"/>
+<rect x="585" y="76" width="336" height="74" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="753.0" y="119.84" text-anchor="middle" font-size="18" fill="#225183" font-weight="bold">按层与轮次查表</text>
+<text x="33" y="220" text-anchor="start" font-size="19" fill="#102e43" font-weight="bold">请求形状变化</text>
+<rect x="228" y="178" width="281" height="74" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="368.5" y="208.445" text-anchor="middle" font-size="19" fill="#AF431E" font-weight="bold">布局与掩码</text>
+<text x="368.5" y="235.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">真实批量、有序长度</text>
+<path d="M518 214 L572 214" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M572 214 L562.2430558494278 208.92042906904368" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M572 214 L562.2430558494278 219.07957093095632" fill="none" stroke="#AF431E" stroke-width="2"/>
+<rect x="585" y="178" width="336" height="74" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="753.0" y="221.84" text-anchor="middle" font-size="18" fill="#AF431E" font-weight="bold">重用索引，不重用图像</text>
+<text x="33" y="322" text-anchor="start" font-size="19" fill="#102e43" font-weight="bold">本次观察到来</text>
+<rect x="228" y="280" width="281" height="74" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="368.5" y="310.44500000000005" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">条件键值</text>
+<text x="368.5" y="337.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">图像、指令和当前状态</text>
+<path d="M518 316 L572 316" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M572 316 L562.2430558494278 310.9204290690437" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M572 316 L562.2430558494278 321.0795709309563" fill="none" stroke="#006F68" stroke-width="2"/>
+<rect x="585" y="280" width="336" height="74" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="753.0" y="323.84" text-anchor="middle" font-size="18" fill="#006F68" font-weight="bold">只供本次生成的多轮读取</text>
+</svg>

@@ -1,0 +1,97 @@
+{
+  "device": "Ascend950DT_9582",
+  "torch": "2.10.0+cpu",
+  "sha256": "8d0e93768c867438c00d85900c5885a59c151d9b418149b96f424d5edca27950",
+  "modules": {
+    "vision": [
+      {
+        "shape": [
+          1,
+          6,
+          224,
+          224
+        ],
+        "stride": [
+          301056,
+          50176,
+          224,
+          1
+        ],
+        "dtype": "torch.bfloat16",
+        "device": "npu:0"
+      }
+    ],
+    "projection": [
+      {
+        "shape": [
+          1,
+          256,
+          2176
+        ],
+        "stride": [
+          557056,
+          2176,
+          1
+        ],
+        "dtype": "torch.bfloat16",
+        "device": "npu:0"
+      }
+    ],
+    "backbone": [
+      {
+        "shape": [
+          1,
+          440
+        ],
+        "stride": [
+          440,
+          1
+        ],
+        "dtype": "torch.bool",
+        "device": "npu:0"
+      },
+      {
+        "shape": [
+          1,
+          440
+        ],
+        "stride": [
+          440,
+          1
+        ],
+        "dtype": "torch.int64",
+        "device": "npu:0"
+      },
+      {
+        "shape": [
+          1,
+          440,
+          4096
+        ],
+        "stride": [
+          1802240,
+          4096,
+          1
+        ],
+        "dtype": "torch.bfloat16",
+        "device": "npu:0"
+      }
+    ],
+    "head": [
+      {
+        "shape": [
+          1,
+          440,
+          4096
+        ],
+        "stride": [
+          1802240,
+          4096,
+          1
+        ],
+        "dtype": "torch.bfloat16",
+        "device": "npu:0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="396" viewBox="0 0 960 396" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="396" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">能放下最终接触，未必能放下中间的候选</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">每行固定球的间距与数量，候选容量 192</text>
+<path d="M359.8 86 L359.8 340" fill="none" stroke="#AF431E" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="33" y="116" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">32 球，间距 16</text>
+<text x="247.0" y="117" text-anchor="start" font-size="16" fill="#102e43" font-weight="normal">0 / 0</text>
+<text x="33" y="164" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">32 球，间距 8</text>
+<rect x="235" y="143" width="119.60000000000001" height="32" rx="3" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="235" y="143" width="41.6" height="32" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="366.6" y="165" text-anchor="start" font-size="16" fill="#102e43" font-weight="normal">64 / 184</text>
+<text x="33" y="212" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">36 球，间距 8</text>
+<rect x="235" y="191" width="134.55" height="32" rx="3" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="235" y="191" width="46.15" height="32" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="381.55" y="213" text-anchor="start" font-size="16" fill="#102e43" font-weight="normal">71 / 207</text>
+<text x="33" y="260" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">48 球，间距 8</text>
+<rect x="235" y="239" width="211.9" height="32" rx="3" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="235" y="239" width="67.60000000000001" height="32" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="458.9" y="261" text-anchor="start" font-size="16" fill="#102e43" font-weight="normal">104 / 326</text>
+<text x="33" y="308" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">48 球，间距 5</text>
+<rect x="235" y="287" width="557.7" height="32" rx="3" fill="#c4d6dc" stroke="none" stroke-width="1.7"/>
+<rect x="235" y="287" width="253.5" height="32" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="804.7" y="309" text-anchor="start" font-size="16" fill="#102e43" font-weight="normal">390 / 858</text>
+<text x="895" y="368" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">绿色为精算后的接触数，灰色补足包围盒候选数。虚线为容量。</text>
+</svg>

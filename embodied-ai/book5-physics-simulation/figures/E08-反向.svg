@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="368" viewBox="0 0 960 368" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="368" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">机器的步率和站立任务的产出，向相反方向变化</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">单工作线程，八个相同初态</text>
+<text x="33" y="141" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">物理步 / 墙钟秒</text>
+<rect x="341" y="101" width="304.18834608224614" height="34" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="314" y="124" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">及时</text>
+<text x="660.1883460822462" y="124" text-anchor="start" font-size="16" fill="#006F68" font-weight="normal">57675.70</text>
+<rect x="341" y="144" width="421.00000000000006" height="34" rx="4" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="314" y="167" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">延迟</text>
+<text x="777.0" y="167" text-anchor="start" font-size="16" fill="#AF431E" font-weight="normal">79823.80</text>
+<text x="33" y="268" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">有效站立秒 / 墙钟秒</text>
+<rect x="341" y="228" width="421.0" height="34" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="314" y="251" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">及时</text>
+<text x="777.0" y="251" text-anchor="start" font-size="16" fill="#006F68" font-weight="normal">113.62</text>
+<rect x="341" y="271" width="233.51012145748987" height="34" rx="4" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="314" y="294" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">延迟</text>
+<text x="589.5101214574898" y="294" text-anchor="start" font-size="16" fill="#AF431E" font-weight="normal">63.02</text>
+<text x="901" y="341" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">两种指标采用各自刻度。有效站立要求有接触、基座够高且倾斜受限。</text>
+</svg>

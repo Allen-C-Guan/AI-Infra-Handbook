@@ -1,0 +1,16 @@
+# Source from the root directory. An isolated overlay on the host's PyTorch stack.
+source common/env.sh
+source .envs/rl/bin/activate
+export RLINF_REVISION=de879c8daed75df08157164ae4312b4a0f8082aa
+export RLINF_ROOT="$PWD/.cache/series/RLinf-$RLINF_REVISION"
+export EMBODIED_PATH="$RLINF_ROOT/examples/embodiment" REPO_PATH="$RLINF_ROOT"
+if [[ -z "${SERIES_INITIALIZED:-}" ]]; then
+    export SERIES_ORIGINAL_PATH="${PYTHONPATH:-}" SERIES_ORIGINAL_LD="${LD_LIBRARY_PATH:-}" SERIES_INITIALIZED=1
+fi
+export PYTHONPATH="$RLINF_ROOT${SERIES_ORIGINAL_PATH:+:$SERIES_ORIGINAL_PATH}"
+export LD_LIBRARY_PATH="$SERIES_ORIGINAL_LD"
+export RAY_TMPDIR="$TMPDIR" RAY_USAGE_STATS_ENABLED=0 RAY_DISABLE_DOCKER_CPU_WARNING=1
+export WANDB_MODE=disabled WANDB_DISABLED=true WANDB_DIR="$HOME" HF_HUB_DISABLE_TELEMETRY=1
+export HYDRA_FULL_ERROR=1 HF_HOME="$PWD/.cache/hf" NUMBA_CACHE_DIR="$PWD/.cache/numba" TORCH_EXTENSIONS_DIR="$PWD/.cache/torch_extensions"
+export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
+export MPLCONFIGDIR="$PWD/.cache/mpl" PYTHONPYCACHEPREFIX="$PWD/.cache/pyc"

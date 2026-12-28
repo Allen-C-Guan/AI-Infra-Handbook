@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="453" viewBox="0 0 960 453" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="453" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">第二个接收槽改变了哪一段等待</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">前四条请求  /  教学毫秒</text>
+<text x="34" y="81" text-anchor="start" font-size="20" fill="#102e43" font-weight="bold">一个槽</text>
+<text x="157.0" y="83" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">0</text>
+<path d="M157.0 91 L157.0 211" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="269.8" y="83" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">48</text>
+<path d="M269.8 91 L269.8 211" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="382.6" y="83" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">96</text>
+<path d="M382.6 91 L382.6 211" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="495.40000000000003" y="83" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">144</text>
+<path d="M495.40000000000003 91 L495.40000000000003 211" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="608.2" y="83" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">192</text>
+<path d="M608.2 91 L608.2 211" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="721.0" y="83" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">240</text>
+<path d="M721.0 91 L721.0 211" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="833.8000000000001" y="83" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">288</text>
+<path d="M833.8000000000001 91 L833.8000000000001 211" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="131" y="115" text-anchor="end" font-size="18" fill="#102e43" font-weight="normal">编码</text>
+<text x="131" y="155" text-anchor="end" font-size="18" fill="#102e43" font-weight="normal">传输</text>
+<text x="131" y="195" text-anchor="end" font-size="18" fill="#102e43" font-weight="normal">生成</text>
+<rect x="157.0" y="92" width="54.400000000000006" height="33" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="184.2" y="115" text-anchor="middle" font-size="16" fill="white" font-weight="normal">1</text>
+<rect x="213.4" y="132" width="35.599999999999994" height="33" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="231.2" y="155" text-anchor="middle" font-size="16" fill="white" font-weight="normal">1</text>
+<rect x="251.0" y="172" width="129.60000000000002" height="33" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="315.8" y="195" text-anchor="middle" font-size="16" fill="white" font-weight="normal">1</text>
+<rect x="213.4" y="92" width="54.400000000000006" height="33" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="240.60000000000002" y="115" text-anchor="middle" font-size="16" fill="white" font-weight="normal">2</text>
+<rect x="382.6" y="132" width="35.599999999999966" height="33" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="400.4" y="155" text-anchor="middle" font-size="16" fill="white" font-weight="normal">2</text>
+<rect x="420.2" y="172" width="129.59999999999997" height="33" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="485.0" y="195" text-anchor="middle" font-size="16" fill="white" font-weight="normal">2</text>
+<rect x="269.8" y="92" width="54.400000000000034" height="33" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="297.0" y="115" text-anchor="middle" font-size="16" fill="white" font-weight="normal">3</text>
+<rect x="551.8" y="132" width="35.600000000000136" height="33" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="569.6" y="155" text-anchor="middle" font-size="16" fill="white" font-weight="normal">3</text>
+<rect x="589.4000000000001" y="172" width="129.5999999999999" height="33" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="654.2" y="195" text-anchor="middle" font-size="16" fill="white" font-weight="normal">3</text>
+<rect x="326.20000000000005" y="92" width="54.39999999999998" height="33" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="353.40000000000003" y="115" text-anchor="middle" font-size="16" fill="white" font-weight="normal">4</text>
+<rect x="721.0" y="132" width="35.60000000000002" height="33" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="738.8" y="155" text-anchor="middle" font-size="16" fill="white" font-weight="normal">4</text>
+<rect x="758.6" y="172" width="129.60000000000002" height="33" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="823.4000000000001" y="195" text-anchor="middle" font-size="16" fill="white" font-weight="normal">4</text>
+<text x="34" y="253" text-anchor="start" font-size="20" fill="#102e43" font-weight="bold">两个槽</text>
+<text x="157.0" y="255" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">0</text>
+<path d="M157.0 263 L157.0 383" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="269.8" y="255" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">48</text>
+<path d="M269.8 263 L269.8 383" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="382.6" y="255" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">96</text>
+<path d="M382.6 263 L382.6 383" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="495.40000000000003" y="255" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">144</text>
+<path d="M495.40000000000003 263 L495.40000000000003 383" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="608.2" y="255" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">192</text>
+<path d="M608.2 263 L608.2 383" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="721.0" y="255" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">240</text>
+<path d="M721.0 263 L721.0 383" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="833.8000000000001" y="255" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">288</text>
+<path d="M833.8000000000001 263 L833.8000000000001 383" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="131" y="287" text-anchor="end" font-size="18" fill="#102e43" font-weight="normal">编码</text>
+<text x="131" y="327" text-anchor="end" font-size="18" fill="#102e43" font-weight="normal">传输</text>
+<text x="131" y="367" text-anchor="end" font-size="18" fill="#102e43" font-weight="normal">生成</text>
+<rect x="157.0" y="264" width="54.400000000000006" height="33" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="184.2" y="287" text-anchor="middle" font-size="16" fill="white" font-weight="normal">1</text>
+<rect x="213.4" y="304" width="35.599999999999994" height="33" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="231.2" y="327" text-anchor="middle" font-size="16" fill="white" font-weight="normal">1</text>
+<rect x="251.0" y="344" width="129.60000000000002" height="33" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="315.8" y="367" text-anchor="middle" font-size="16" fill="white" font-weight="normal">1</text>
+<rect x="213.4" y="264" width="54.400000000000006" height="33" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="240.60000000000002" y="287" text-anchor="middle" font-size="16" fill="white" font-weight="normal">2</text>
+<rect x="269.8" y="304" width="35.599999999999966" height="33" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="287.6" y="327" text-anchor="middle" font-size="16" fill="white" font-weight="normal">2</text>
+<rect x="382.6" y="344" width="129.60000000000002" height="33" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="447.40000000000003" y="367" text-anchor="middle" font-size="16" fill="white" font-weight="normal">2</text>
+<rect x="269.8" y="264" width="54.400000000000034" height="33" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="297.0" y="287" text-anchor="middle" font-size="16" fill="white" font-weight="normal">3</text>
+<rect x="382.6" y="304" width="35.599999999999966" height="33" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="400.4" y="327" text-anchor="middle" font-size="16" fill="white" font-weight="normal">3</text>
+<rect x="514.2" y="344" width="129.5999999999999" height="33" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="579.0" y="367" text-anchor="middle" font-size="16" fill="white" font-weight="normal">3</text>
+<rect x="326.20000000000005" y="264" width="54.39999999999998" height="33" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="353.40000000000003" y="287" text-anchor="middle" font-size="16" fill="white" font-weight="normal">4</text>
+<rect x="514.2" y="304" width="35.59999999999991" height="33" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="532.0" y="327" text-anchor="middle" font-size="16" fill="white" font-weight="normal">4</text>
+<rect x="645.8" y="344" width="129.60000000000002" height="33" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="710.5999999999999" y="367" text-anchor="middle" font-size="16" fill="white" font-weight="normal">4</text>
+<text x="908" y="426" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">编号相同的色块属于同一条请求。接收槽从传输开始一直保留到生成结束。</text>
+</svg>

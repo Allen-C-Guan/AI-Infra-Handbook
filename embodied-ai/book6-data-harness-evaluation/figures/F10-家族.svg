@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="389" viewBox="0 0 960 389" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="389" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">从二十张练习桌走到二十四张新桌</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">每个家族有四道互相关联的题</text>
+<rect x="26" y="92" width="266" height="123" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="159.0" y="133.17" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">训练 20 族</text>
+<text x="159.0" y="160.72" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">80 项原始尝试</text>
+<text x="159.0" y="188.27" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">40 次教师复位</text>
+<path d="M293 152 L340 152" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M340 152 L330.2430558494279 146.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M340 152 L330.2430558494279 157.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="344" y="92" width="266" height="123" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="477.0" y="133.17" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">开发 8 族</text>
+<text x="477.0" y="160.72" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">比较干预与成本</text>
+<text x="477.0" y="188.27" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">指定版本及统计规则</text>
+<path d="M611 152 L658 152" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M658 152 L648.2430558494278 146.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M658 152 L648.2430558494278 157.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="662" y="92" width="266" height="123" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="795.0" y="133.17" text-anchor="middle" font-size="19" fill="#AF431E" font-weight="bold">考试 24 族</text>
+<text x="795.0" y="160.72" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">四版各做同一批 96 项</text>
+<text x="795.0" y="188.27" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">一起解封与计分</text>
+<path d="M636 74 L636 261" fill="none" stroke="#405C73" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="792" y="254" text-anchor="middle" font-size="17" fill="#AF431E" font-weight="normal">不再回去调参数</text>
+<text x="31" y="298" text-anchor="start" font-size="19" fill="#102e43" font-weight="normal">重采样时把每个家族的四层、四版放在同一只信封里。</text>
+<text x="31" y="340" text-anchor="start" font-size="17" fill="#405C73" font-weight="normal">每次抽 24 封，有放回地抽 4000 轮。抽到两次的家族，在该轮也要计两次。</text>
+</svg>

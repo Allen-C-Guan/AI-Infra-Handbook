@@ -1,0 +1,1842 @@
+{
+  "engine": "3.5.0",
+  "contract_hash": "fc79eb8b4c185de81063ffc062b592ccee57f8f4ab350f58edd3a55b9f187bda",
+  "logs": [
+    [
+      {
+        "seq": 0,
+        "event": "reset",
+        "data": {
+          "family": 20,
+          "layer": 0,
+          "obs": {
+            "handle": "74f87529a66a77e42207",
+            "loc": -173,
+            "plate": 153,
+            "mark": 0,
+            "top": 62,
+            "camera": "rev1"
+          }
+        },
+        "parent": "root",
+        "hash": "66475a4c47c16928e50183c313a1314b2930d77669b9b75db296b665baaebfaa"
+      },
+      {
+        "seq": 1,
+        "event": "response",
+        "data": {
+          "handle": "74f87529a66a77e42207",
+          "pick": -173.0,
+          "place": 153,
+          "high": 140,
+          "reported": "complete"
+        },
+        "parent": "66475a4c47c16928e50183c313a1314b2930d77669b9b75db296b665baaebfaa",
+        "hash": "89f4ea67b570eadb89c64a4f7aaab0334b2ef2cfacfd33121584f5c7896d18c4"
+      },
+      {
+        "seq": 2,
+        "event": "step",
+        "data": {
+          "end": {
+            "handle": "74f87529a66a77e42207",
+            "complete": true
+          },
+          "terminated": true,
+          "truncated": false,
+          "record": {
+            "target": 153,
+            "end": [
+              0.1550000483033247,
+              2.5825079482997654e-19,
+              0.01985779196363593
+            ],
+            "contact": false,
+            "lifted": true,
+            "released": true,
+            "grasp": true,
+            "steps": 568,
+            "states": [
+              [
+                1,
+                12,
+                -0.173,
+                0.19,
+                0,
+                -0.171,
+                0.019812539713460937,
+                false
+              ],
+              [
+                2,
+                97,
+                -0.173,
+                0.02,
+                0,
+                -0.171,
+                0.019857647146273093,
+                false
+              ],
+              [
+                3,
+                109,
+                -0.173,
+                0.02,
+                1,
+                -0.171,
+                0.019954272419148326,
+                true
+              ],
+              [
+                4,
+                169,
+                -0.173,
+                0.14,
+                1,
+                -0.171,
+                0.12998237872615953,
+                true
+              ],
+              [
+                5,
+                332,
+                0.153,
+                0.14,
+                1,
+                0.145,
+                0.13998234199999995,
+                true
+              ],
+              [
+                6,
+                392,
+                0.153,
+                0.022,
+                1,
+                0.15499996316313697,
+                0.031815639110417994,
+                true
+              ],
+              [
+                7,
+                404,
+                0.153,
+                0.022,
+                0,
+                0.15500003982813834,
+                0.013368275804410539,
+                false
+              ],
+              [
+                8,
+                488,
+                0.153,
+                0.19,
+                0,
+                0.15500004829562958,
+                0.01983640722237956,
+                false
+              ]
+            ]
+          }
+        },
+        "parent": "89f4ea67b570eadb89c64a4f7aaab0334b2ef2cfacfd33121584f5c7896d18c4",
+        "hash": "c5205f8a7cd434c086db1d250a663bcd255af0a79d82a79b61d8169c35b3cbe6"
+      },
+      {
+        "seq": 3,
+        "event": "score",
+        "data": {
+          "reason": "pass",
+          "success": true,
+          "distance": 2.0000483033246894
+        },
+        "parent": "c5205f8a7cd434c086db1d250a663bcd255af0a79d82a79b61d8169c35b3cbe6",
+        "hash": "abfd16299133195f0a2f58d8633680de2caf55ee39648f2c5ca7cd5ad2b9cf8b"
+      }
+    ],
+    [
+      {
+        "seq": 0,
+        "event": "reset",
+        "data": {
+          "family": 20,
+          "layer": 1,
+          "obs": {
+            "handle": "5a1d7f4820f5aa0b35ac",
+            "loc": -151,
+            "plate": 153,
+            "mark": 1,
+            "top": 62,
+            "camera": "rev1"
+          }
+        },
+        "parent": "root",
+        "hash": "0b97a432768e5bdf12825087176bc1dce090088c0e8f108f69713cd620ff6987"
+      },
+      {
+        "seq": 1,
+        "event": "response",
+        "data": {
+          "handle": "5a1d7f4820f5aa0b35ac",
+          "pick": -151.0,
+          "place": 153,
+          "high": 140,
+          "reported": "complete"
+        },
+        "parent": "0b97a432768e5bdf12825087176bc1dce090088c0e8f108f69713cd620ff6987",
+        "hash": "fc0c718694ef892ee03e77f323483a736fcc028d18fc7572b455ae582076abd5"
+      },
+      {
+        "seq": 2,
+        "event": "step",
+        "data": {
+          "end": {
+            "handle": "5a1d7f4820f5aa0b35ac",
+            "complete": true
+          },
+          "terminated": true,
+          "truncated": false,
+          "record": {
+            "target": 153,
+            "end": [
+              -0.171,
+              -1.2079827944232411e-19,
+              0.01985784700222987
+            ],
+            "contact": false,
+            "lifted": false,
+            "released": true,
+            "grasp": false,
+            "steps": 557,
+            "states": [
+              [
+                1,
+                12,
+                -0.151,
+                0.19,
+                0,
+                -0.171,
+                0.019812539713460937,
+                false
+              ],
+              [
+                2,
+                97,
+                -0.151,
+                0.02,
+                0,
+                -0.171,
+                0.019857647146273093,
+                false
+              ],
+              [
+                3,
+                109,
+                -0.151,
+                0.02,
+                1,
+                -0.171,
+                0.01985776479501366,
+                false
+              ],
+              [
+                4,
+                169,
+                -0.151,
+                0.14,
+                1,
+                -0.171,
+                0.019857846035224513,
+                false
+              ],
+              [
+                5,
+                321,
+                0.153,
+                0.14,
+                1,
+                -0.171,
+                0.019857847002217374,
+                false
+              ],
+              [
+                6,
+                381,
+                0.153,
+                0.022,
+                1,
+                -0.171,
+                0.01985784700222974,
+                false
+              ],
+              [
+                7,
+                393,
+                0.153,
+                0.022,
+                0,
+                -0.171,
+                0.019857847002229825,
+                false
+              ],
+              [
+                8,
+                477,
+                0.153,
+                0.19,
+                0,
+                -0.171,
+                0.01985784700222987,
+                false
+              ]
+            ]
+          }
+        },
+        "parent": "fc0c718694ef892ee03e77f323483a736fcc028d18fc7572b455ae582076abd5",
+        "hash": "6424ac39c20c6375b1364d3306c464e45a21bed1313b870dd0ead9494d71ed38"
+      },
+      {
+        "seq": 3,
+        "event": "score",
+        "data": {
+          "reason": "miss",
+          "success": false,
+          "distance": 324.0
+        },
+        "parent": "6424ac39c20c6375b1364d3306c464e45a21bed1313b870dd0ead9494d71ed38",
+        "hash": "23eee91c01abe8b4ac0af6d2684ae9bb65ef64122083baaa751c0c6cef9a7040"
+      }
+    ],
+    [
+      {
+        "seq": 0,
+        "event": "reset",
+        "data": {
+          "family": 20,
+          "layer": 2,
+          "obs": {
+            "handle": "797349c36d91ad2c01ef",
+            "loc": -173,
+            "plate": 153,
+            "mark": 0,
+            "top": 155,
+            "camera": "rev1"
+          }
+        },
+        "parent": "root",
+        "hash": "3b662b4501605ebf3ecd6b21adf5e020b96ed9e9f65cd12e80f32aafed6513f6"
+      },
+      {
+        "seq": 1,
+        "event": "response",
+        "data": {
+          "handle": "797349c36d91ad2c01ef",
+          "pick": -173.0,
+          "place": 153,
+          "high": 140,
+          "reported": "complete"
+        },
+        "parent": "3b662b4501605ebf3ecd6b21adf5e020b96ed9e9f65cd12e80f32aafed6513f6",
+        "hash": "aae78583c265f6d16210f37cf1f0b50e61d0ec3f4f2780d7b63548aaabf962d7"
+      },
+      {
+        "seq": 2,
+        "event": "step",
+        "data": {
+          "end": {
+            "handle": "797349c36d91ad2c01ef",
+            "complete": true
+          },
+          "terminated": true,
+          "truncated": false,
+          "record": {
+            "target": 153,
+            "end": [
+              0.15496347692218157,
+              0.00021949013992372262,
+              0.0198577877236146
+            ],
+            "contact": true,
+            "lifted": true,
+            "released": true,
+            "grasp": true,
+            "steps": 568,
+            "states": [
+              [
+                1,
+                12,
+                -0.173,
+                0.19,
+                0,
+                -0.171,
+                0.019812539713460937,
+                false
+              ],
+              [
+                2,
+                97,
+                -0.173,
+                0.02,
+                0,
+                -0.171,
+                0.019857647146273093,
+                false
+              ],
+              [
+                3,
+                109,
+                -0.173,
+                0.02,
+                1,
+                -0.171,
+                0.019954272419148326,
+                true
+              ],
+              [
+                4,
+                169,
+                -0.173,
+                0.14,
+                1,
+                -0.171,
+                0.12998237872615953,
+                true
+              ],
+              [
+                5,
+                332,
+                0.153,
+                0.14,
+                1,
+                0.14499999940669323,
+                0.13998234249793617,
+                true
+              ],
+              [
+                6,
+                392,
+                0.153,
+                0.022,
+                1,
+                0.15499996316313477,
+                0.031815639110419784,
+                true
+              ],
+              [
+                7,
+                404,
+                0.153,
+                0.022,
+                0,
+                0.154882756007516,
+                0.012854259882360101,
+                false
+              ],
+              [
+                8,
+                488,
+                0.153,
+                0.19,
+                0,
+                0.1549631062722527,
+                0.019834681170077615,
+                false
+              ]
+            ]
+          }
+        },
+        "parent": "aae78583c265f6d16210f37cf1f0b50e61d0ec3f4f2780d7b63548aaabf962d7",
+        "hash": "b7ccc2fa587d4bbe6ae02be2884b5d48916a714b93486a826461cd607fe58ccc"
+      },
+      {
+        "seq": 3,
+        "event": "score",
+        "data": {
+          "reason": "obstacle",
+          "success": false,
+          "distance": 1.9634769221815702
+        },
+        "parent": "b7ccc2fa587d4bbe6ae02be2884b5d48916a714b93486a826461cd607fe58ccc",
+        "hash": "d4d090d4fb43be380b35e5e382c029f70f0b7c60200963c2dec0287741b6b03f"
+      }
+    ],
+    [
+      {
+        "seq": 0,
+        "event": "reset",
+        "data": {
+          "family": 20,
+          "layer": 3,
+          "obs": {
+            "handle": "9f62312919a6e760d39d",
+            "loc": -151,
+            "plate": 153,
+            "mark": 1,
+            "top": 155,
+            "camera": "rev1"
+          }
+        },
+        "parent": "root",
+        "hash": "cdb3f565c877ae09926f81df85e98f631b43abba6ad251bebb8386fa9f39c3da"
+      },
+      {
+        "seq": 1,
+        "event": "response",
+        "data": {
+          "handle": "9f62312919a6e760d39d",
+          "pick": -151.0,
+          "place": 153,
+          "high": 140,
+          "reported": "complete"
+        },
+        "parent": "cdb3f565c877ae09926f81df85e98f631b43abba6ad251bebb8386fa9f39c3da",
+        "hash": "b69f17f19a0f0d4c48ec9b1014ffdd2aa2cb9357635c117f1f9b24065b4310df"
+      },
+      {
+        "seq": 2,
+        "event": "step",
+        "data": {
+          "end": {
+            "handle": "9f62312919a6e760d39d",
+            "complete": true
+          },
+          "terminated": true,
+          "truncated": false,
+          "record": {
+            "target": 153,
+            "end": [
+              -0.171,
+              -1.2079827944232411e-19,
+              0.01985784700222987
+            ],
+            "contact": false,
+            "lifted": false,
+            "released": true,
+            "grasp": false,
+            "steps": 557,
+            "states": [
+              [
+                1,
+                12,
+                -0.151,
+                0.19,
+                0,
+                -0.171,
+                0.019812539713460937,
+                false
+              ],
+              [
+                2,
+                97,
+                -0.151,
+                0.02,
+                0,
+                -0.171,
+                0.019857647146273093,
+                false
+              ],
+              [
+                3,
+                109,
+                -0.151,
+                0.02,
+                1,
+                -0.171,
+                0.01985776479501366,
+                false
+              ],
+              [
+                4,
+                169,
+                -0.151,
+                0.14,
+                1,
+                -0.171,
+                0.019857846035224513,
+                false
+              ],
+              [
+                5,
+                321,
+                0.153,
+                0.14,
+                1,
+                -0.171,
+                0.019857847002217374,
+                false
+              ],
+              [
+                6,
+                381,
+                0.153,
+                0.022,
+                1,
+                -0.171,
+                0.01985784700222974,
+                false
+              ],
+              [
+                7,
+                393,
+                0.153,
+                0.022,
+                0,
+                -0.171,
+                0.019857847002229825,
+                false
+              ],
+              [
+                8,
+                477,
+                0.153,
+                0.19,
+                0,
+                -0.171,
+                0.01985784700222987,
+                false
+              ]
+            ]
+          }
+        },
+        "parent": "b69f17f19a0f0d4c48ec9b1014ffdd2aa2cb9357635c117f1f9b24065b4310df",
+        "hash": "a5ac4a090e17a6edb448d893182305523129f2eb74c63be8343aabcd90a02e21"
+      },
+      {
+        "seq": 3,
+        "event": "score",
+        "data": {
+          "reason": "miss",
+          "success": false,
+          "distance": 324.0
+        },
+        "parent": "a5ac4a090e17a6edb448d893182305523129f2eb74c63be8343aabcd90a02e21",
+        "hash": "64af6005d381950d4eda16bd65fe1c22aacc9bb9a9deefff0b1dda44cd6cf2e8"
+      }
+    ],
+    [
+      {
+        "seq": 0,
+        "event": "reset",
+        "data": {
+          "family": 21,
+          "layer": 0,
+          "obs": {
+            "handle": "59d518159d26560b1788",
+            "loc": -175,
+            "plate": 157,
+            "mark": 0,
+            "top": 85,
+            "camera": "rev1"
+          }
+        },
+        "parent": "root",
+        "hash": "0e085643b9769d2567b25c694f4d0888bfaafc657a573182e03d9eb906f73ad1"
+      },
+      {
+        "seq": 1,
+        "event": "response",
+        "data": {
+          "handle": "59d518159d26560b1788",
+          "pick": -175.0,
+          "place": 157,
+          "high": 140,
+          "reported": "complete"
+        },
+        "parent": "0e085643b9769d2567b25c694f4d0888bfaafc657a573182e03d9eb906f73ad1",
+        "hash": "bf39e0fea41c481de9098704a1cb2a1c5eda9b1f3b3ccedd26344eb2eddf2cf2"
+      },
+      {
+        "seq": 2,
+        "event": "step",
+        "data": {
+          "end": {
+            "handle": "59d518159d26560b1788",
+            "complete": true
+          },
+          "terminated": true,
+          "truncated": false,
+          "record": {
+            "target": 157,
+            "end": [
+              0.1620000483033247,
+              -6.239919875406416e-19,
+              0.01985779196363593
+            ],
+            "contact": false,
+            "lifted": true,
+            "released": true,
+            "grasp": true,
+            "steps": 571,
+            "states": [
+              [
+                1,
+                12,
+                -0.175,
+                0.19,
+                0,
+                -0.17,
+                0.019812539713460937,
+                false
+              ],
+              [
+                2,
+                97,
+                -0.175,
+                0.02,
+                0,
+                -0.17,
+                0.019857647146273093,
+                false
+              ],
+              [
+                3,
+                109,
+                -0.175,
+                0.02,
+                1,
+                -0.17,
+                0.019954272419148326,
+                true
+              ],
+              [
+                4,
+                169,
+                -0.175,
+                0.14,
+                1,
+                -0.17,
+                0.12998237872615953,
+                true
+              ],
+              [
+                5,
+                335,
+                0.157,
+                0.14,
+                1,
+                0.15200000000000002,
+                0.13998234199999995,
+                true
+              ],
+              [
+                6,
+                395,
+                0.157,
+                0.022,
+                1,
+                0.16199996316313697,
+                0.031815639110417994,
+                true
+              ],
+              [
+                7,
+                407,
+                0.157,
+                0.022,
+                0,
+                0.16200003982813835,
+                0.013368275804410539,
+                false
+              ],
+              [
+                8,
+                491,
+                0.157,
+                0.19,
+                0,
+                0.16200004829562958,
+                0.01983640722237956,
+                false
+              ]
+            ]
+          }
+        },
+        "parent": "bf39e0fea41c481de9098704a1cb2a1c5eda9b1f3b3ccedd26344eb2eddf2cf2",
+        "hash": "d34c683b4559d3fc73cbbba9bd58203199f7a18941cbb9800fbcf29cff488945"
+      },
+      {
+        "seq": 3,
+        "event": "score",
+        "data": {
+          "reason": "pass",
+          "success": true,
+          "distance": 5.000048303324718
+        },
+        "parent": "d34c683b4559d3fc73cbbba9bd58203199f7a18941cbb9800fbcf29cff488945",
+        "hash": "87c9d31a388e627176e26f05fc3c7923ed4d83319e45269b0584bc01dbc3228c"
+      }
+    ],
+    [
+      {
+        "seq": 0,
+        "event": "reset",
+        "data": {
+          "family": 21,
+          "layer": 1,
+          "obs": {
+            "handle": "ec9abb6fded6c95acec2",
+            "loc": -146,
+            "plate": 157,
+            "mark": 1,
+            "top": 85,
+            "camera": "rev1"
+          }
+        },
+        "parent": "root",
+        "hash": "b349a57c57abf4da9b24eb0b3769db81ba890a23dd092c69ec025f5888cd136d"
+      },
+      {
+        "seq": 1,
+        "event": "response",
+        "data": {
+          "handle": "ec9abb6fded6c95acec2",
+          "pick": -146.0,
+          "place": 157,
+          "high": 140,
+          "reported": "complete"
+        },
+        "parent": "b349a57c57abf4da9b24eb0b3769db81ba890a23dd092c69ec025f5888cd136d",
+        "hash": "3c139fd956432a6484d901ea80256bd73ddaf1a298e760a5f78fe47399f7b790"
+      },
+      {
+        "seq": 2,
+        "event": "step",
+        "data": {
+          "end": {
+            "handle": "ec9abb6fded6c95acec2",
+            "complete": true
+          },
+          "terminated": true,
+          "truncated": false,
+          "record": {
+            "target": 157,
+            "end": [
+              -0.17,
+              -1.2079827944232411e-19,
+              0.01985784700222987
+            ],
+            "contact": false,
+            "lifted": false,
+            "released": true,
+            "grasp": false,
+            "steps": 557,
+            "states": [
+              [
+                1,
+                12,
+                -0.146,
+                0.19,
+                0,
+                -0.17,
+                0.019812539713460937,
+                false
+              ],
+              [
+                2,
+                97,
+                -0.146,
+                0.02,
+                0,
+                -0.17,
+                0.019857647146273093,
+                false
+              ],
+              [
+                3,
+                109,
+                -0.146,
+                0.02,
+                1,
+                -0.17,
+                0.01985776479501366,
+                false
+              ],
+              [
+                4,
+                169,
+                -0.146,
+                0.14,
+                1,
+                -0.17,
+                0.019857846035224513,
+                false
+              ],
+              [
+                5,
+                321,
+                0.157,
+                0.14,
+                1,
+                -0.17,
+                0.019857847002217374,
+                false
+              ],
+              [
+                6,
+                381,
+                0.157,
+                0.022,
+                1,
+                -0.17,
+                0.01985784700222974,
+                false
+              ],
+              [
+                7,
+                393,
+                0.157,
+                0.022,
+                0,
+                -0.17,
+                0.019857847002229825,
+                false
+              ],
+              [
+                8,
+                477,
+                0.157,
+                0.19,
+                0,
+                -0.17,
+                0.01985784700222987,
+                false
+              ]
+            ]
+          }
+        },
+        "parent": "3c139fd956432a6484d901ea80256bd73ddaf1a298e760a5f78fe47399f7b790",
+        "hash": "a05e4842e312c6db9d2ece31e1301c02815901d77a52e3a6c68f2447a72c519d"
+      },
+      {
+        "seq": 3,
+        "event": "score",
+        "data": {
+          "reason": "miss",
+          "success": false,
+          "distance": 327.0
+        },
+        "parent": "a05e4842e312c6db9d2ece31e1301c02815901d77a52e3a6c68f2447a72c519d",
+        "hash": "104cfb9d8d1ad7beb1c9009c9af311cf6698ef3674e700f05ee177f1f71bad99"
+      }
+    ],
+    [
+      {
+        "seq": 0,
+        "event": "reset",
+        "data": {
+          "family": 21,
+          "layer": 2,
+          "obs": {
+            "handle": "7a445d22d7c525e346da",
+            "loc": -175,
+            "plate": 157,
+            "mark": 0,
+            "top": 161,
+            "camera": "rev1"
+          }
+        },
+        "parent": "root",
+        "hash": "c22a9be1ee8becf0d16086236d7dbf59d4355f173800a957ba0ee8dcb33f074f"
+      },
+      {
+        "seq": 1,
+        "event": "response",
+        "data": {
+          "handle": "7a445d22d7c525e346da",
+          "pick": -175.0,
+          "place": 157,
+          "high": 140,
+          "reported": "complete"
+        },
+        "parent": "c22a9be1ee8becf0d16086236d7dbf59d4355f173800a957ba0ee8dcb33f074f",
+        "hash": "f82d4c62f74049267850d21a8d4463abb92852462c6aea4d4018efcf34166046"
+      },
+      {
+        "seq": 2,
+        "event": "step",
+        "data": {
+          "end": {
+            "handle": "7a445d22d7c525e346da",
+            "complete": true
+          },
+          "terminated": true,
+          "truncated": false,
+          "record": {
+            "target": 157,
+            "end": [
+              0.1619377102964692,
+              -0.00012031105190918716,
+              0.019857786072146395
+            ],
+            "contact": true,
+            "lifted": true,
+            "released": true,
+            "grasp": true,
+            "steps": 571,
+            "states": [
+              [
+                1,
+                12,
+                -0.175,
+                0.19,
+                0,
+                -0.17,
+                0.019812539713460937,
+                false
+              ],
+              [
+                2,
+                97,
+                -0.175,
+                0.02,
+                0,
+                -0.17,
+                0.019857647146273093,
+                false
+              ],
+              [
+                3,
+                109,
+                -0.175,
+                0.02,
+                1,
+                -0.17,
+                0.019954272419148326,
+                true
+              ],
+              [
+                4,
+                169,
+                -0.175,
+                0.14,
+                1,
+                -0.17,
+                0.12998237872615953,
+                true
+              ],
+              [
+                5,
+                335,
+                0.157,
+                0.14,
+                1,
+                0.15199999976720932,
+                0.13998234208421753,
+                true
+              ],
+              [
+                6,
+                395,
+                0.157,
+                0.022,
+                1,
+                0.1619999631631361,
+                0.0318156391104183,
+                true
+              ],
+              [
+                7,
+                407,
+                0.157,
+                0.022,
+                0,
+                0.16170753634679555,
+                0.012667986065614504,
+                false
+              ],
+              [
+                8,
+                491,
+                0.157,
+                0.19,
+                0,
+                0.16193669197192623,
+                0.01983401073809824,
+                false
+              ]
+            ]
+          }
+        },
+        "parent": "f82d4c62f74049267850d21a8d4463abb92852462c6aea4d4018efcf34166046",
+        "hash": "ddd4be264af04eb68315682d2ef179997db6cf1c3b13174b2d987734595d6f4f"
+      },
+      {
+        "seq": 3,
+        "event": "score",
+        "data": {
+          "reason": "obstacle",
+          "success": false,
+          "distance": 4.9377102964691915
+        },
+        "parent": "ddd4be264af04eb68315682d2ef179997db6cf1c3b13174b2d987734595d6f4f",
+        "hash": "59258c398f83b55ad8252d635e6a1311333c9f3698adfab4fe6a9f645c722efb"
+      }
+    ],
+    [
+      {
+        "seq": 0,
+        "event": "reset",
+        "data": {
+          "family": 21,
+          "layer": 3,
+          "obs": {
+            "handle": "5a4e7f656b39b78f38a4",
+            "loc": -146,
+            "plate": 157,
+            "mark": 1,
+            "top": 161,
+            "camera": "rev1"
+          }
+        },
+        "parent": "root",
+        "hash": "8545b7fd0c317fe0f9fca5b3874dfb4628f3c5a76db267c7e47d85bc8fc55715"
+      },
+      {
+        "seq": 1,
+        "event": "response",
+        "data": {
+          "handle": "5a4e7f656b39b78f38a4",
+          "pick": -146.0,
+          "place": 157,
+          "high": 140,
+          "reported": "complete"
+        },
+        "parent": "8545b7fd0c317fe0f9fca5b3874dfb4628f3c5a76db267c7e47d85bc8fc55715",
+        "hash": "657635fb45c83dd9b91a700cfe7e5bd7ce3f77a56303aa37387656e5fba54302"
+      },
+      {
+        "seq": 2,
+        "event": "step",
+        "data": {
+          "end": {
+            "handle": "5a4e7f656b39b78f38a4",
+            "complete": true
+          },
+          "terminated": true,
+          "truncated": false,
+          "record": {
+            "target": 157,
+            "end": [
+              -0.17,
+              -1.2079827944232411e-19,
+              0.01985784700222987
+            ],
+            "contact": false,
+            "lifted": false,
+            "released": true,
+            "grasp": false,
+            "steps": 557,
+            "states": [
+              [
+                1,
+                12,
+                -0.146,
+                0.19,
+                0,
+                -0.17,
+                0.019812539713460937,
+                false
+              ],
+              [
+                2,
+                97,
+                -0.146,
+                0.02,
+                0,
+                -0.17,
+                0.019857647146273093,
+                false
+              ],
+              [
+                3,
+                109,
+                -0.146,
+                0.02,
+                1,
+                -0.17,
+                0.01985776479501366,
+                false
+              ],
+              [
+                4,
+                169,
+                -0.146,
+                0.14,
+                1,
+                -0.17,
+                0.019857846035224513,
+                false
+              ],
+              [
+                5,
+                321,
+                0.157,
+                0.14,
+                1,
+                -0.17,
+                0.019857847002217374,
+                false
+              ],
+              [
+                6,
+                381,
+                0.157,
+                0.022,
+                1,
+                -0.17,
+                0.01985784700222974,
+                false
+              ],
+              [
+                7,
+                393,
+                0.157,
+                0.022,
+                0,
+                -0.17,
+                0.019857847002229825,
+                false
+              ],
+              [
+                8,
+                477,
+                0.157,
+                0.19,
+                0,
+                -0.17,
+                0.01985784700222987,
+                false
+              ]
+            ]
+          }
+        },
+        "parent": "657635fb45c83dd9b91a700cfe7e5bd7ce3f77a56303aa37387656e5fba54302",
+        "hash": "2479df3c99bb34b63b41f53038fff3a1729465f6ba7ea4ae2a159957d6df55f4"
+      },
+      {
+        "seq": 3,
+        "event": "score",
+        "data": {
+          "reason": "miss",
+          "success": false,
+          "distance": 327.0
+        },
+        "parent": "2479df3c99bb34b63b41f53038fff3a1729465f6ba7ea4ae2a159957d6df55f4",
+        "hash": "3344a52a061a285bb761ccc49bbdd15a8364cdfdfd838bc0d1a3c2d2e3368926"
+      }
+    ],
+    [
+      {
+        "seq": 0,
+        "event": "reset",
+        "data": {
+          "family": 22,
+          "layer": 0,
+          "obs": {
+            "handle": "2574862889e76e0fa1ec",
+            "loc": -174,
+            "plate": 166,
+            "mark": 0,
+            "top": 96,
+            "camera": "rev1"
+          }
+        },
+        "parent": "root",
+        "hash": "8836e62780bb6dd8de4edccd42b470af0e02c3ea1f5c949c456b423b6c080218"
+      },
+      {
+        "seq": 1,
+        "event": "response",
+        "data": {
+          "handle": "2574862889e76e0fa1ec",
+          "pick": -174.0,
+          "place": 166,
+          "high": 140,
+          "reported": "complete"
+        },
+        "parent": "8836e62780bb6dd8de4edccd42b470af0e02c3ea1f5c949c456b423b6c080218",
+        "hash": "954adda3b9d58406c71991fe8ccc1e015f18aad0cf09f06b4746666fa2d57c78"
+      },
+      {
+        "seq": 2,
+        "event": "step",
+        "data": {
+          "end": {
+            "handle": "2574862889e76e0fa1ec",
+            "complete": true
+          },
+          "terminated": true,
+          "truncated": false,
+          "record": {
+            "target": 166,
+            "end": [
+              0.17100004830332471,
+              -6.094699057993361e-19,
+              0.01985779196363593
+            ],
+            "contact": false,
+            "lifted": true,
+            "released": true,
+            "grasp": true,
+            "steps": 575,
+            "states": [
+              [
+                1,
+                12,
+                -0.174,
+                0.19,
+                0,
+                -0.169,
+                0.019812539713460937,
+                false
+              ],
+              [
+                2,
+                97,
+                -0.174,
+                0.02,
+                0,
+                -0.169,
+                0.019857647146273093,
+                false
+              ],
+              [
+                3,
+                109,
+                -0.174,
+                0.02,
+                1,
+                -0.169,
+                0.019954272419148326,
+                true
+              ],
+              [
+                4,
+                169,
+                -0.174,
+                0.14,
+                1,
+                -0.169,
+                0.12998237872615953,
+                true
+              ],
+              [
+                5,
+                339,
+                0.166,
+                0.14,
+                1,
+                0.16100000000000003,
+                0.13998234199999995,
+                true
+              ],
+              [
+                6,
+                399,
+                0.166,
+                0.022,
+                1,
+                0.17099996316313698,
+                0.031815639110417994,
+                true
+              ],
+              [
+                7,
+                411,
+                0.166,
+                0.022,
+                0,
+                0.17100003982813836,
+                0.013368275804410539,
+                false
+              ],
+              [
+                8,
+                495,
+                0.166,
+                0.19,
+                0,
+                0.1710000482956296,
+                0.01983640722237956,
+                false
+              ]
+            ]
+          }
+        },
+        "parent": "954adda3b9d58406c71991fe8ccc1e015f18aad0cf09f06b4746666fa2d57c78",
+        "hash": "8aaa6e4c24b50f1c7bf03aa011658366a0e4cd979aa8edc06df3fa38e47985cd"
+      },
+      {
+        "seq": 3,
+        "event": "score",
+        "data": {
+          "reason": "pass",
+          "success": true,
+          "distance": 5.000048303324718
+        },
+        "parent": "8aaa6e4c24b50f1c7bf03aa011658366a0e4cd979aa8edc06df3fa38e47985cd",
+        "hash": "709da2c63d990d256847d8120bcc92c3ed6cabec90841c4e24071dc725eb7dd9"
+      }
+    ],
+    [
+      {
+        "seq": 0,
+        "event": "reset",
+        "data": {
+          "family": 22,
+          "layer": 1,
+          "obs": {
+            "handle": "2099935a587ac71cbb90",
+            "loc": -143,
+            "plate": 166,
+            "mark": 1,
+            "top": 96,
+            "camera": "rev1"
+          }
+        },
+        "parent": "root",
+        "hash": "9fded3771299662a2d265588e73e658fb50a9ecf17226608f477c0704d80d246"
+      },
+      {
+        "seq": 1,
+        "event": "response",
+        "data": {
+          "handle": "2099935a587ac71cbb90",
+          "pick": -143.0,
+          "place": 166,
+          "high": 140,
+          "reported": "complete"
+        },
+        "parent": "9fded3771299662a2d265588e73e658fb50a9ecf17226608f477c0704d80d246",
+        "hash": "79b068d5f6948532898b9c8bbdad75ecd30813c9d996b466406538e2b2f34d97"
+      },
+      {
+        "seq": 2,
+        "event": "step",
+        "data": {
+          "end": {
+            "handle": "2099935a587ac71cbb90",
+            "complete": true
+          },
+          "terminated": true,
+          "truncated": false,
+          "record": {
+            "target": 166,
+            "end": [
+              -0.169,
+              -1.2464019918416296e-19,
+              0.01985784700222987
+            ],
+            "contact": false,
+            "lifted": false,
+            "released": true,
+            "grasp": false,
+            "steps": 560,
+            "states": [
+              [
+                1,
+                12,
+                -0.143,
+                0.19,
+                0,
+                -0.169,
+                0.019812539713460937,
+                false
+              ],
+              [
+                2,
+                97,
+                -0.143,
+                0.02,
+                0,
+                -0.169,
+                0.019857647146273093,
+                false
+              ],
+              [
+                3,
+                109,
+                -0.143,
+                0.02,
+                1,
+                -0.169,
+                0.01985776479501366,
+                false
+              ],
+              [
+                4,
+                169,
+                -0.143,
+                0.14,
+                1,
+                -0.169,
+                0.019857846035224513,
+                false
+              ],
+              [
+                5,
+                324,
+                0.166,
+                0.14,
+                1,
+                -0.169,
+                0.019857847002219865,
+                false
+              ],
+              [
+                6,
+                384,
+                0.166,
+                0.022,
+                1,
+                -0.169,
+                0.01985784700222977,
+                false
+              ],
+              [
+                7,
+                396,
+                0.166,
+                0.022,
+                0,
+                -0.169,
+                0.019857847002229836,
+                false
+              ],
+              [
+                8,
+                480,
+                0.166,
+                0.19,
+                0,
+                -0.169,
+                0.01985784700222987,
+                false
+              ]
+            ]
+          }
+        },
+        "parent": "79b068d5f6948532898b9c8bbdad75ecd30813c9d996b466406538e2b2f34d97",
+        "hash": "384368703baa0d0b5cd60711908954ec035ad8cdf17779614e1e32298960d4c5"
+      },
+      {
+        "seq": 3,
+        "event": "score",
+        "data": {
+          "reason": "miss",
+          "success": false,
+          "distance": 335.0
+        },
+        "parent": "384368703baa0d0b5cd60711908954ec035ad8cdf17779614e1e32298960d4c5",
+        "hash": "a6d4ffb2c76ddb6ef54e5a90c569d79d22926554ca64b395f53fb191e39f57b2"
+      }
+    ],
+    [
+      {
+        "seq": 0,
+        "event": "reset",
+        "data": {
+          "family": 22,
+          "layer": 2,
+          "obs": {
+            "handle": "6a5d8724c8b436940301",
+            "loc": -174,
+            "plate": 166,
+            "mark": 1,
+            "top": 171,
+            "camera": "rev1"
+          }
+        },
+        "parent": "root",
+        "hash": "58ad2865a8ab3f10708cf4d0c8f9a7838451e8bea59f31e54adf4323109d48c8"
+      },
+      {
+        "seq": 1,
+        "event": "response",
+        "data": {
+          "handle": "6a5d8724c8b436940301",
+          "pick": -174.0,
+          "place": 166,
+          "high": 140,
+          "reported": "complete"
+        },
+        "parent": "58ad2865a8ab3f10708cf4d0c8f9a7838451e8bea59f31e54adf4323109d48c8",
+        "hash": "a9420a38620de7bad7640bb548552dfbd0f82031aeb2e60ca2be7b5f2cc6150a"
+      },
+      {
+        "seq": 2,
+        "event": "step",
+        "data": {
+          "end": {
+            "handle": "6a5d8724c8b436940301",
+            "complete": true
+          },
+          "terminated": true,
+          "truncated": false,
+          "record": {
+            "target": 166,
+            "end": [
+              0.17085545675358396,
+              -2.445175986060906e-08,
+              0.019857798892485956
+            ],
+            "contact": true,
+            "lifted": true,
+            "released": true,
+            "grasp": true,
+            "steps": 575,
+            "states": [
+              [
+                1,
+                12,
+                -0.174,
+                0.19,
+                0,
+                -0.169,
+                0.019812539713460937,
+                false
+              ],
+              [
+                2,
+                97,
+                -0.174,
+                0.02,
+                0,
+                -0.169,
+                0.019857647146273093,
+                false
+              ],
+              [
+                3,
+                109,
+                -0.174,
+                0.02,
+                1,
+                -0.169,
+                0.019954272419148326,
+                true
+              ],
+              [
+                4,
+                169,
+                -0.174,
+                0.14,
+                1,
+                -0.169,
+                0.12998237872615953,
+                true
+              ],
+              [
+                5,
+                339,
+                0.166,
+                0.14,
+                1,
+                0.1609999998947849,
+                0.13998234199762827,
+                true
+              ],
+              [
+                6,
+                399,
+                0.166,
+                0.022,
+                1,
+                0.1709999631631366,
+                0.031815639110417994,
+                true
+              ],
+              [
+                7,
+                411,
+                0.166,
+                0.022,
+                0,
+                0.17074241924447586,
+                0.014151969016440542,
+                false
+              ],
+              [
+                8,
+                495,
+                0.166,
+                0.19,
+                0,
+                0.17085486742785805,
+                0.019839192520762237,
+                false
+              ]
+            ]
+          }
+        },
+        "parent": "a9420a38620de7bad7640bb548552dfbd0f82031aeb2e60ca2be7b5f2cc6150a",
+        "hash": "aedf4f86070c604e65e71536c9647409a4f91fc384b8169db57eb7faf10ba2ce"
+      },
+      {
+        "seq": 3,
+        "event": "score",
+        "data": {
+          "reason": "obstacle",
+          "success": false,
+          "distance": 4.855456753583951
+        },
+        "parent": "aedf4f86070c604e65e71536c9647409a4f91fc384b8169db57eb7faf10ba2ce",
+        "hash": "e99e159f1ef37a92a61321c0fd6658050d52702ac6f6185e4ddbf29e514bc03f"
+      }
+    ],
+    [
+      {
+        "seq": 0,
+        "event": "reset",
+        "data": {
+          "family": 22,
+          "layer": 3,
+          "obs": {
+            "handle": "817b5e912c8ec0162762",
+            "loc": -143,
+            "plate": 166,
+            "mark": 1,
+            "top": 171,
+            "camera": "rev1"
+          }
+        },
+        "parent": "root",
+        "hash": "12a3dad749007575b869e51d366d9fbbbad48b05c64653a07c7bc71c7c5c0279"
+      },
+      {
+        "seq": 1,
+        "event": "response",
+        "data": {
+          "handle": "817b5e912c8ec0162762",
+          "pick": -143.0,
+          "place": 166,
+          "high": 140,
+          "reported": "complete"
+        },
+        "parent": "12a3dad749007575b869e51d366d9fbbbad48b05c64653a07c7bc71c7c5c0279",
+        "hash": "732d1fc489a1424e56c7f222b1bf11d27c65d08119945f3d23162ccf4450466a"
+      },
+      {
+        "seq": 2,
+        "event": "step",
+        "data": {
+          "end": {
+            "handle": "817b5e912c8ec0162762",
+            "complete": true
+          },
+          "terminated": true,
+          "truncated": false,
+          "record": {
+            "target": 166,
+            "end": [
+              -0.169,
+              -1.2464019918416296e-19,
+              0.01985784700222987
+            ],
+            "contact": false,
+            "lifted": false,
+            "released": true,
+            "grasp": false,
+            "steps": 560,
+            "states": [
+              [
+                1,
+                12,
+                -0.143,
+                0.19,
+                0,
+                -0.169,
+                0.019812539713460937,
+                false
+              ],
+              [
+                2,
+                97,
+                -0.143,
+                0.02,
+                0,
+                -0.169,
+                0.019857647146273093,
+                false
+              ],
+              [
+                3,
+                109,
+                -0.143,
+                0.02,
+                1,
+                -0.169,
+                0.01985776479501366,
+                false
+              ],
+              [
+                4,
+                169,
+                -0.143,
+                0.14,
+                1,
+                -0.169,
+                0.019857846035224513,
+                false
+              ],
+              [
+                5,
+                324,
+                0.166,
+                0.14,
+                1,
+                -0.169,
+                0.019857847002219865,
+                false
+              ],
+              [
+                6,
+                384,
+                0.166,
+                0.022,
+                1,
+                -0.169,
+                0.01985784700222977,
+                false
+              ],
+              [
+                7,
+                396,
+                0.166,
+                0.022,
+                0,
+                -0.169,
+                0.019857847002229836,
+                false
+              ],
+              [
+                8,
+                480,
+                0.166,
+                0.19,
+                0,
+                -0.169,
+                0.01985784700222987,
+                false
+              ]
+            ]
+          }
+        },
+        "parent": "732d1fc489a1424e56c7f222b1bf11d27c65d08119945f3d23162ccf4450466a",
+        "hash": "b8fe1f95ecb0e0b179325b34650cc2458a830f9b7a8cb1deff8588a9de07606e"
+      },
+      {
+        "seq": 3,
+        "event": "score",
+        "data": {
+          "reason": "miss",
+          "success": false,
+          "distance": 335.0
+        },
+        "parent": "b8fe1f95ecb0e0b179325b34650cc2458a830f9b7a8cb1deff8588a9de07606e",
+        "hash": "437961853e2181418aaee43020fa0d1f1f9202b34b7d265763c79c7ca6f10d85"
+      }
+    ]
+  ]
+}

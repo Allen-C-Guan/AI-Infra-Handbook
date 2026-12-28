@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="405" viewBox="0 0 960 405" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="405" rx="12" fill="#f6f9fa"/>
+<text x="32" y="41" text-anchor="start" font-size="23" fill="#102e43" font-weight="bold">把一条轨迹从块数组还原到时间轴</text>
+<text x="37" y="141" text-anchor="start" font-size="19" fill="#102e43" font-weight="bold">存储顺序</text>
+<rect x="157" y="114" width="81" height="44" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="198" y="143" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">A0</text>
+<path d="M198 164 L198 242" fill="none" stroke="#006F68" stroke-width="2.4"/>
+<path d="M198 242 L203.07957093095632 232.24305584942786" fill="none" stroke="#006F68" stroke-width="2.4"/>
+<path d="M198 242 L192.92042906904368 232.24305584942786" fill="none" stroke="#006F68" stroke-width="2.4"/>
+<rect x="251" y="114" width="81" height="44" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="292" y="143" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">A1</text>
+<path d="M292 164 L386 242" fill="none" stroke="#006F68" stroke-width="2.4"/>
+<path d="M386 242 L381.73510368382847 231.86044086696535" fill="none" stroke="#006F68" stroke-width="2.4"/>
+<path d="M386 242 L375.24775537607746 239.6785272891268" fill="none" stroke="#006F68" stroke-width="2.4"/>
+<rect x="345" y="114" width="81" height="44" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="386" y="143" text-anchor="middle" font-size="20" fill="#225183" font-weight="bold">B0</text>
+<path d="M386 164 L292 242" fill="none" stroke="#225183" stroke-width="2.4"/>
+<path d="M292 242 L302.75224462392254 239.6785272891268" fill="none" stroke="#225183" stroke-width="2.4"/>
+<path d="M292 242 L296.26489631617153 231.86044086696535" fill="none" stroke="#225183" stroke-width="2.4"/>
+<rect x="439" y="114" width="81" height="44" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="480" y="143" text-anchor="middle" font-size="20" fill="#225183" font-weight="bold">B1</text>
+<path d="M480 164 L480 242" fill="none" stroke="#225183" stroke-width="2.4"/>
+<path d="M480 242 L485.0795709309563 232.24305584942786" fill="none" stroke="#225183" stroke-width="2.4"/>
+<path d="M480 242 L474.9204290690437 232.24305584942786" fill="none" stroke="#225183" stroke-width="2.4"/>
+<rect x="533" y="114" width="81" height="44" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="574" y="143" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">A2</text>
+<path d="M574 164 L574 242" fill="none" stroke="#006F68" stroke-width="2.4"/>
+<path d="M574 242 L579.0795709309563 232.24305584942786" fill="none" stroke="#006F68" stroke-width="2.4"/>
+<path d="M574 242 L568.9204290690437 232.24305584942786" fill="none" stroke="#006F68" stroke-width="2.4"/>
+<rect x="627" y="114" width="81" height="44" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="668" y="143" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">A3</text>
+<path d="M668 164 L762 242" fill="none" stroke="#006F68" stroke-width="2.4"/>
+<path d="M762 242 L757.7351036838285 231.86044086696535" fill="none" stroke="#006F68" stroke-width="2.4"/>
+<path d="M762 242 L751.2477553760774 239.6785272891268" fill="none" stroke="#006F68" stroke-width="2.4"/>
+<rect x="721" y="114" width="81" height="44" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="762" y="143" text-anchor="middle" font-size="20" fill="#225183" font-weight="bold">B2</text>
+<path d="M762 164 L668 242" fill="none" stroke="#225183" stroke-width="2.4"/>
+<path d="M668 242 L678.7522446239225 239.6785272891268" fill="none" stroke="#225183" stroke-width="2.4"/>
+<path d="M668 242 L672.2648963161715 231.86044086696535" fill="none" stroke="#225183" stroke-width="2.4"/>
+<rect x="815" y="114" width="81" height="44" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="856" y="143" text-anchor="middle" font-size="20" fill="#225183" font-weight="bold">B3</text>
+<path d="M856 164 L856 242" fill="none" stroke="#225183" stroke-width="2.4"/>
+<path d="M856 242 L861.0795709309563 232.24305584942786" fill="none" stroke="#225183" stroke-width="2.4"/>
+<path d="M856 242 L850.9204290690437 232.24305584942786" fill="none" stroke="#225183" stroke-width="2.4"/>
+<text x="37" y="278" text-anchor="start" font-size="19" fill="#102e43" font-weight="bold">换轴以后</text>
+<rect x="157" y="251" width="81" height="44" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="198" y="280" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">A0</text>
+<rect x="251" y="251" width="81" height="44" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="292" y="280" text-anchor="middle" font-size="20" fill="#225183" font-weight="bold">B0</text>
+<rect x="345" y="251" width="81" height="44" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="386" y="280" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">A1</text>
+<rect x="439" y="251" width="81" height="44" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="480" y="280" text-anchor="middle" font-size="20" fill="#225183" font-weight="bold">B1</text>
+<rect x="533" y="251" width="81" height="44" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="574" y="280" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">A2</text>
+<rect x="627" y="251" width="81" height="44" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="668" y="280" text-anchor="middle" font-size="20" fill="#225183" font-weight="bold">B2</text>
+<rect x="721" y="251" width="81" height="44" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="762" y="280" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">A3</text>
+<rect x="815" y="251" width="81" height="44" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="856" y="280" text-anchor="middle" font-size="20" fill="#225183" font-weight="bold">B3</text>
+<text x="157" y="91" text-anchor="start" font-size="17" fill="#405C73" font-weight="normal">块 0</text>
+<text x="534" y="91" text-anchor="start" font-size="17" fill="#405C73" font-weight="normal">块 1</text>
+<text x="244" y="322" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">时刻 0</text>
+<text x="432" y="322" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">时刻 1</text>
+<text x="620" y="322" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">时刻 2</text>
+<text x="808" y="322" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">时刻 3</text>
+<text x="30" y="375" text-anchor="start" font-size="18" fill="#405C73" font-weight="normal">A、B 是不同环境。每个环境每块两个位置。先交换批轴和块内轴，再合并时间。</text>
+</svg>

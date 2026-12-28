@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="453" viewBox="0 0 960 453" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="453" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">子网络之间的分界，何时也是阶段边界</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">固定提交的两个拓扑声明</text>
+<text x="38" y="91" text-anchor="start" font-size="19" fill="#102e43" font-weight="bold">Qwen3-Omni     /     三个逻辑阶段</text>
+<rect x="37" y="111" width="243" height="82" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="158.5" y="145.445" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">0    Thinker</text>
+<text x="158.5" y="172.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">可交付文字</text>
+<path d="M285 152 L342 152" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M342 152 L332.2430558494279 146.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M342 152 L332.2430558494279 157.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="347" y="111" width="243" height="82" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="468.5" y="145.445" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">1    Talker</text>
+<text x="468.5" y="172.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">生成语音中间表示</text>
+<path d="M595 152 L652 152" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M652 152 L642.2430558494278 146.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M652 152 L642.2430558494278 157.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="657" y="111" width="243" height="82" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="778.5" y="145.445" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">2    Code2Wav</text>
+<text x="778.5" y="172.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">可交付音频</text>
+<text x="38" y="255" text-anchor="start" font-size="19" fill="#102e43" font-weight="bold">Cosmos 3     /     此处只声明一个扩散阶段</text>
+<rect x="35" y="278" width="880" height="144" rx="8" fill="white" stroke="#006F68" stroke-width="1.7"/>
+<text x="57" y="311" text-anchor="start" font-size="17" fill="#006F68" font-weight="bold">阶段 0</text>
+<rect x="56" y="325" width="223" height="74" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="167.5" y="355.44500000000005" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">理解组件</text>
+<text x="167.5" y="382.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">给出条件键值</text>
+<path d="M284 362 L334 362" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M334 362 L324.2430558494279 356.9204290690437" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M334 362 L324.2430558494279 367.0795709309563" fill="none" stroke="#006F68" stroke-width="2"/>
+<rect x="339" y="325" width="226" height="74" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="452.0" y="355.44500000000005" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">生成组件</text>
+<text x="452.0" y="382.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">反复推进潜变量</text>
+<path d="M571 362 L623 362" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M623 362 L613.2430558494278 356.9204290690437" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M623 362 L613.2430558494278 367.0795709309563" fill="none" stroke="#006F68" stroke-width="2"/>
+<rect x="630" y="325" width="260" height="74" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="760.0" y="355.44500000000005" text-anchor="middle" font-size="19" fill="#AF431E" font-weight="bold">按入口交付</text>
+<text x="760.0" y="382.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">动作或视频</text>
+</svg>

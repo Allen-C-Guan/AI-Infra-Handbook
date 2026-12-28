@@ -1,0 +1,81 @@
+{
+  "commit": "de879c8daed75df08157164ae4312b4a0f8082aa",
+  "config_sha256": {
+    "libero_spatial_grpo_openvlaoft.yaml": "f80db24bc3b197e167dd33ae68bf607ec25abd195143c1c929edea21e53af355",
+    "base/embodied_rl.yaml": "890d58e9def1c7ff6cf54aef91d6cc126fe8b461fbd1242422fb25cd76f3b783",
+    "algorithm/grpo.yaml": "3801cc38f67aa77ad73bd6668df859c948599c2d624ea02eca0c8c18e3864e10",
+    "model/openvla_oft.yaml": "24e20f4eff3a79de18ee18b0ef2a06caaebb4d524fb3f492cd9b8e3c3f5f3c25",
+    "env/libero_spatial.yaml": "51cc93db0648ae37dc943d634509a350ea9a9be06a542d59b1adc258b5a4fd6c",
+    "cluster/collocated.yaml": "13b7a6e629d1012a4016626baba5003bf7d02221f88fb06e50c0548640b84c29",
+    "weight_syncer/patch_syncer.yaml": "16f5995464834120bf17c06e92b59964f3d8c79f9d258812da54228b92ed0236",
+    "hybrid_engines/fsdp.yaml": "7b2af2f788c67a87c9329e575649fd4bc020047d3834c3ee4e5817b388b4750b"
+  },
+  "base": {
+    "runner.task_type": "embodied",
+    "cluster.num_nodes": 1,
+    "cluster.component_placement": {
+      "actor,env,rollout": "all"
+    },
+    "env.train.total_num_envs": 64,
+    "env.train.group_size": 8,
+    "env.train.rollout_epoch": 16,
+    "env.train.auto_reset": false,
+    "env.train.ignore_terminations": false,
+    "env.train.max_episode_steps": 512,
+    "env.train.max_steps_per_rollout_epoch": 512,
+    "env.train.reward_coef": 5.0,
+    "env.eval.auto_reset": true,
+    "env.eval.total_num_envs": 500,
+    "actor.model.model_type": "openvla_oft",
+    "actor.model.implement_version": "rlinf",
+    "actor.model.num_action_chunks": 8,
+    "actor.model.action_dim": 7,
+    "actor.model.num_images_in_input": 1,
+    "actor.model.unnorm_key": "libero_spatial_no_noops",
+    "actor.model.use_proprio": false,
+    "actor.model.precision": "bf16",
+    "actor.model.max_prompt_length": 128,
+    "actor.training_backend": "fsdp",
+    "actor.micro_batch_size": 32,
+    "actor.global_batch_size": 16384,
+    "actor.enable_offload": true,
+    "actor.fsdp_config.strategy": "fsdp",
+    "algorithm.adv_type": "grpo",
+    "algorithm.loss_type": "actor",
+    "algorithm.loss_agg_func": "token-mean",
+    "algorithm.group_size": 8,
+    "algorithm.reward_type": "action_level",
+    "algorithm.logprob_type": "token_level",
+    "algorithm.normalize_advantages": true,
+    "algorithm.clip_ratio_low": 0.2,
+    "algorithm.clip_ratio_high": 0.28,
+    "algorithm.filter_rewards": true,
+    "algorithm.rewards_lower_bound": 0.5,
+    "algorithm.rewards_upper_bound": 4.5,
+    "algorithm.kl_beta": 0.0,
+    "rollout.rollout_backend": "huggingface",
+    "rollout.sampling_params.temperature_train": 1.6,
+    "rollout.sampling_params.top_k": -1,
+    "rollout.pipeline_stage_num": 1,
+    "rollout.enable_offload": true,
+    "weight_syncer.type": "patch",
+    "reward.use_reward_model": false
+  },
+  "rollout_class": "rlinf.workers.rollout.hf.huggingface_worker.MultiStepRolloutWorker",
+  "changed_layout": {
+    "env.train.group_size": 4,
+    "algorithm.group_size": 4,
+    "rollout.pipeline_stage_num": 2
+  },
+  "changed_loss": {
+    "algorithm.logprob_type": "chunk_level"
+  },
+  "verified_layout": "eight env workers, stage=1, eight actors",
+  "arithmetic": {
+    "env_per_stage": 8,
+    "groups_per_stage": 1,
+    "chunks_per_slot": 64,
+    "planned_env_slots": 524288,
+    "accum": 64
+  }
+}

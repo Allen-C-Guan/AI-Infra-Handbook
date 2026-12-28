@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="412" viewBox="0 0 960 412" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="412" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">从六个目标像素回到三个源像素</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">横轴按源像素中心编号，边缘以最近值延拓</text>
+<path d="M193 84 L193 340" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="193" y="94" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">源 0</text>
+<rect x="145" y="109" width="96" height="39" rx="5" fill="#102e43" stroke="none" stroke-width="1.7"/>
+<text x="193" y="135" text-anchor="middle" font-size="17" fill="white" font-weight="normal">0</text>
+<path d="M484 84 L484 340" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="484" y="94" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">源 1</text>
+<rect x="436" y="109" width="96" height="39" rx="5" fill="#102e43" stroke="none" stroke-width="1.7"/>
+<text x="484" y="135" text-anchor="middle" font-size="17" fill="white" font-weight="normal">40</text>
+<path d="M775 84 L775 340" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="775" y="94" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">源 2</text>
+<rect x="727" y="109" width="96" height="39" rx="5" fill="#102e43" stroke="none" stroke-width="1.7"/>
+<text x="775" y="135" text-anchor="middle" font-size="17" fill="white" font-weight="normal">100</text>
+<path d="M95 211 L862 211" fill="none" stroke="#c4d6dc" stroke-width="2"/>
+<circle cx="120.25" cy="211" r="6" fill="#006F68"/>
+<text x="120.25" y="195" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">-0.25</text>
+<text x="120.25" y="245" text-anchor="middle" font-size="18" fill="#006F68" font-weight="bold">0</text>
+<circle cx="265.75" cy="211" r="6" fill="#006F68"/>
+<text x="265.75" y="195" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">0.25</text>
+<text x="265.75" y="245" text-anchor="middle" font-size="18" fill="#006F68" font-weight="bold">10</text>
+<circle cx="411.25" cy="211" r="6" fill="#006F68"/>
+<text x="411.25" y="195" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">0.75</text>
+<text x="411.25" y="245" text-anchor="middle" font-size="18" fill="#006F68" font-weight="bold">30</text>
+<circle cx="556.75" cy="211" r="6" fill="#006F68"/>
+<text x="556.75" y="195" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">1.25</text>
+<text x="556.75" y="245" text-anchor="middle" font-size="18" fill="#006F68" font-weight="bold">55</text>
+<circle cx="702.25" cy="211" r="6" fill="#006F68"/>
+<text x="702.25" y="195" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">1.75</text>
+<text x="702.25" y="245" text-anchor="middle" font-size="18" fill="#006F68" font-weight="bold">85</text>
+<circle cx="847.75" cy="211" r="6" fill="#006F68"/>
+<text x="847.75" y="195" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">2.25</text>
+<text x="847.75" y="245" text-anchor="middle" font-size="18" fill="#006F68" font-weight="bold">100</text>
+<text x="931" y="217" text-anchor="end" font-size="16" fill="#006F68" font-weight="normal">半像素</text>
+<path d="M95 317 L862 317" fill="none" stroke="#c4d6dc" stroke-width="2"/>
+<circle cx="193.0" cy="317" r="6" fill="#AF431E"/>
+<text x="193.0" y="301" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">0.0</text>
+<text x="193.0" y="351" text-anchor="middle" font-size="18" fill="#AF431E" font-weight="bold">0</text>
+<circle cx="309.4" cy="317" r="6" fill="#AF431E"/>
+<text x="309.4" y="301" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">0.4</text>
+<text x="309.4" y="351" text-anchor="middle" font-size="18" fill="#AF431E" font-weight="bold">16</text>
+<circle cx="425.8" cy="317" r="6" fill="#AF431E"/>
+<text x="425.8" y="301" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">0.8</text>
+<text x="425.8" y="351" text-anchor="middle" font-size="18" fill="#AF431E" font-weight="bold">32</text>
+<circle cx="542.2" cy="317" r="6" fill="#AF431E"/>
+<text x="542.2" y="301" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">1.2</text>
+<text x="542.2" y="351" text-anchor="middle" font-size="18" fill="#AF431E" font-weight="bold">52</text>
+<circle cx="658.6" cy="317" r="6" fill="#AF431E"/>
+<text x="658.6" y="301" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">1.6</text>
+<text x="658.6" y="351" text-anchor="middle" font-size="18" fill="#AF431E" font-weight="bold">76</text>
+<circle cx="775.0" cy="317" r="6" fill="#AF431E"/>
+<text x="775.0" y="301" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">2.0</text>
+<text x="775.0" y="351" text-anchor="middle" font-size="18" fill="#AF431E" font-weight="bold">100</text>
+<text x="931" y="323" text-anchor="end" font-size="16" fill="#AF431E" font-weight="normal">两端对齐</text>
+<text x="912" y="391" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">圆点上方是采样坐标，下方是插值得到的数值。</text>
+</svg>

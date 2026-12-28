@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="382" viewBox="0 0 960 382" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="382" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">一片动作只在两端越过全局存储边界</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">T = 1024    ·    两份局部空间各 4096 字节</text>
+<rect x="34" y="140" width="183" height="94" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="125.5" y="180.445" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">全局输入 x</text>
+<text x="125.5" y="207.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">第 pos 项起</text>
+<rect x="741" y="140" width="183" height="94" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="832.5" y="180.445" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">全局输出 y</text>
+<text x="832.5" y="207.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">只写 count 项</text>
+<rect x="264" y="81" width="431" height="255" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="478" y="113" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">片上统一缓冲区 UB</text>
+<rect x="291" y="141" width="156" height="90" rx="8" fill="white" stroke="none" stroke-width="1.7"/>
+<text x="369.0" y="179.79" text-anchor="middle" font-size="18" fill="#006F68" font-weight="bold">输入槽 a</text>
+<text x="369.0" y="205.89000000000001" text-anchor="middle" font-size="16" fill="#102e43" font-weight="normal">VECIN</text>
+<rect x="512" y="141" width="156" height="90" rx="8" fill="white" stroke="none" stroke-width="1.7"/>
+<text x="590.0" y="179.79" text-anchor="middle" font-size="18" fill="#006F68" font-weight="bold">输出槽 b</text>
+<text x="590.0" y="205.89000000000001" text-anchor="middle" font-size="16" fill="#102e43" font-weight="normal">VECOUT</text>
+<path d="M219 186 L290 186" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M290 186 L280.2430558494279 180.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M290 186 L280.2430558494279 191.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M450 186 L510 186" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M510 186 L500.2430558494279 180.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M510 186 L500.2430558494279 191.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M669 186 L740 186" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M740 186 L730.2430558494278 180.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M740 186 L730.2430558494278 191.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<text x="479" y="270" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">第一次把 a 乘比例，结果存 b</text>
+<text x="479" y="301" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">加偏移和两次裁剪都读写 b</text>
+<text x="149" y="274" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">搬入可补右侧</text>
+<text x="811" y="274" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">搬出不带补位</text>
+</svg>

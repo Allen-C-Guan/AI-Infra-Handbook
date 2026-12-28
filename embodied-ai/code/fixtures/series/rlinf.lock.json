@@ -1,0 +1,192 @@
+{
+  "repo": "https://github.com/RLinf/RLinf",
+  "commit": "de879c8daed75df08157164ae4312b4a0f8082aa",
+  "files": [
+    {
+      "path": "examples/embodiment/config/libero_spatial_grpo_openvlaoft.yaml",
+      "git_blob": "94948e8f6f2203b85027c0aa8a7620c1de159013",
+      "sha256": "f80db24bc3b197e167dd33ae68bf607ec25abd195143c1c929edea21e53af355",
+      "lines": 63
+    },
+    {
+      "path": "examples/embodiment/config/algorithm/grpo.yaml",
+      "git_blob": "19157a59f869596eb0feb014aca0d64a2eff073d",
+      "sha256": "3801cc38f67aa77ad73bd6668df859c948599c2d624ea02eca0c8c18e3864e10",
+      "lines": 28
+    },
+    {
+      "path": "examples/embodiment/config/base/embodied_rl.yaml",
+      "git_blob": "935c558a77b9f79e6f13550f274a0fd2503c9377",
+      "sha256": "890d58e9def1c7ff6cf54aef91d6cc126fe8b461fbd1242422fb25cd76f3b783",
+      "lines": 73
+    },
+    {
+      "path": "examples/embodiment/config/env/libero_spatial.yaml",
+      "git_blob": "31959cf9da05d3b55d710a9be10c5143e54fdb9a",
+      "sha256": "51cc93db0648ae37dc943d634509a350ea9a9be06a542d59b1adc258b5a4fd6c",
+      "lines": 36
+    },
+    {
+      "path": "examples/embodiment/config/model/openvla_oft.yaml",
+      "git_blob": "dcfccc0e64c5574a2569fa430687da9ae1f4e780",
+      "sha256": "24e20f4eff3a79de18ee18b0ef2a06caaebb4d524fb3f492cd9b8e3c3f5f3c25",
+      "lines": 38
+    },
+    {
+      "path": "examples/embodiment/config/hybrid_engines/fsdp.yaml",
+      "git_blob": "fe661592379e37d3b15a381393e512c6ddcd5f7d",
+      "sha256": "7b2af2f788c67a87c9329e575649fd4bc020047d3834c3ee4e5817b388b4750b",
+      "lines": 38
+    },
+    {
+      "path": "rlinf/workers/actor/fsdp_nft_policy_worker.py",
+      "git_blob": "3ba04c8d8dc9808945bb01db3dd5b51f6b175907",
+      "sha256": "940411e7f707224983fb9a1225592e68d206f3c853baaaf68eab76a71faca7bf",
+      "lines": 479
+    },
+    {
+      "path": "rlinf/scheduler/hardware/accelerators/ascend_npu.py",
+      "git_blob": "3984d3882138489cba4e00bb6fbf92e809558707",
+      "sha256": "966ebffa2e344c33a56f2327153cbd10b04c9cecc06d4b55667d3d2707e49bc0",
+      "lines": 365
+    },
+    {
+      "path": "rlinf/algorithms/registry.py",
+      "git_blob": "aef2752e673f88b0ebdacf52442068f8aefd7251",
+      "sha256": "bdfe8a421b120e9639d270d3d737237a6922c4541fab023124991bdbc1d834bb",
+      "lines": 391
+    },
+    {
+      "path": "examples/embodiment/config/libero_spatial_nft_cosmos3_edge_sglang.yaml",
+      "git_blob": "6521021778a7afb1bbf125f12da7b38ae1332c3a",
+      "sha256": "bb3095f52d346fc99892ff9ac93b340bc834757aaedb4043e298c944f008e48b",
+      "lines": 163
+    },
+    {
+      "path": "examples/sft/config/libero_sft_cosmos3.yaml",
+      "git_blob": "2a5e5b2c127ba1034f73b7a0a7dac60df457081e",
+      "sha256": "5b17169cbd86376ee64f6bbeefdacdfbf7b1c7127de09c74543d36aa555b6417",
+      "lines": 82
+    },
+    {
+      "path": "examples/embodiment/train_embodied_agent.py",
+      "git_blob": "ed132196e67e8228876df751d7f98f77b1fd45e6",
+      "sha256": "d6b173fcf492b8eb0ab2da9915b8e5e84349bd430174e261cb5fb442d51b392e",
+      "lines": 250
+    },
+    {
+      "path": "rlinf/runners/embodied_runner.py",
+      "git_blob": "5ff0cffe4dad519633f4f4311e0678f486a111bb",
+      "sha256": "4f9becbed8f85eeb176746f6579a7b19f8e200587c9d7655666401bb67ef35dd",
+      "lines": 886
+    },
+    {
+      "path": "rlinf/algorithms/advantages.py",
+      "git_blob": "eb4f8939005c4fe0070ece278a02ec456088c07f",
+      "sha256": "7d09b4811c7cdb35a110686294eb7d7748ab1cf3cb7752938fd9c2e2724980ad",
+      "lines": 590
+    },
+    {
+      "path": "rlinf/algorithms/losses.py",
+      "git_blob": "e72645f7b17f6f5405e16ff72eddbce49dc95bfd",
+      "sha256": "3f067a4a697805f20ff0b057438770da40566cbc7832a76cd5c9c20150871322",
+      "lines": 695
+    },
+    {
+      "path": "rlinf/algorithms/utils.py",
+      "git_blob": "6d5c6f2fd5c69a0325d596a5c723544139636adf",
+      "sha256": "16a9b7cc54536aad68d85eaaa3f8a39e642f72a8811778a7ec8f3f93b15c44e4",
+      "lines": 753
+    },
+    {
+      "path": "rlinf/algorithms/diffusion/nft.py",
+      "git_blob": "5548354635ef004c4e630f3cf875367ec2200125",
+      "sha256": "889d3306fe9edd3cc15022e6dabfc167e310d243a652b719ebe082967d7c995c",
+      "lines": 566
+    },
+    {
+      "path": "rlinf/workers/actor/embodied_fsdp_actor_worker.py",
+      "git_blob": "c95cfb81055827b2ac90f3a3f85f241353e35b59",
+      "sha256": "1d730cf584899bfa5ab451e29bedfa0e0d99a07a5a026add54c0ab6fe205c80a",
+      "lines": 1315
+    },
+    {
+      "path": "rlinf/workers/rollout/hf/huggingface_worker.py",
+      "git_blob": "f22cd2c3469e33e4106992e6975be19df0c0844d",
+      "sha256": "094d24143b6b5e26c14c61efa15abddf57b66d8d2bdd101b6c349068a02cfad3",
+      "lines": 2053
+    },
+    {
+      "path": "rlinf/workers/env/env_worker.py",
+      "git_blob": "bf91f8856639e455ec14f36965b79d593bcb80e6",
+      "sha256": "13ce3623e1d8befe3fb7697c8a2e2db273539c89f1bf7bb74d7b1f36ec4e2a5b",
+      "lines": 1965
+    },
+    {
+      "path": "rlinf/envs/sim/libero/libero_env.py",
+      "git_blob": "a6887f7643ff86a5c3a9d023d75e5c463c60a4f8",
+      "sha256": "756b66e6f15e0e8490edaf79ea7fb7f5db51554987fc679e7cfe8ddd4511d909",
+      "lines": 1314
+    },
+    {
+      "path": "rlinf/data/schema/embodied_trajectory.py",
+      "git_blob": "ab142612629176dbeeeefea45466f7f0a9d74953",
+      "sha256": "1fcf50078b0f17e7ce273fb61c127efc204c25ad47d85c5c5b42ca7e9b1fbf2a",
+      "lines": 1009
+    },
+    {
+      "path": "rlinf/utils/placement.py",
+      "git_blob": "0effb8d13d24dd51d58ee378ab3ddeb0685668fa",
+      "sha256": "54a076352350d544b650a8942e1cf46ca5a2f7aa3308a0905114967e5c34d559",
+      "lines": 1560
+    },
+    {
+      "path": "rlinf/scheduler/worker/worker_group.py",
+      "git_blob": "4a91f5292868e6b3cc6f002c4cf395b145aa386e",
+      "sha256": "146d93d34535e3f082541864a1ae048e3e70f23f0e334e2849823d9284f8b9cd",
+      "lines": 2076
+    },
+    {
+      "path": "rlinf/scheduler/channel/channel.py",
+      "git_blob": "76b35f9008eef9857207630dbc170fca0148f84e",
+      "sha256": "4cd6f80c0aaff2b48226f8a1765e5c0211ce535ba816d7c4780dd712c37b1be5",
+      "lines": 1177
+    },
+    {
+      "path": "rlinf/hybrid_engines/weight_syncer/bucket_syncer.py",
+      "git_blob": "7d0084b1374f009a14ae1a3259c494a3d5229f89",
+      "sha256": "4c07d5ddcd2d3c3a04e9ffefb5ea8ed24894a4c73a24fadd13e9f6e6f7a0a0a0",
+      "lines": 339
+    },
+    {
+      "path": "rlinf/hybrid_engines/weight_syncer/patch_syncer.py",
+      "git_blob": "835d7283b2a660a54cab9ebc0d5c5f42e926df0a",
+      "sha256": "79c4646ba4ce707405953465bb971c1869475c037b481789d1fe75c813c903f8",
+      "lines": 1202
+    },
+    {
+      "path": "rlinf/models/embodiment/openvla_oft/rlinf/openvla_oft_action_model.py",
+      "git_blob": "3144506d8100cbeccae8d7110733200f221698fd",
+      "sha256": "4d1a891fcdd2bc837d4659b9461d0b57530ac5be67ef044c9f6433f65deb7f42",
+      "lines": 621
+    },
+    {
+      "path": "rlinf/models/embodiment/openvla_oft/official/openvla_oft_action_model.py",
+      "git_blob": "d77ed9370abe18ed9b80df5c79abc2099d45b1f6",
+      "sha256": "46ba9464b8478ee31749f1aa27e2990d4a9c580924495a6e8edd72952272c4e3",
+      "lines": 720
+    },
+    {
+      "path": "rlinf/runners/async_ppo_embodied_runner.py",
+      "git_blob": "fdaa67df4d93f73db403179b56076486a546b462",
+      "sha256": "4bcd6790b47ab2719a1f6f2bedeaebd50e438e7213859fb29e36e8122671a604",
+      "lines": 283
+    },
+    {
+      "path": "rlinf/workers/rollout/phyai/phyai_embodied_worker.py",
+      "git_blob": "73d86c47899a4926cb993ea53f24f2f0054ac1a2",
+      "sha256": "941e7d5cf2bdff5b37e1688df13d1f6771b2f1e99253d1e4cdb4587d03cedf47",
+      "lines": 223
+    }
+  ]
+}

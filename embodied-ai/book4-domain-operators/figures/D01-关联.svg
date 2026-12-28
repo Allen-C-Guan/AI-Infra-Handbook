@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="386" viewBox="0 0 960 386" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="386" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">从一块矩阵乘回到它的输入</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">箭头表示记录之间的关联，横轴不计时</text>
+<rect x="36" y="86" width="246" height="86" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="159.0" y="122.445" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">策略主线程</text>
+<text x="159.0" y="149.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">BOWL / backbone</text>
+<rect x="351" y="86" width="262" height="86" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="482.0" y="122.445" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">框架调用</text>
+<text x="482.0" y="149.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">linear   ·   1 × 440 × 4096</text>
+<rect x="686" y="86" width="238" height="86" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="805.0" y="122.445" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">工作队列</text>
+<text x="805.0" y="149.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">入队 17964</text>
+<path d="M282 129 L350 129" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M350 129 L340.2430558494279 123.92042906904369" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M350 129 L340.2430558494279 134.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M613 129 L685 129" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M685 129 L675.2430558494278 123.92042906904369" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M685 129 L675.2430558494278 134.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="686" y="259" width="238" height="86" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="805.0" y="295.44500000000005" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">下发线程</text>
+<text x="805.0" y="322.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">出队 17964</text>
+<rect x="351" y="259" width="262" height="86" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="482.0" y="295.44500000000005" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">运行时</text>
+<text x="482.0" y="322.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">Node@launch   ·   28833</text>
+<rect x="36" y="259" width="246" height="86" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="159.0" y="295.44500000000005" text-anchor="middle" font-size="19" fill="#AF431E" font-weight="bold">设备流 24</text>
+<text x="159.0" y="322.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">MatMulV3   ·   42.586 μs</text>
+<path d="M685 302 L614 302" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M614 302 L623.7569441505722 307.0795709309563" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M614 302 L623.7569441505722 296.9204290690437" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M350 302 L283 302" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M283 302 L292.7569441505721 307.0795709309563" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M283 302 L292.7569441505721 296.9204290690437" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M805 172 L805 258" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M805 258 L810.0795709309563 248.24305584942786" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M805 258 L799.9204290690437 248.24305584942786" fill="none" stroke="#405C73" stroke-width="2"/>
+<text x="824" y="221" text-anchor="start" font-size="16" fill="#405C73" font-weight="normal">关联号配对</text>
+<path d="M423 172 L423 211" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M423 211 L157 211" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M157 211 L157 258" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M157 258 L162.07957093095632 248.24305584942786" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M157 258 L151.92042906904368 248.24305584942786" fill="none" stroke="#006F68" stroke-width="2"/>
+<text x="274" y="200" text-anchor="middle" font-size="16" fill="#006F68" font-weight="normal">async_npu</text>
+<text x="512" y="245" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">connection_id 与 HostToDevice 复核</text>
+</svg>

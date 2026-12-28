@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="385" viewBox="0 0 960 385" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="385" rx="12" fill="#f6f9fa"/>
+<text x="32" y="40" text-anchor="start" font-size="23" fill="#102e43" font-weight="bold">切开一段经历，要保留最后看见的状态</text>
+<text x="29" y="127" text-anchor="start" font-size="18" fill="#102e43" font-weight="bold">真正终止</text>
+<path d="M219 120 L301 120" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M301 120 L291.2430558494279 114.92042906904369" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M301 120 L291.2430558494279 125.07957093095631" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="149" y="96" width="70" height="48" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="184" y="126" text-anchor="middle" font-size="18" fill="#225183" font-weight="bold">s0</text>
+<text x="261" y="108" text-anchor="middle" font-size="18" fill="#405C73" font-weight="normal">0</text>
+<path d="M374 120 L456 120" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M456 120 L446.2430558494279 114.92042906904369" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M456 120 L446.2430558494279 125.07957093095631" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="304" y="96" width="70" height="48" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="339" y="126" text-anchor="middle" font-size="18" fill="#225183" font-weight="bold">s1</text>
+<text x="416" y="108" text-anchor="middle" font-size="18" fill="#405C73" font-weight="normal">0.2</text>
+<path d="M529 120 L611 120" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M611 120 L601.2430558494278 114.92042906904369" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M611 120 L601.2430558494278 125.07957093095631" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="459" y="96" width="70" height="48" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="494" y="126" text-anchor="middle" font-size="18" fill="#225183" font-weight="bold">s2</text>
+<text x="571" y="108" text-anchor="middle" font-size="18" fill="#405C73" font-weight="normal">1</text>
+<rect x="614" y="96" width="70" height="48" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="649" y="126" text-anchor="middle" font-size="18" fill="#102e43" font-weight="bold">终态</text>
+<path d="M717 72 L717 168" fill="none" stroke="#AF431E" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="824" y="114" text-anchor="middle" font-size="19" fill="#405C73" font-weight="normal">新回合 s0</text>
+<text x="824" y="143" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">另起一行</text>
+<text x="649" y="171" text-anchor="middle" font-size="17" fill="#AF431E" font-weight="bold">不再延续</text>
+<text x="29" y="271" text-anchor="start" font-size="18" fill="#102e43" font-weight="bold">外部截断</text>
+<path d="M219 264 L301 264" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M301 264 L291.2430558494279 258.9204290690437" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M301 264 L291.2430558494279 269.0795709309563" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="149" y="240" width="70" height="48" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="184" y="270" text-anchor="middle" font-size="18" fill="#225183" font-weight="bold">s0</text>
+<text x="261" y="252" text-anchor="middle" font-size="18" fill="#405C73" font-weight="normal">0</text>
+<path d="M374 264 L456 264" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M456 264 L446.2430558494279 258.9204290690437" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M456 264 L446.2430558494279 269.0795709309563" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="304" y="240" width="70" height="48" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="339" y="270" text-anchor="middle" font-size="18" fill="#225183" font-weight="bold">s1</text>
+<text x="416" y="252" text-anchor="middle" font-size="18" fill="#405C73" font-weight="normal">0.2</text>
+<path d="M529 264 L611 264" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M611 264 L601.2430558494278 258.9204290690437" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M611 264 L601.2430558494278 269.0795709309563" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="459" y="240" width="70" height="48" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="494" y="270" text-anchor="middle" font-size="18" fill="#225183" font-weight="bold">s2</text>
+<text x="571" y="252" text-anchor="middle" font-size="18" fill="#405C73" font-weight="normal">0</text>
+<rect x="614" y="240" width="70" height="48" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="649" y="270" text-anchor="middle" font-size="18" fill="#102e43" font-weight="bold">末状态</text>
+<path d="M717 216 L717 312" fill="none" stroke="#AF431E" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="824" y="258" text-anchor="middle" font-size="19" fill="#405C73" font-weight="normal">新回合 s0</text>
+<text x="824" y="287" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">另起一行</text>
+<text x="649" y="315" text-anchor="middle" font-size="17" fill="#006F68" font-weight="bold">估计未来价值</text>
+<text x="31" y="360" text-anchor="start" font-size="18" fill="#405C73" font-weight="normal">箭头上的数为本次奖励。两种边界都要阻止下一回合的奖励越过虚线。</text>
+</svg>
