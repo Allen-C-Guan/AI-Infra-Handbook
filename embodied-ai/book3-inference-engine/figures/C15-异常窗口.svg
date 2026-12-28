@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="394" viewBox="0 0 960 394" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="394" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">把一次突发的慢响应倒查到计算窗口</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">首轮实验第 3 次运行  /  秒</text>
+<text x="196" y="94" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">7</text>
+<path d="M196 103 L196 330" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="296.0" y="94" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">7.5</text>
+<path d="M296.0 103 L296.0 330" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="396" y="94" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">8</text>
+<path d="M396 103 L396 330" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="496.0" y="94" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">8.5</text>
+<path d="M496.0 103 L496.0 330" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="596" y="94" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">9</text>
+<path d="M596 103 L596 330" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="696.0" y="94" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">9.5</text>
+<path d="M696.0 103 L696.0 330" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="796" y="94" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">10</text>
+<path d="M796 103 L796 330" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="896.0" y="94" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">10.5</text>
+<path d="M896.0 103 L896.0 330" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="3 4"/>
+<text x="34" y="131" text-anchor="start" font-size="16" fill="#405C73" font-weight="normal">单条</text>
+<text x="160" y="131" text-anchor="end" font-size="15" fill="#102e43" font-weight="normal">420 ms</text>
+<path d="M255.14059999999992 125 L256.7854 125" fill="none" stroke="#225183" stroke-width="2.5"/>
+<circle cx="255.14059999999992" cy="125" r="3" fill="#225183"/>
+<rect x="256.7854" y="117" width="84.04340000000002" height="17" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="34" y="162" text-anchor="start" font-size="16" fill="#405C73" font-weight="normal">双条</text>
+<text x="160" y="162" text-anchor="end" font-size="15" fill="#102e43" font-weight="normal">581 ms</text>
+<path d="M271.675 156 L340.8404 156" fill="none" stroke="#225183" stroke-width="2.5"/>
+<circle cx="271.675" cy="156" r="3" fill="#225183"/>
+<rect x="340.8404" y="148" width="116.26580000000007" height="17" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="34" y="193" text-anchor="start" font-size="16" fill="#405C73" font-weight="normal">双条</text>
+<text x="160" y="193" text-anchor="end" font-size="15" fill="#102e43" font-weight="normal">581 ms</text>
+<path d="M306.0669999999999 187 L457.11980000000017 187" fill="none" stroke="#225183" stroke-width="2.5"/>
+<circle cx="306.0669999999999" cy="187" r="3" fill="#225183"/>
+<rect x="457.11980000000017" y="179" width="116.11819999999966" height="17" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="34" y="224" text-anchor="start" font-size="16" fill="#405C73" font-weight="normal">双条</text>
+<text x="160" y="224" text-anchor="end" font-size="15" fill="#102e43" font-weight="normal">583 ms</text>
+<path d="M325.9810000000001 218 L573.2482 218" fill="none" stroke="#225183" stroke-width="2.5"/>
+<circle cx="325.9810000000001" cy="218" r="3" fill="#225183"/>
+<rect x="573.2482" y="210" width="116.52659999999992" height="17" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="34" y="255" text-anchor="start" font-size="16" fill="#405C73" font-weight="normal">双条</text>
+<text x="160" y="255" text-anchor="end" font-size="15" fill="#102e43" font-weight="normal">549 ms</text>
+<path d="M403.77520000000004 249 L689.7812000000001 249" fill="none" stroke="#225183" stroke-width="2.5"/>
+<circle cx="403.77520000000004" cy="249" r="3" fill="#225183"/>
+<rect x="689.7812000000001" y="241" width="109.88179999999977" height="17" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="34" y="286" text-anchor="start" font-size="16" fill="#405C73" font-weight="normal">双条</text>
+<text x="160" y="286" text-anchor="end" font-size="15" fill="#102e43" font-weight="normal">97 ms</text>
+<path d="M626.435 280 L799.6738 280" fill="none" stroke="#225183" stroke-width="2.5"/>
+<circle cx="626.435" cy="280" r="3" fill="#225183"/>
+<rect x="799.6738" y="272" width="19.461599999999976" height="17" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="34" y="317" text-anchor="start" font-size="16" fill="#405C73" font-weight="normal">双条</text>
+<text x="160" y="317" text-anchor="end" font-size="15" fill="#102e43" font-weight="normal">97 ms</text>
+<path d="M738.7488000000001 311 L819.142 311" fill="none" stroke="#225183" stroke-width="2.5"/>
+<circle cx="738.7488000000001" cy="311" r="3" fill="#225183"/>
+<rect x="819.142" y="303" width="19.302999999999997" height="17" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="917" y="369" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">蓝线从该批首个请求到达开始，色条表示整个执行窗口。</text>
+</svg>

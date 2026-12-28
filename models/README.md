@@ -1,6 +1,6 @@
 # 模型系列：从 Transformer 原典到前沿混合架构
 
-[← AI Infra 一本通](../README.md) · [推理与 vLLM 系列](../inference/README.md) · [AI 编译器系列](../compilers/README.md)
+[← AI Infra 一本通](../README.md) · [推理与 vLLM 系列](../inference/README.md) · [AI 编译器系列](../compilers/README.md) · [AI4S Infra 系列](../ai4s/README.md) · [具身智能系列](../embodied-ai/README.md)
 
 模型的演进不是组件名称的堆叠。这五册沿着一条主线展开：先理解 Transformer 的完整计算，再逐步改变训练目标、组件插槽、规模策略与注意力机制，理解每项设计解决的问题和付出的代价。
 

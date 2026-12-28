@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="448" viewBox="0 0 960 448" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="448" rx="12" fill="#f6f9fa"/>
+<text x="29" y="42" text-anchor="start" font-size="23" fill="#102e43" font-weight="bold">同一个请求，选择哪一层来比较概率</text>
+<text x="332" y="94" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">步 0</text>
+<rect x="240" y="114" width="86" height="47" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="283" y="144" text-anchor="middle" font-size="21" fill="#006F68" font-weight="bold">1.50</text>
+<rect x="337" y="114" width="86" height="47" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="380" y="144" text-anchor="middle" font-size="21" fill="#006F68" font-weight="bold">0.60</text>
+<path d="M330 165 L330 203" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M330 203 L335.0795709309563 193.24305584942786" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M330 203 L324.9204290690437 193.24305584942786" fill="none" stroke="#006F68" stroke-width="2"/>
+<rect x="240" y="208" width="183" height="48" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="331" y="240" text-anchor="middle" font-size="21" fill="#006F68" font-weight="bold">0.90</text>
+<text x="557" y="94" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">步 1</text>
+<rect x="465" y="114" width="86" height="47" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="508" y="144" text-anchor="middle" font-size="21" fill="#006F68" font-weight="bold">1.10</text>
+<rect x="562" y="114" width="86" height="47" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="605" y="144" text-anchor="middle" font-size="21" fill="#006F68" font-weight="bold">1.10</text>
+<path d="M555 165 L555 203" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M555 203 L560.0795709309563 193.24305584942786" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M555 203 L549.9204290690437 193.24305584942786" fill="none" stroke="#006F68" stroke-width="2"/>
+<rect x="465" y="208" width="183" height="48" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="556" y="240" text-anchor="middle" font-size="21" fill="#006F68" font-weight="bold">1.21</text>
+<text x="782" y="94" text-anchor="middle" font-size="19" fill="#405C73" font-weight="bold">步 2   未采用</text>
+<rect x="690" y="114" width="86" height="47" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="733" y="144" text-anchor="middle" font-size="21" fill="#405C73" font-weight="bold">0.50</text>
+<rect x="787" y="114" width="86" height="47" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="830" y="144" text-anchor="middle" font-size="21" fill="#405C73" font-weight="bold">0.50</text>
+<path d="M780 165 L780 203" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M780 203 L785.0795709309563 193.24305584942786" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M780 203 L774.9204290690437 193.24305584942786" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="690" y="208" width="183" height="48" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="781" y="240" text-anchor="middle" font-size="21" fill="#405C73" font-weight="bold">0.25</text>
+<text x="37" y="142" text-anchor="start" font-size="19" fill="#102e43" font-weight="bold">分量比</text>
+<text x="37" y="237" text-anchor="start" font-size="19" fill="#102e43" font-weight="bold">逐步联合比</text>
+<text x="37" y="322" text-anchor="start" font-size="19" fill="#102e43" font-weight="bold">已用前缀比</text>
+<text x="37" y="398" text-anchor="start" font-size="19" fill="#102e43" font-weight="bold">全部计划联合比</text>
+<rect x="240" y="294" width="408" height="45" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="444.0" y="324" text-anchor="middle" font-size="21" fill="#006F68" font-weight="bold">1.089</text>
+<rect x="240" y="370" width="633" height="45" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="556.5" y="400" text-anchor="middle" font-size="21" fill="#225183" font-weight="bold">0.27225</text>
+</svg>

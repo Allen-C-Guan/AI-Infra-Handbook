@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="393" viewBox="0 0 960 393" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="393" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">一次任务有两条不同的回路</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">实线传数据，虚线标明可见范围</text>
+<rect x="40" y="155" width="225" height="82" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="152.5" y="189.445" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">任务编排</text>
+<text x="152.5" y="216.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">核对身份和期限</text>
+<rect x="354" y="79" width="225" height="82" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="466.5" y="113.445" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">策略进程</text>
+<text x="466.5" y="140.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">只收公开观测</text>
+<rect x="354" y="242" width="225" height="82" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="466.5" y="276.44500000000005" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">环境</text>
+<text x="466.5" y="303.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">执行并保留过程</text>
+<rect x="684" y="242" width="225" height="82" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="796.5" y="276.44500000000005" text-anchor="middle" font-size="19" fill="#AF431E" font-weight="bold">裁判进程</text>
+<text x="796.5" y="303.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">只收评判证据</text>
+<rect x="684" y="79" width="225" height="82" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="796.5" y="113.445" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">实验记录</text>
+<text x="796.5" y="140.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">归档判定与版本</text>
+<path d="M264 173 L352 113" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M352 113 L341.0770366017649 114.29956554310137" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M352 113 L346.8000553193374 122.69332632887435" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M354 146 L267 202" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M267 202 L277.95356345378093 200.99032299026152" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M267 202 L272.4549686663711 192.4478632312498" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M264 218 L352 270" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M352 270 L346.1841145720708 260.6632191474148" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M352 270 L341.01586132086305 269.40949388022796" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M579 284 L682 284" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M682 284 L672.2430558494278 278.9204290690437" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M682 284 L672.2430558494278 289.0795709309563" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M795 241 L795 164" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M795 164 L789.9204290690437 173.75694415057214" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M795 164 L800.0795709309563 173.75694415057214" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M308 199 L924 199" fill="none" stroke="#405C73" stroke-width="1.3" stroke-dasharray="5 5"/>
+<text x="41" y="363" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">提议可以写着“完成”。判定的依据单独从环境取出，不能沿原路由策略代填。</text>
+</svg>

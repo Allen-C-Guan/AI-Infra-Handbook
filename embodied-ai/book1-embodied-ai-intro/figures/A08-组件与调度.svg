@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="440" rx="12" fill="#f6f9fa"/>
+<text x="36" y="44" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">模型依赖与服务阶段是两张图</text>
+<text x="37" y="89" text-anchor="start" font-size="19" fill="#405C73" font-weight="normal">计算依赖</text>
+<rect x="42" y="125" width="170" height="88" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="127" y="161" text-anchor="middle" font-size="20" fill="#225183" font-weight="bold">指令与观测</text>
+<text x="127" y="193" text-anchor="middle" font-size="18" fill="#405C73" font-weight="normal">条件编码</text>
+<rect x="266" y="125" width="197" height="88" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="364" y="161" text-anchor="middle" font-size="21" fill="#006F68" font-weight="bold">Reasoner</text>
+<text x="364" y="193" text-anchor="middle" font-size="18" fill="#405C73" font-weight="normal">因果注意力</text>
+<path d="M215 169 L258 169" fill="none" stroke="#225183" stroke-width="2.5"/>
+<path d="M258 169 L248.24305584942786 163.92042906904368" fill="none" stroke="#225183" stroke-width="2.5"/>
+<path d="M258 169 L248.24305584942786 174.07957093095632" fill="none" stroke="#225183" stroke-width="2.5"/>
+<path d="M465 169 L573 169" fill="none" stroke="#006F68" stroke-width="2.5"/>
+<path d="M573 169 L563.2430558494278 163.92042906904368" fill="none" stroke="#006F68" stroke-width="2.5"/>
+<path d="M573 169 L563.2430558494278 174.07957093095632" fill="none" stroke="#006F68" stroke-width="2.5"/>
+<text x="519" y="155" text-anchor="middle" font-size="17" fill="#006F68" font-weight="normal">条件 K/V</text>
+<rect x="579" y="125" width="167" height="88" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="662" y="161" text-anchor="middle" font-size="21" fill="#AF431E" font-weight="bold">Generator</text>
+<text x="662" y="193" text-anchor="middle" font-size="18" fill="#405C73" font-weight="normal">去噪更新</text>
+<path d="M719 125 L719 92" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M719 92 L611 92" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M611 92 L611 121" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M611 121 L616.0795709309563 111.24305584942788" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M611 121 L605.9204290690437 111.24305584942788" fill="none" stroke="#AF431E" stroke-width="2"/>
+<text x="663" y="77" text-anchor="middle" font-size="17" fill="#AF431E" font-weight="normal">多次迭代</text>
+<path d="M750 169 L787 169" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M787 169 L777.2430558494278 163.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M787 169 L777.2430558494278 174.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="795" y="125" width="131" height="88" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="860" y="160" text-anchor="middle" font-size="20" fill="#225183" font-weight="normal">动作或</text>
+<text x="860" y="191" text-anchor="middle" font-size="20" fill="#225183" font-weight="normal">视频等</text>
+<text x="37" y="270" text-anchor="start" font-size="19" fill="#405C73" font-weight="normal">服务调度</text>
+<rect x="42" y="296" width="884" height="108" rx="10" fill="white" stroke="#006F68" stroke-width="1.7"/>
+<text x="484" y="336" text-anchor="middle" font-size="22" fill="#006F68" font-weight="bold">默认示例中由一个扩散阶段持有两部分</text>
+<text x="484" y="373" text-anchor="middle" font-size="19" fill="#405C73" font-weight="normal">若要拆开，需重新核算条件传输、显存、排队与重叠机会</text>
+</svg>

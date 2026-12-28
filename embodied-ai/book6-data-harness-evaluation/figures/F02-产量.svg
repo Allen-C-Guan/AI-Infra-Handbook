@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="403" viewBox="0 0 960 403" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="403" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">同一份 48 项提议，走到最后还剩多少</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">每行最后一列按真实布局三元组去重</text>
+<text x="94" y="91" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">方案</text>
+<text x="260" y="91" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">提出</text>
+<text x="428" y="91" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">几何通过</text>
+<text x="600" y="91" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">允许附着</text>
+<text x="742" y="91" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">任务成功</text>
+<text x="873" y="91" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">布局</text>
+<text x="94" y="138" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">整体转移</text>
+<rect x="203" y="113" width="114" height="40" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="260" y="139" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">48</text>
+<rect x="371" y="113" width="114" height="40" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="428" y="139" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">18</text>
+<rect x="543" y="113" width="114" height="40" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="600" y="139" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">9</text>
+<rect x="685" y="113" width="114" height="40" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="742" y="139" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">2</text>
+<rect x="816" y="113" width="114" height="40" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="873" y="139" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">2</text>
+<text x="94" y="197" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">分段</text>
+<rect x="203" y="172" width="114" height="40" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="260" y="198" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">48</text>
+<rect x="371" y="172" width="114" height="40" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="428" y="198" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">14</text>
+<rect x="543" y="172" width="114" height="40" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="600" y="198" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">8</text>
+<rect x="685" y="172" width="114" height="40" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="742" y="198" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">8</text>
+<rect x="816" y="172" width="114" height="40" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="873" y="198" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">8</text>
+<text x="94" y="256" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">两种高度</text>
+<rect x="203" y="231" width="114" height="40" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="260" y="257" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">48</text>
+<rect x="371" y="231" width="114" height="40" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="428" y="257" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">28</text>
+<rect x="543" y="231" width="114" height="40" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="600" y="257" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">16</text>
+<rect x="685" y="231" width="114" height="40" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="742" y="257" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">16</text>
+<rect x="816" y="231" width="114" height="40" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="873" y="257" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">16</text>
+<text x="94" y="315" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">再观测</text>
+<rect x="203" y="290" width="114" height="40" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="260" y="316" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">48</text>
+<rect x="371" y="290" width="114" height="40" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="428" y="316" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">32</text>
+<rect x="543" y="290" width="114" height="40" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="600" y="316" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">32</text>
+<rect x="685" y="290" width="114" height="40" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="742" y="316" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">32</text>
+<rect x="816" y="290" width="114" height="40" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="873" y="316" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">16</text>
+<text x="897" y="373" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">再观测纠正了偏移，但同一布局的两种偏差不再产生两份不同的场景。</text>
+</svg>

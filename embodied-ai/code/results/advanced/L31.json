@@ -1,0 +1,100 @@
+{
+  "control": {
+    "clean": {
+      "version": 7,
+      "state": "idle",
+      "params": {
+        "a": 2,
+        "b": 3
+      },
+      "read": [
+        5,
+        7
+      ]
+    },
+    "abort": {
+      "version": 7,
+      "state": "poisoned",
+      "params": {
+        "a": 4,
+        "b": 3
+      },
+      "read": null
+    },
+    "short": {
+      "version": 7,
+      "state": "poisoned",
+      "params": {
+        "a": 4,
+        "b": 3
+      },
+      "read": null
+    },
+    "ok": {
+      "version": 8,
+      "state": "idle",
+      "params": {
+        "a": 4,
+        "b": 1
+      },
+      "read": [
+        5,
+        9
+      ]
+    }
+  },
+  "slots": {
+    "old": 7,
+    "new": 9,
+    "trace": [
+      [
+        "start",
+        7,
+        1,
+        1
+      ],
+      [
+        "built",
+        7,
+        2,
+        1
+      ],
+      [
+        "published",
+        8,
+        2,
+        2
+      ],
+      [
+        "cancel A",
+        8,
+        2,
+        2
+      ],
+      [
+        "last reader",
+        8,
+        1,
+        1
+      ],
+      [
+        "admit 9",
+        8,
+        2,
+        1
+      ]
+    ]
+  },
+  "training": {
+    "good": {
+      "ratio": 1.15,
+      "gradient": -0.35650000000000004
+    },
+    "wrong": {
+      "ratio": 1.38,
+      "gradient": 0.0
+    },
+    "correct_ratio": 1.0832870676749584,
+    "wrong_ratio": 2.9446795510655233
+  }
+}

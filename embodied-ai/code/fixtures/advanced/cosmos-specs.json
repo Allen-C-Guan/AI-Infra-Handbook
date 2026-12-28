@@ -1,0 +1,54 @@
+{
+  "policy": {
+    "transformer": {
+      "url": "https://huggingface.co/nvidia/Cosmos3-Nano-Policy-DROID/resolve/c119c87dc4cca33ddb6b904db93c1348d51db31f/transformer/config.json",
+      "digest": "f9c3b8060cf69ad09477a8252da30f6adb6f424e2530eb52ece3936a5252f5cf",
+      "fields": {
+        "hidden_size": 4096,
+        "num_hidden_layers": 36,
+        "action_gen": true,
+        "action_dim": 64,
+        "latent_patch_size": 2,
+        "latent_channel": 48,
+        "patch_latent_dim": 192,
+        "num_attention_heads": 32,
+        "num_key_value_heads": 8,
+        "head_dim": 128
+      }
+    },
+    "vae": {
+      "url": "https://huggingface.co/nvidia/Cosmos3-Nano-Policy-DROID/resolve/c119c87dc4cca33ddb6b904db93c1348d51db31f/vae/config.json",
+      "digest": "1d3312edfb30b8486720ea29f3532f89c5b5fc05cc571d7664c6f5162effc23e",
+      "fields": {
+        "scale_factor_spatial": 16,
+        "scale_factor_temporal": 4
+      }
+    }
+  },
+  "video": {
+    "transformer": {
+      "url": "https://huggingface.co/nvidia/Cosmos3-Super-Image2Video/resolve/aff3063f6864d1f426aa8b650d2448d1c2e2cf54/transformer/config.json",
+      "digest": "12cf31d3d52b36003315cdf23bbc0658b375ead6a8fd4b39b84eba8fe76ee009",
+      "fields": {
+        "hidden_size": 5120,
+        "num_hidden_layers": 64,
+        "action_gen": false,
+        "action_dim": 32,
+        "latent_patch_size": 2,
+        "latent_channel": 48,
+        "patch_latent_dim": 192,
+        "num_attention_heads": 64,
+        "num_key_value_heads": 8,
+        "head_dim": 128
+      }
+    },
+    "vae": {
+      "url": "https://huggingface.co/nvidia/Cosmos3-Super-Image2Video/resolve/aff3063f6864d1f426aa8b650d2448d1c2e2cf54/vae/config.json",
+      "digest": "bf9631bd59322d0884228b39183f2263043e049996b065cad571f546fa6a265f",
+      "fields": {
+        "scale_factor_spatial": 16,
+        "scale_factor_temporal": 4
+      }
+    }
+  }
+}

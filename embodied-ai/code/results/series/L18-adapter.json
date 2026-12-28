@@ -1,0 +1,20 @@
+{
+  "shape": [
+    2,
+    16,
+    7
+  ],
+  "raw": [
+    2,
+    16,
+    10
+  ],
+  "env_diff": 0.0,
+  "raw_diff": 0.5,
+  "prev_nonzero": 0,
+  "failures": {
+    "times": "Cosmos3 server and actor use different flow schedules",
+    "missing": "SGLang did not return Cosmos3 action replay data; install the modified SGLang 0.5.19 source in the serving environment",
+    "finite": "Cosmos3 rollout contains nonfinite actions or replay tensors"
+  }
+}

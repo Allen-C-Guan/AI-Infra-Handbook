@@ -1,0 +1,34 @@
+{
+  "protocol": "fc79eb8b4c185de81063ffc062b592ccee57f8f4ab350f58edd3a55b9f187bda",
+  "weights": "3c078642aa65e301526c31f7883b626f51579237fb93641ad87d5a7014082b44",
+  "candidates": {
+    "none": {},
+    "skill": {
+      "skill": true
+    },
+    "fit+skill": {
+      "slope": -16.38398551940918,
+      "skill": true
+    },
+    "all+skill": {
+      "slope": -8.19199275970459,
+      "skill": true
+    }
+  },
+  "sources": {
+    "L68_独立考试.py": "1b27087c95c96110ad0e23254683fca2a30c1d477d5fca3c72ba0e8a92ed60ab",
+    "bowl_protocol.py": "212c521d6cafd3b7078b0a843d4e0e12d18315c624812296de8816827e45b5f7",
+    "bowl_scene.py": "3f71604b5c85b1525c78bb47fcb1037689d6100754e030fa416dd4de37d37b77",
+    "L67_接管与更新.py": "09021aa00f37fc432f1042e6ca2e9ab5dec09ab8d3f1895c49676e7ed623b1bd"
+  },
+  "dev": "6c26bcad29f0967274f4a5fccac77cc9da621176cbcaa679764af89fa6895ce8",
+  "engine": "3.5.0",
+  "review": "one batch after development only",
+  "order": "rotate four methods by row index",
+  "interval": "paired family percentile .025,.975 linear interpolation",
+  "main": "fit+skill minus none",
+  "controls": "skill minus none; fit+skill minus skill; fit+skill minus all+skill",
+  "rule": "lower endpoint >= required_gain vs none AND observed layer drops <= respective limits vs none",
+  "report_cost": "capped physical steps, including failures; wall from act only; no wall-time gate",
+  "extra": "diagnostic cap of 600 steps, no reselection"
+}

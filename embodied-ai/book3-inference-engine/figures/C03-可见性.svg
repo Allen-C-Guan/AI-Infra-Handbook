@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="474" viewBox="0 0 960 474" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="474" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">哪个位置可以读取哪个位置</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">行是查询，列是被读取的键</text>
+<text x="129" y="85" text-anchor="middle" font-size="15" fill="#102e43" font-weight="normal">条1</text>
+<text x="88" y="123" text-anchor="end" font-size="17" fill="#102e43" font-weight="normal">条件 1</text>
+<rect x="110" y="100" width="37" height="37" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<rect x="150" y="100" width="37" height="37" rx="3" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="190" y="100" width="37" height="37" rx="3" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="230" y="100" width="37" height="37" rx="3" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="270" y="100" width="37" height="37" rx="3" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="310" y="100" width="37" height="37" rx="3" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="350" y="100" width="37" height="37" rx="3" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="390" y="100" width="37" height="37" rx="3" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="169" y="85" text-anchor="middle" font-size="15" fill="#102e43" font-weight="normal">条2</text>
+<text x="88" y="163" text-anchor="end" font-size="17" fill="#102e43" font-weight="normal">条件 2</text>
+<rect x="110" y="140" width="37" height="37" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<rect x="150" y="140" width="37" height="37" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<rect x="190" y="140" width="37" height="37" rx="3" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="230" y="140" width="37" height="37" rx="3" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="270" y="140" width="37" height="37" rx="3" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="310" y="140" width="37" height="37" rx="3" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="350" y="140" width="37" height="37" rx="3" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="390" y="140" width="37" height="37" rx="3" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="209" y="85" text-anchor="middle" font-size="15" fill="#102e43" font-weight="normal">条3</text>
+<text x="88" y="203" text-anchor="end" font-size="17" fill="#102e43" font-weight="normal">条件 3</text>
+<rect x="110" y="180" width="37" height="37" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<rect x="150" y="180" width="37" height="37" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<rect x="190" y="180" width="37" height="37" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<rect x="230" y="180" width="37" height="37" rx="3" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="270" y="180" width="37" height="37" rx="3" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="310" y="180" width="37" height="37" rx="3" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="350" y="180" width="37" height="37" rx="3" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="390" y="180" width="37" height="37" rx="3" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="249" y="85" text-anchor="middle" font-size="15" fill="#102e43" font-weight="normal">生1</text>
+<text x="88" y="243" text-anchor="end" font-size="17" fill="#102e43" font-weight="normal">生成 1</text>
+<rect x="110" y="220" width="37" height="37" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<rect x="150" y="220" width="37" height="37" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<rect x="190" y="220" width="37" height="37" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<rect x="230" y="220" width="37" height="37" rx="3" fill="#82bcb2" stroke="none" stroke-width="1.7"/>
+<rect x="270" y="220" width="37" height="37" rx="3" fill="#82bcb2" stroke="none" stroke-width="1.7"/>
+<rect x="310" y="220" width="37" height="37" rx="3" fill="#82bcb2" stroke="none" stroke-width="1.7"/>
+<rect x="350" y="220" width="37" height="37" rx="3" fill="#82bcb2" stroke="none" stroke-width="1.7"/>
+<rect x="390" y="220" width="37" height="37" rx="3" fill="#82bcb2" stroke="none" stroke-width="1.7"/>
+<text x="289" y="85" text-anchor="middle" font-size="15" fill="#102e43" font-weight="normal">生2</text>
+<text x="88" y="283" text-anchor="end" font-size="17" fill="#102e43" font-weight="normal">生成 2</text>
+<rect x="110" y="260" width="37" height="37" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<rect x="150" y="260" width="37" height="37" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<rect x="190" y="260" width="37" height="37" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<rect x="230" y="260" width="37" height="37" rx="3" fill="#82bcb2" stroke="none" stroke-width="1.7"/>
+<rect x="270" y="260" width="37" height="37" rx="3" fill="#82bcb2" stroke="none" stroke-width="1.7"/>
+<rect x="310" y="260" width="37" height="37" rx="3" fill="#82bcb2" stroke="none" stroke-width="1.7"/>
+<rect x="350" y="260" width="37" height="37" rx="3" fill="#82bcb2" stroke="none" stroke-width="1.7"/>
+<rect x="390" y="260" width="37" height="37" rx="3" fill="#82bcb2" stroke="none" stroke-width="1.7"/>
+<text x="329" y="85" text-anchor="middle" font-size="15" fill="#102e43" font-weight="normal">生3</text>
+<text x="88" y="323" text-anchor="end" font-size="17" fill="#102e43" font-weight="normal">生成 3</text>
+<rect x="110" y="300" width="37" height="37" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<rect x="150" y="300" width="37" height="37" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<rect x="190" y="300" width="37" height="37" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<rect x="230" y="300" width="37" height="37" rx="3" fill="#82bcb2" stroke="none" stroke-width="1.7"/>
+<rect x="270" y="300" width="37" height="37" rx="3" fill="#82bcb2" stroke="none" stroke-width="1.7"/>
+<rect x="310" y="300" width="37" height="37" rx="3" fill="#82bcb2" stroke="none" stroke-width="1.7"/>
+<rect x="350" y="300" width="37" height="37" rx="3" fill="#82bcb2" stroke="none" stroke-width="1.7"/>
+<rect x="390" y="300" width="37" height="37" rx="3" fill="#82bcb2" stroke="none" stroke-width="1.7"/>
+<text x="369" y="85" text-anchor="middle" font-size="15" fill="#102e43" font-weight="normal">生4</text>
+<text x="88" y="363" text-anchor="end" font-size="17" fill="#102e43" font-weight="normal">生成 4</text>
+<rect x="110" y="340" width="37" height="37" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<rect x="150" y="340" width="37" height="37" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<rect x="190" y="340" width="37" height="37" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<rect x="230" y="340" width="37" height="37" rx="3" fill="#82bcb2" stroke="none" stroke-width="1.7"/>
+<rect x="270" y="340" width="37" height="37" rx="3" fill="#82bcb2" stroke="none" stroke-width="1.7"/>
+<rect x="310" y="340" width="37" height="37" rx="3" fill="#82bcb2" stroke="none" stroke-width="1.7"/>
+<rect x="350" y="340" width="37" height="37" rx="3" fill="#82bcb2" stroke="none" stroke-width="1.7"/>
+<rect x="390" y="340" width="37" height="37" rx="3" fill="#82bcb2" stroke="none" stroke-width="1.7"/>
+<text x="409" y="85" text-anchor="middle" font-size="15" fill="#102e43" font-weight="normal">生5</text>
+<text x="88" y="403" text-anchor="end" font-size="17" fill="#102e43" font-weight="normal">生成 5</text>
+<rect x="110" y="380" width="37" height="37" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<rect x="150" y="380" width="37" height="37" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<rect x="190" y="380" width="37" height="37" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<rect x="230" y="380" width="37" height="37" rx="3" fill="#82bcb2" stroke="none" stroke-width="1.7"/>
+<rect x="270" y="380" width="37" height="37" rx="3" fill="#82bcb2" stroke="none" stroke-width="1.7"/>
+<rect x="310" y="380" width="37" height="37" rx="3" fill="#82bcb2" stroke="none" stroke-width="1.7"/>
+<rect x="350" y="380" width="37" height="37" rx="3" fill="#82bcb2" stroke="none" stroke-width="1.7"/>
+<rect x="390" y="380" width="37" height="37" rx="3" fill="#82bcb2" stroke="none" stroke-width="1.7"/>
+<path d="M229 95 L229 422" fill="none" stroke="#102e43" stroke-width="1.6" stroke-dasharray="3 3"/>
+<path d="M104 219 L435 219" fill="none" stroke="#102e43" stroke-width="1.6" stroke-dasharray="3 3"/>
+<rect x="486" y="105" width="28" height="28" rx="4" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="535" y="126" text-anchor="start" font-size="19" fill="#102e43" font-weight="bold">条件内部共 6 对</text>
+<text x="535" y="156" text-anchor="start" font-size="17" fill="#405C73" font-weight="normal">1 + 2 + 3，只读自己和过去</text>
+<rect x="486" y="188" width="28" height="28" rx="4" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="535" y="209" text-anchor="start" font-size="19" fill="#102e43" font-weight="bold">条件不读生成位置</text>
+<text x="535" y="239" text-anchor="start" font-size="17" fill="#405C73" font-weight="normal">阻止候选反向改变条件</text>
+<rect x="486" y="271" width="28" height="28" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="535" y="292" text-anchor="start" font-size="19" fill="#102e43" font-weight="bold">生成读取条件，共 15 对</text>
+<text x="535" y="322" text-anchor="start" font-size="17" fill="#405C73" font-weight="normal">5 个查询各读 3 个条件位置</text>
+<rect x="486" y="354" width="28" height="28" rx="4" fill="#82bcb2" stroke="none" stroke-width="1.7"/>
+<text x="535" y="375" text-anchor="start" font-size="19" fill="#102e43" font-weight="bold">生成内部共 25 对</text>
+<text x="535" y="405" text-anchor="start" font-size="17" fill="#405C73" font-weight="normal">5 个查询各读 5 个生成位置</text>
+<text x="913" y="450" text-anchor="end" font-size="17" fill="#AF431E" font-weight="normal">去掉右上角的限制，第一行也能读到最后一个候选</text>
+</svg>

@@ -1,0 +1,4 @@
+{
+  "device": "npu:0",
+  "unscoped": "Expected all tensors to be on the same device. Expected NPU tensor, please check whether the input tensor device is correct."
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="463" viewBox="0 0 960 463" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="463" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">让两个问题同时出现在评审表上</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">首个进程，47 份保留观测</text>
+<text x="139" y="97" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">候选</text>
+<text x="441" y="97" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">整次请求中位数节省比例</text>
+<text x="808" y="97" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">改变动作的观测</text>
+<text x="52" y="152" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">显式高精度</text>
+<rect x="280.1907302872935" y="131" width="10.809269712706504" height="30" rx="2" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="305" y="152" text-anchor="start" font-size="17" fill="#225183" font-weight="normal">-0.49%</text>
+<text x="805" y="152" text-anchor="middle" font-size="18" fill="#225183" font-weight="bold">0 / 47</text>
+<text x="52" y="207" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">逐层融合</text>
+<rect x="291" y="186" width="325.207431139195" height="30" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="630.207431139195" y="207" text-anchor="start" font-size="17" fill="#AF431E" font-weight="normal">14.78%</text>
+<text x="805" y="207" text-anchor="middle" font-size="18" fill="#AF431E" font-weight="bold">29 / 47</text>
+<text x="52" y="262" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">共享掩码融合</text>
+<rect x="291" y="241" width="335.4310531414776" height="30" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="640.4310531414776" y="262" text-anchor="start" font-size="17" fill="#AF431E" font-weight="normal">15.25%</text>
+<text x="805" y="262" text-anchor="middle" font-size="18" fill="#AF431E" font-weight="bold">29 / 47</text>
+<text x="52" y="317" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">压紧有效列</text>
+<rect x="291" y="296" width="134.1377534873334" height="30" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="439.1377534873334" y="317" text-anchor="start" font-size="17" fill="#AF431E" font-weight="normal">6.10%</text>
+<text x="805" y="317" text-anchor="middle" font-size="18" fill="#AF431E" font-weight="bold">23 / 47</text>
+<text x="52" y="372" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">跟踪高精度图</text>
+<rect x="291" y="351" width="68.00017109340715" height="30" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="373.0001710934072" y="372" text-anchor="start" font-size="17" fill="#006F68" font-weight="normal">3.09%</text>
+<text x="805" y="372" text-anchor="middle" font-size="18" fill="#006F68" font-weight="bold">0 / 47</text>
+<path d="M291 115 L291 397" fill="none" stroke="#405C73" stroke-width="1.2"/>
+<text x="906" y="434" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">每个候选用自己所在进程的原路径作对照。负值意味着用时增加。</text>
+</svg>

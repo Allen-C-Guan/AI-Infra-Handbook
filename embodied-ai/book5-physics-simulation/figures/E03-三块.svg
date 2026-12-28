@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="340" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">两个接触共同推动中间的一块</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">三块等质量物体，向右为正</text>
+<rect x="173" y="112" width="201" height="110" rx="4" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="272" y="176" text-anchor="middle" font-size="22" fill="#102e43" font-weight="bold">左</text>
+<text x="272" y="256" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">v = +1</text>
+<rect x="376" y="112" width="201" height="110" rx="4" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="475" y="176" text-anchor="middle" font-size="22" fill="#102e43" font-weight="bold">中</text>
+<text x="475" y="256" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">v = 0</text>
+<rect x="579" y="112" width="201" height="110" rx="4" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="678" y="176" text-anchor="middle" font-size="22" fill="#102e43" font-weight="bold">右</text>
+<text x="678" y="256" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">v = −1</text>
+<path d="M375 94 L296 94" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M296 94 L305.7569441505721 99.07957093095631" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M296 94 L305.7569441505721 88.92042906904369" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M375 94 L454 94" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M454 94 L444.2430558494279 88.92042906904369" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M454 94 L444.2430558494279 99.07957093095631" fill="none" stroke="#AF431E" stroke-width="2"/>
+<circle cx="375" cy="94" r="5" fill="#AF431E"/>
+<path d="M578 94 L499 94" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M499 94 L508.7569441505721 99.07957093095631" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M499 94 L508.7569441505721 88.92042906904369" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M578 94 L657 94" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M657 94 L647.2430558494278 88.92042906904369" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M657 94 L647.2430558494278 99.07957093095631" fill="none" stroke="#AF431E" stroke-width="2"/>
+<circle cx="578" cy="94" r="5" fill="#AF431E"/>
+<text x="481" y="306" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">左接触让中块向右，右接触却让它向左。两个约束不能独立解完。</text>
+</svg>

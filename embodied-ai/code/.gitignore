@@ -1,0 +1,7 @@
+.cache/
+.envs/
+data/
+results/*.log
+results/trace8_*.json
+results/device_trace.json
+fixtures/control/*.mp4

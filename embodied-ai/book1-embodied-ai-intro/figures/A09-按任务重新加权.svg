@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="427" viewBox="0 0 960 427" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="427" rx="12" fill="#f6f9fa"/>
+<text x="32" y="42" text-anchor="start" font-size="23" fill="#102e43" font-weight="bold">看同一对策略，换一种任务权重</text>
+<text x="30" y="111" text-anchor="start" font-size="19" fill="#102e43" font-weight="bold">简单初态</text>
+<text x="190" y="101" text-anchor="start" font-size="17" fill="#006F68" font-weight="normal">甲</text>
+<rect x="224" y="86" width="567.0" height="17" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="804.0" y="101" text-anchor="start" font-size="17" fill="#006F68" font-weight="normal">90%</text>
+<text x="190" y="129" text-anchor="start" font-size="17" fill="#AF431E" font-weight="normal">乙</text>
+<rect x="224" y="114" width="504.0" height="17" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="741.0" y="129" text-anchor="start" font-size="17" fill="#AF431E" font-weight="normal">80%</text>
+<text x="30" y="193" text-anchor="start" font-size="19" fill="#102e43" font-weight="bold">困难初态</text>
+<text x="190" y="183" text-anchor="start" font-size="17" fill="#006F68" font-weight="normal">甲</text>
+<rect x="224" y="168" width="189.0" height="17" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="426.0" y="183" text-anchor="start" font-size="17" fill="#006F68" font-weight="normal">30%</text>
+<text x="190" y="211" text-anchor="start" font-size="17" fill="#AF431E" font-weight="normal">乙</text>
+<rect x="224" y="196" width="126.0" height="17" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="363.0" y="211" text-anchor="start" font-size="17" fill="#AF431E" font-weight="normal">20%</text>
+<path d="M26 233 L920 233" fill="none" stroke="#c4d6dc" stroke-width="2"/>
+<text x="30" y="275" text-anchor="start" font-size="19" fill="#102e43" font-weight="bold">按原样本汇总</text>
+<text x="190" y="265" text-anchor="start" font-size="17" fill="#006F68" font-weight="normal">甲</text>
+<rect x="224" y="250" width="223.335" height="17" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="460.33500000000004" y="265" text-anchor="start" font-size="17" fill="#006F68" font-weight="normal">35.45%</text>
+<text x="190" y="293" text-anchor="start" font-size="17" fill="#AF431E" font-weight="normal">乙</text>
+<rect x="224" y="278" width="469.66499999999996" height="17" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="706.665" y="293" text-anchor="start" font-size="17" fill="#AF431E" font-weight="normal">74.55%</text>
+<text x="30" y="357" text-anchor="start" font-size="19" fill="#102e43" font-weight="bold">两类等权</text>
+<text x="190" y="347" text-anchor="start" font-size="17" fill="#006F68" font-weight="normal">甲</text>
+<rect x="224" y="332" width="378.0" height="17" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="615.0" y="347" text-anchor="start" font-size="17" fill="#006F68" font-weight="normal">60%</text>
+<text x="190" y="375" text-anchor="start" font-size="17" fill="#AF431E" font-weight="normal">乙</text>
+<rect x="224" y="360" width="315.0" height="17" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="552.0" y="375" text-anchor="start" font-size="17" fill="#AF431E" font-weight="normal">50%</text>
+<text x="925" y="405" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">按原样本汇总时，甲的考题中有 100 / 110 来自困难组。</text>
+</svg>

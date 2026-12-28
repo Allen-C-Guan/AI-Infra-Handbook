@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="393" viewBox="0 0 960 393" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="393" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">旋转一对通道，改变方向而不改变长度</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">两支箭头整体转过相同角度，夹角保持不变</text>
+<path d="M83 234 L399 234" fill="none" stroke="#c4d6dc" stroke-width="2"/>
+<path d="M235 84 L235 358" fill="none" stroke="#c4d6dc" stroke-width="2"/>
+<path d="M235 234 L360.57035741757886 200.35352413667232" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M360.57035741757886 200.35352413667232 L349.83118337900055 197.97231835616412" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M360.57035741757886 200.35352413667232 L352.4605627747618 207.78529585351993" fill="none" stroke="#006F68" stroke-width="2"/>
+<text x="384.57035741757886" y="190.35352413667232" text-anchor="middle" font-size="17" fill="#006F68" font-weight="normal">查询</text>
+<path d="M235 234 L289.0 140.46925639128062" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M289.0 140.46925639128062 L279.7224904581808 146.3792324235039" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M289.0 140.46925639128062 L288.5205653912471 151.45880335446023" fill="none" stroke="#225183" stroke-width="2"/>
+<text x="313.0" y="130.46925639128062" text-anchor="middle" font-size="17" fill="#225183" font-weight="normal">键</text>
+<text x="225" y="279" text-anchor="middle" font-size="23" fill="#AF431E" font-weight="bold">45°</text>
+<text x="225" y="334" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">原来的两条向量</text>
+<path d="M568 234 L884 234" fill="none" stroke="#c4d6dc" stroke-width="2"/>
+<path d="M720 84 L720 358" fill="none" stroke="#c4d6dc" stroke-width="2"/>
+<path d="M720 234 L753.6464758633277 108.42964258242112" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M753.6464758633277 108.42964258242112 L746.2147041464801 116.53943722523816" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M753.6464758633277 108.42964258242112 L756.027681643836 119.16881662099944" fill="none" stroke="#006F68" stroke-width="2"/>
+<text x="777.6464758633277" y="98.42964258242112" text-anchor="middle" font-size="17" fill="#006F68" font-weight="normal">查询</text>
+<path d="M720 234 L666.0 140.46925639128062" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M666.0 140.46925639128062 L666.479434608753 151.45880335446023" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M666.0 140.46925639128062 L675.2775095418192 146.3792324235039" fill="none" stroke="#225183" stroke-width="2"/>
+<text x="643.0" y="130.46925639128062" text-anchor="middle" font-size="17" fill="#225183" font-weight="normal">键</text>
+<text x="710" y="279" text-anchor="middle" font-size="23" fill="#AF431E" font-weight="bold">45°</text>
+<text x="710" y="334" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">两者都转过 60°</text>
+</svg>

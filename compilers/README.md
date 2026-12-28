@@ -1,6 +1,6 @@
 # AI 编译器系列：从计算图到执行代码
 
-[← AI Infra 一本通](../README.md) · [模型系列](../models/README.md) · [推理与 vLLM 系列](../inference/README.md)
+[← AI Infra 一本通](../README.md) · [模型系列](../models/README.md) · [推理与 vLLM 系列](../inference/README.md) · [AI4S Infra 系列](../ai4s/README.md) · [具身智能系列](../embodied-ai/README.md)
 
 模型表达了要做什么计算，编译器决定这些计算如何被转换、优化与执行。本系列以 PyTorch 编译栈为主线，连接算子语义、图优化、代码生成与推理系统中的编译集成。
 

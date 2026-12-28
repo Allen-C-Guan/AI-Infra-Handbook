@@ -1,0 +1,141 @@
+{
+ "member": 1,
+ "seed": 702,
+ "steps": 92,
+ "success": true,
+ "blocks": [
+  {
+   "j": 0,
+   "m": 8,
+   "pred_s": 0.05303051043301821,
+   "env_s": 0.7666683900170028,
+   "same_tokens": true,
+   "same_image": true,
+   "same_state": true,
+   "same_cmd": true,
+   "same_feedback": true
+  },
+  {
+   "j": 1,
+   "m": 8,
+   "pred_s": 0.05208786018192768,
+   "env_s": 0.7789500998333097,
+   "same_tokens": true,
+   "same_image": true,
+   "same_state": true,
+   "same_cmd": true,
+   "same_feedback": true
+  },
+  {
+   "j": 2,
+   "m": 8,
+   "pred_s": 0.05219668010249734,
+   "env_s": 0.791598180308938,
+   "same_tokens": true,
+   "same_image": true,
+   "same_state": true,
+   "same_cmd": true,
+   "same_feedback": true
+  },
+  {
+   "j": 3,
+   "m": 8,
+   "pred_s": 0.052041309885680676,
+   "env_s": 0.7986256200820208,
+   "same_tokens": true,
+   "same_image": true,
+   "same_state": true,
+   "same_cmd": true,
+   "same_feedback": true
+  },
+  {
+   "j": 4,
+   "m": 8,
+   "pred_s": 0.05215719994157553,
+   "env_s": 0.8081656503491104,
+   "same_tokens": true,
+   "same_image": true,
+   "same_state": true,
+   "same_cmd": true,
+   "same_feedback": true
+  },
+  {
+   "j": 5,
+   "m": 8,
+   "pred_s": 0.051784589886665344,
+   "env_s": 0.831545109860599,
+   "same_tokens": true,
+   "same_image": true,
+   "same_state": true,
+   "same_cmd": true,
+   "same_feedback": true
+  },
+  {
+   "j": 6,
+   "m": 8,
+   "pred_s": 0.051908629946410656,
+   "env_s": 0.8282441599294543,
+   "same_tokens": true,
+   "same_image": true,
+   "same_state": true,
+   "same_cmd": true,
+   "same_feedback": true
+  },
+  {
+   "j": 7,
+   "m": 8,
+   "pred_s": 0.052272760309278965,
+   "env_s": 0.832263879943639,
+   "same_tokens": true,
+   "same_image": true,
+   "same_state": true,
+   "same_cmd": true,
+   "same_feedback": true
+  },
+  {
+   "j": 8,
+   "m": 8,
+   "pred_s": 0.05213194992393255,
+   "env_s": 0.8337277700193226,
+   "same_tokens": true,
+   "same_image": true,
+   "same_state": true,
+   "same_cmd": true,
+   "same_feedback": true
+  },
+  {
+   "j": 9,
+   "m": 8,
+   "pred_s": 0.05179067002609372,
+   "env_s": 0.8409072100184858,
+   "same_tokens": true,
+   "same_image": true,
+   "same_state": true,
+   "same_cmd": true,
+   "same_feedback": true
+  },
+  {
+   "j": 10,
+   "m": 8,
+   "pred_s": 0.05190458009019494,
+   "env_s": 0.8482137299142778,
+   "same_tokens": true,
+   "same_image": true,
+   "same_state": true,
+   "same_cmd": true,
+   "same_feedback": true
+  },
+  {
+   "j": 11,
+   "m": 4,
+   "pred_s": 0.05196257960051298,
+   "env_s": 0.09001208981499076,
+   "same_tokens": true,
+   "same_image": true,
+   "same_state": true,
+   "same_cmd": true,
+   "same_feedback": true
+  }
+ ],
+ "measured_s": 9.67419121041894
+}

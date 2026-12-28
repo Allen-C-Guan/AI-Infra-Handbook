@@ -1,0 +1,138 @@
+{
+  "episodes": {
+    "steps": [
+      92,
+      92,
+      91,
+      92,
+      93,
+      91,
+      91,
+      87
+    ],
+    "m_final": [
+      4,
+      4,
+      3,
+      4,
+      5,
+      3,
+      3,
+      7
+    ],
+    "success": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "executed": 729,
+    "planned": 760,
+    "block_count": 95,
+    "unique_initial_tokens": 8,
+    "calls_total": 5.475867060944438,
+    "env_total": 430.57937938254327,
+    "calls_p50": 0.05269471975043416,
+    "window_total": 436.14230800047517
+  },
+  "component": {
+    "sequence": [
+      [
+        "P",
+        0,
+        2,
+        2
+      ],
+      [
+        "E",
+        1,
+        0,
+        4
+      ],
+      [
+        "E",
+        0,
+        0,
+        4
+      ],
+      [
+        "P",
+        1,
+        0,
+        4
+      ],
+      [
+        "P",
+        0,
+        0,
+        2
+      ]
+    ],
+    "arrival": [
+      [
+        4,
+        1,
+        [
+          10,
+          11,
+          12,
+          13
+        ]
+      ],
+      [
+        5,
+        0,
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ]
+    ],
+    "issues": {
+      "no_initial": "Chunk zero is missing its initial state: TrajectoryKey(step_id=7, epoch_id=1, env_rank=0, stage_id=0, chunk_id=0).",
+      "overlap": "Non-contiguous trajectory fragments: [0, 1]."
+    },
+    "correct": [
+      [
+        0.0,
+        10.0
+      ],
+      [
+        1.0,
+        11.0
+      ],
+      [
+        2.0,
+        12.0
+      ],
+      [
+        3.0,
+        13.0
+      ]
+    ],
+    "wrong": [
+      [
+        0.0,
+        1.0
+      ],
+      [
+        10.0,
+        11.0
+      ],
+      [
+        2.0,
+        3.0
+      ],
+      [
+        12.0,
+        13.0
+      ]
+    ]
+  }
+}

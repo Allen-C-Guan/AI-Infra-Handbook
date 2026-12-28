@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="394" viewBox="0 0 960 394" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="394" rx="12" fill="#f6f9fa"/>
+<text x="35" y="38" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">同一个空间点，三种像素坐标</text>
+<text x="925" y="38" text-anchor="end" font-size="18" fill="#405C73" font-weight="normal">沿水平方向读数   /   像素</text>
+<text x="35" y="104" text-anchor="start" font-size="21" fill="#102e43" font-weight="bold">原图</text>
+<rect x="223.0" y="82" width="650.24" height="32" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<path d="M549.39 82 L549.39 114" fill="none" stroke="#225183" stroke-width="3"/>
+<circle cx="549.39" cy="98" r="5" fill="#225183"/>
+<text x="549.39" y="142" text-anchor="middle" font-size="18" fill="#225183" font-weight="bold">主点 128</text>
+<path d="M600.19 82 L600.19 114" fill="none" stroke="#006F68" stroke-width="3"/>
+<circle cx="600.19" cy="98" r="5" fill="#006F68"/>
+<text x="600.19" y="72" text-anchor="middle" font-size="18" fill="#006F68" font-weight="bold">物点 148</text>
+<text x="215.0" y="104" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">0</text>
+<text x="881.24" y="104" text-anchor="start" font-size="16" fill="#405C73" font-weight="normal">255</text>
+<text x="35" y="200" text-anchor="start" font-size="21" fill="#102e43" font-weight="bold">左裁 32 列</text>
+<rect x="304.28" y="178" width="568.96" height="32" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="223" y="178" width="78" height="32" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="262" y="200" text-anchor="middle" font-size="17" fill="#AF431E" font-weight="normal">裁去</text>
+<path d="M549.39 178 L549.39 210" fill="none" stroke="#225183" stroke-width="3"/>
+<circle cx="549.39" cy="194" r="5" fill="#225183"/>
+<text x="549.39" y="238" text-anchor="middle" font-size="18" fill="#225183" font-weight="bold">主点 96</text>
+<path d="M600.19 178 L600.19 210" fill="none" stroke="#006F68" stroke-width="3"/>
+<circle cx="600.19" cy="194" r="5" fill="#006F68"/>
+<text x="600.19" y="168" text-anchor="middle" font-size="18" fill="#006F68" font-weight="bold">物点 116</text>
+<text x="296.28" y="200" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">0</text>
+<text x="881.24" y="200" text-anchor="start" font-size="16" fill="#405C73" font-weight="normal">223</text>
+<text x="35" y="296" text-anchor="start" font-size="21" fill="#102e43" font-weight="bold">再缩到一半</text>
+<rect x="223.0" y="274" width="284.48" height="32" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<path d="M345.555 274 L345.555 306" fill="none" stroke="#225183" stroke-width="3"/>
+<circle cx="345.555" cy="290" r="5" fill="#225183"/>
+<text x="345.555" y="334" text-anchor="middle" font-size="18" fill="#225183" font-weight="bold">主点 47.75</text>
+<path d="M370.95500000000004 274 L370.95500000000004 306" fill="none" stroke="#006F68" stroke-width="3"/>
+<circle cx="370.95500000000004" cy="290" r="5" fill="#006F68"/>
+<text x="370.95500000000004" y="264" text-anchor="middle" font-size="18" fill="#006F68" font-weight="bold">物点 57.75</text>
+<text x="215.0" y="296" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">0</text>
+<text x="515.48" y="296" text-anchor="start" font-size="16" fill="#405C73" font-weight="normal">111</text>
+<text x="925" y="370" text-anchor="end" font-size="20" fill="#006F68" font-weight="bold">方向比例保持为 20 / 200 = 10 / 100</text>
+</svg>

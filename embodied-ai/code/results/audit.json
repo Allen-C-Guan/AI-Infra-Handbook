@@ -1,0 +1,100 @@
+{
+  "paired": 2053,
+  "episodes": [
+    1283,
+    1298
+  ],
+  "tasks": [
+    30,
+    31,
+    32,
+    36,
+    37,
+    38,
+    39
+  ],
+  "video_start": 500,
+  "video_end": 2552,
+  "cameras": [
+    {
+      "source": {
+        "frames": 6142,
+        "bytes": 21245698,
+        "timebase": "1/10240",
+        "keys": 3071,
+        "spacing": [
+          2
+        ],
+        "codec": "libdav1d"
+      },
+      "png_bytes": 129609015,
+      "png512": 32692525,
+      "mae": 1.6537496932703752,
+      "worst_mae": 2.4096171855926514,
+      "psnr": 39.64897673704863,
+      "prev_mae": 3.748771700838002,
+      "g2": {
+        "frames": 512,
+        "bytes": 1949306,
+        "timebase": "1/10240",
+        "keys": 256,
+        "spacing": [
+          2
+        ],
+        "codec": "libdav1d",
+        "mae": 1.6958425045013428
+      },
+      "g16": {
+        "frames": 512,
+        "bytes": 652137,
+        "timebase": "1/10240",
+        "keys": 32,
+        "spacing": [
+          16
+        ],
+        "codec": "libdav1d",
+        "mae": 1.6220993995666504
+      }
+    },
+    {
+      "source": {
+        "frames": 6142,
+        "bytes": 22160503,
+        "timebase": "1/10240",
+        "keys": 3071,
+        "spacing": [
+          2
+        ],
+        "codec": "libdav1d"
+      },
+      "png_bytes": 125304426,
+      "png512": 31893001,
+      "mae": 1.949089992586369,
+      "worst_mae": 3.4734699726104736,
+      "psnr": 37.73958234990387,
+      "prev_mae": 7.908336325199743,
+      "g2": {
+        "frames": 512,
+        "bytes": 1969042,
+        "timebase": "1/10240",
+        "keys": 256,
+        "spacing": [
+          2
+        ],
+        "codec": "libdav1d",
+        "mae": 1.9903404712677002
+      },
+      "g16": {
+        "frames": 512,
+        "bytes": 946790,
+        "timebase": "1/10240",
+        "keys": 32,
+        "spacing": [
+          16
+        ],
+        "codec": "libdav1d",
+        "mae": 2.254572868347168
+      }
+    }
+  ]
+}

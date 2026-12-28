@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="393" viewBox="0 0 960 393" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="393" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">固定半径搜索只检查相邻格</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">二维截面    ·    格边长等于半径</text>
+<rect x="60" y="79" width="54" height="54" rx="2" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="60" y="135" width="54" height="54" rx="2" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="60" y="191" width="54" height="54" rx="2" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="60" y="247" width="54" height="54" rx="2" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="60" y="303" width="54" height="54" rx="2" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="116" y="79" width="54" height="54" rx="2" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="116" y="135" width="54" height="54" rx="2" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<rect x="116" y="191" width="54" height="54" rx="2" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<rect x="116" y="247" width="54" height="54" rx="2" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<rect x="116" y="303" width="54" height="54" rx="2" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="172" y="79" width="54" height="54" rx="2" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="172" y="135" width="54" height="54" rx="2" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<rect x="172" y="191" width="54" height="54" rx="2" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<rect x="172" y="247" width="54" height="54" rx="2" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<rect x="172" y="303" width="54" height="54" rx="2" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="228" y="79" width="54" height="54" rx="2" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="228" y="135" width="54" height="54" rx="2" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<rect x="228" y="191" width="54" height="54" rx="2" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<rect x="228" y="247" width="54" height="54" rx="2" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<rect x="228" y="303" width="54" height="54" rx="2" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="284" y="79" width="54" height="54" rx="2" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="284" y="135" width="54" height="54" rx="2" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="284" y="191" width="54" height="54" rx="2" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="284" y="247" width="54" height="54" rx="2" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="284" y="303" width="54" height="54" rx="2" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="340" y="79" width="54" height="54" rx="2" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="340" y="135" width="54" height="54" rx="2" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="340" y="191" width="54" height="54" rx="2" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="340" y="247" width="54" height="54" rx="2" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="340" y="303" width="54" height="54" rx="2" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="396" y="79" width="54" height="54" rx="2" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="396" y="135" width="54" height="54" rx="2" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="396" y="191" width="54" height="54" rx="2" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="396" y="247" width="54" height="54" rx="2" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="396" y="303" width="54" height="54" rx="2" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<circle cx="219" cy="199" r="56" fill="none" stroke="#006F68" stroke-width="2"/>
+<circle cx="219" cy="199" r="6" fill="#AF431E"/>
+<circle cx="207" cy="214" r="5" fill="#225183"/>
+<circle cx="259" cy="217" r="5" fill="#225183"/>
+<circle cx="165" cy="154" r="5" fill="#405C73"/>
+<circle cx="123" cy="153" r="5" fill="#405C73"/>
+<circle cx="276" cy="246" r="5" fill="#405C73"/>
+<circle cx="200" cy="186" r="5" fill="#225183"/>
+<circle cx="362" cy="310" r="5" fill="#405C73"/>
+<circle cx="320" cy="290" r="5" fill="#405C73"/>
+<circle cx="520" cy="132" r="5" fill="#AF431E"/>
+<text x="544" y="138" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">查询位于中间格，但不一定在格心</text>
+<circle cx="520" cy="184" r="5" fill="#225183"/>
+<text x="544" y="190" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">圆内两侧的蓝点都是邻居</text>
+<circle cx="520" cy="236" r="5" fill="#006F68"/>
+<text x="544" y="242" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">绿色九格构成保守的候选范围</text>
+<circle cx="520" cy="288" r="5" fill="#405C73"/>
+<text x="544" y="294" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">绿色格内的灰点仍要按距离排除</text>
+</svg>

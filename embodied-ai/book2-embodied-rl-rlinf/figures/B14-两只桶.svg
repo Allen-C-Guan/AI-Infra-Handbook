@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="434" viewBox="0 0 960 434" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="434" rx="12" fill="#f6f9fa"/>
+<text x="31" y="43" text-anchor="start" font-size="23" fill="#102e43" font-weight="bold">先接收第一个桶，故意让第二个桶迟到</text>
+<text x="295" y="94" text-anchor="middle" font-size="19" fill="#405C73" font-weight="normal">开始</text>
+<text x="535" y="94" text-anchor="middle" font-size="19" fill="#405C73" font-weight="normal">只收到第一桶</text>
+<text x="775" y="94" text-anchor="middle" font-size="19" fill="#405C73" font-weight="normal">两桶齐备</text>
+<text x="32" y="180" text-anchor="start" font-size="19" fill="#102e43" font-weight="bold">收到即写入</text>
+<rect x="216" y="128" width="76" height="57" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="254" y="165" text-anchor="middle" font-size="22" fill="#225183" font-weight="bold">I</text>
+<rect x="297" y="128" width="76" height="57" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="335" y="165" text-anchor="middle" font-size="22" fill="#225183" font-weight="bold">I</text>
+<text x="295" y="213" text-anchor="middle" font-size="19" fill="#102e43" font-weight="normal">首分量 = 1</text>
+<path d="M381 157 L444 157" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M444 157 L434.2430558494279 151.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M444 157 L434.2430558494279 162.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="456" y="128" width="76" height="57" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="494" y="165" text-anchor="middle" font-size="22" fill="#006F68" font-weight="bold">2I</text>
+<rect x="537" y="128" width="76" height="57" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="575" y="165" text-anchor="middle" font-size="22" fill="#225183" font-weight="bold">I</text>
+<text x="535" y="213" text-anchor="middle" font-size="19" fill="#AF431E" font-weight="normal">首分量 = 2</text>
+<path d="M621 157 L684 157" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M684 157 L674.2430558494278 151.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M684 157 L674.2430558494278 162.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="696" y="128" width="76" height="57" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="734" y="165" text-anchor="middle" font-size="22" fill="#006F68" font-weight="bold">2I</text>
+<rect x="777" y="128" width="76" height="57" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="815" y="165" text-anchor="middle" font-size="22" fill="#006F68" font-weight="bold">2I</text>
+<text x="775" y="213" text-anchor="middle" font-size="19" fill="#102e43" font-weight="normal">首分量 = 4</text>
+<text x="32" y="321" text-anchor="start" font-size="19" fill="#102e43" font-weight="bold">先暂存后加载</text>
+<rect x="216" y="269" width="76" height="57" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="254" y="306" text-anchor="middle" font-size="22" fill="#225183" font-weight="bold">I</text>
+<rect x="297" y="269" width="76" height="57" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="335" y="306" text-anchor="middle" font-size="22" fill="#225183" font-weight="bold">I</text>
+<text x="295" y="354" text-anchor="middle" font-size="19" fill="#102e43" font-weight="normal">首分量 = 1</text>
+<path d="M381 298 L444 298" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M444 298 L434.2430558494279 292.9204290690437" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M444 298 L434.2430558494279 303.0795709309563" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="456" y="269" width="76" height="57" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="494" y="306" text-anchor="middle" font-size="22" fill="#225183" font-weight="bold">I</text>
+<rect x="537" y="269" width="76" height="57" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="575" y="306" text-anchor="middle" font-size="22" fill="#225183" font-weight="bold">I</text>
+<text x="535" y="354" text-anchor="middle" font-size="19" fill="#102e43" font-weight="normal">首分量 = 1</text>
+<path d="M621 298 L684 298" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M684 298 L674.2430558494278 292.9204290690437" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M684 298 L674.2430558494278 303.0795709309563" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="696" y="269" width="76" height="57" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="734" y="306" text-anchor="middle" font-size="22" fill="#006F68" font-weight="bold">2I</text>
+<rect x="777" y="269" width="76" height="57" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="815" y="306" text-anchor="middle" font-size="22" fill="#006F68" font-weight="bold">2I</text>
+<text x="775" y="354" text-anchor="middle" font-size="19" fill="#102e43" font-weight="normal">首分量 = 4</text>
+<text x="33" y="409" text-anchor="start" font-size="17" fill="#405C73" font-weight="normal">固定探针输入为全 1。两层各占一个桶，旧参数均为单位矩阵，新参数均为其两倍。</text>
+</svg>

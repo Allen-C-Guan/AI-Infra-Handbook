@@ -1,0 +1,41 @@
+{
+  "member": 0,
+  "mode": "block",
+  "blocks": [
+    {
+      "j": 0,
+      "env_s": 0.14126595994457603,
+      "max_pixel_diff": 0,
+      "mae": 0.0,
+      "state_error": 0.0,
+      "eef_error": 0.0,
+      "events_equal": true,
+      "m": 8
+    },
+    {
+      "j": 1,
+      "env_s": 0.45815789978951216,
+      "max_pixel_diff": 249,
+      "mae": 118.36612955729167,
+      "state_error": 0.0,
+      "eef_error": 0.0,
+      "events_equal": true,
+      "m": 8
+    },
+    {
+      "j": 2,
+      "env_s": 0.46649023005738854,
+      "max_pixel_diff": 197,
+      "mae": 2.3006184895833335,
+      "state_error": 0.0,
+      "eef_error": 0.0,
+      "events_equal": true,
+      "m": 8
+    }
+  ],
+  "seconds": 1.0659140897914767,
+  "draws": null,
+  "skips": null,
+  "pixel": 249,
+  "state": 0.0
+}

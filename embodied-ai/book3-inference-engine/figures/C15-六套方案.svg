@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="483" viewBox="0 0 960 483" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="483" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">可以把两类任务都做完的方案里，谁占用得更久</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">每项覆盖 95 个决定和 36 份后台工作</text>
+<text x="154" y="94" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">选择</text>
+<text x="359" y="94" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">预留时间  /  设备秒</text>
+<text x="740" y="94" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">动作按时</text>
+<text x="865" y="94" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">后台按时</text>
+<text x="43" y="142" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">单卡普通</text>
+<rect x="209" y="121" width="384.81919200000004" height="30" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="606.819192" y="142" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">21.38</text>
+<text x="738" y="142" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">1</text>
+<text x="863" y="142" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">0</text>
+<text x="43" y="193" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">单卡单条图</text>
+<rect x="209" y="172" width="191.611692" height="30" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="413.611692" y="193" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">10.65</text>
+<text x="738" y="193" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">90</text>
+<text x="863" y="193" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">36</text>
+<text x="43" y="244" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">允许双条</text>
+<rect x="209" y="223" width="193.58524799999998" height="30" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="415.585248" y="244" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">10.75</text>
+<text x="738" y="244" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">91</text>
+<text x="863" y="244" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">36</text>
+<text x="43" y="295" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">双条与让出</text>
+<rect x="209" y="274" width="189.23765400000002" height="30" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="411.237654" y="295" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">10.51</text>
+<text x="738" y="295" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">91</text>
+<text x="863" y="295" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">36</text>
+<text x="43" y="346" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">两卡独立服务</text>
+<rect x="209" y="325" width="374.12280000000004" height="30" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="596.1228000000001" y="346" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">20.78</text>
+<text x="738" y="346" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">91</text>
+<text x="863" y="346" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">36</text>
+<text x="43" y="397" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">两卡各自接单</text>
+<rect x="209" y="376" width="365.511276" height="30" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="587.511276" y="397" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">20.31</text>
+<text x="738" y="397" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">95</text>
+<text x="863" y="397" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">36</text>
+<text x="915" y="450" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">排程推演。预留成本按设备数量乘从起点到全部交齐的墙钟。</text>
+</svg>

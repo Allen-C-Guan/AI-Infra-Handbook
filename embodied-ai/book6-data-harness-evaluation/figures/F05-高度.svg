@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="423" viewBox="0 0 960 423" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="423" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">同样的动作，两种墙高，预测器看不到这处变化</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">第 17 组，早释放，横轴为控制步</text>
+<path d="M102.0 92 L102.0 335" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="102.0" y="361" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">0</text>
+<path d="M231.5 92 L231.5 335" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="231.5" y="361" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">10</text>
+<path d="M361.0 92 L361.0 335" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="361.0" y="361" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">20</text>
+<path d="M490.5 92 L490.5 335" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="490.5" y="361" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">30</text>
+<path d="M620.0 92 L620.0 335" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="620.0" y="361" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">40</text>
+<path d="M749.5 92 L749.5 335" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="749.5" y="361" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">50</text>
+<path d="M879.0 92 L879.0 335" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="879.0" y="361" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">60</text>
+<text x="82" y="340" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">0</text>
+<path d="M102 335 L888 335" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="82" y="269.0" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">50</text>
+<path d="M102 264.0 L888 264.0" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="82" y="198.0" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">100</text>
+<path d="M102 193.0 L888 193.0" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="82" y="127.0" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">150</text>
+<path d="M102 122.0 L888 122.0" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="66" y="88" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">毫米</text>
+<path d="M102.0 136.2 L114.95 135.69542690990463" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M114.95 135.69542690990463 L127.9 134.94567508294088" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M127.9 134.94567508294088 L140.85 134.11413409026912" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M140.85 134.11413409026912 L153.8 133.26403755815403" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M153.8 133.26403755815403 L166.75 132.42109185115535" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M166.75 132.42109185115535 L179.7 131.59769285267973" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M179.7 131.59769285267973 L192.64999999999998 130.8014492479276" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M192.64999999999998 130.8014492479276 L205.6 130.03816081553992" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M205.6 130.03816081553992 L218.55 129.31284677146118" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M218.55 129.31284677146118 L231.5 128.6300891156078" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M231.5 128.6300891156078 L244.45 127.99413603737642" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M244.45 127.99413603737642 L257.4 127.40892203308016" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M257.4 127.40892203308016 L270.35 126.87805993738127" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M270.35 126.87805993738127 L283.29999999999995 126.40482437849809" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M283.29999999999995 126.40482437849809 L296.25 125.99213360436451" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M296.25 125.99213360436451 L309.2 125.64253219954313" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M309.2 125.64253219954313 L322.15 126.2252563392255" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M322.15 126.2252563392255 L335.1 128.20100047890784" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M335.1 128.20100047890784 L348.04999999999995 131.56976461859017" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M348.04999999999995 131.56976461859017 L361.0 136.33154875827256" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M361.0 136.33154875827256 L373.95 142.48635289795493" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M373.95 142.48635289795493 L386.9 150.0341770376373" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M386.9 150.0341770376373 L399.84999999999997 158.97502117731966" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M399.84999999999997 158.97502117731966 L412.79999999999995 169.308885317002" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M412.79999999999995 169.308885317002 L425.75 181.03576945668436" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M425.75 181.03576945668436 L438.7 194.1556735963667" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M438.7 194.1556735963667 L451.65 208.66859773604907" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M451.65 208.66859773604907 L464.59999999999997 224.57454187573143" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M464.59999999999997 224.57454187573143 L477.54999999999995 239.31854398256388" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M477.54999999999995 239.31854398256388 L490.5 247.5587822804237" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M490.5 247.5587822804237 L503.45 253.38373144846798" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M503.45 253.38373144846798 L516.4 259.11118315319214" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M516.4 259.11118315319214 L529.3499999999999 265.9809140519226" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M529.3499999999999 265.9809140519226 L542.3 274.24366495065306" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M542.3 274.24366495065306 L555.25 283.8994358493835" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M555.25 283.8994358493835 L568.2 294.35651162688555" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M568.2 294.35651162688555 L581.15 297.8012123397459" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M581.15 297.8012123397459 L594.0999999999999 297.4960548945944" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M594.0999999999999 297.4960548945944 L607.05 297.0270829824727" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M607.05 297.0270829824727 L620.0 297.7398751251616" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M620.0 297.7398751251616 L632.9499999999999 299.84531544562185" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M632.9499999999999 299.84531544562185 L645.9 303.33138349653274" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M645.9 303.33138349653274 L658.85 307.388859391364" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M658.85 307.388859391364 L671.8 308.19143362998534" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M671.8 308.19143362998534 L684.75 307.5457106827736" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M684.75 307.5457106827736 L697.6999999999999 306.7797762025761" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M697.6999999999999 306.7797762025761 L710.65 306.44909313890963" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M710.65 306.44909313890963 L723.5999999999999 306.7696454179711" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M723.5999999999999 306.7696454179711 L736.55 307.71115552031574" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M736.55 307.71115552031574 L749.5 308.03048835299063" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M749.5 308.03048835299063 L762.4499999999999 307.90545043202246" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M762.4499999999999 307.90545043202246 L775.4 307.66709293646886" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M775.4 307.66709293646886 L788.3499999999999 307.4361892855589" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M788.3499999999999 307.4361892855589 L801.3 307.24870380473044" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M801.3 307.24870380473044 L814.25 307.10855936312055" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M814.25 307.10855936312055 L827.1999999999999 307.00926807617424" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M827.1999999999999 307.00926807617424 L840.15 306.9413938361625" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M840.15 306.9413938361625 L853.0999999999999 306.89577859989504" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M853.0999999999999 306.89577859989504 L866.05 306.86526646200866" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<path d="M866.05 306.86526646200866 L879.0 306.8448309860788" fill="none" stroke="#006F68" stroke-width="2.8"/>
+<circle cx="232" cy="77" r="5" fill="#006F68"/>
+<text x="246" y="83" text-anchor="start" font-size="16" fill="#006F68" font-weight="normal">低墙，物理执行</text>
+<path d="M102.0 136.2 L114.95 135.69542690990463" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M114.95 135.69542690990463 L127.9 134.94567508294088" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M127.9 134.94567508294088 L140.85 134.11413409026912" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M140.85 134.11413409026912 L153.8 133.26403755815403" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M153.8 133.26403755815403 L166.75 132.42109185115535" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M166.75 132.42109185115535 L179.7 131.59769285267973" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M179.7 131.59769285267973 L192.64999999999998 130.8014492479276" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M192.64999999999998 130.8014492479276 L205.6 130.03816081553992" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M205.6 130.03816081553992 L218.55 129.31284677146118" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M218.55 129.31284677146118 L231.5 128.6300891156078" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M231.5 128.6300891156078 L244.45 127.99413603737642" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M244.45 127.99413603737642 L257.4 127.40892203308016" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M257.4 127.40892203308016 L270.35 126.87805993738127" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M270.35 126.87805993738127 L283.29999999999995 126.40482437849809" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M283.29999999999995 126.40482437849809 L296.25 125.99213360436451" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M296.25 125.99213360436451 L309.2 125.64253219954313" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M309.2 125.64253219954313 L322.15 126.2252563392255" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M322.15 126.2252563392255 L335.1 126.98214333385692" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M335.1 126.98214333385692 L348.04999999999995 127.47044898987264" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M348.04999999999995 127.47044898987264 L361.0 127.98292798839168" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M361.0 127.98292798839168 L373.95 128.86985544774035" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M373.95 128.86985544774035 L386.9 130.48451827795776" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M386.9 130.48451827795776 L399.84999999999997 133.00805470006773" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M399.84999999999997 133.00805470006773 L412.79999999999995 136.63480793291455" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M412.79999999999995 136.63480793291455 L425.75 141.64136635357593" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M425.75 141.64136635357593 L438.7 148.0409447742373" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M438.7 148.0409447742373 L451.65 155.8335431948987" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M451.65 155.8335431948987 L464.59999999999997 165.01916161556008" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M464.59999999999997 165.01916161556008 L477.54999999999995 175.59780003622149" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M477.54999999999995 175.59780003622149 L490.5 187.56945845688284" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M490.5 187.56945845688284 L503.45 200.9341368775442" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M503.45 200.9341368775442 L516.4 215.6918352982056" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M516.4 215.6918352982056 L529.3499999999999 231.84255371886695" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M529.3499999999999 231.84255371886695 L542.3 249.38629213952834" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M542.3 249.38629213952834 L555.25 268.3230505601897" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M555.25 268.3230505601897 L568.2 288.6528289808511" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M568.2 288.6528289808511 L581.15 302.9327079926112" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M581.15 302.9327079926112 L594.0999999999999 307.0776798745919" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M594.0999999999999 307.0776798745919 L607.05 308.1402820461861" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M607.05 308.1402820461861 L620.0 309.17379898675983" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M620.0 309.17379898675983 L632.9499999999999 310.20339137190996" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M632.9499999999999 310.20339137190996 L645.9 309.2643623172764" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M645.9 309.2643623172764 L658.85 307.7888779888243" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M658.85 307.7888779888243 L671.8 306.5312661002557" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M671.8 306.5312661002557 L684.75 305.80156878164854" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M684.75 305.80156878164854 L697.6999999999999 305.7147182321719" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M697.6999999999999 305.7147182321719 L710.65 306.32041406827034" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M710.65 306.32041406827034 L723.5999999999999 307.40506328559945" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M723.5999999999999 307.40506328559945 L736.55 307.73033987520284" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M736.55 307.73033987520284 L749.5 307.6624963710941" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M749.5 307.6624963710941 L762.4499999999999 307.4846519563717" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M762.4499999999999 307.4846519563717 L775.4 307.30467570953914" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M775.4 307.30467570953914 L788.3499999999999 307.1568164772257" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M788.3499999999999 307.1568164772257 L801.3 307.0464633588865" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M801.3 307.0464633588865 L814.25 306.9685047285443" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M814.25 306.9685047285443 L827.1999999999999 306.9149761897156" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M827.1999999999999 306.9149761897156 L840.15 306.8786558935649" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M840.15 306.8786558935649 L853.0999999999999 306.854096974167" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M853.0999999999999 306.854096974167 L866.05 306.83747998696276" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<path d="M866.05 306.83747998696276 L879.0 306.8262089943595" fill="none" stroke="#AF431E" stroke-width="2.8"/>
+<circle cx="449" cy="77" r="5" fill="#AF431E"/>
+<text x="463" y="83" text-anchor="start" font-size="16" fill="#AF431E" font-weight="normal">高墙，物理执行</text>
+<path d="M102.0 136.2 L114.95 135.69542690990463" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M114.95 135.69542690990463 L127.9 134.94567508294088" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M127.9 134.94567508294088 L140.85 134.11413409026912" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M140.85 134.11413409026912 L153.8 133.26403755815397" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M153.8 133.26403755815397 L166.75 132.42109185115532" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M166.75 132.42109185115532 L179.7 131.59769285267973" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M179.7 131.59769285267973 L192.64999999999998 130.80144924792756" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M192.64999999999998 130.80144924792756 L205.6 130.0381608155399" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M205.6 130.0381608155399 L218.55 129.31284677146118" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M218.55 129.31284677146118 L231.5 128.63008911560775" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M231.5 128.63008911560775 L244.45 127.99413603737636" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M244.45 127.99413603737636 L257.4 127.4089220330801" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M257.4 127.4089220330801 L270.35 126.87805993738127" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M270.35 126.87805993738127 L283.29999999999995 126.40482437849806" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M283.29999999999995 126.40482437849806 L296.25 125.99213360436451" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M296.25 125.99213360436451 L309.2 125.64253219954313" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M309.2 125.64253219954313 L322.15 125.92340075710817" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M322.15 125.92340075710817 L335.1 127.28278219298906" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M335.1 127.28278219298906 L348.04999999999995 129.73392059156257" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M348.04999999999995 129.73392059156257 L361.0 133.25599785043954" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M361.0 133.25599785043954 L373.95 137.7988665842785" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M373.95 137.7988665842785 L386.9 143.28812615264206" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M386.9 143.28812615264206 L399.84999999999997 149.63034752794172" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M399.84999999999997 149.63034752794172 L412.79999999999995 156.71827017191185" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M412.79999999999995 156.71827017191185 L425.75 164.43581503746663" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M425.75 164.43581503746663 L438.7 172.6627812054035" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M438.7 172.6627812054035 L451.65 181.2791184956558" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M451.65 181.2791184956558 L464.59999999999997 190.16869372528635" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M464.59999999999997 190.16869372528635 L477.54999999999995 199.22249327669377" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M477.54999999999995 199.22249327669377 L490.5 208.341228553591" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M490.5 208.341228553591 L503.45 217.43733312110885" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M503.45 217.43733312110885 L516.4 226.43636035526808" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M516.4 226.43636035526808 L529.3499999999999 235.27780789604608" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M529.3499999999999 235.27780789604608 L542.3 243.9154098591015" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M542.3 243.9154098591015 L555.25 252.31694948113855" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M555.25 252.31694948113855 L568.2 260.4636536264486" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M568.2 260.4636536264486 L581.15 268.3492364358606" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M581.15 268.3492364358606 L594.0999999999999 275.97866250460254" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M594.0999999999999 275.97866250460254 L607.05 283.3667005507332" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M607.05 283.3667005507332 L620.0 290.53633685248917" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M620.0 290.53633685248917 L632.9499999999999 297.37740291888736" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M632.9499999999999 297.37740291888736 L645.9 303.71481184793055" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M645.9 303.71481184793055 L658.85 309.4216523585337" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M658.85 309.4216523585337 L671.8 314.41612086818185" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M671.8 314.41612086818185 L684.75 318.6575717833653" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M684.75 318.6575717833653 L697.6999999999999 322.14189136762275" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M697.6999999999999 322.14189136762275 L710.65 324.8963999193978" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M710.65 324.8963999193978 L723.5999999999999 326.974479878691" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M723.5999999999999 326.974479878691 L736.55 328.45011487475966" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M736.55 328.45011487475966 L749.5 329.41250766813675" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M749.5 329.41250766813675 L762.4499999999999 329.8872418269272" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M762.4499999999999 329.8872418269272 L775.4 329.886173697334" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M775.4 329.886173697334 L788.3499999999999 329.437230672997" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M788.3499999999999 329.437230672997 L801.3 328.58140300038787" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M801.3 328.58140300038787 L814.25 327.36970957763276" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M814.25 327.36970957763276 L827.1999999999999 325.8602309242613" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M827.1999999999999 325.8602309242613 L840.15 324.1152901471084" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M840.15 324.1152901471084 L853.0999999999999 322.1988492455448" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M853.0999999999999 322.1988492455448 L866.05 320.17417403900015" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<path d="M866.05 320.17417403900015 L879.0 318.10180686708253" fill="none" stroke="#225183" stroke-width="2.8" stroke-dasharray="6 4"/>
+<circle cx="666" cy="77" r="5" fill="#225183"/>
+<text x="680" y="83" text-anchor="start" font-size="16" fill="#225183" font-weight="normal">模型预测</text>
+<text x="911" y="403" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">高墙与低墙有不同的后续。相同状态和动作却只能让这份模型生成一条线。</text>
+</svg>

@@ -1,0 +1,10 @@
+# CSV measurements use CRLF. Experiment protocols compare some files byte for byte.
+results/*.csv -text whitespace=cr-at-eol
+# These sources are hashed by the labs, including their final newline(s).
+experiments/advanced/action.asc text eol=lf whitespace=-blank-at-eof
+experiments/advanced/motion_kernels.py text eol=lf whitespace=-blank-at-eof
+experiments/advanced/upright.py text eol=lf whitespace=-blank-at-eof
+experiments/advanced/bowl_protocol.py text eol=lf whitespace=-blank-at-eof
+experiments/advanced/bowl_scene.py text eol=lf whitespace=-blank-at-eof
+experiments/advanced/L67_接管与更新.py text eol=lf whitespace=-blank-at-eof
+experiments/advanced/L68_独立考试.py text eol=lf whitespace=-blank-at-eof

@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="402" viewBox="0 0 960 402" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="402" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">把生成十轮分成几次重放</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">调优六帧  /  每种 24 次整块预测，毫秒</text>
+<text x="174" y="352" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">70</text>
+<path d="M174 84 L174 330" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="349" y="352" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">71</text>
+<path d="M349 84 L349 330" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="524" y="352" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">72</text>
+<path d="M524 84 L524 330" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="699" y="352" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">73</text>
+<path d="M699 84 L699 330" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="874" y="352" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">74</text>
+<path d="M874 84 L874 330" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="32" y="117" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">每图 1 轮</text>
+<path d="M208.83024999999884 110 L680.3274999999994 110" fill="none" stroke="#405C73" stroke-width="1.5"/>
+<circle cx="208.83024999999884" cy="102" r="3.2" fill="#225183"/>
+<circle cx="214.29025000000104" cy="110" r="3.2" fill="#225183"/>
+<circle cx="224.65899999999957" cy="118" r="3.2" fill="#225183"/>
+<circle cx="234.91574999999983" cy="102" r="3.2" fill="#225183"/>
+<circle cx="243.06199999999922" cy="110" r="3.2" fill="#225183"/>
+<circle cx="252.66074999999952" cy="118" r="3.2" fill="#225183"/>
+<circle cx="254.88325000000117" cy="102" r="3.2" fill="#225183"/>
+<circle cx="266.92500000000103" cy="110" r="3.2" fill="#225183"/>
+<circle cx="285.6149999999998" cy="118" r="3.2" fill="#225183"/>
+<circle cx="286.27650000000085" cy="102" r="3.2" fill="#225183"/>
+<circle cx="291.9989999999993" cy="110" r="3.2" fill="#225183"/>
+<circle cx="328.77175000000045" cy="118" r="3.2" fill="#225183"/>
+<circle cx="343.2670000000007" cy="102" r="3.2" fill="#225183"/>
+<circle cx="347.9430000000002" cy="110" r="3.2" fill="#225183"/>
+<circle cx="420.6660000000001" cy="118" r="3.2" fill="#225183"/>
+<circle cx="425.4610000000001" cy="102" r="3.2" fill="#225183"/>
+<circle cx="448.4367499999988" cy="110" r="3.2" fill="#225183"/>
+<circle cx="603.395749999999" cy="118" r="3.2" fill="#225183"/>
+<circle cx="611.0555000000006" cy="102" r="3.2" fill="#225183"/>
+<circle cx="626.0425000000002" cy="110" r="3.2" fill="#225183"/>
+<circle cx="628.10225" cy="118" r="3.2" fill="#225183"/>
+<circle cx="638.107" cy="102" r="3.2" fill="#225183"/>
+<circle cx="638.9155000000004" cy="110" r="3.2" fill="#225183"/>
+<circle cx="680.3274999999994" cy="118" r="3.2" fill="#225183"/>
+<path d="M336.01937500000054 91 L336.01937500000054 129" fill="none" stroke="#AF431E" stroke-width="3.8"/>
+<text x="32" y="179" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">每图 2 轮</text>
+<path d="M230.11550000000065 172 L678.1574999999995 172" fill="none" stroke="#405C73" stroke-width="1.5"/>
+<circle cx="230.11550000000065" cy="164" r="3.2" fill="#225183"/>
+<circle cx="253.32050000000004" cy="172" r="3.2" fill="#225183"/>
+<circle cx="253.77899999999886" cy="180" r="3.2" fill="#225183"/>
+<circle cx="258.2712499999998" cy="164" r="3.2" fill="#225183"/>
+<circle cx="275.17975" cy="172" r="3.2" fill="#225183"/>
+<circle cx="275.8587499999992" cy="180" r="3.2" fill="#225183"/>
+<circle cx="282.9969999999994" cy="164" r="3.2" fill="#225183"/>
+<circle cx="286.26424999999944" cy="172" r="3.2" fill="#225183"/>
+<circle cx="287.9670000000002" cy="180" r="3.2" fill="#225183"/>
+<circle cx="307.95024999999913" cy="164" r="3.2" fill="#225183"/>
+<circle cx="308.80950000000075" cy="172" r="3.2" fill="#225183"/>
+<circle cx="327.3892499999993" cy="180" r="3.2" fill="#225183"/>
+<circle cx="333.05574999999993" cy="164" r="3.2" fill="#225183"/>
+<circle cx="334.8319999999992" cy="172" r="3.2" fill="#225183"/>
+<circle cx="441.20574999999906" cy="180" r="3.2" fill="#225183"/>
+<circle cx="475.3937500000004" cy="164" r="3.2" fill="#225183"/>
+<circle cx="629.0665000000002" cy="172" r="3.2" fill="#225183"/>
+<circle cx="641.4599999999998" cy="180" r="3.2" fill="#225183"/>
+<circle cx="650.0384999999997" cy="164" r="3.2" fill="#225183"/>
+<circle cx="650.4077499999999" cy="172" r="3.2" fill="#225183"/>
+<circle cx="655.2464999999988" cy="180" r="3.2" fill="#225183"/>
+<circle cx="663.3647499999993" cy="164" r="3.2" fill="#225183"/>
+<circle cx="665.7394999999996" cy="172" r="3.2" fill="#225183"/>
+<circle cx="678.1574999999995" cy="180" r="3.2" fill="#225183"/>
+<path d="M330.2224999999984 153 L330.2224999999984 191" fill="none" stroke="#006F68" stroke-width="3.8"/>
+<text x="32" y="241" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">每图 5 轮</text>
+<path d="M247.4790000000011 234 L843.7022499999999 234" fill="none" stroke="#405C73" stroke-width="1.5"/>
+<circle cx="247.4790000000011" cy="226" r="3.2" fill="#225183"/>
+<circle cx="253.77725000000078" cy="234" r="3.2" fill="#225183"/>
+<circle cx="267.97500000000105" cy="242" r="3.2" fill="#225183"/>
+<circle cx="270.6507499999999" cy="226" r="3.2" fill="#225183"/>
+<circle cx="292.16175000000123" cy="234" r="3.2" fill="#225183"/>
+<circle cx="309.80874999999963" cy="242" r="3.2" fill="#225183"/>
+<circle cx="313.47499999999945" cy="226" r="3.2" fill="#225183"/>
+<circle cx="314.11724999999944" cy="234" r="3.2" fill="#225183"/>
+<circle cx="315.16375000000085" cy="242" r="3.2" fill="#225183"/>
+<circle cx="321.17499999999893" cy="226" r="3.2" fill="#225183"/>
+<circle cx="342.44450000000074" cy="234" r="3.2" fill="#225183"/>
+<circle cx="384.5495000000008" cy="242" r="3.2" fill="#225183"/>
+<circle cx="436.6907500000009" cy="226" r="3.2" fill="#225183"/>
+<circle cx="469.6257499999999" cy="234" r="3.2" fill="#225183"/>
+<circle cx="510.17849999999976" cy="242" r="3.2" fill="#225183"/>
+<circle cx="533.1419999999996" cy="226" r="3.2" fill="#225183"/>
+<circle cx="636.9134999999991" cy="234" r="3.2" fill="#225183"/>
+<circle cx="639.024" cy="242" r="3.2" fill="#225183"/>
+<circle cx="647.5815000000006" cy="226" r="3.2" fill="#225183"/>
+<circle cx="664.2782500000008" cy="234" r="3.2" fill="#225183"/>
+<circle cx="672.224999999999" cy="242" r="3.2" fill="#225183"/>
+<circle cx="687.6687499999994" cy="226" r="3.2" fill="#225183"/>
+<circle cx="701.0824999999995" cy="234" r="3.2" fill="#225183"/>
+<circle cx="843.7022499999999" cy="242" r="3.2" fill="#225183"/>
+<path d="M410.6201249999996 215 L410.6201249999996 253" fill="none" stroke="#AF431E" stroke-width="3.8"/>
+<text x="32" y="303" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">每图 10 轮</text>
+<path d="M238.4052500000008 296 L750.2382499999994 296" fill="none" stroke="#405C73" stroke-width="1.5"/>
+<circle cx="238.4052500000008" cy="288" r="3.2" fill="#225183"/>
+<circle cx="238.8934999999991" cy="296" r="3.2" fill="#225183"/>
+<circle cx="254.0117500000006" cy="304" r="3.2" fill="#225183"/>
+<circle cx="254.63125000000076" cy="288" r="3.2" fill="#225183"/>
+<circle cx="254.67850000000084" cy="296" r="3.2" fill="#225183"/>
+<circle cx="268.67150000000083" cy="304" r="3.2" fill="#225183"/>
+<circle cx="286.4182500000011" cy="288" r="3.2" fill="#225183"/>
+<circle cx="289.26374999999905" cy="296" r="3.2" fill="#225183"/>
+<circle cx="314.8120000000011" cy="304" r="3.2" fill="#225183"/>
+<circle cx="339.01624999999933" cy="288" r="3.2" fill="#225183"/>
+<circle cx="339.40300000000025" cy="296" r="3.2" fill="#225183"/>
+<circle cx="349.9362500000012" cy="304" r="3.2" fill="#225183"/>
+<circle cx="370.21875000000057" cy="288" r="3.2" fill="#225183"/>
+<circle cx="424.1362499999999" cy="296" r="3.2" fill="#225183"/>
+<circle cx="513.7117499999997" cy="304" r="3.2" fill="#225183"/>
+<circle cx="638.7300000000012" cy="288" r="3.2" fill="#225183"/>
+<circle cx="642.8232499999998" cy="296" r="3.2" fill="#225183"/>
+<circle cx="658.4017500000007" cy="304" r="3.2" fill="#225183"/>
+<circle cx="659.0580000000001" cy="288" r="3.2" fill="#225183"/>
+<circle cx="667.0082499999994" cy="296" r="3.2" fill="#225183"/>
+<circle cx="667.5437500000003" cy="304" r="3.2" fill="#225183"/>
+<circle cx="702.6942499999988" cy="288" r="3.2" fill="#225183"/>
+<circle cx="708.4255" cy="296" r="3.2" fill="#225183"/>
+<circle cx="750.2382499999994" cy="304" r="3.2" fill="#225183"/>
+<path d="M360.07749999999965 277 L360.07749999999965 315" fill="none" stroke="#AF431E" stroke-width="3.8"/>
+<text x="912" y="387" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">短竖线表示中位数。刻度从 70 毫秒开始，点的竖向抖动只为便于区分。</text>
+</svg>

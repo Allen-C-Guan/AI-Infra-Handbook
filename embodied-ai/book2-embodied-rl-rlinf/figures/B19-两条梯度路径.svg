@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="416" viewBox="0 0 960 416" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="416" rx="12" fill="#f6f9fa"/>
+<text x="31" y="41" text-anchor="start" font-size="23" fill="#102e43" font-weight="bold">同一个组优势，沿两条不同的路径求梯度</text>
+<rect x="300" y="69" width="360" height="85" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="480.0" y="105.55" text-anchor="middle" font-size="21" fill="#225183" font-weight="bold">八条成绩 → 组内比较</text>
+<text x="480.0" y="134.45" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">adv_type = grpo</text>
+<path d="M480 157 L250 194" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M250 194 L260.43986859820177 197.46542113635286" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M250 194 L258.82631706855125 187.43523595203905" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="51" y="201" width="398" height="85" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="250.0" y="237.55" text-anchor="middle" font-size="21" fill="#006F68" font-weight="bold">actor</text>
+<text x="250.0" y="266.45" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">采样词元与旧概率</text>
+<path d="M250 288 L250 314" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M250 314 L255.07957093095632 304.2430558494279" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M250 314 L244.92042906904368 304.2430558494279" fill="none" stroke="#006F68" stroke-width="2"/>
+<text x="250" y="348" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">新旧词元比值与策略裁剪</text>
+<text x="250" y="385" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">求导经过动作分数</text>
+<path d="M480 157 L710 194" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M710 194 L701.1736829314488 187.43523595203905" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M710 194 L699.5601314017982 197.46542113635286" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="511" y="201" width="398" height="85" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="710.0" y="237.55" text-anchor="middle" font-size="21" fill="#AF431E" font-weight="bold">embodied_nft</text>
+<text x="710.0" y="266.45" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">时间、候选与旧速度</text>
+<path d="M710 288 L710 314" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M710 314 L715.0795709309563 304.2430558494279" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M710 314 L704.9204290690437 304.2430558494279" fill="none" stroke="#AF431E" stroke-width="2"/>
+<text x="710" y="348" text-anchor="middle" font-size="20" fill="#AF431E" font-weight="bold">正负速度候选与加权误差</text>
+<text x="710" y="385" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">求导经过当前速度预测</text>
+</svg>

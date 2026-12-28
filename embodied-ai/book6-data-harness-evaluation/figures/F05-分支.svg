@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="383" viewBox="0 0 960 383" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="383" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">同一份经历，从何处开始分叉</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">第 16 次更新以前，两份状态序列逐项相同</text>
+<rect x="40" y="136" width="222" height="92" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="151.0" y="175.445" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">共同前缀</text>
+<text x="151.0" y="202.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">已拿起物体</text>
+<rect x="354" y="74" width="253" height="82" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="480.5" y="121.84" text-anchor="middle" font-size="18" fill="#AF431E" font-weight="bold">第 16 项开始释放</text>
+<rect x="699" y="74" width="221" height="82" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="809.5" y="121.84" text-anchor="middle" font-size="18" fill="#AF431E" font-weight="bold">继续下落</text>
+<path d="M262 181 L353 115" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M353 115 L342.11942358093864 116.61649521773668" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M353 115 L348.0839912162484 124.84036877551229" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M608 115 L697 115" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M697 115 L687.2430558494278 109.92042906904369" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M697 115 L687.2430558494278 120.07957093095631" fill="none" stroke="#AF431E" stroke-width="2"/>
+<rect x="354" y="226" width="253" height="82" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="480.5" y="273.84" text-anchor="middle" font-size="18" fill="#006F68" font-weight="bold">第 50 项开始释放</text>
+<rect x="699" y="226" width="221" height="82" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="809.5" y="273.84" text-anchor="middle" font-size="18" fill="#006F68" font-weight="bold">搬到目标后再放开</text>
+<path d="M262 181 L353 267" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M353 267 L349.39767874250896 256.6065750804738" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M353 267 L342.41979070272987 263.9901542853563" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M608 267 L697 267" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M697 267 L687.2430558494278 261.9204290690437" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M697 267 L687.2430558494278 272.0795709309563" fill="none" stroke="#006F68" stroke-width="2"/>
+<text x="913" y="351" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">两路都保存原命令和各自的后续物体状态，不能共用第一次算出的结果。</text>
+</svg>

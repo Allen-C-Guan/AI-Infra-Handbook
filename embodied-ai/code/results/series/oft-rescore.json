@@ -1,0 +1,50 @@
+[
+  {
+    "member": 0,
+    "blocks": 12,
+    "max_error": 2.384185791015625e-07,
+    "mean_error": 3.2267257606595954e-08
+  },
+  {
+    "member": 1,
+    "blocks": 12,
+    "max_error": 4.76837158203125e-07,
+    "mean_error": 3.290219178590329e-08
+  },
+  {
+    "member": 2,
+    "blocks": 12,
+    "max_error": 4.76837158203125e-07,
+    "mean_error": 3.5208339799197574e-08
+  },
+  {
+    "member": 3,
+    "blocks": 12,
+    "max_error": 3.129243850708008e-07,
+    "mean_error": 2.9131638730935567e-08
+  },
+  {
+    "member": 4,
+    "blocks": 12,
+    "max_error": 3.5762786865234375e-07,
+    "mean_error": 3.831006267773773e-08
+  },
+  {
+    "member": 5,
+    "blocks": 12,
+    "max_error": 3.570457920432091e-07,
+    "mean_error": 3.3141545581945785e-08
+  },
+  {
+    "member": 6,
+    "blocks": 12,
+    "max_error": 3.46451997756958e-07,
+    "mean_error": 3.054298088519166e-08
+  },
+  {
+    "member": 7,
+    "blocks": 11,
+    "max_error": 2.384185791015625e-07,
+    "mean_error": 3.3384833725785317e-08
+  }
+]

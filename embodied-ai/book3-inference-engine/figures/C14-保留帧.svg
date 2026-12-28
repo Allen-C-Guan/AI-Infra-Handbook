@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="411" viewBox="0 0 960 411" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="411" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">在另一组帧上，选出的方案每次都更快吗</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">逐帧配对差的中位数  /  ms</text>
+<path d="M568 83 L568 355" fill="none" stroke="#102e43" stroke-width="1.5"/>
+<text x="547" y="75" text-anchor="end" font-size="16" fill="#AF431E" font-weight="normal">单轮图更快</text>
+<text x="589" y="75" text-anchor="start" font-size="16" fill="#006F68" font-weight="normal">双轮图更快</text>
+<text x="34" y="116" text-anchor="start" font-size="15" fill="#405C73" font-weight="normal">帧 15</text>
+<rect x="537.5577000000035" y="101" width="30.442299999996543" height="20" rx="1" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="525.5577000000035" y="116" text-anchor="end" font-size="15" fill="#AF431E" font-weight="normal">-0.039</text>
+<text x="34" y="148" text-anchor="start" font-size="15" fill="#405C73" font-weight="normal">帧 44</text>
+<rect x="490.73637500000086" y="133" width="77.26362499999911" height="20" rx="1" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="478.73637500000086" y="148" text-anchor="end" font-size="15" fill="#AF431E" font-weight="normal">-0.098</text>
+<text x="34" y="180" text-anchor="start" font-size="15" fill="#405C73" font-weight="normal">帧 55</text>
+<rect x="506.687575000005" y="165" width="61.31242499999502" height="20" rx="1" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="494.687575000005" y="180" text-anchor="end" font-size="15" fill="#AF431E" font-weight="normal">-0.078</text>
+<text x="34" y="212" text-anchor="start" font-size="15" fill="#405C73" font-weight="normal">帧 62</text>
+<rect x="568" y="197" width="162.87964999999997" height="20" rx="1" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="742.87965" y="212" text-anchor="start" font-size="15" fill="#006F68" font-weight="normal">+0.207</text>
+<text x="34" y="244" text-anchor="start" font-size="15" fill="#405C73" font-weight="normal">帧 90</text>
+<rect x="568" y="229" width="30.265674999996257" height="20" rx="1" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="610.2656749999962" y="244" text-anchor="start" font-size="15" fill="#006F68" font-weight="normal">+0.039</text>
+<text x="34" y="276" text-anchor="start" font-size="15" fill="#405C73" font-weight="normal">帧 107</text>
+<rect x="226.90180000000066" y="261" width="341.09819999999934" height="20" rx="1" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="214.90180000000066" y="276" text-anchor="end" font-size="15" fill="#AF431E" font-weight="normal">-0.435</text>
+<text x="34" y="308" text-anchor="start" font-size="15" fill="#405C73" font-weight="normal">帧 123</text>
+<rect x="413.1430499999975" y="293" width="154.85695000000248" height="20" rx="1" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="401.1430499999975" y="308" text-anchor="end" font-size="15" fill="#AF431E" font-weight="normal">-0.197</text>
+<text x="34" y="340" text-anchor="start" font-size="15" fill="#405C73" font-weight="normal">帧 132</text>
+<rect x="568" y="325" width="7.104250000001571" height="20" rx="1" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="587.1042500000016" y="340" text-anchor="start" font-size="15" fill="#006F68" font-weight="normal">+0.009</text>
+<text x="914" y="387" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">每次用单轮图的耗时减去双轮图的耗时，同一帧与同一轮测量配对。</text>
+</svg>

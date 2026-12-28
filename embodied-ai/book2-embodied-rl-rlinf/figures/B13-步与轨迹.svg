@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="403" viewBox="0 0 960 403" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="403" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="23" fill="#102e43" font-weight="bold">同样的 729 个有效动作，分母决定谁有多大分量</text>
+<text x="91" y="94" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">成员 0</text>
+<rect x="53" y="115" width="76" height="160" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="53" y="131.48" width="76" height="143.52" rx="8" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="91" y="194" text-anchor="middle" font-size="21" fill="white" font-weight="bold">92</text>
+<text x="91" y="314" text-anchor="middle" font-size="26" fill="#AF431E" font-weight="bold">−</text>
+<text x="202" y="94" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">成员 1</text>
+<rect x="164" y="115" width="76" height="160" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="164" y="131.48" width="76" height="143.52" rx="8" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="202" y="194" text-anchor="middle" font-size="21" fill="white" font-weight="bold">92</text>
+<text x="202" y="314" text-anchor="middle" font-size="26" fill="#AF431E" font-weight="bold">−</text>
+<text x="313" y="94" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">成员 2</text>
+<rect x="275" y="115" width="76" height="160" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="275" y="133.04" width="76" height="141.96" rx="8" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="313" y="194" text-anchor="middle" font-size="21" fill="white" font-weight="bold">91</text>
+<text x="313" y="314" text-anchor="middle" font-size="26" fill="#006F68" font-weight="bold">+</text>
+<text x="424" y="94" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">成员 3</text>
+<rect x="386" y="115" width="76" height="160" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="386" y="131.48" width="76" height="143.52" rx="8" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="424" y="194" text-anchor="middle" font-size="21" fill="white" font-weight="bold">92</text>
+<text x="424" y="314" text-anchor="middle" font-size="26" fill="#AF431E" font-weight="bold">−</text>
+<text x="535" y="94" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">成员 4</text>
+<rect x="497" y="115" width="76" height="160" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="497" y="129.92" width="76" height="145.08" rx="8" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="535" y="194" text-anchor="middle" font-size="21" fill="white" font-weight="bold">93</text>
+<text x="535" y="314" text-anchor="middle" font-size="26" fill="#AF431E" font-weight="bold">−</text>
+<text x="646" y="94" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">成员 5</text>
+<rect x="608" y="115" width="76" height="160" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="608" y="133.04" width="76" height="141.96" rx="8" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="646" y="194" text-anchor="middle" font-size="21" fill="white" font-weight="bold">91</text>
+<text x="646" y="314" text-anchor="middle" font-size="26" fill="#006F68" font-weight="bold">+</text>
+<text x="757" y="94" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">成员 6</text>
+<rect x="719" y="115" width="76" height="160" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="719" y="133.04" width="76" height="141.96" rx="8" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="757" y="194" text-anchor="middle" font-size="21" fill="white" font-weight="bold">91</text>
+<text x="757" y="314" text-anchor="middle" font-size="26" fill="#006F68" font-weight="bold">+</text>
+<text x="868" y="94" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">成员 7</text>
+<rect x="830" y="115" width="76" height="160" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="830" y="139.28" width="76" height="135.72" rx="8" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="868" y="194" text-anchor="middle" font-size="21" fill="white" font-weight="bold">87</text>
+<text x="868" y="314" text-anchor="middle" font-size="26" fill="#006F68" font-weight="bold">+</text>
+<text x="32" y="364" text-anchor="start" font-size="18" fill="#405C73" font-weight="normal">教学对照中，91 步内完成记高分。正组 360 步，负组 369 步，按轨迹计则各四条。</text>
+</svg>

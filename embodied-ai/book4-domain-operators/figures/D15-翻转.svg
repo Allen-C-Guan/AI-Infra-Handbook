@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="406" viewBox="0 0 960 406" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="406" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">从哪一个位置开始改变了决定</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">共享掩码融合，每个格是一次完整预测</text>
+<text x="45" y="95" text-anchor="start" font-size="16" fill="#405C73" font-weight="normal">房间 0</text>
+<rect x="156" y="76" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="184" y="95" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="216" y="76" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="244" y="95" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="276" y="76" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="304" y="95" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="336" y="76" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="364" y="95" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="396" y="76" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="424" y="95" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="456" y="76" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="484" y="95" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="516" y="76" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="544" y="95" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="576" y="76" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="604" y="95" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="636" y="76" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="664" y="95" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="696" y="76" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="724" y="95" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="756" y="76" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="784" y="95" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="816" y="76" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="844" y="95" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<text x="45" y="129" text-anchor="start" font-size="16" fill="#405C73" font-weight="normal">房间 1</text>
+<rect x="156" y="110" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="184" y="129" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="216" y="110" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="244" y="129" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="276" y="110" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="304" y="129" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="336" y="110" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="364" y="129" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="396" y="110" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="424" y="129" text-anchor="middle" font-size="15" fill="white" font-weight="bold">4</text>
+<rect x="456" y="110" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="484" y="129" text-anchor="middle" font-size="15" fill="white" font-weight="bold">2</text>
+<rect x="516" y="110" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="544" y="129" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="576" y="110" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="604" y="129" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="636" y="110" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="664" y="129" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="696" y="110" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="724" y="129" text-anchor="middle" font-size="15" fill="white" font-weight="bold">2</text>
+<rect x="756" y="110" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="784" y="129" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="816" y="110" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="844" y="129" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<text x="45" y="163" text-anchor="start" font-size="16" fill="#405C73" font-weight="normal">房间 2</text>
+<rect x="156" y="144" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="184" y="163" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="216" y="144" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="244" y="163" text-anchor="middle" font-size="15" fill="white" font-weight="bold">2</text>
+<rect x="276" y="144" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="304" y="163" text-anchor="middle" font-size="15" fill="white" font-weight="bold">3</text>
+<rect x="336" y="144" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="364" y="163" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="396" y="144" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="424" y="163" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="456" y="144" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="484" y="163" text-anchor="middle" font-size="15" fill="white" font-weight="bold">3</text>
+<rect x="516" y="144" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="544" y="163" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="576" y="144" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="604" y="163" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="636" y="144" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="664" y="163" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="696" y="144" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="724" y="163" text-anchor="middle" font-size="15" fill="white" font-weight="bold">3</text>
+<rect x="756" y="144" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="784" y="163" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="816" y="144" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="844" y="163" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<text x="45" y="197" text-anchor="start" font-size="16" fill="#405C73" font-weight="normal">房间 3</text>
+<rect x="156" y="178" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="184" y="197" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="216" y="178" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="244" y="197" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="276" y="178" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="304" y="197" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="336" y="178" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="364" y="197" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="396" y="178" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="424" y="197" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="456" y="178" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="484" y="197" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="516" y="178" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="544" y="197" text-anchor="middle" font-size="15" fill="white" font-weight="bold">2</text>
+<rect x="576" y="178" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="604" y="197" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="636" y="178" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="664" y="197" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="696" y="178" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="724" y="197" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="756" y="178" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="784" y="197" text-anchor="middle" font-size="15" fill="white" font-weight="bold">2</text>
+<rect x="816" y="178" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="844" y="197" text-anchor="middle" font-size="15" fill="white" font-weight="bold">2</text>
+<path d="M34 208 L891 208" fill="none" stroke="#102e43" stroke-width="1.5"/>
+<text x="45" y="231" text-anchor="start" font-size="16" fill="#405C73" font-weight="normal">房间 4</text>
+<rect x="156" y="212" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="184" y="231" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="216" y="212" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="244" y="231" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="276" y="212" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="304" y="231" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="336" y="212" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="364" y="231" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="396" y="212" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="424" y="231" text-anchor="middle" font-size="15" fill="white" font-weight="bold">2</text>
+<rect x="456" y="212" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="484" y="231" text-anchor="middle" font-size="15" fill="white" font-weight="bold">3</text>
+<rect x="516" y="212" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="544" y="231" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="576" y="212" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="604" y="231" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="636" y="212" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="664" y="231" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="696" y="212" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="724" y="231" text-anchor="middle" font-size="15" fill="white" font-weight="bold">2</text>
+<rect x="756" y="212" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="784" y="231" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="816" y="212" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="844" y="231" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<text x="45" y="265" text-anchor="start" font-size="16" fill="#405C73" font-weight="normal">房间 5</text>
+<rect x="156" y="246" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="184" y="265" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="216" y="246" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="244" y="265" text-anchor="middle" font-size="15" fill="white" font-weight="bold">2</text>
+<rect x="276" y="246" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="304" y="265" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="336" y="246" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="364" y="265" text-anchor="middle" font-size="15" fill="white" font-weight="bold">2</text>
+<rect x="396" y="246" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="424" y="265" text-anchor="middle" font-size="15" fill="white" font-weight="bold">2</text>
+<rect x="456" y="246" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="484" y="265" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="516" y="246" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="544" y="265" text-anchor="middle" font-size="15" fill="white" font-weight="bold">3</text>
+<rect x="576" y="246" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="604" y="265" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="636" y="246" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="664" y="265" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="696" y="246" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="724" y="265" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="756" y="246" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="784" y="265" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="816" y="246" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="844" y="265" text-anchor="middle" font-size="15" fill="white" font-weight="bold">2</text>
+<text x="45" y="299" text-anchor="start" font-size="16" fill="#405C73" font-weight="normal">房间 6</text>
+<rect x="156" y="280" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="184" y="299" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="216" y="280" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="244" y="299" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="276" y="280" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="304" y="299" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="336" y="280" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="364" y="299" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="396" y="280" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="424" y="299" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="456" y="280" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="484" y="299" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="516" y="280" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="544" y="299" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="576" y="280" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="604" y="299" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="636" y="280" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="664" y="299" text-anchor="middle" font-size="15" fill="white" font-weight="bold">4</text>
+<rect x="696" y="280" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="724" y="299" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="756" y="280" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="784" y="299" text-anchor="middle" font-size="15" fill="white" font-weight="bold">3</text>
+<rect x="816" y="280" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="844" y="299" text-anchor="middle" font-size="15" fill="white" font-weight="bold">3</text>
+<text x="45" y="333" text-anchor="start" font-size="16" fill="#405C73" font-weight="normal">房间 7</text>
+<rect x="156" y="314" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="184" y="333" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="216" y="314" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="244" y="333" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="276" y="314" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="304" y="333" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="336" y="314" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="364" y="333" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="396" y="314" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="424" y="333" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="456" y="314" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="484" y="333" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="516" y="314" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="544" y="333" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="576" y="314" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="604" y="333" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<rect x="636" y="314" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="664" y="333" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="696" y="314" width="57" height="27" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="724" y="333" text-anchor="middle" font-size="15" fill="white" font-weight="bold">1</text>
+<rect x="756" y="314" width="57" height="27" rx="3" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="784" y="333" text-anchor="middle" font-size="15" fill="#006F68" font-weight="bold">0</text>
+<text x="902" y="379" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">从左往右为采样顺序。格中数字是 56 项里改变的贪心词元数，横线以下是保留输入。</text>
+</svg>

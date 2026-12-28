@@ -1,0 +1,28 @@
+{
+  "commit": "c0fbff22ba40060f05a917a80817f3f5c20731e7",
+  "committed": "2026-10-21T17:53:50Z",
+  "files": {
+    "mimicgen/datagen/data_generator.py": {
+      "git": "bc070812dce171e24b3aa81bba4ff91baae98626",
+      "lines": 409,
+      "sha256": "8be4f024ee4845be33308bc97643823873682f88e65ec9061b5f85c769e40c3a"
+    },
+    "mimicgen/datagen/selection_strategy.py": {
+      "git": "68d81e9bc76e621b641729ae92fcd4dd1a65b5d7",
+      "lines": 306,
+      "sha256": "867116a679c9084eac4557d95665614106305199f76b00b17c7de29a8a2c7309"
+    },
+    "mimicgen/datagen/waypoint.py": {
+      "git": "54eee3eed28bd43a406e6f89d71112bfc6917ac4",
+      "lines": 415,
+      "sha256": "6ab8a761a8a3ebcf8375be3d617ff00982f36d1413c1ce1fdaf09581d4843b4b"
+    },
+    "mimicgen/utils/pose_utils.py": {
+      "git": "c31c4d107a9329d8aabb76ea2d91cf39d1cb6f7b",
+      "lines": 297,
+      "sha256": "0e8205788bb064a995725cffd0fc6dc55e36015a149a311fa916b36e4ced2bf0"
+    }
+  },
+  "repo": "NVlabs/mimicgen",
+  "tree": "c0fbff22ba40060f05a917a80817f3f5c20731e7"
+}

@@ -1,0 +1,121 @@
+{
+  "member": 7,
+  "mode": "both",
+  "blocks": [
+    {
+      "j": 0,
+      "env_s": 4.7200722098350525,
+      "max_pixel_diff": 0,
+      "mae": 0.0,
+      "state_error": 0.0,
+      "eef_error": 0.0,
+      "events_equal": true,
+      "m": 8
+    },
+    {
+      "j": 1,
+      "env_s": 4.706344790291041,
+      "max_pixel_diff": 0,
+      "mae": 0.0,
+      "state_error": 0.0,
+      "eef_error": 0.0,
+      "events_equal": true,
+      "m": 8
+    },
+    {
+      "j": 2,
+      "env_s": 4.661011130083352,
+      "max_pixel_diff": 0,
+      "mae": 0.0,
+      "state_error": 0.0,
+      "eef_error": 0.0,
+      "events_equal": true,
+      "m": 8
+    },
+    {
+      "j": 3,
+      "env_s": 4.57340925000608,
+      "max_pixel_diff": 0,
+      "mae": 0.0,
+      "state_error": 0.0,
+      "eef_error": 0.0,
+      "events_equal": true,
+      "m": 8
+    },
+    {
+      "j": 4,
+      "env_s": 4.464303320273757,
+      "max_pixel_diff": 0,
+      "mae": 0.0,
+      "state_error": 0.0,
+      "eef_error": 0.0,
+      "events_equal": true,
+      "m": 8
+    },
+    {
+      "j": 5,
+      "env_s": 4.629826569929719,
+      "max_pixel_diff": 0,
+      "mae": 0.0,
+      "state_error": 0.0,
+      "eef_error": 0.0,
+      "events_equal": true,
+      "m": 8
+    },
+    {
+      "j": 6,
+      "env_s": 4.67558484012261,
+      "max_pixel_diff": 0,
+      "mae": 0.0,
+      "state_error": 0.0,
+      "eef_error": 0.0,
+      "events_equal": true,
+      "m": 8
+    },
+    {
+      "j": 7,
+      "env_s": 4.805581079795957,
+      "max_pixel_diff": 0,
+      "mae": 0.0,
+      "state_error": 0.0,
+      "eef_error": 0.0,
+      "events_equal": true,
+      "m": 8
+    },
+    {
+      "j": 8,
+      "env_s": 5.025796449743211,
+      "max_pixel_diff": 0,
+      "mae": 0.0,
+      "state_error": 0.0,
+      "eef_error": 0.0,
+      "events_equal": true,
+      "m": 8
+    },
+    {
+      "j": 9,
+      "env_s": 4.934143229853362,
+      "max_pixel_diff": 0,
+      "mae": 0.0,
+      "state_error": 0.0,
+      "eef_error": 0.0,
+      "events_equal": true,
+      "m": 8
+    },
+    {
+      "j": 10,
+      "env_s": 4.089514330029488,
+      "max_pixel_diff": 0,
+      "mae": 0.0,
+      "state_error": 0.0,
+      "eef_error": 0.0,
+      "events_equal": true,
+      "m": 7
+    }
+  ],
+  "seconds": 51.28558719996363,
+  "draws": null,
+  "skips": null,
+  "pixel": 0,
+  "state": 0.0
+}

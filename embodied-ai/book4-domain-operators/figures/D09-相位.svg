@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="429" viewBox="0 0 960 429" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="429" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">历史没有丢，也可能采错时刻</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">时间步幅 2    ·    分段长度 3、4、2、4</text>
+<text x="211" y="92" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">0</text>
+<text x="267" y="92" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">1</text>
+<text x="323" y="92" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">2</text>
+<text x="379" y="92" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">3</text>
+<path d="M351 102 L351 365" fill="none" stroke="#AF431E" stroke-width="1.6" stroke-dasharray="4 4"/>
+<text x="435" y="92" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">4</text>
+<text x="491" y="92" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">5</text>
+<text x="547" y="92" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">6</text>
+<text x="603" y="92" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">7</text>
+<path d="M575 102 L575 365" fill="none" stroke="#AF431E" stroke-width="1.6" stroke-dasharray="4 4"/>
+<text x="659" y="92" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">8</text>
+<text x="715" y="92" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">9</text>
+<path d="M687 102 L687 365" fill="none" stroke="#AF431E" stroke-width="1.6" stroke-dasharray="4 4"/>
+<text x="771" y="92" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">10</text>
+<text x="827" y="92" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">11</text>
+<text x="883" y="92" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">12</text>
+<text x="37" y="141" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">送入帧</text>
+<rect x="186" y="109" width="50" height="51" rx="4" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="211" y="141" text-anchor="middle" font-size="17" fill="white" font-weight="normal">1</text>
+<rect x="242" y="109" width="50" height="51" rx="4" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="267" y="141" text-anchor="middle" font-size="17" fill="white" font-weight="normal">2</text>
+<rect x="298" y="109" width="50" height="51" rx="4" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="323" y="141" text-anchor="middle" font-size="17" fill="white" font-weight="normal">3</text>
+<rect x="354" y="109" width="50" height="51" rx="4" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="379" y="141" text-anchor="middle" font-size="17" fill="white" font-weight="normal">4</text>
+<rect x="410" y="109" width="50" height="51" rx="4" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="435" y="141" text-anchor="middle" font-size="17" fill="white" font-weight="normal">5</text>
+<rect x="466" y="109" width="50" height="51" rx="4" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="491" y="141" text-anchor="middle" font-size="17" fill="white" font-weight="normal">6</text>
+<rect x="522" y="109" width="50" height="51" rx="4" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="547" y="141" text-anchor="middle" font-size="17" fill="white" font-weight="normal">7</text>
+<rect x="578" y="109" width="50" height="51" rx="4" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="603" y="141" text-anchor="middle" font-size="17" fill="white" font-weight="normal">8</text>
+<rect x="634" y="109" width="50" height="51" rx="4" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="659" y="141" text-anchor="middle" font-size="17" fill="white" font-weight="normal">9</text>
+<rect x="690" y="109" width="50" height="51" rx="4" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="715" y="141" text-anchor="middle" font-size="17" fill="white" font-weight="normal">10</text>
+<rect x="746" y="109" width="50" height="51" rx="4" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="771" y="141" text-anchor="middle" font-size="17" fill="white" font-weight="normal">11</text>
+<rect x="802" y="109" width="50" height="51" rx="4" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="827" y="141" text-anchor="middle" font-size="17" fill="white" font-weight="normal">12</text>
+<rect x="858" y="109" width="50" height="51" rx="4" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="883" y="141" text-anchor="middle" font-size="17" fill="white" font-weight="normal">13</text>
+<text x="37" y="205" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">整段应取</text>
+<rect x="186" y="173" width="50" height="51" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="211" y="205" text-anchor="middle" font-size="17" fill="white" font-weight="normal">0</text>
+<rect x="242" y="173" width="50" height="51" rx="4" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="298" y="173" width="50" height="51" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="323" y="205" text-anchor="middle" font-size="17" fill="white" font-weight="normal">2</text>
+<rect x="354" y="173" width="50" height="51" rx="4" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="410" y="173" width="50" height="51" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="435" y="205" text-anchor="middle" font-size="17" fill="white" font-weight="normal">4</text>
+<rect x="466" y="173" width="50" height="51" rx="4" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="522" y="173" width="50" height="51" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="547" y="205" text-anchor="middle" font-size="17" fill="white" font-weight="normal">6</text>
+<rect x="578" y="173" width="50" height="51" rx="4" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="634" y="173" width="50" height="51" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="659" y="205" text-anchor="middle" font-size="17" fill="white" font-weight="normal">8</text>
+<rect x="690" y="173" width="50" height="51" rx="4" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="746" y="173" width="50" height="51" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="771" y="205" text-anchor="middle" font-size="17" fill="white" font-weight="normal">10</text>
+<rect x="802" y="173" width="50" height="51" rx="4" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="858" y="173" width="50" height="51" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="883" y="205" text-anchor="middle" font-size="17" fill="white" font-weight="normal">12</text>
+<text x="37" y="269" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">每段重新起步</text>
+<rect x="186" y="237" width="50" height="51" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="211" y="269" text-anchor="middle" font-size="17" fill="white" font-weight="normal">0</text>
+<rect x="242" y="237" width="50" height="51" rx="4" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="298" y="237" width="50" height="51" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="323" y="269" text-anchor="middle" font-size="17" fill="white" font-weight="normal">2</text>
+<rect x="354" y="237" width="50" height="51" rx="4" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="379" y="269" text-anchor="middle" font-size="17" fill="white" font-weight="normal">3</text>
+<rect x="410" y="237" width="50" height="51" rx="4" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="466" y="237" width="50" height="51" rx="4" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="491" y="269" text-anchor="middle" font-size="17" fill="white" font-weight="normal">5</text>
+<rect x="522" y="237" width="50" height="51" rx="4" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="578" y="237" width="50" height="51" rx="4" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="603" y="269" text-anchor="middle" font-size="17" fill="white" font-weight="normal">7</text>
+<rect x="634" y="237" width="50" height="51" rx="4" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="690" y="237" width="50" height="51" rx="4" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="715" y="269" text-anchor="middle" font-size="17" fill="white" font-weight="normal">9</text>
+<rect x="746" y="237" width="50" height="51" rx="4" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="802" y="237" width="50" height="51" rx="4" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="827" y="269" text-anchor="middle" font-size="17" fill="white" font-weight="normal">11</text>
+<rect x="858" y="237" width="50" height="51" rx="4" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<text x="37" y="333" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">保持全局相位</text>
+<rect x="186" y="301" width="50" height="51" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="211" y="333" text-anchor="middle" font-size="17" fill="white" font-weight="normal">0</text>
+<rect x="242" y="301" width="50" height="51" rx="4" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="298" y="301" width="50" height="51" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="323" y="333" text-anchor="middle" font-size="17" fill="white" font-weight="normal">2</text>
+<rect x="354" y="301" width="50" height="51" rx="4" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="410" y="301" width="50" height="51" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="435" y="333" text-anchor="middle" font-size="17" fill="white" font-weight="normal">4</text>
+<rect x="466" y="301" width="50" height="51" rx="4" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="522" y="301" width="50" height="51" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="547" y="333" text-anchor="middle" font-size="17" fill="white" font-weight="normal">6</text>
+<rect x="578" y="301" width="50" height="51" rx="4" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="634" y="301" width="50" height="51" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="659" y="333" text-anchor="middle" font-size="17" fill="white" font-weight="normal">8</text>
+<rect x="690" y="301" width="50" height="51" rx="4" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="746" y="301" width="50" height="51" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="771" y="333" text-anchor="middle" font-size="17" fill="white" font-weight="normal">10</text>
+<rect x="802" y="301" width="50" height="51" rx="4" fill="#e7ebee" stroke="none" stroke-width="1.7"/>
+<rect x="858" y="301" width="50" height="51" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="883" y="333" text-anchor="middle" font-size="17" fill="white" font-weight="normal">12</text>
+<text x="900" y="399" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">第一行填输入数值，其余行填所选源帧的下标。两种分段方法都输出七项。</text>
+</svg>

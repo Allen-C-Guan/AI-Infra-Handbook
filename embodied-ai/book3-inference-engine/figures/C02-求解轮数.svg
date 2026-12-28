@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="431" viewBox="0 0 960 431" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="431" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">三次改变同一条计算路径</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">固定双相机输入与噪声   /   单请求</text>
+<text x="66" y="91" text-anchor="start" font-size="20" fill="#225183" font-weight="normal">预测耗时中位数  /  ms</text>
+<text x="531" y="91" text-anchor="start" font-size="20" fill="#AF431E" font-weight="normal">相对十轮输出的平均绝对差</text>
+<text x="38" y="144" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">10 轮</text>
+<rect x="107" y="120" width="275" height="34" rx="3" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="107" y="120" width="270.0166308134794" height="34" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="401" y="144" text-anchor="start" font-size="18" fill="#225183" font-weight="normal">198.54</text>
+<rect x="530" y="120" width="275" height="34" rx="3" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="824" y="144" text-anchor="start" font-size="18" fill="#AF431E" font-weight="normal">0.00000</text>
+<text x="38" y="226" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">4 轮</text>
+<rect x="107" y="202" width="275" height="34" rx="3" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="107" y="202" width="141.73274047672749" height="34" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="401" y="226" text-anchor="start" font-size="18" fill="#225183" font-weight="normal">104.22</text>
+<rect x="530" y="202" width="275" height="34" rx="3" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<rect x="530" y="202" width="152.51778483390808" height="34" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="824" y="226" text-anchor="start" font-size="18" fill="#AF431E" font-weight="normal">0.02318</text>
+<text x="38" y="308" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">2 轮</text>
+<rect x="107" y="284" width="275" height="34" rx="3" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="107" y="284" width="98.54315157979727" height="34" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="401" y="308" text-anchor="start" font-size="18" fill="#225183" font-weight="normal">72.46</text>
+<rect x="530" y="284" width="275" height="34" rx="3" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<rect x="530" y="284" width="272.84153394401073" height="34" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="824" y="308" text-anchor="start" font-size="18" fill="#AF431E" font-weight="normal">0.04147</text>
+<path d="M38 354 L914 354" fill="none" stroke="#c4d6dc" stroke-width="2"/>
+<text x="44" y="393" text-anchor="start" font-size="18" fill="#405C73" font-weight="normal">右侧比较归一化的 50 × 7 个输出，未在环境中执行。</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="397" viewBox="0 0 960 397" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="397" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">求解中途有几次必须跨过边界</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">示意四轮更新，左边为主机，右边为加速器</text>
+<text x="213" y="94" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">每轮往返</text>
+<rect x="68" y="119" width="100" height="218" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="293" y="119" width="100" height="218" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="343" y="150" text-anchor="middle" font-size="16" fill="#006F68" font-weight="normal">第 1 轮</text>
+<path d="M166 131 L293 142" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M293 142 L283.71777133836923 136.09743860064125" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M293 142 L282.8411278175265 146.21868652309774" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M293 152 L166 164" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M166 164 L176.191509712506 168.13921849868981" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M166 164 L175.23584740185595 158.0251257109768" fill="none" stroke="#AF431E" stroke-width="2"/>
+<text x="343" y="203" text-anchor="middle" font-size="16" fill="#006F68" font-weight="normal">第 2 轮</text>
+<path d="M166 184 L293 195" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M293 195 L283.71777133836923 189.09743860064125" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M293 195 L282.8411278175265 199.21868652309774" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M293 205 L166 217" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M166 217 L176.191509712506 221.13921849868981" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M166 217 L175.23584740185595 211.0251257109768" fill="none" stroke="#AF431E" stroke-width="2"/>
+<text x="343" y="256" text-anchor="middle" font-size="16" fill="#006F68" font-weight="normal">第 3 轮</text>
+<path d="M166 237 L293 248" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M293 248 L283.71777133836923 242.09743860064125" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M293 248 L282.8411278175265 252.21868652309774" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M293 258 L166 270" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M166 270 L176.191509712506 274.1392184986898" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M166 270 L175.23584740185595 264.0251257109768" fill="none" stroke="#AF431E" stroke-width="2"/>
+<text x="343" y="309" text-anchor="middle" font-size="16" fill="#006F68" font-weight="normal">第 4 轮</text>
+<path d="M166 290 L293 301" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M293 301 L283.71777133836923 295.0974386006412" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M293 301 L282.8411278175265 305.21868652309774" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M293 311 L166 323" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M166 323 L176.191509712506 327.1392184986898" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M166 323 L175.23584740185595 317.0251257109768" fill="none" stroke="#AF431E" stroke-width="2"/>
+<text x="118" y="237" text-anchor="middle" font-size="17" fill="#225183" font-weight="normal">调用者</text>
+<text x="232" y="370" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">发四次，收四次</text>
+<text x="675" y="94" text-anchor="middle" font-size="19" fill="#102e43" font-weight="bold">整段交付</text>
+<rect x="530" y="119" width="100" height="218" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<rect x="755" y="119" width="100" height="218" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="805" y="150" text-anchor="middle" font-size="16" fill="#006F68" font-weight="normal">第 1 轮</text>
+<path d="M628 131 L755 142" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M755 142 L745.7177713383692 136.09743860064125" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M755 142 L744.8411278175265 146.21868652309774" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M805 155 L805 177" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M805 177 L810.0795709309563 167.24305584942786" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M805 177 L799.9204290690437 167.24305584942786" fill="none" stroke="#006F68" stroke-width="2"/>
+<text x="805" y="203" text-anchor="middle" font-size="16" fill="#006F68" font-weight="normal">第 2 轮</text>
+<path d="M805 208 L805 230" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M805 230 L810.0795709309563 220.24305584942786" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M805 230 L799.9204290690437 220.24305584942786" fill="none" stroke="#006F68" stroke-width="2"/>
+<text x="805" y="256" text-anchor="middle" font-size="16" fill="#006F68" font-weight="normal">第 3 轮</text>
+<path d="M805 261 L805 283" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M805 283 L810.0795709309563 273.2430558494279" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M805 283 L799.9204290690437 273.2430558494279" fill="none" stroke="#006F68" stroke-width="2"/>
+<text x="805" y="309" text-anchor="middle" font-size="16" fill="#006F68" font-weight="normal">第 4 轮</text>
+<path d="M755 311 L628 323" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M628 323 L638.191509712506 327.1392184986898" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M628 323 L637.235847401856 317.0251257109768" fill="none" stroke="#AF431E" stroke-width="2"/>
+<text x="580" y="237" text-anchor="middle" font-size="17" fill="#225183" font-weight="normal">调用者</text>
+<text x="694" y="370" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">只在两端交接</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="464" viewBox="0 0 960 464" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="464" rx="12" fill="#f6f9fa"/>
+<text x="30" y="41" text-anchor="start" font-size="23" fill="#102e43" font-weight="bold">沿着一份任务配置找出真正使用的概率单位</text>
+<rect x="36" y="70" width="222" height="72" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="147.0" y="100.96000000000001" text-anchor="middle" font-size="21" fill="#225183" font-weight="bold">01   基础运行</text>
+<text x="147.0" y="125.44" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">base/embodied_rl</text>
+<path d="M262 105 L305 105" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M305 105 L295.2430558494279 99.92042906904369" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M305 105 L295.2430558494279 110.07957093095631" fill="none" stroke="#225183" stroke-width="2"/>
+<rect x="313" y="70" width="341" height="72" rx="8" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<text x="484" y="112" text-anchor="middle" font-size="18" fill="#225183" font-weight="bold">同址布局 · FSDP · patch</text>
+<path d="M668 105 L697 105" fill="none" stroke="#225183" stroke-width="2"/>
+<rect x="36" y="161" width="222" height="72" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="147.0" y="191.96" text-anchor="middle" font-size="21" fill="#225183" font-weight="bold">02   环境与模型</text>
+<text x="147.0" y="216.44" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">env 与 actor.model</text>
+<path d="M262 196 L305 196" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M305 196 L295.2430558494279 190.92042906904368" fill="none" stroke="#225183" stroke-width="2"/>
+<path d="M305 196 L295.2430558494279 201.07957093095632" fill="none" stroke="#225183" stroke-width="2"/>
+<rect x="313" y="161" width="341" height="72" rx="8" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<text x="484" y="203" text-anchor="middle" font-size="18" fill="#225183" font-weight="bold">LIBERO-Spatial · OpenVLA-OFT</text>
+<path d="M668 196 L697 196" fill="none" stroke="#225183" stroke-width="2"/>
+<rect x="36" y="252" width="222" height="72" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="147.0" y="282.96" text-anchor="middle" font-size="21" fill="#006F68" font-weight="bold">03   算法默认</text>
+<text x="147.0" y="307.44" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">algorithm/grpo</text>
+<path d="M262 287 L305 287" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M305 287 L295.2430558494279 281.9204290690437" fill="none" stroke="#006F68" stroke-width="2"/>
+<path d="M305 287 L295.2430558494279 292.0795709309563" fill="none" stroke="#006F68" stroke-width="2"/>
+<rect x="313" y="252" width="341" height="72" rx="8" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<text x="484" y="294" text-anchor="middle" font-size="18" fill="#006F68" font-weight="bold">logprob_type = chunk_level</text>
+<path d="M668 287 L697 287" fill="none" stroke="#006F68" stroke-width="2"/>
+<rect x="36" y="343" width="222" height="72" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="147.0" y="373.96" text-anchor="middle" font-size="21" fill="#AF431E" font-weight="bold">04   任务覆盖</text>
+<text x="147.0" y="398.44" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">任务文件中的 _self_</text>
+<path d="M262 378 L305 378" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M305 378 L295.2430558494279 372.9204290690437" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M305 378 L295.2430558494279 383.0795709309563" fill="none" stroke="#AF431E" stroke-width="2"/>
+<rect x="313" y="343" width="341" height="72" rx="8" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<text x="484" y="385" text-anchor="middle" font-size="18" fill="#AF431E" font-weight="bold">logprob_type = token_level</text>
+<path d="M668 378 L697 378" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M697 105 L697 378" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M698 240 L732 240" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M732 240 L722.2430558494278 234.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M732 240 L722.2430558494278 245.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="739" y="182" width="200" height="106" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="839.0" y="227.57999999999998" text-anchor="middle" font-size="21" fill="#AF431E" font-weight="bold">合成结果</text>
+<text x="839.0" y="263.62" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">按动作词元评价</text>
+<text x="32" y="448" text-anchor="start" font-size="18" fill="#405C73" font-weight="normal">命令行还可继续覆盖。最后要对照校验后的运行配置与真实调用。</text>
+</svg>

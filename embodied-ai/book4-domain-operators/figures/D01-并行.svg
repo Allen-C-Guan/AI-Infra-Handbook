@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="356" viewBox="0 0 960 356" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="356" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">把一项工作减半，交付究竟能提前多少</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">理想化例子    ·    时间单位为毫秒</text>
+<text x="177" y="84" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">0</text>
+<path d="M177 96 L177 321" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="245" y="84" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">1</text>
+<path d="M245 96 L245 321" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="313" y="84" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">2</text>
+<path d="M313 96 L313 321" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="381" y="84" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">3</text>
+<path d="M381 96 L381 321" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="449" y="84" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">4</text>
+<path d="M449 96 L449 321" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="517" y="84" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">5</text>
+<path d="M517 96 L517 321" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="585" y="84" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">6</text>
+<path d="M585 96 L585 321" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="653" y="84" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">7</text>
+<path d="M653 96 L653 321" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="721" y="84" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">8</text>
+<path d="M721 96 L721 321" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="789" y="84" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">9</text>
+<path d="M789 96 L789 321" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="857" y="84" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">10</text>
+<path d="M857 96 L857 321" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="34" y="152" text-anchor="start" font-size="19" fill="#102e43" font-weight="normal">原计划</text>
+<rect x="177" y="104" width="544" height="36" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="449" y="128" text-anchor="middle" font-size="17" fill="white" font-weight="normal">甲   8</text>
+<rect x="177" y="146" width="476" height="36" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="415" y="170" text-anchor="middle" font-size="17" fill="white" font-weight="normal">乙   7</text>
+<rect x="721" y="125" width="136" height="36" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="789" y="149" text-anchor="middle" font-size="17" fill="white" font-weight="normal">交付   2</text>
+<text x="34" y="269" text-anchor="start" font-size="19" fill="#102e43" font-weight="normal">加快甲</text>
+<rect x="177" y="221" width="272" height="36" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="313" y="245" text-anchor="middle" font-size="17" fill="white" font-weight="normal">甲   4</text>
+<rect x="177" y="263" width="476" height="36" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="415" y="287" text-anchor="middle" font-size="17" fill="white" font-weight="normal">乙   7</text>
+<rect x="653" y="242" width="136" height="36" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="721" y="266" text-anchor="middle" font-size="17" fill="white" font-weight="normal">交付   2</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="398" viewBox="0 0 960 398" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="398" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">在画面里找到一条序列的近邻</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">每格为序列下标，宽度方向先走</text>
+<text x="254" y="91" text-anchor="middle" font-size="18" fill="#102e43" font-weight="bold">时格 0</text>
+<rect x="102" y="113" width="73" height="57" rx="5" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="138" y="149" text-anchor="middle" font-size="20" fill="#102e43" font-weight="bold">0</text>
+<rect x="179" y="113" width="73" height="57" rx="5" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="215" y="149" text-anchor="middle" font-size="20" fill="#102e43" font-weight="bold">1</text>
+<rect x="256" y="113" width="73" height="57" rx="5" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="292" y="149" text-anchor="middle" font-size="20" fill="white" font-weight="bold">2</text>
+<rect x="333" y="113" width="73" height="57" rx="5" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="369" y="149" text-anchor="middle" font-size="20" fill="white" font-weight="bold">3</text>
+<rect x="102" y="174" width="73" height="57" rx="5" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="138" y="210" text-anchor="middle" font-size="20" fill="white" font-weight="bold">4</text>
+<rect x="179" y="174" width="73" height="57" rx="5" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="215" y="210" text-anchor="middle" font-size="20" fill="#102e43" font-weight="bold">5</text>
+<rect x="256" y="174" width="73" height="57" rx="5" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="292" y="210" text-anchor="middle" font-size="20" fill="white" font-weight="bold">6</text>
+<rect x="333" y="174" width="73" height="57" rx="5" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="369" y="210" text-anchor="middle" font-size="20" fill="#102e43" font-weight="bold">7</text>
+<rect x="102" y="235" width="73" height="57" rx="5" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="138" y="271" text-anchor="middle" font-size="20" fill="#102e43" font-weight="bold">8</text>
+<rect x="179" y="235" width="73" height="57" rx="5" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="215" y="271" text-anchor="middle" font-size="20" fill="#102e43" font-weight="bold">9</text>
+<rect x="256" y="235" width="73" height="57" rx="5" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="292" y="271" text-anchor="middle" font-size="20" fill="#102e43" font-weight="bold">10</text>
+<rect x="333" y="235" width="73" height="57" rx="5" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="369" y="271" text-anchor="middle" font-size="20" fill="#102e43" font-weight="bold">11</text>
+<text x="682" y="91" text-anchor="middle" font-size="18" fill="#102e43" font-weight="bold">时格 1</text>
+<rect x="530" y="113" width="73" height="57" rx="5" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="566" y="149" text-anchor="middle" font-size="20" fill="#102e43" font-weight="bold">12</text>
+<rect x="607" y="113" width="73" height="57" rx="5" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="643" y="149" text-anchor="middle" font-size="20" fill="#102e43" font-weight="bold">13</text>
+<rect x="684" y="113" width="73" height="57" rx="5" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="720" y="149" text-anchor="middle" font-size="20" fill="white" font-weight="bold">14</text>
+<rect x="761" y="113" width="73" height="57" rx="5" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="797" y="149" text-anchor="middle" font-size="20" fill="#102e43" font-weight="bold">15</text>
+<rect x="530" y="174" width="73" height="57" rx="5" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="566" y="210" text-anchor="middle" font-size="20" fill="#102e43" font-weight="bold">16</text>
+<rect x="607" y="174" width="73" height="57" rx="5" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="643" y="210" text-anchor="middle" font-size="20" fill="#102e43" font-weight="bold">17</text>
+<rect x="684" y="174" width="73" height="57" rx="5" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="720" y="210" text-anchor="middle" font-size="20" fill="#102e43" font-weight="bold">18</text>
+<rect x="761" y="174" width="73" height="57" rx="5" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="797" y="210" text-anchor="middle" font-size="20" fill="#102e43" font-weight="bold">19</text>
+<rect x="530" y="235" width="73" height="57" rx="5" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="566" y="271" text-anchor="middle" font-size="20" fill="#102e43" font-weight="bold">20</text>
+<rect x="607" y="235" width="73" height="57" rx="5" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="643" y="271" text-anchor="middle" font-size="20" fill="#102e43" font-weight="bold">21</text>
+<rect x="684" y="235" width="73" height="57" rx="5" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="720" y="271" text-anchor="middle" font-size="20" fill="#102e43" font-weight="bold">22</text>
+<rect x="761" y="235" width="73" height="57" rx="5" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="797" y="271" text-anchor="middle" font-size="20" fill="#102e43" font-weight="bold">23</text>
+<text x="475" y="351" text-anchor="middle" font-size="18" fill="#405C73" font-weight="normal">3 与 4 只差一个下标。2 到 6 只换一行，2 到 14 只过一个时格。</text>
+</svg>

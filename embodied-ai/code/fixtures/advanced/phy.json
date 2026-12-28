@@ -1,0 +1,73 @@
+{
+  "commit": "43cf94a8081a7d7d33da8ee650bd06f53d0c81bb",
+  "committed": "2026-12-15T12:00:44Z",
+  "files": {
+    "README.md": {
+      "git": "6216ab3e40906ba2fee790de11eba90f0722604d",
+      "lines": 260,
+      "sha256": "b194194e9d26df54488fc6ff15eb302aa55b433818f847e8572cfe1d36574182"
+    },
+    "examples/pi05/run_pi05.py": {
+      "git": "e815675d05085d7485f6fa3e50744179ce710129",
+      "lines": 355,
+      "sha256": "f860de45c98c2c0875a0c2d00db65f23c6557aa21b96a454c46c0660c5340fd8"
+    },
+    "phyai/src/phyai/engine.py": {
+      "git": "59f35a25ab18ce4513903bb07e084d03b6c480b2",
+      "lines": 832,
+      "sha256": "331a874c1c3c2286aff49581fa9996be92b39aa222a5fbd6ddef6d0f888eb8b9"
+    },
+    "phyai/src/phyai/engine_builder.py": {
+      "git": "874cd808649817b6de20c697ed9bcfe023348f72",
+      "lines": 291,
+      "sha256": "33c04dd4596a2a86fdcba2943532e36f07c4aa07d662e7e1952d8f3f3dfffd54"
+    },
+    "phyai/src/phyai/engine_config.py": {
+      "git": "0157dc6bd74888ca289b61f4d34e2fbd40c7acc2",
+      "lines": 353,
+      "sha256": "f69c5212f734fe95e2b444b19e7962c52491fc34f2686fedfc859361da944168"
+    },
+    "phyai/src/phyai/models/cosmos3/model_runner_rollout_cosmos3.py": {
+      "git": "32a443a757a5be3145463769e1a7c7fdd900aa68",
+      "lines": 374,
+      "sha256": "e3ccbfd21d19e7b288c906e80d94138a00e9daffb6446669d78c7ee0518f3dec"
+    },
+    "phyai/src/phyai/models/pi05/configuration_pi05.py": {
+      "git": "11396025ee6ef537c8797244b5cf07a8c73b51db",
+      "lines": 269,
+      "sha256": "b0714917f776487c5bb3940a7199afe8a8073878f302363503b60fdb787d310a"
+    },
+    "phyai/src/phyai/models/pi05/forward_batch_pi05.py": {
+      "git": "334a93bd0c2bd13a4e3a3379f4476ad843acb424",
+      "lines": 77,
+      "sha256": "b98ab2ada814afedbac02830a1a4c949b2b1521a47b39501a4391a5bb31022a5"
+    },
+    "phyai/src/phyai/models/pi05/main_pi05.py": {
+      "git": "7cbe1eb3ee765621313338a4d6b8630da315f701",
+      "lines": 333,
+      "sha256": "5515cd3f09b6e319f92698f2739ba210e6d39479170ec4c4de56a5a212bec216"
+    },
+    "phyai/src/phyai/models/pi05/model_runner_pi05.py": {
+      "git": "73b9966d27eafb645dd8adbde1607132d1390fd3",
+      "lines": 968,
+      "sha256": "f5a35cab047cf354654ee31b9b9e9ac91b3906b77354b17fa046b7db6cb474f4"
+    },
+    "phyai/src/phyai/models/pi05/modeling_pi05.py": {
+      "git": "74b592fe7299026d8e3e47f577d5cbcd8fcb1c91",
+      "lines": 1236,
+      "sha256": "5e599b6564ac52248fc5eddbe22e1089d6992c4a4e6100ab873dd9b845a5c9f1"
+    },
+    "phyai/src/phyai/models/pi05/projection_pi05.py": {
+      "git": "cfb2bcdc9abe6ef9b475459b3af3fc0c277f7bda",
+      "lines": 82,
+      "sha256": "9b4e6d92710f39aff2ffd03d223818541291535bc34da96aef28a0923d0dbe20"
+    },
+    "phyai/src/phyai/models/pi05/scheduler_pi05.py": {
+      "git": "546eef2956c4787b41339e9756c9a2551611cfd0",
+      "lines": 919,
+      "sha256": "0a370e70b9203c925f90518208176f43f2845a7712b2a2e6870315e915e63eeb"
+    }
+  },
+  "repo": "mingti-org/phyai",
+  "tree": "43cf94a8081a7d7d33da8ee650bd06f53d0c81bb"
+}

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="445" viewBox="0 0 960 445" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="445" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">一个点积组扩到多大，成批矩阵乘才更省时</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">64 个房间，每间 200 行，特征宽 64</text>
+<rect x="104" y="72" width="21" height="16" rx="2" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="134" y="87" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">逐项乘后归约</text>
+<rect x="386" y="72" width="21" height="16" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="416" y="87" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">按小组批乘</text>
+<rect x="668" y="72" width="21" height="16" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="698" y="87" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">整间乘完再挑</text>
+<text x="37" y="158" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">每组 1</text>
+<rect x="146" y="126" width="51.20685833333334" height="18" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="208.20685833333334" y="141" text-anchor="start" font-size="15" fill="#225183" font-weight="normal">16.31</text>
+<rect x="146" y="146" width="209.23520833333336" height="18" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="366.2352083333334" y="161" text-anchor="start" font-size="15" fill="#006F68" font-weight="normal">66.64</text>
+<rect x="146" y="166" width="80.23223333333334" height="18" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="237.23223333333334" y="181" text-anchor="start" font-size="15" fill="#AF431E" font-weight="normal">25.55</text>
+<text x="37" y="235" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">每组 8</text>
+<rect x="146" y="203" width="77.88900833333335" height="18" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="234.88900833333335" y="218" text-anchor="start" font-size="15" fill="#225183" font-weight="normal">24.81</text>
+<rect x="146" y="223" width="60.60723333333335" height="18" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="217.60723333333334" y="238" text-anchor="start" font-size="15" fill="#006F68" font-weight="normal">19.30</text>
+<rect x="146" y="243" width="82.30463333333334" height="18" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="239.30463333333336" y="258" text-anchor="start" font-size="15" fill="#AF431E" font-weight="normal">26.21</text>
+<text x="37" y="312" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">每组 25</text>
+<rect x="146" y="280" width="217.09175000000002" height="18" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="374.09175000000005" y="295" text-anchor="start" font-size="15" fill="#225183" font-weight="normal">69.14</text>
+<rect x="146" y="300" width="71.59592500000001" height="18" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="228.59592500000002" y="315" text-anchor="start" font-size="15" fill="#006F68" font-weight="normal">22.80</text>
+<rect x="146" y="320" width="97.791375" height="18" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="254.79137500000002" y="335" text-anchor="start" font-size="15" fill="#AF431E" font-weight="normal">31.14</text>
+<text x="37" y="389" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">每组 100</text>
+<rect x="146" y="357" width="675.8614500000001" height="18" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="832.8614500000001" y="372" text-anchor="start" font-size="15" fill="#225183" font-weight="normal">215.24</text>
+<rect x="146" y="377" width="76.45115" height="18" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="233.45114999999998" y="392" text-anchor="start" font-size="15" fill="#006F68" font-weight="normal">24.35</text>
+<rect x="146" y="397" width="103.3531" height="18" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="260.3531" y="412" text-anchor="start" font-size="15" fill="#AF431E" font-weight="normal">32.91</text>
+<text x="908" y="421" text-anchor="end" font-size="15" fill="#405C73" font-weight="normal">每次摊销时间的中位数，单位为微秒</text>
+</svg>

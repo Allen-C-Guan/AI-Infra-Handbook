@@ -1,0 +1,28 @@
+{
+  "commit": "74026ae841bef9dd2d33328078cd34da60c8ec2a",
+  "committed": "2026-12-12T00:23:45Z",
+  "files": {
+    "warp/_src/build.py": {
+      "git": "98e5cfd109874a0f66eda724b28aa6bed01b280b",
+      "lines": 969,
+      "sha256": "65ee3b66cc790f2fafe36b5725318226d8a5ca595af83435f760a2d85b0c21e3"
+    },
+    "warp/_src/codegen.py": {
+      "git": "afb9926a0e5fd48d36198cc0dc6691070acf0024",
+      "lines": 9324,
+      "sha256": "b4a17beb3b7884ea7bac0b9896c8a81e4c465caa80fbfb29aadb90a5b5d74a91"
+    },
+    "warp/_src/context.py": {
+      "git": "719217c5a979c8ad26d9523d2361bf81fe4205b2",
+      "lines": 17647,
+      "sha256": "e1a640921742404b44e3d32c986daaa83c9562f14055846c72d8f6cb80747a78"
+    },
+    "warp/_src/tape.py": {
+      "git": "48fbf8b5a1979cb30e6219675a6376a0d27540db",
+      "lines": 1297,
+      "sha256": "ca7bfb5a99b696d759d50c12c37de84ca785dab7c07ea6e2aa6bc9166d8ebde0"
+    }
+  },
+  "repo": "NVIDIA/warp",
+  "tree": "74026ae841bef9dd2d33328078cd34da60c8ec2a"
+}

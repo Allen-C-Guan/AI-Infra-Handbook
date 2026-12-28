@@ -1,0 +1,213 @@
+{
+  "device": "Ascend950DT_9582",
+  "steps": [
+    10,
+    2
+  ],
+  "split": 3,
+  "stale": 3.267477035522461,
+  "tests": {
+    "serial": [
+      {
+        "submit_ms": 87.31869,
+        "first_ms": 198.80808,
+        "second_ms": 183.20482,
+        "total_ms": 270.52351,
+        "peak": 65266176,
+        "errors": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "submit_ms": 87.07692,
+        "first_ms": 197.92088,
+        "second_ms": 182.04237,
+        "total_ms": 269.11929,
+        "peak": 65266176,
+        "errors": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "submit_ms": 87.11971,
+        "first_ms": 197.65376,
+        "second_ms": 181.10491,
+        "total_ms": 268.22462,
+        "peak": 65266176,
+        "errors": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "submit_ms": 86.90372,
+        "first_ms": 197.10418,
+        "second_ms": 180.8797,
+        "total_ms": 267.78342,
+        "peak": 65266176,
+        "errors": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "submit_ms": 86.56824,
+        "first_ms": 197.25384,
+        "second_ms": 181.70813,
+        "total_ms": 268.27637,
+        "peak": 65266176,
+        "errors": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "submit_ms": 86.14964,
+        "first_ms": 196.05005,
+        "second_ms": 180.59495,
+        "total_ms": 266.74459,
+        "peak": 65266176,
+        "errors": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "submit_ms": 86.32011,
+        "first_ms": 196.69025,
+        "second_ms": 181.39968,
+        "total_ms": 267.71979,
+        "peak": 65266176,
+        "errors": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "submit_ms": 86.35431,
+        "first_ms": 196.41846,
+        "second_ms": 180.64226,
+        "total_ms": 266.99657,
+        "peak": 65266176,
+        "errors": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "submit_ms": 86.4995,
+        "first_ms": 196.70851,
+        "second_ms": 180.89026,
+        "total_ms": 267.38976,
+        "peak": 65266176,
+        "errors": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "interrupt": [
+      {
+        "submit_ms": 87.49799,
+        "first_ms": 269.32335,
+        "second_ms": 70.76571,
+        "total_ms": 269.32335,
+        "peak": 68903936,
+        "errors": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "submit_ms": 87.29586,
+        "first_ms": 269.05738,
+        "second_ms": 70.72379,
+        "total_ms": 269.05738,
+        "peak": 68903936,
+        "errors": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "submit_ms": 86.4429,
+        "first_ms": 268.14337,
+        "second_ms": 70.3542,
+        "total_ms": 268.14337,
+        "peak": 68903936,
+        "errors": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "submit_ms": 86.24731,
+        "first_ms": 267.46288,
+        "second_ms": 70.67173,
+        "total_ms": 267.46288,
+        "peak": 68903936,
+        "errors": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "submit_ms": 86.80647,
+        "first_ms": 268.04826,
+        "second_ms": 70.62019,
+        "total_ms": 268.04826,
+        "peak": 68903936,
+        "errors": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "submit_ms": 86.43391,
+        "first_ms": 266.9494,
+        "second_ms": 70.79622,
+        "total_ms": 266.9494,
+        "peak": 68903936,
+        "errors": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "submit_ms": 86.58569,
+        "first_ms": 267.84202,
+        "second_ms": 70.77067,
+        "total_ms": 267.84202,
+        "peak": 68903936,
+        "errors": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "submit_ms": 86.52695,
+        "first_ms": 266.64468,
+        "second_ms": 70.21841,
+        "total_ms": 266.64468,
+        "peak": 68903936,
+        "errors": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "submit_ms": 86.62698,
+        "first_ms": 267.93498,
+        "second_ms": 70.64483,
+        "total_ms": 267.93498,
+        "peak": 68903936,
+        "errors": [
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  }
+}

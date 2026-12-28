@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="403" viewBox="0 0 960 403" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="403" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">失败走过的路，也要付账</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">本次等量考试的物理步</text>
+<text x="26" y="111" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">原方案</text>
+<rect x="195" y="83" width="127.91346153846153" height="44" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="258.9567307692308" y="112" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">13303</text>
+<rect x="322.91346153846155" y="83" width="386.1826923076923" height="44" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="516.0048076923077" y="112" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">40163</text>
+<text x="923" y="111" text-anchor="end" font-size="17" fill="#102e43" font-weight="normal">53466 / 24 次</text>
+<text x="26" y="176" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">只换技能</text>
+<rect x="195" y="148" width="274.0576923076923" height="44" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="332.0288461538462" y="177" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">28502</text>
+<rect x="469.0576923076923" y="148" width="276.5" height="44" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="607.3076923076924" y="177" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">28756</text>
+<text x="923" y="176" text-anchor="end" font-size="17" fill="#102e43" font-weight="normal">57258 / 48 次</text>
+<text x="26" y="241" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">恢复版加技能</text>
+<rect x="195" y="213" width="428.125" height="44" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="409.0625" y="242" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">44525</text>
+<rect x="623.125" y="213" width="121.65384615384616" height="44" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="683.9519230769231" y="242" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">12652</text>
+<text x="923" y="241" text-anchor="end" font-size="17" fill="#102e43" font-weight="normal">57177 / 75 次</text>
+<text x="26" y="306" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">混合版加技能</text>
+<rect x="195" y="278" width="348.4519230769231" height="44" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="369.22596153846155" y="307" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">36239</text>
+<rect x="543.4519230769231" y="278" width="201.54807692307693" height="44" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="644.2259615384615" y="307" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">20961</text>
+<text x="923" y="306" text-anchor="end" font-size="17" fill="#102e43" font-weight="normal">57200 / 61 次</text>
+<rect x="195" y="353" width="27" height="20" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="236" y="369" text-anchor="start" font-size="17" fill="#405C73" font-weight="normal">成功尝试所用的步数</text>
+<rect x="472" y="353" width="27" height="20" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="513" y="369" text-anchor="start" font-size="17" fill="#405C73" font-weight="normal">失败尝试所用的步数</text>
+</svg>

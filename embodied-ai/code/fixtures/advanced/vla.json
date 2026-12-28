@@ -1,0 +1,38 @@
+{
+  "commit": "1396b9fab7aecddd10006c33c47a487ffdcb54b4",
+  "committed": "2026-04-07T14:11:14Z",
+  "files": {
+    "src/lerobot/datasets/dataset_metadata.py": {
+      "git": "65dbc9c4a18b28c853d9fe6e8545ca3397d48536",
+      "lines": 652,
+      "sha256": "df392d4c0b584177735550251c45877ba7b644377003e3fa08b71536c9969b59"
+    },
+    "src/lerobot/datasets/lerobot_dataset.py": {
+      "git": "1725046f239c414f8ca9d22f6e32febba7aea30e",
+      "lines": 813,
+      "sha256": "03207172bbc82d541f93168017b11e2b3807cf719126bf47d04873257a4cbbd8"
+    },
+    "src/lerobot/policies/smolvla/configuration_smolvla.py": {
+      "git": "5007abbb49157fcb9fba30303b1f45a19b9bb4f3",
+      "lines": 162,
+      "sha256": "6c1f371ccb7ed073774c459387f85626edcf568edbbaa64b4cea1bf70a80feca"
+    },
+    "src/lerobot/policies/smolvla/modeling_smolvla.py": {
+      "git": "7110ba7d2019d3a309026ef314ee924da765017d",
+      "lines": 905,
+      "sha256": "be4463140f1abc5bce61f8a8c849ba6ba23f37777d19ad9159c2e1ffff60c1c5"
+    },
+    "src/lerobot/policies/smolvla/processor_smolvla.py": {
+      "git": "3fc130aa1d034bf86e64696f250a8eb50972e697",
+      "lines": 141,
+      "sha256": "eeb3714ca4b926d7f4d72c63ce5877497705108736eaf53cdc7362d8dfef2644"
+    },
+    "src/lerobot/policies/smolvla/smolvlm_with_expert.py": {
+      "git": "caca41dabb2cdbf1522570745b8d3c8fbf61519e",
+      "lines": 549,
+      "sha256": "b70356145870c7da1e92a2195ee4626f7e9f9387576c6bed5ba2bfefae2a38d9"
+    }
+  },
+  "repo": "huggingface/lerobot",
+  "tree": "1396b9fab7aecddd10006c33c47a487ffdcb54b4"
+}

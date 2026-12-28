@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="389" viewBox="0 0 960 389" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="389" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">同一块输出要等所有内积片段到齐</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">左右按归约轴 K 划成三段</text>
+<rect x="65" y="128" width="38" height="38" rx="1" fill="#e1f3ee" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="104" y="128" width="38" height="38" rx="1" fill="#e1f3ee" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="143" y="128" width="38" height="38" rx="1" fill="#e5eef8" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="182" y="128" width="38" height="38" rx="1" fill="#e5eef8" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="221" y="128" width="38" height="38" rx="1" fill="#fceadd" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="260" y="128" width="38" height="38" rx="1" fill="#fceadd" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="65" y="167" width="38" height="38" rx="1" fill="#e1f3ee" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="104" y="167" width="38" height="38" rx="1" fill="#e1f3ee" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="143" y="167" width="38" height="38" rx="1" fill="#e5eef8" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="182" y="167" width="38" height="38" rx="1" fill="#e5eef8" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="221" y="167" width="38" height="38" rx="1" fill="#fceadd" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="260" y="167" width="38" height="38" rx="1" fill="#fceadd" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="65" y="206" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="104" y="206" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="143" y="206" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="182" y="206" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="221" y="206" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="260" y="206" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="65" y="245" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="104" y="245" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="143" y="245" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="182" y="245" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="221" y="245" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="260" y="245" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<text x="182.0" y="360" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">取同一组行</text>
+<rect x="406" y="91" width="38" height="38" rx="1" fill="#e1f3ee" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="445" y="91" width="38" height="38" rx="1" fill="#e1f3ee" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="484" y="91" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="523" y="91" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="406" y="130" width="38" height="38" rx="1" fill="#e1f3ee" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="445" y="130" width="38" height="38" rx="1" fill="#e1f3ee" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="484" y="130" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="523" y="130" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="406" y="169" width="38" height="38" rx="1" fill="#e5eef8" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="445" y="169" width="38" height="38" rx="1" fill="#e5eef8" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="484" y="169" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="523" y="169" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="406" y="208" width="38" height="38" rx="1" fill="#e5eef8" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="445" y="208" width="38" height="38" rx="1" fill="#e5eef8" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="484" y="208" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="523" y="208" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="406" y="247" width="38" height="38" rx="1" fill="#fceadd" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="445" y="247" width="38" height="38" rx="1" fill="#fceadd" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="484" y="247" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="523" y="247" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="406" y="286" width="38" height="38" rx="1" fill="#fceadd" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="445" y="286" width="38" height="38" rx="1" fill="#fceadd" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="484" y="286" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="523" y="286" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<text x="484.0" y="360" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">取同一组列</text>
+<rect x="685" y="128" width="38" height="38" rx="1" fill="#006F68" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="724" y="128" width="38" height="38" rx="1" fill="#006F68" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="763" y="128" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="802" y="128" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="685" y="167" width="38" height="38" rx="1" fill="#006F68" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="724" y="167" width="38" height="38" rx="1" fill="#006F68" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="763" y="167" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="802" y="167" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="685" y="206" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="724" y="206" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="763" y="206" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="802" y="206" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="685" y="245" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="724" y="245" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="763" y="245" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<rect x="802" y="245" width="38" height="38" rx="1" fill="white" stroke="#c4d6dc" stroke-width="1.7"/>
+<text x="763.0" y="360" text-anchor="middle" font-size="18" fill="#102e43" font-weight="normal">在同一处累加</text>
+<text x="345" y="217" text-anchor="middle" font-size="32" fill="#102e43" font-weight="normal">×</text>
+<text x="623" y="217" text-anchor="middle" font-size="32" fill="#102e43" font-weight="normal">=</text>
+<text x="723" y="176" text-anchor="middle" font-size="18" fill="white" font-weight="normal">C₀₀</text>
+</svg>

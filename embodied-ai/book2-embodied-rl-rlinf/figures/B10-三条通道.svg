@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="472" viewBox="0 0 960 472" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="472" rx="12" fill="#f6f9fa"/>
+<text x="28" y="42" text-anchor="start" font-size="23" fill="#102e43" font-weight="bold">按消息的消费者读通道名称</text>
+<rect x="35" y="120" width="222" height="97" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="146.0" y="161.71" text-anchor="middle" font-size="21" fill="#225183" font-weight="bold">EnvWorker</text>
+<text x="146.0" y="194.69" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">世界、奖励、结束</text>
+<rect x="689" y="120" width="233" height="97" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="805.5" y="161.71" text-anchor="middle" font-size="21" fill="#006F68" font-weight="bold">Rollout Worker</text>
+<text x="805.5" y="194.69" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">策略采样、旧概率</text>
+<rect x="365" y="322" width="230" height="93" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="480.0" y="361.99" text-anchor="middle" font-size="21" fill="#AF431E" font-weight="bold">Actor</text>
+<text x="480.0" y="393.61" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">组得分、反向与更新</text>
+<path d="M260 138 L680 138" fill="none" stroke="#006F68" stroke-width="3"/>
+<path d="M680 138 L670.2430558494278 132.92042906904368" fill="none" stroke="#006F68" stroke-width="3"/>
+<path d="M680 138 L670.2430558494278 143.07957093095632" fill="none" stroke="#006F68" stroke-width="3"/>
+<text x="472" y="118" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">Rollout 通道  ·  观测</text>
+<path d="M684 204 L263 204" fill="none" stroke="#225183" stroke-width="3"/>
+<path d="M263 204 L272.7569441505721 209.07957093095632" fill="none" stroke="#225183" stroke-width="3"/>
+<path d="M263 204 L272.7569441505721 198.92042906904368" fill="none" stroke="#225183" stroke-width="3"/>
+<text x="470" y="191" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">Env 通道  ·  动作</text>
+<path d="M805 221 L805 366" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M805 366 L604 366" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M604 366 L613.7569441505722 371.0795709309563" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M604 366 L613.7569441505722 360.9204290690437" fill="none" stroke="#405C73" stroke-width="2"/>
+<text x="784" y="337" text-anchor="end" font-size="18" fill="#405C73" font-weight="normal">采集完成的轨迹</text>
+<text x="784" y="397" text-anchor="end" font-size="18" fill="#405C73" font-weight="normal">Actor 通道</text>
+<path d="M480 316 L480 255" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M480 255 L750 255" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M750 255 L750 223" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M750 223 L744.9204290690437 232.75694415057214" fill="none" stroke="#AF431E" stroke-width="2"/>
+<path d="M750 223 L755.0795709309563 232.75694415057214" fill="none" stroke="#AF431E" stroke-width="2"/>
+<text x="490" y="285" text-anchor="start" font-size="17" fill="#AF431E" font-weight="normal">权重同步（单独的路径）</text>
+<text x="32" y="451" text-anchor="start" font-size="17" fill="#405C73" font-weight="normal">示意常规本地采样分支。环境侧反馈随交互送回采集路径，服务与流水模式需另查。</text>
+</svg>

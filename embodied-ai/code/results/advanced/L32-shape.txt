@@ -1,0 +1,1 @@
+Expected tensor for inputTensor.x1 to have same size as tensor for inputTensor.x2, but [1, 768] does not equal [64, 768].

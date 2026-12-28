@@ -1,0 +1,480 @@
+{
+  "device": "Ascend950DT_9582",
+  "frames": [
+    55,
+    90
+  ],
+  "seed": [
+    140,
+    141
+  ],
+  "payload": 393680,
+  "exact_input": [
+    true,
+    true
+  ],
+  "one_vs_other": 3.459881067276001,
+  "swapped_mae": 0.6150088310241699,
+  "swapped_max": 2.1746997833251953,
+  "max_abs": {
+    "one": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "other": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "two": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "reverse": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "unit": "ns",
+  "samples": {
+    "one": [
+      {
+        "total": 197285740,
+        "submit": 56010,
+        "prepare": 768620,
+        "model": 196334300,
+        "collect": 126810,
+        "first_wait": 2210,
+        "last_wait": 2210
+      },
+      {
+        "total": 200157550,
+        "submit": 56910,
+        "prepare": 789550,
+        "model": 199160040,
+        "collect": 151050,
+        "first_wait": 1860,
+        "last_wait": 1860
+      },
+      {
+        "total": 196890490,
+        "submit": 57780,
+        "prepare": 769580,
+        "model": 195943730,
+        "collect": 119400,
+        "first_wait": 2000,
+        "last_wait": 2000
+      },
+      {
+        "total": 197403860,
+        "submit": 57010,
+        "prepare": 766390,
+        "model": 196459690,
+        "collect": 120770,
+        "first_wait": 2070,
+        "last_wait": 2070
+      },
+      {
+        "total": 198621460,
+        "submit": 58860,
+        "prepare": 776160,
+        "model": 197664800,
+        "collect": 121640,
+        "first_wait": 3600,
+        "last_wait": 3600
+      },
+      {
+        "total": 197268820,
+        "submit": 56270,
+        "prepare": 756020,
+        "model": 196336230,
+        "collect": 120300,
+        "first_wait": 2210,
+        "last_wait": 2210
+      },
+      {
+        "total": 197057790,
+        "submit": 56330,
+        "prepare": 694200,
+        "model": 196183060,
+        "collect": 124200,
+        "first_wait": 2320,
+        "last_wait": 2320
+      },
+      {
+        "total": 197185280,
+        "submit": 60510,
+        "prepare": 724140,
+        "model": 196280460,
+        "collect": 120170,
+        "first_wait": 2410,
+        "last_wait": 2410
+      },
+      {
+        "total": 197227770,
+        "submit": 55080,
+        "prepare": 704170,
+        "model": 196350680,
+        "collect": 117840,
+        "first_wait": 1750,
+        "last_wait": 1750
+      },
+      {
+        "total": 197472900,
+        "submit": 57100,
+        "prepare": 715510,
+        "model": 196578650,
+        "collect": 121640,
+        "first_wait": 2060,
+        "last_wait": 2060
+      },
+      {
+        "total": 202586190,
+        "submit": 56270,
+        "prepare": 717130,
+        "model": 201673140,
+        "collect": 139650,
+        "first_wait": 2570,
+        "last_wait": 2570
+      }
+    ],
+    "other": [
+      {
+        "total": 196535050,
+        "submit": 58390,
+        "prepare": 767200,
+        "model": 195592970,
+        "collect": 116490,
+        "first_wait": 2100,
+        "last_wait": 2100
+      },
+      {
+        "total": 198458980,
+        "submit": 56560,
+        "prepare": 778750,
+        "model": 197498980,
+        "collect": 124690,
+        "first_wait": 2050,
+        "last_wait": 2050
+      },
+      {
+        "total": 198838920,
+        "submit": 57740,
+        "prepare": 821610,
+        "model": 197839900,
+        "collect": 119670,
+        "first_wait": 2270,
+        "last_wait": 2270
+      },
+      {
+        "total": 196927330,
+        "submit": 57000,
+        "prepare": 748810,
+        "model": 196002490,
+        "collect": 119030,
+        "first_wait": 2330,
+        "last_wait": 2330
+      },
+      {
+        "total": 198079810,
+        "submit": 56910,
+        "prepare": 729490,
+        "model": 197173300,
+        "collect": 120110,
+        "first_wait": 2040,
+        "last_wait": 2040
+      },
+      {
+        "total": 197207280,
+        "submit": 56790,
+        "prepare": 745080,
+        "model": 196286180,
+        "collect": 119230,
+        "first_wait": 1810,
+        "last_wait": 1810
+      },
+      {
+        "total": 197330720,
+        "submit": 56230,
+        "prepare": 761580,
+        "model": 196394790,
+        "collect": 118120,
+        "first_wait": 1930,
+        "last_wait": 1930
+      },
+      {
+        "total": 197207360,
+        "submit": 56610,
+        "prepare": 718480,
+        "model": 196310590,
+        "collect": 121680,
+        "first_wait": 2010,
+        "last_wait": 2010
+      },
+      {
+        "total": 196768140,
+        "submit": 56560,
+        "prepare": 695660,
+        "model": 195899410,
+        "collect": 116510,
+        "first_wait": 2130,
+        "last_wait": 2130
+      },
+      {
+        "total": 198124000,
+        "submit": 56740,
+        "prepare": 738980,
+        "model": 197204020,
+        "collect": 124260,
+        "first_wait": 2050,
+        "last_wait": 2050
+      },
+      {
+        "total": 197813290,
+        "submit": 55790,
+        "prepare": 724860,
+        "model": 196914880,
+        "collect": 117760,
+        "first_wait": 2270,
+        "last_wait": 2270
+      }
+    ],
+    "two": [
+      {
+        "total": 216129280,
+        "submit": 98110,
+        "prepare": 1042940,
+        "model": 214857190,
+        "collect": 131040,
+        "first_wait": 43660,
+        "last_wait": 2320
+      },
+      {
+        "total": 216509000,
+        "submit": 108300,
+        "prepare": 1115630,
+        "model": 215137120,
+        "collect": 147950,
+        "first_wait": 46740,
+        "last_wait": 4110
+      },
+      {
+        "total": 214192410,
+        "submit": 98530,
+        "prepare": 1034370,
+        "model": 212932140,
+        "collect": 127370,
+        "first_wait": 44210,
+        "last_wait": 2340
+      },
+      {
+        "total": 214974920,
+        "submit": 97070,
+        "prepare": 1056140,
+        "model": 213696740,
+        "collect": 124970,
+        "first_wait": 43500,
+        "last_wait": 2490
+      },
+      {
+        "total": 214491320,
+        "submit": 98630,
+        "prepare": 1031660,
+        "model": 213238120,
+        "collect": 122910,
+        "first_wait": 44360,
+        "last_wait": 2270
+      },
+      {
+        "total": 213018490,
+        "submit": 97270,
+        "prepare": 1024870,
+        "model": 211773360,
+        "collect": 122990,
+        "first_wait": 43660,
+        "last_wait": 2220
+      },
+      {
+        "total": 213657610,
+        "submit": 99350,
+        "prepare": 1046230,
+        "model": 212389350,
+        "collect": 122680,
+        "first_wait": 44630,
+        "last_wait": 2620
+      },
+      {
+        "total": 214155850,
+        "submit": 96970,
+        "prepare": 1010050,
+        "model": 212925660,
+        "collect": 123170,
+        "first_wait": 43830,
+        "last_wait": 2350
+      },
+      {
+        "total": 214763750,
+        "submit": 104160,
+        "prepare": 1053770,
+        "model": 213481030,
+        "collect": 124790,
+        "first_wait": 50820,
+        "last_wait": 2690
+      },
+      {
+        "total": 215358760,
+        "submit": 99480,
+        "prepare": 1047370,
+        "model": 214086850,
+        "collect": 125060,
+        "first_wait": 45780,
+        "last_wait": 2500
+      },
+      {
+        "total": 217602870,
+        "submit": 267860,
+        "prepare": 1147030,
+        "model": 216045310,
+        "collect": 142670,
+        "first_wait": 102370,
+        "last_wait": 2760
+      }
+    ],
+    "reverse": [
+      {
+        "total": 216517860,
+        "submit": 101930,
+        "prepare": 1091570,
+        "model": 215200060,
+        "collect": 124300,
+        "first_wait": 43830,
+        "last_wait": 2720
+      },
+      {
+        "total": 216904500,
+        "submit": 98460,
+        "prepare": 1062940,
+        "model": 215612740,
+        "collect": 130360,
+        "first_wait": 43180,
+        "last_wait": 2620
+      },
+      {
+        "total": 215467990,
+        "submit": 110490,
+        "prepare": 1054820,
+        "model": 214181070,
+        "collect": 121610,
+        "first_wait": 43700,
+        "last_wait": 2360
+      },
+      {
+        "total": 214650940,
+        "submit": 103410,
+        "prepare": 1023620,
+        "model": 213397280,
+        "collect": 126630,
+        "first_wait": 43410,
+        "last_wait": 2720
+      },
+      {
+        "total": 214949350,
+        "submit": 97980,
+        "prepare": 1064800,
+        "model": 213645830,
+        "collect": 140740,
+        "first_wait": 44590,
+        "last_wait": 2620
+      },
+      {
+        "total": 214331980,
+        "submit": 98430,
+        "prepare": 1084040,
+        "model": 213021870,
+        "collect": 127640,
+        "first_wait": 44010,
+        "last_wait": 2610
+      },
+      {
+        "total": 215842260,
+        "submit": 97960,
+        "prepare": 1074170,
+        "model": 214545780,
+        "collect": 124350,
+        "first_wait": 43370,
+        "last_wait": 2620
+      },
+      {
+        "total": 215021530,
+        "submit": 96860,
+        "prepare": 1004630,
+        "model": 213786350,
+        "collect": 133690,
+        "first_wait": 43610,
+        "last_wait": 2430
+      },
+      {
+        "total": 215065770,
+        "submit": 99320,
+        "prepare": 1016310,
+        "model": 213821910,
+        "collect": 128230,
+        "first_wait": 44160,
+        "last_wait": 2460
+      },
+      {
+        "total": 215651940,
+        "submit": 98810,
+        "prepare": 1203110,
+        "model": 214222240,
+        "collect": 127780,
+        "first_wait": 44080,
+        "last_wait": 2590
+      },
+      {
+        "total": 215827330,
+        "submit": 96210,
+        "prepare": 1045630,
+        "model": 214560280,
+        "collect": 125210,
+        "first_wait": 43400,
+        "last_wait": 2230
+      }
+    ]
+  }
+}

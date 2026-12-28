@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="405" viewBox="0 0 960 405" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="405" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">同一只手的第二张图从哪里来</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">方格宽度不代表时间</text>
+<text x="36" y="122" text-anchor="start" font-size="20" fill="#102e43" font-weight="bold">离线</text>
+<rect x="155" y="75" width="231" height="78" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="270.5" y="107.445" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">首图与后继图</text>
+<text x="270.5" y="134.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">记录已在内存</text>
+<path d="M390 114 L416 114" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M416 114 L406.2430558494279 108.92042906904369" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M416 114 L406.2430558494279 119.07957093095631" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="422" y="75" width="231" height="78" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="537.5" y="107.445" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">批量计算</text>
+<text x="537.5" y="134.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">允许重新排序</text>
+<path d="M657 114 L683 114" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M683 114 L673.2430558494278 108.92042906904369" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M683 114 L673.2430558494278 119.07957093095631" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="689" y="75" width="231" height="78" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="804.5" y="107.445" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">按身份还原</text>
+<text x="804.5" y="134.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">核对可用结果</text>
+<text x="36" y="229" text-anchor="start" font-size="20" fill="#102e43" font-weight="bold">定时重放</text>
+<rect x="155" y="182" width="231" height="78" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="270.5" y="214.445" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">首图进入服务</text>
+<text x="270.5" y="241.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">旧时刻表启动</text>
+<path d="M390 221 L416 221" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M416 221 L406.2430558494279 215.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M416 221 L406.2430558494279 226.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="422" y="182" width="231" height="78" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="537.5" y="214.445" text-anchor="middle" font-size="19" fill="#225183" font-weight="bold">中心返回动作</text>
+<text x="537.5" y="241.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">可能有新的延迟</text>
+<path d="M657 221 L683 221" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M683 221 L673.2430558494278 215.92042906904368" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M683 221 L673.2430558494278 226.07957093095632" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="689" y="182" width="231" height="78" rx="8" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="804.5" y="214.445" text-anchor="middle" font-size="19" fill="#AF431E" font-weight="bold">按旧时刻发后继图</text>
+<text x="804.5" y="241.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">忽略本次动作</text>
+<text x="36" y="336" text-anchor="start" font-size="20" fill="#102e43" font-weight="bold">闭环</text>
+<rect x="155" y="289" width="231" height="78" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="270.5" y="321.44500000000005" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">首图进入服务</text>
+<text x="270.5" y="348.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">等待本次新动作</text>
+<path d="M390 328 L416 328" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M416 328 L406.2430558494279 322.9204290690437" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M416 328 L406.2430558494279 333.0795709309563" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="422" y="289" width="231" height="78" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="537.5" y="321.44500000000005" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">环境推进</text>
+<text x="537.5" y="348.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">更新后再观测</text>
+<path d="M657 328 L683 328" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M683 328 L673.2430558494278 322.9204290690437" fill="none" stroke="#405C73" stroke-width="2"/>
+<path d="M683 328 L673.2430558494278 333.0795709309563" fill="none" stroke="#405C73" stroke-width="2"/>
+<rect x="689" y="289" width="231" height="78" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="804.5" y="321.44500000000005" text-anchor="middle" font-size="19" fill="#006F68" font-weight="bold">新图产生</text>
+<text x="804.5" y="348.995" text-anchor="middle" font-size="17" fill="#102e43" font-weight="normal">这时才能发出</text>
+</svg>

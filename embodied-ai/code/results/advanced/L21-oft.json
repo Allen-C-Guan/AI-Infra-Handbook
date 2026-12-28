@@ -1,0 +1,112 @@
+{
+  "device": "Ascend950DT_9582",
+  "model": "OpenVLA-OFT",
+  "events": {
+    "vision": [
+      {
+        "inputs": [
+          [
+            1,
+            6,
+            224,
+            224
+          ]
+        ],
+        "kwargs": {},
+        "output": [
+          1,
+          256,
+          2176
+        ]
+      }
+    ],
+    "projection": [
+      {
+        "inputs": [
+          [
+            1,
+            256,
+            2176
+          ]
+        ],
+        "kwargs": {},
+        "output": [
+          1,
+          256,
+          4096
+        ]
+      }
+    ],
+    "lm_head": [
+      {
+        "inputs": [
+          [
+            1,
+            440,
+            4096
+          ]
+        ],
+        "kwargs": {},
+        "output": [
+          1,
+          440,
+          32064
+        ]
+      }
+    ],
+    "language": [
+      {
+        "inputs": [],
+        "kwargs": {
+          "attention_mask": [
+            1,
+            440
+          ],
+          "position_ids": [
+            1,
+            440
+          ],
+          "inputs_embeds": [
+            1,
+            440,
+            4096
+          ]
+        },
+        "output": [
+          1,
+          440,
+          32064
+        ]
+      }
+    ]
+  },
+  "shape": [
+    1,
+    8,
+    7
+  ],
+  "fields": {
+    "input_ids": [
+      1,
+      128
+    ],
+    "attention_mask": [
+      1,
+      128
+    ],
+    "pixel_values": [
+      1,
+      6,
+      224,
+      224
+    ],
+    "action_tokens": [
+      1,
+      8,
+      7
+    ]
+  },
+  "n": 56,
+  "same": true,
+  "matches_archive": true
+}

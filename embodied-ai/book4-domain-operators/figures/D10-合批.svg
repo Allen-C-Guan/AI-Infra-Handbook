@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="394" viewBox="0 0 960 394" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="394" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">两路图像驻留设备，从相同的字节输入开始</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">主机同步摊销时间    /    微秒</text>
+<text x="35" y="115" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">分开处理，保留布局</text>
+<rect x="304" y="91" width="510.39735999999994" height="36" rx="4" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="826.3973599999999" y="115" text-anchor="start" font-size="17" fill="#225183" font-weight="normal">210.91</text>
+<text x="35" y="177" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">两路合批，保留布局</text>
+<rect x="304" y="153" width="213.41737999999998" height="36" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="529.41738" y="177" text-anchor="start" font-size="17" fill="#006F68" font-weight="normal">88.19</text>
+<text x="35" y="239" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">合批与仿射，保留布局</text>
+<rect x="304" y="215" width="195.67878" height="36" rx="4" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="511.67877999999996" y="239" text-anchor="start" font-size="17" fill="#006F68" font-weight="normal">80.86</text>
+<text x="35" y="301" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">合批与仿射，改为平面存储</text>
+<rect x="304" y="277" width="189.39766999999998" height="36" rx="4" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="505.39766999999995" y="301" text-anchor="start" font-size="17" fill="#AF431E" font-weight="normal">78.26</text>
+<text x="914" y="365" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">前三种在四对样本上与模型入口逐项相等。末行像素已有末位变化，布局转换本身未计时。</text>
+</svg>

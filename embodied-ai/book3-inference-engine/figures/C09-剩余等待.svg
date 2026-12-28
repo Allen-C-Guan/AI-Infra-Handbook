@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="401" viewBox="0 0 960 401" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="401" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">在任意时刻到达，还要等当前工作多久</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">两段各长 20 ms  /  灰线为时间轴</text>
+<text x="70" y="94" text-anchor="start" font-size="19" fill="#102e43" font-weight="bold">固定长度</text>
+<path d="M70 304 L440 304" fill="none" stroke="#405C73" stroke-width="1.5"/>
+<path d="M70 304 L70 111" fill="none" stroke="#405C73" stroke-width="1.5"/>
+<text x="58" y="127" text-anchor="end" font-size="15" fill="#405C73" font-weight="normal">18</text>
+<text x="58" y="209" text-anchor="end" font-size="15" fill="#405C73" font-weight="normal">10</text>
+<path d="M70 204 L441 204" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M70 304 L70 204 L250 304 Z" fill="#e1f3ee" stroke="#006F68" stroke-width="2"/>
+<text x="130" y="282" text-anchor="middle" font-size="18" fill="#006F68" font-weight="normal">50</text>
+<text x="250" y="326" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">10</text>
+<path d="M250 304 L250 204 L430 304 Z" fill="#e1f3ee" stroke="#006F68" stroke-width="2"/>
+<text x="310" y="282" text-anchor="middle" font-size="18" fill="#006F68" font-weight="normal">50</text>
+<text x="430" y="326" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">20</text>
+<text x="70" y="326" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">0</text>
+<text x="250" y="373" text-anchor="middle" font-size="19" fill="#102e43" font-weight="normal">面积合计 100 ms²</text>
+<text x="523" y="94" text-anchor="start" font-size="19" fill="#102e43" font-weight="bold">长短交替</text>
+<path d="M523 304 L893 304" fill="none" stroke="#405C73" stroke-width="1.5"/>
+<path d="M523 304 L523 111" fill="none" stroke="#405C73" stroke-width="1.5"/>
+<text x="511" y="127" text-anchor="end" font-size="15" fill="#405C73" font-weight="normal">18</text>
+<text x="511" y="209" text-anchor="end" font-size="15" fill="#405C73" font-weight="normal">10</text>
+<path d="M523 204 L894 204" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M523 304 L523 284 L559 304 Z" fill="#fceadd" stroke="#AF431E" stroke-width="2"/>
+<text x="559" y="326" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">2</text>
+<path d="M559 304 L559 124 L883 304 Z" fill="#fceadd" stroke="#AF431E" stroke-width="2"/>
+<text x="667" y="282" text-anchor="middle" font-size="18" fill="#AF431E" font-weight="normal">162</text>
+<text x="883" y="326" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">20</text>
+<text x="523" y="326" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">0</text>
+<text x="703" y="373" text-anchor="middle" font-size="19" fill="#102e43" font-weight="normal">面积合计 164 ms²</text>
+</svg>

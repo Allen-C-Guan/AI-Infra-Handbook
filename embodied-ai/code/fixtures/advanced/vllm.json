@@ -1,0 +1,83 @@
+{
+  "commit": "1bdaf4aa86f732386a68a4e2823ce9c70499cfd2",
+  "committed": "2026-12-15T12:35:37Z",
+  "files": {
+    "vllm/v1/core/block_pool.py": {
+      "git": "4aaaac7edcdd2fe1af6c086a15a0667ca94857d2",
+      "lines": 983,
+      "sha256": "af268a97ef2420926dc5373ffb1c27385aed9b023028ae37e9ec489c1c7b5dce"
+    },
+    "vllm/v1/core/kv_cache_manager.py": {
+      "git": "306395aea0c71369f377732182419ec1280ce1a4",
+      "lines": 1042,
+      "sha256": "b4180088b5495d71f45e614ab844503fd0840257bb1d4208b9c69655c5ceeef5"
+    },
+    "vllm/v1/core/kv_cache_utils.py": {
+      "git": "131dda67176b869a0b65fd2658a2f973ee02a01d",
+      "lines": 1316,
+      "sha256": "9b2b1974bb8bd8b34b522e5a29b20d10e1d49110c12e105c3d107980e2f02d38"
+    },
+    "vllm/v1/core/sched/async_scheduler.py": {
+      "git": "142c82e84c918ac521f6f9b3a535632ed8c25034",
+      "lines": 62,
+      "sha256": "e5bbb50bffd21672493288361160354938fd0c45588ab6ae2197ab7d7dfcba91"
+    },
+    "vllm/v1/core/sched/output.py": {
+      "git": "f51e008da56c9d2a2c35d5184e15ef2faf716a06",
+      "lines": 399,
+      "sha256": "966fffa7300ca79ff7ad6533a33a059a1fd44e4a48921297e7e5b54daa2b1b76"
+    },
+    "vllm/v1/core/sched/request_queue.py": {
+      "git": "fa751d1f0b78570e3865e2b0a8db1aa4a139c120",
+      "lines": 264,
+      "sha256": "466b3326e681842cd5a531f508de58e29b6afdcbffe5be93fb04be7d81edf0df"
+    },
+    "vllm/v1/core/sched/scheduler.py": {
+      "git": "f75bbecc510fb0d6c1b65535473c61ee807078ba",
+      "lines": 4382,
+      "sha256": "fa0f7c2ef785b92d97542e9e071d94c0d9ac07a01c75233f22d58287fe744880"
+    },
+    "vllm/v1/core/single_type_kv_cache_manager.py": {
+      "git": "df31d3a0922f14646deaab7a2fba860db8352027",
+      "lines": 3569,
+      "sha256": "c47cf3aeca6d2fbda4e664ac5a9004fa424d380727e25cdeeafaf7ae757c7a72"
+    },
+    "vllm/v1/engine/async_llm.py": {
+      "git": "ab99ae19dde1544726c67770efc2d854f6df96b7",
+      "lines": 1601,
+      "sha256": "3660e4d9db816e2f30a9a9d219cd79b2498dd1095cdff7002e7ff866e8e9d71d"
+    },
+    "vllm/v1/engine/core.py": {
+      "git": "c87e1521914b1c9e1e9f347b149a135b804e2d0b",
+      "lines": 3338,
+      "sha256": "97a0f146fd8011002daccd4a12bf6d4f5395c72d9d9ec48d3c091420b9022e02"
+    },
+    "vllm/v1/engine/core_client.py": {
+      "git": "a3ddbc7d100cb027cddb0258c9261f9ac4af4525",
+      "lines": 2300,
+      "sha256": "2371606978022ff93852d38c525eb040c077fb527aebb2bb3e240d8904a7ec31"
+    },
+    "vllm/v1/engine/input_processor.py": {
+      "git": "6304fd092f31bbfcc6bfd007053be47b43437235",
+      "lines": 735,
+      "sha256": "ae70e672a4b835441d0b64677edaef617ae98d5aabe7b7b62930fe9f66a698d2"
+    },
+    "vllm/v1/engine/output_processor.py": {
+      "git": "2b0e762ddc171da25194781a1166b1fd9ad0da88",
+      "lines": 1083,
+      "sha256": "e0a587aed8c1dd0563fa8ec23f131859359eea1a3d319e3fb86295492cadbb94"
+    },
+    "vllm/v1/executor/abstract.py": {
+      "git": "3c24d8fef2d5e2e0c3d9baa70debb140d74a9ae8",
+      "lines": 511,
+      "sha256": "d8112a59eccd06eb755f20fbde5c3255ebe7cec9be77150c1c37bed2436d5d55"
+    },
+    "vllm/v1/request.py": {
+      "git": "e4a8a5d85cc1e5f6527f2cf7c108b217432a6469",
+      "lines": 472,
+      "sha256": "d4d76f8fe04452018bf74995ddf9d48e9b0ad2d9ed9793b86604c014e812e8ff"
+    }
+  },
+  "repo": "vllm-project/vllm",
+  "tree": "1bdaf4aa86f732386a68a4e2823ce9c70499cfd2"
+}

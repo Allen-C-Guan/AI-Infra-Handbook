@@ -1,0 +1,202 @@
+{
+  "ledger": {
+    "video": {
+      "request": [
+        189,
+        720,
+        1280
+      ],
+      "effective": 189,
+      "latent": [
+        48,
+        45,
+        80
+      ],
+      "grid": [
+        48,
+        23,
+        40
+      ],
+      "channels": 48,
+      "raw_width": 192,
+      "action_positions": 0,
+      "condition": 4096,
+      "gen": 44160,
+      "pairs": 2130984960,
+      "dense_score_bytes": 272766074880,
+      "one_pass_attention_flops": 69828115169280,
+      "one_hidden_bytes": 452198400,
+      "condition_kv_bytes": 1073741824
+    },
+    "next": {
+      "request": [
+        190,
+        720,
+        1280
+      ],
+      "effective": 193,
+      "latent": [
+        49,
+        45,
+        80
+      ],
+      "grid": [
+        49,
+        23,
+        40
+      ],
+      "channels": 48,
+      "raw_width": 192,
+      "action_positions": 0,
+      "condition": 4096,
+      "gen": 45080,
+      "pairs": 2216854080,
+      "dense_score_bytes": 283757322240,
+      "one_pass_attention_flops": 72641874493440,
+      "one_hidden_bytes": 461619200,
+      "condition_kv_bytes": 1073741824
+    },
+    "lower": {
+      "request": [
+        189,
+        704,
+        1280
+      ],
+      "effective": 189,
+      "latent": [
+        48,
+        44,
+        80
+      ],
+      "grid": [
+        48,
+        22,
+        40
+      ],
+      "channels": 48,
+      "raw_width": 192,
+      "action_positions": 0,
+      "condition": 4096,
+      "gen": 42240,
+      "pairs": 1957232640,
+      "dense_score_bytes": 250525777920,
+      "one_pass_attention_flops": 64134599147520,
+      "one_hidden_bytes": 432537600,
+      "condition_kv_bytes": 1073741824
+    },
+    "short": {
+      "request": [
+        17,
+        192,
+        320
+      ],
+      "effective": 17,
+      "latent": [
+        5,
+        12,
+        20
+      ],
+      "grid": [
+        5,
+        6,
+        10
+      ],
+      "channels": 48,
+      "raw_width": 192,
+      "action_positions": 16,
+      "condition": 2048,
+      "gen": 316,
+      "pairs": 747024,
+      "dense_score_bytes": 47809536,
+      "one_pass_attention_flops": 12239241216,
+      "one_hidden_bytes": 2588672,
+      "condition_kv_bytes": 301989888
+    }
+  },
+  "components": {
+    "rounded": [
+      1,
+      5,
+      17,
+      21,
+      189,
+      189,
+      193
+    ],
+    "modes": {
+      "policy": [
+        [
+          0
+        ],
+        []
+      ],
+      "forward_dynamics": [
+        [
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      ],
+      "inverse_dynamics": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        []
+      ]
+    },
+    "offsets": [
+      1,
+      0
+    ]
+  },
+  "tests": {
+    "cpu": {
+      "tokens": [
+        1,
+        36,
+        192
+      ],
+      "restored": true,
+      "wrong_max": 5747.0,
+      "pairs": 46,
+      "split_max": 0.0,
+      "safe_prefix": 0.0,
+      "altered_suffix": 0.24452877044677734,
+      "leak": 0.15975844860076904
+    },
+    "npu:0": {
+      "tokens": [
+        1,
+        36,
+        192
+      ],
+      "restored": true,
+      "wrong_max": 5747.0,
+      "pairs": 46,
+      "split_max": 0.0,
+      "safe_prefix": 0.0,
+      "altered_suffix": 0.24452883005142212,
+      "leak": 0.15975844860076904
+    }
+  }
+}

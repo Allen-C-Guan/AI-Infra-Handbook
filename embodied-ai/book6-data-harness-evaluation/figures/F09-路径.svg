@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="397" viewBox="0 0 960 397" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="397" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">同一初值出发，两条梯度下降路径</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">点为昇腾实跑记录，虚线为解析极小点</text>
+<text x="116" y="353" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">0</text>
+<text x="242" y="353" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">2</text>
+<text x="368" y="353" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">4</text>
+<text x="494" y="353" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">6</text>
+<text x="620" y="353" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">8</text>
+<text x="746" y="353" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">10</text>
+<path d="M116 94 L746 94" fill="none" stroke="#c4d6dc" stroke-width="2"/>
+<text x="90" y="100" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">0</text>
+<path d="M116 146 L746 146" fill="none" stroke="#c4d6dc" stroke-width="2"/>
+<text x="90" y="152" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">-4</text>
+<path d="M116 198 L746 198" fill="none" stroke="#c4d6dc" stroke-width="2"/>
+<text x="90" y="204" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">-8</text>
+<path d="M116 250 L746 250" fill="none" stroke="#c4d6dc" stroke-width="2"/>
+<text x="90" y="256" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">-12</text>
+<path d="M116 302 L746 302" fill="none" stroke="#c4d6dc" stroke-width="2"/>
+<text x="90" y="308" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">-16</text>
+<text x="32" y="76" text-anchor="start" font-size="16" fill="#405C73" font-weight="normal">毫米</text>
+<text x="431" y="381" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">已完成更新次数</text>
+<path d="M116 200.6 L774 200.6" fill="none" stroke="#AF431E" stroke-width="1.6" stroke-dasharray="4 5"/>
+<circle cx="116" cy="94.0" r="5" fill="#AF431E"/>
+<path d="M116 94.0 L179 147.2999987602234" fill="none" stroke="#AF431E" stroke-width="2.4"/>
+<circle cx="179" cy="147.2999987602234" r="5" fill="#AF431E"/>
+<path d="M179 147.2999987602234 L242 173.9500012397766" fill="none" stroke="#AF431E" stroke-width="2.4"/>
+<circle cx="242" cy="173.9500012397766" r="5" fill="#AF431E"/>
+<path d="M242 173.9500012397766 L305 187.27500247955322" fill="none" stroke="#AF431E" stroke-width="2.4"/>
+<circle cx="305" cy="187.27500247955322" r="5" fill="#AF431E"/>
+<path d="M305 187.27500247955322 L368 193.9375" fill="none" stroke="#AF431E" stroke-width="2.4"/>
+<circle cx="368" cy="193.9375" r="5" fill="#AF431E"/>
+<path d="M368 193.9375 L431 197.2687487602234" fill="none" stroke="#AF431E" stroke-width="2.4"/>
+<circle cx="431" cy="197.2687487602234" r="5" fill="#AF431E"/>
+<path d="M431 197.2687487602234 L494 198.93437004089355" fill="none" stroke="#AF431E" stroke-width="2.4"/>
+<circle cx="494" cy="198.93437004089355" r="5" fill="#AF431E"/>
+<path d="M494 198.93437004089355 L557 199.7671775817871" fill="none" stroke="#AF431E" stroke-width="2.4"/>
+<circle cx="557" cy="199.7671775817871" r="5" fill="#AF431E"/>
+<path d="M557 199.7671775817871 L620 200.18359375" fill="none" stroke="#AF431E" stroke-width="2.4"/>
+<circle cx="620" cy="200.18359375" r="5" fill="#AF431E"/>
+<path d="M620 200.18359375 L683 200.39180183410645" fill="none" stroke="#AF431E" stroke-width="2.4"/>
+<circle cx="683" cy="200.39180183410645" r="5" fill="#AF431E"/>
+<path d="M683 200.39180183410645 L746 200.49590587615967" fill="none" stroke="#AF431E" stroke-width="2.4"/>
+<circle cx="746" cy="200.49590587615967" r="5" fill="#AF431E"/>
+<text x="792" y="190.6" text-anchor="start" font-size="17" fill="#AF431E" font-weight="normal">混入原动作</text>
+<text x="792" y="217.6" text-anchor="start" font-size="16" fill="#102e43" font-weight="normal">-8.2 毫米</text>
+<path d="M116 307.2 L774 307.2" fill="none" stroke="#006F68" stroke-width="1.6" stroke-dasharray="4 5"/>
+<circle cx="116" cy="94.0" r="5" fill="#006F68"/>
+<path d="M116 94.0 L179 200.59999752044678" fill="none" stroke="#006F68" stroke-width="2.4"/>
+<circle cx="179" cy="200.59999752044678" r="5" fill="#006F68"/>
+<path d="M179 200.59999752044678 L242 253.8999900817871" fill="none" stroke="#006F68" stroke-width="2.4"/>
+<circle cx="242" cy="253.8999900817871" r="5" fill="#006F68"/>
+<path d="M242 253.8999900817871 L305 280.54999256134033" fill="none" stroke="#006F68" stroke-width="2.4"/>
+<circle cx="305" cy="280.54999256134033" r="5" fill="#006F68"/>
+<path d="M305 280.54999256134033 L368 293.875" fill="none" stroke="#006F68" stroke-width="2.4"/>
+<circle cx="368" cy="293.875" r="5" fill="#006F68"/>
+<path d="M368 293.875 L431 300.5374975204468" fill="none" stroke="#006F68" stroke-width="2.4"/>
+<circle cx="431" cy="300.5374975204468" r="5" fill="#006F68"/>
+<path d="M431 300.5374975204468 L494 303.8687400817871" fill="none" stroke="#006F68" stroke-width="2.4"/>
+<circle cx="494" cy="303.8687400817871" r="5" fill="#006F68"/>
+<path d="M494 303.8687400817871 L557 305.53437995910645" fill="none" stroke="#006F68" stroke-width="2.4"/>
+<circle cx="557" cy="305.53437995910645" r="5" fill="#006F68"/>
+<path d="M557 305.53437995910645 L620 306.3671875" fill="none" stroke="#006F68" stroke-width="2.4"/>
+<circle cx="620" cy="306.3671875" r="5" fill="#006F68"/>
+<path d="M620 306.3671875 L683 306.7836036682129" fill="none" stroke="#006F68" stroke-width="2.4"/>
+<circle cx="683" cy="306.7836036682129" r="5" fill="#006F68"/>
+<path d="M683 306.7836036682129 L746 306.99181175231934" fill="none" stroke="#006F68" stroke-width="2.4"/>
+<circle cx="746" cy="306.99181175231934" r="5" fill="#006F68"/>
+<text x="792" y="297.2" text-anchor="start" font-size="17" fill="#006F68" font-weight="normal">只学恢复</text>
+<text x="792" y="324.2" text-anchor="start" font-size="16" fill="#102e43" font-weight="normal">-16.4 毫米</text>
+</svg>

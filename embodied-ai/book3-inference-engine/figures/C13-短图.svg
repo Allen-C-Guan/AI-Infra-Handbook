@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="370" viewBox="0 0 960 370" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="370" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">先试一次短图，保留重放所需的拷贝</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">单次摊销  /  μs，17 轮</text>
+<text x="30" y="148" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">直接执行</text>
+<rect x="228" y="126" width="309.88688" height="34" rx="2" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="904" y="148" text-anchor="end" font-size="19" fill="#225183" font-weight="normal">26.26</text>
+<path d="M533.5303200000001 167 L539.95896 167" fill="none" stroke="#405C73" stroke-width="2"/>
+<circle cx="537.88688" cy="167" r="4" fill="#225183"/>
+<text x="30" y="240" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">拷入、重放、拷出</text>
+<rect x="228" y="218" width="527.86828" height="34" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="904" y="240" text-anchor="end" font-size="19" fill="#AF431E" font-weight="normal">44.73</text>
+<path d="M751.6084800000001 259 L761.95708 259" fill="none" stroke="#405C73" stroke-width="2"/>
+<circle cx="755.86828" cy="259" r="4" fill="#AF431E"/>
+<text x="906" y="314" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">柱长取中位数，细线连接第 5 和第 13 个顺序统计量。</text>
+<text x="906" y="343" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">捕获本身另计，固定 64 行，每行 768 个 FP32 数。</text>
+</svg>

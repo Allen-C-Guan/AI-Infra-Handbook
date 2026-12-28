@@ -1,0 +1,10 @@
+absl-py==2.5.1
+etils==1.15.0
+fsspec==2026.9.0
+mujoco-core==4.1.0
+mujoco-warp==4.1.0
+newton==1.9.0
+numpy==2.5.5
+typing_extensions==4.16.0
+warp-lang==1.20.1
+zipp==4.1.2

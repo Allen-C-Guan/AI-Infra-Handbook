@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="404" viewBox="0 0 960 404" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="404" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">十六轮约束更新，在哪一侧等结果</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">每批摊销微秒中位数，纵向为不同世界数</text>
+<rect x="208" y="73" width="23" height="16" rx="2" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="242" y="88" text-anchor="start" font-size="16" fill="#102e43" font-weight="normal">主机邻项</text>
+<rect x="413" y="73" width="23" height="16" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="447" y="88" text-anchor="start" font-size="16" fill="#102e43" font-weight="normal">输入已驻留</text>
+<rect x="618" y="73" width="23" height="16" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="652" y="88" text-anchor="start" font-size="16" fill="#102e43" font-weight="normal">打包与往返</text>
+<text x="40" y="159" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">8</text>
+<rect x="168" y="121" width="76.86253003465285" height="17" rx="2" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="253.86253003465285" y="136" text-anchor="start" font-size="15" fill="#225183" font-weight="normal">228.1</text>
+<rect x="168" y="140" width="152.0298226410144" height="17" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="329.0298226410144" y="155" text-anchor="start" font-size="15" fill="#006F68" font-weight="normal">516.1</text>
+<rect x="168" y="159" width="163.09889824870672" height="17" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="340.09889824870675" y="174" text-anchor="start" font-size="15" fill="#AF431E" font-weight="normal">582.1</text>
+<text x="40" y="224" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">128</text>
+<rect x="168" y="186" width="96.42058374420424" height="17" rx="2" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="273.42058374420424" y="201" text-anchor="start" font-size="15" fill="#225183" font-weight="normal">282.1</text>
+<rect x="168" y="205" width="149.72751013672598" height="17" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="326.727510136726" y="220" text-anchor="start" font-size="15" fill="#006F68" font-weight="normal">503.4</text>
+<rect x="168" y="224" width="163.25595522193206" height="17" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="340.255955221932" y="239" text-anchor="start" font-size="15" fill="#AF431E" font-weight="normal">583.1</text>
+<text x="40" y="289" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">2048</text>
+<rect x="168" y="251" width="251.50121268203767" height="17" rx="2" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="428.5012126820377" y="266" text-anchor="start" font-size="15" fill="#225183" font-weight="normal">1520.4</text>
+<rect x="168" y="270" width="160.09033805977882" height="17" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="337.0903380597788" y="285" text-anchor="start" font-size="15" fill="#006F68" font-weight="normal">563.4</text>
+<rect x="168" y="289" width="184.17317354540788" height="17" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="361.17317354540785" y="304" text-anchor="start" font-size="15" fill="#AF431E" font-weight="normal">731.8</text>
+<text x="40" y="354" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">32768</text>
+<rect x="168" y="316" width="511.89036069609284" height="17" rx="2" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="688.8903606960928" y="331" text-anchor="start" font-size="15" fill="#225183" font-weight="normal">25716.5</text>
+<rect x="168" y="335" width="170.24220305082724" height="17" rx="2" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="347.24220305082724" y="350" text-anchor="start" font-size="15" fill="#006F68" font-weight="normal">629.0</text>
+<rect x="168" y="354" width="294.46676168522015" height="17" rx="2" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="471.46676168522015" y="369" text-anchor="start" font-size="15" fill="#AF431E" font-weight="normal">2424.5</text>
+<text x="912" y="389" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">为同时看到长短任务，条长按对数刻度显示，具体时间以读数为准。</text>
+</svg>

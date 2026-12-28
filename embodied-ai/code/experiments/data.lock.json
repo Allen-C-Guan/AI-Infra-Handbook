@@ -1,0 +1,26 @@
+{
+  "revisions": {
+    "lerobot": "a1aaacb7f6cd6ee5fb43120f673cebb0cfea7dd4",
+    "HuggingFaceVLA": "86958911c0f959db2bbbdb107eb3e17c5f9c798e"
+  },
+  "files": {
+    "data/lerobot/data/chunk-000/file-311.parquet": "6deac0ec06e8eb112ac7e6f64a823155fbac617a51caf08b389476054546ee31",
+    "data/lerobot/data/chunk-000/file-312.parquet": "a2d7de66180ab01ea167a49db9e5f7eba437629bbf4c5033f9327c28ee4bef24",
+    "data/lerobot/data/chunk-000/file-313.parquet": "81fcf69229ead924c6abeb96a9584beefc1028f36d642fb21226f2ce513b8f24",
+    "data/lerobot/data/chunk-000/file-314.parquet": "b4da588bef24f585e597318d04a7d43943c7f0fcfb221c2576902682ba2d5d42",
+    "data/lerobot/meta/episodes/chunk-000/file-000.parquet": "324db6d3f8efbfb340177507c11bfa2e78b1753c46802b3700fa8c8b4be461db",
+    "data/lerobot/meta/info.json": "630630a1a4f07fc9fc1f1b2b7987ed3bd034bd8cffaaf8a0e6939ae9c468445d",
+    "data/lerobot/meta/tasks.parquet": "80bbbcdf623b7447c0f187af8ea70aa3a5c0018aaf56adba1731aeddcf18f5ff",
+    "data/lerobot/videos/observation.images.image/chunk-000/file-028.mp4": "e477e24ad8a47f203e0c5f34e20d8e834f95560b7753c017f8638b96effd3c90",
+    "data/lerobot/videos/observation.images.image2/chunk-000/file-028.mp4": "299df9ba350bd8aa8080ef3512f9df8d506332501b3abd479729ce7ead25f41c",
+    "data/HuggingFaceVLA/data/chunk-000/file-055.parquet": "76759e5093591703da410d597e063321e7d5a27320373cabb48a5dcda66735fa",
+    "data/HuggingFaceVLA/data/chunk-000/file-056.parquet": "e59eeca64e6a7589e358cff8451820eb571f73d964e27c7ff428c3ed6053e549",
+    "data/HuggingFaceVLA/data/chunk-000/file-311.parquet": "31524b714b17ffbd953acd9688040c923e18ef70b8a1d378f58c891be8a0c061",
+    "data/HuggingFaceVLA/data/chunk-000/file-312.parquet": "0712b52f923a24a6e3ceb8cbd347cd69e33792276a16c099c799703f825947e1",
+    "data/HuggingFaceVLA/data/chunk-000/file-313.parquet": "8694befe34b2fd37ebf8d302fb19b9b3ef982d4308c1208267251de46253e466",
+    "data/HuggingFaceVLA/data/chunk-000/file-314.parquet": "a0db9954708317dc9a9e81c934c922c0d1e6bd73e9ec181ed967b6e5915beb08",
+    "data/HuggingFaceVLA/meta/episodes/chunk-000/file-000.parquet": "708573e3caf9f03aed5f572d73ac6a29c0209ce4579bfc794bc6c4b1c1ff68b5",
+    "data/HuggingFaceVLA/meta/info.json": "c4e032902aa4c2a694d35e8a0cc7b592a8816123f46c33ee629dfca29f1e954e",
+    "data/HuggingFaceVLA/meta/tasks.parquet": "c01ec32de3ba5f5cd7eb251ce1e6279a60fbe1c80d12df1eeca746927f78df6c"
+  }
+}

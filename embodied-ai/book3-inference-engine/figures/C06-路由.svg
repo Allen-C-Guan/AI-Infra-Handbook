@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="371" viewBox="0 0 960 371" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="371" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">全都走向有历史的副本，会发生什么</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">每个点是一条请求  /  教学时间单位</text>
+<path d="M83 297 L917 297" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="67" y="303" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">0</text>
+<path d="M83 247 L917 247" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="67" y="253" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">10</text>
+<path d="M83 197 L917 197" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="67" y="203" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">20</text>
+<path d="M83 147 L917 147" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="67" y="153" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">30</text>
+<path d="M83 97 L917 97" fill="none" stroke="#c4d6dc" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="67" y="103" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">40</text>
+<text x="86" y="76" text-anchor="start" font-size="16" fill="#405C73" font-weight="normal">从入队到完成</text>
+<path d="M322 69 L345 69" fill="none" stroke="#AF431E" stroke-width="3"/>
+<text x="356" y="75" text-anchor="start" font-size="17" fill="#AF431E" font-weight="normal">优先命中</text>
+<circle cx="102" cy="272" r="6" fill="#AF431E"/>
+<text x="102" y="323" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">0</text>
+<path d="M102 272 L174 257" fill="none" stroke="#AF431E" stroke-width="2.7"/>
+<circle cx="174" cy="257" r="6" fill="#AF431E"/>
+<text x="174" y="323" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">2</text>
+<path d="M174 257 L246 242" fill="none" stroke="#AF431E" stroke-width="2.7"/>
+<circle cx="246" cy="242" r="6" fill="#AF431E"/>
+<text x="246" y="323" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">4</text>
+<path d="M246 242 L318 227" fill="none" stroke="#AF431E" stroke-width="2.7"/>
+<circle cx="318" cy="227" r="6" fill="#AF431E"/>
+<text x="318" y="323" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">6</text>
+<path d="M318 227 L390 212" fill="none" stroke="#AF431E" stroke-width="2.7"/>
+<circle cx="390" cy="212" r="6" fill="#AF431E"/>
+<text x="390" y="323" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">8</text>
+<path d="M390 212 L462 197" fill="none" stroke="#AF431E" stroke-width="2.7"/>
+<circle cx="462" cy="197" r="6" fill="#AF431E"/>
+<text x="462" y="323" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">10</text>
+<path d="M462 197 L534 182" fill="none" stroke="#AF431E" stroke-width="2.7"/>
+<circle cx="534" cy="182" r="6" fill="#AF431E"/>
+<text x="534" y="323" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">12</text>
+<path d="M534 182 L606 167" fill="none" stroke="#AF431E" stroke-width="2.7"/>
+<circle cx="606" cy="167" r="6" fill="#AF431E"/>
+<text x="606" y="323" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">14</text>
+<path d="M606 167 L678 152" fill="none" stroke="#AF431E" stroke-width="2.7"/>
+<circle cx="678" cy="152" r="6" fill="#AF431E"/>
+<text x="678" y="323" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">16</text>
+<path d="M678 152 L750 137" fill="none" stroke="#AF431E" stroke-width="2.7"/>
+<circle cx="750" cy="137" r="6" fill="#AF431E"/>
+<text x="750" y="323" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">18</text>
+<path d="M750 137 L822 122" fill="none" stroke="#AF431E" stroke-width="2.7"/>
+<circle cx="822" cy="122" r="6" fill="#AF431E"/>
+<text x="822" y="323" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">20</text>
+<path d="M822 122 L894 107" fill="none" stroke="#AF431E" stroke-width="2.7"/>
+<circle cx="894" cy="107" r="6" fill="#AF431E"/>
+<text x="894" y="323" text-anchor="middle" font-size="15" fill="#405C73" font-weight="normal">22</text>
+<path d="M525 69 L548 69" fill="none" stroke="#225183" stroke-width="3"/>
+<text x="559" y="75" text-anchor="start" font-size="17" fill="#225183" font-weight="normal">预估完成早</text>
+<circle cx="102" cy="272" r="5" fill="#225183"/>
+<path d="M102 272 L174 257" fill="none" stroke="#225183" stroke-width="2.7"/>
+<circle cx="174" cy="257" r="5" fill="#225183"/>
+<path d="M174 257 L246 242" fill="none" stroke="#225183" stroke-width="2.7"/>
+<circle cx="246" cy="242" r="5" fill="#225183"/>
+<path d="M246 242 L318 227" fill="none" stroke="#225183" stroke-width="2.7"/>
+<circle cx="318" cy="227" r="5" fill="#225183"/>
+<path d="M318 227 L390 222" fill="none" stroke="#225183" stroke-width="2.7"/>
+<circle cx="390" cy="222" r="5" fill="#225183"/>
+<path d="M390 222 L462 222" fill="none" stroke="#225183" stroke-width="2.7"/>
+<circle cx="462" cy="222" r="5" fill="#225183"/>
+<path d="M462 222 L534 207" fill="none" stroke="#225183" stroke-width="2.7"/>
+<circle cx="534" cy="207" r="5" fill="#225183"/>
+<path d="M534 207 L606 192" fill="none" stroke="#225183" stroke-width="2.7"/>
+<circle cx="606" cy="192" r="5" fill="#225183"/>
+<path d="M606 192 L678 187" fill="none" stroke="#225183" stroke-width="2.7"/>
+<circle cx="678" cy="187" r="5" fill="#225183"/>
+<path d="M678 187 L750 187" fill="none" stroke="#225183" stroke-width="2.7"/>
+<circle cx="750" cy="187" r="5" fill="#225183"/>
+<path d="M750 187 L822 172" fill="none" stroke="#225183" stroke-width="2.7"/>
+<circle cx="822" cy="172" r="5" fill="#225183"/>
+<path d="M822 172 L894 157" fill="none" stroke="#225183" stroke-width="2.7"/>
+<circle cx="894" cy="157" r="5" fill="#225183"/>
+<path d="M728 69 L751 69" fill="none" stroke="#006F68" stroke-width="3"/>
+<text x="762" y="75" text-anchor="start" font-size="17" fill="#006F68" font-weight="normal">预估开工早</text>
+<circle cx="102" cy="272" r="4" fill="#006F68"/>
+<path d="M102 272 L174 222" fill="none" stroke="#006F68" stroke-width="2.7"/>
+<circle cx="174" cy="222" r="4" fill="#006F68"/>
+<path d="M174 222 L246 267" fill="none" stroke="#006F68" stroke-width="2.7"/>
+<circle cx="246" cy="267" r="4" fill="#006F68"/>
+<path d="M246 267 L318 252" fill="none" stroke="#006F68" stroke-width="2.7"/>
+<circle cx="318" cy="252" r="4" fill="#006F68"/>
+<path d="M318 252 L390 237" fill="none" stroke="#006F68" stroke-width="2.7"/>
+<circle cx="390" cy="237" r="4" fill="#006F68"/>
+<path d="M390 237 L462 187" fill="none" stroke="#006F68" stroke-width="2.7"/>
+<circle cx="462" cy="187" r="4" fill="#006F68"/>
+<path d="M462 187 L534 232" fill="none" stroke="#006F68" stroke-width="2.7"/>
+<circle cx="534" cy="232" r="4" fill="#006F68"/>
+<path d="M534 232 L606 217" fill="none" stroke="#006F68" stroke-width="2.7"/>
+<circle cx="606" cy="217" r="4" fill="#006F68"/>
+<path d="M606 217 L678 202" fill="none" stroke="#006F68" stroke-width="2.7"/>
+<circle cx="678" cy="202" r="4" fill="#006F68"/>
+<path d="M678 202 L750 202" fill="none" stroke="#006F68" stroke-width="2.7"/>
+<circle cx="750" cy="202" r="4" fill="#006F68"/>
+<path d="M750 202 L822 197" fill="none" stroke="#006F68" stroke-width="2.7"/>
+<circle cx="822" cy="197" r="4" fill="#006F68"/>
+<path d="M822 197 L894 197" fill="none" stroke="#006F68" stroke-width="2.7"/>
+<circle cx="894" cy="197" r="4" fill="#006F68"/>
+<text x="918" y="354" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">到达时刻</text>
+</svg>

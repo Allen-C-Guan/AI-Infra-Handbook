@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="382" viewBox="0 0 960 382" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="382" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">相同的物理存储可以有不同的行列</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">格中数字是元素相对存储起点的偏移</text>
+<text x="174" y="101" text-anchor="middle" font-size="18" fill="#102e43" font-weight="bold">原矩阵   ·   步幅 (3, 1)</text>
+<rect x="62.0" y="134" width="72" height="52" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="98.0" y="167" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">0</text>
+<rect x="138.0" y="134" width="72" height="52" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="174.0" y="167" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">1</text>
+<rect x="214.0" y="134" width="72" height="52" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="250.0" y="167" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">2</text>
+<rect x="62.0" y="189" width="72" height="52" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="98.0" y="222" text-anchor="middle" font-size="20" fill="#225183" font-weight="bold">3</text>
+<rect x="138.0" y="189" width="72" height="52" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="174.0" y="222" text-anchor="middle" font-size="20" fill="#225183" font-weight="bold">4</text>
+<rect x="214.0" y="189" width="72" height="52" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="250.0" y="222" text-anchor="middle" font-size="20" fill="#225183" font-weight="bold">5</text>
+<text x="174" y="344" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">一行相邻的三个数</text>
+<text x="479" y="101" text-anchor="middle" font-size="18" fill="#102e43" font-weight="bold">转置   ·   步幅 (1, 3)</text>
+<rect x="405.0" y="134" width="72" height="52" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="441.0" y="167" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">0</text>
+<rect x="481.0" y="134" width="72" height="52" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="517.0" y="167" text-anchor="middle" font-size="20" fill="#225183" font-weight="bold">3</text>
+<rect x="405.0" y="189" width="72" height="52" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="441.0" y="222" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">1</text>
+<rect x="481.0" y="189" width="72" height="52" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="517.0" y="222" text-anchor="middle" font-size="20" fill="#225183" font-weight="bold">4</text>
+<rect x="405.0" y="244" width="72" height="52" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="441.0" y="277" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">2</text>
+<rect x="481.0" y="244" width="72" height="52" rx="8" fill="#e5eef8" stroke="none" stroke-width="1.7"/>
+<text x="517.0" y="277" text-anchor="middle" font-size="20" fill="#225183" font-weight="bold">5</text>
+<text x="479" y="344" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">一行跨过三个位置</text>
+<text x="784" y="101" text-anchor="middle" font-size="18" fill="#102e43" font-weight="bold">首行扩展   ·   步幅 (0, 1)</text>
+<rect x="672.0" y="134" width="72" height="52" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="708.0" y="167" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">0</text>
+<rect x="748.0" y="134" width="72" height="52" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="784.0" y="167" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">1</text>
+<rect x="824.0" y="134" width="72" height="52" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="860.0" y="167" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">2</text>
+<rect x="672.0" y="189" width="72" height="52" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="708.0" y="222" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">0</text>
+<rect x="748.0" y="189" width="72" height="52" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="784.0" y="222" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">1</text>
+<rect x="824.0" y="189" width="72" height="52" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="860.0" y="222" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">2</text>
+<rect x="672.0" y="244" width="72" height="52" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="708.0" y="277" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">0</text>
+<rect x="748.0" y="244" width="72" height="52" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="784.0" y="277" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">1</text>
+<rect x="824.0" y="244" width="72" height="52" rx="8" fill="#e1f3ee" stroke="none" stroke-width="1.7"/>
+<text x="860.0" y="277" text-anchor="middle" font-size="20" fill="#006F68" font-weight="bold">2</text>
+<text x="784" y="344" text-anchor="middle" font-size="17" fill="#405C73" font-weight="normal">每一行读的都是首行</text>
+</svg>

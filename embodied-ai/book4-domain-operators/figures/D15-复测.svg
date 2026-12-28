@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="400" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">同一组保留输入，两次独立启动</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">首个进程与复测分开比较，单位为毫秒</text>
+<text x="230" y="91" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">46</text>
+<path d="M230 102 L230 328" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="348" y="91" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">47</text>
+<path d="M348 102 L348 328" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="466" y="91" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">48</text>
+<path d="M466 102 L466 328" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="584" y="91" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">49</text>
+<path d="M584 102 L584 328" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="702" y="91" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">50</text>
+<path d="M702 102 L702 328" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="820" y="91" text-anchor="middle" font-size="16" fill="#405C73" font-weight="normal">51</text>
+<path d="M820 102 L820 328" fill="none" stroke="#c4d6dc" stroke-width="1"/>
+<text x="36" y="139" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">第一次    原路径</text>
+<path d="M678.0884799999997 133 L735.9096600000003 133" fill="none" stroke="#225183" stroke-width="3"/>
+<circle cx="678.0884799999997" cy="133" r="6" fill="#225183"/>
+<rect x="730.9096600000003" y="128" width="10" height="10" rx="1" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="663.0884799999997" y="139" text-anchor="end" font-size="16" fill="#225183" font-weight="normal">49.80</text>
+<text x="750.9096600000003" y="139" text-anchor="start" font-size="16" fill="#225183" font-weight="normal">50.29</text>
+<text x="36" y="181" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">第一次    跟踪图</text>
+<path d="M496.4634700000006 175 L557.8948600000001 175" fill="none" stroke="#006F68" stroke-width="3"/>
+<circle cx="496.4634700000006" cy="175" r="6" fill="#006F68"/>
+<rect x="552.8948600000001" y="170" width="10" height="10" rx="1" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="481.4634700000006" y="181" text-anchor="end" font-size="16" fill="#006F68" font-weight="normal">48.26</text>
+<text x="572.8948600000001" y="181" text-anchor="start" font-size="16" fill="#006F68" font-weight="normal">48.78</text>
+<text x="36" y="249" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">复测    原路径</text>
+<path d="M572.7699400000005 243 L714.6295400000001 243" fill="none" stroke="#225183" stroke-width="3"/>
+<circle cx="572.7699400000005" cy="243" r="6" fill="#225183"/>
+<rect x="709.6295400000001" y="238" width="10" height="10" rx="1" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="557.7699400000005" y="249" text-anchor="end" font-size="16" fill="#225183" font-weight="normal">48.90</text>
+<text x="729.6295400000001" y="249" text-anchor="start" font-size="16" fill="#225183" font-weight="normal">50.11</text>
+<text x="36" y="291" text-anchor="start" font-size="17" fill="#102e43" font-weight="normal">复测    跟踪图</text>
+<path d="M388.41795000000025 285 L549.3009199999998 285" fill="none" stroke="#006F68" stroke-width="3"/>
+<circle cx="388.41795000000025" cy="285" r="6" fill="#006F68"/>
+<rect x="544.3009199999998" y="280" width="10" height="10" rx="1" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="373.41795000000025" y="291" text-anchor="end" font-size="16" fill="#006F68" font-weight="normal">47.34</text>
+<text x="564.3009199999998" y="291" text-anchor="start" font-size="16" fill="#006F68" font-weight="normal">48.71</text>
+<text x="908" y="369" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">圆点为中位数，方块为该进程 94 次同步调用的经验 P95。</text>
+</svg>

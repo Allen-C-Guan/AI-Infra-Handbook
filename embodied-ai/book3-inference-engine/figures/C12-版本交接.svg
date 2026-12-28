@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="409" viewBox="0 0 960 409" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="409" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">发布新版本和释放旧版本是两个时刻</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">教学时序，横轴只表达先后</text>
+<text x="34" y="130" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">甲请求</text>
+<text x="34" y="188" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">参数槽 A</text>
+<text x="34" y="246" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">参数槽 B</text>
+<text x="34" y="304" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">乙请求</text>
+<rect x="160" y="104" width="588" height="39" rx="5" fill="#405C73" stroke="none" stroke-width="1.7"/>
+<text x="454.0" y="130" text-anchor="middle" font-size="17" fill="white" font-weight="normal">版本 7 的最后一个设备读取</text>
+<rect x="139" y="162" width="609" height="39" rx="5" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="443.5" y="188" text-anchor="middle" font-size="17" fill="white" font-weight="normal">7　旧参数仍须保留</text>
+<rect x="228" y="220" width="665" height="39" rx="5" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="560.5" y="246" text-anchor="middle" font-size="17" fill="white" font-weight="normal">8　准备、核验、服务新请求</text>
+<rect x="475" y="278" width="399" height="39" rx="5" fill="#405C73" stroke="none" stroke-width="1.7"/>
+<text x="674.5" y="304" text-anchor="middle" font-size="17" fill="white" font-weight="normal">版本 8</text>
+<rect x="765" y="162" width="146" height="39" rx="5" fill="#fceadd" stroke="none" stroke-width="1.7"/>
+<text x="838" y="188" text-anchor="middle" font-size="16" fill="#AF431E" font-weight="normal">可准备版本 9</text>
+<path d="M454 95 L454 326" fill="none" stroke="#AF431E" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="454" y="84" text-anchor="middle" font-size="17" fill="#AF431E" font-weight="normal">新请求改读 B</text>
+<path d="M621 95 L621 326" fill="none" stroke="#AF431E" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="621" y="84" text-anchor="middle" font-size="17" fill="#AF431E" font-weight="normal">甲被取消</text>
+<path d="M748 95 L748 326" fill="none" stroke="#AF431E" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="748" y="352" text-anchor="middle" font-size="17" fill="#AF431E" font-weight="normal">A 才能释放</text>
+<text x="914" y="388" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">取消只阻止交付，已经开始的设备工作还需要完成或可靠终止。</text>
+</svg>

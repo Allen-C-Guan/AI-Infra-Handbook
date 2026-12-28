@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="397" viewBox="0 0 960 397" font-family="Noto Sans CJK SC,sans-serif"><rect width="960" height="397" rx="12" fill="#f6f9fa"/>
+<text x="30" y="42" text-anchor="start" font-size="24" fill="#102e43" font-weight="bold">把 288 MiB 广播放到独立的矩阵乘旁边</text>
+<text x="930" y="42" text-anchor="end" font-size="17" fill="#405C73" font-weight="normal">两张 950DT   /  较慢一侧耗时，毫秒</text>
+<text x="36" y="111" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">只做广播</text>
+<rect x="201" y="89" width="247.01679277420044" height="32" rx="3" fill="#225183" stroke="none" stroke-width="1.7"/>
+<text x="900" y="111" text-anchor="end" font-size="19" fill="#225183" font-weight="normal">6.025</text>
+<path d="M447.7187285423279 127 L448.84828758239746 127" fill="none" stroke="#405C73" stroke-width="1.7"/>
+<circle cx="448.01679277420044" cy="127" r="3" fill="#225183"/>
+<text x="36" y="174" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">只做矩阵乘</text>
+<rect x="201" y="152" width="321.89140367507935" height="32" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="900" y="174" text-anchor="end" font-size="19" fill="#006F68" font-weight="normal">7.851</text>
+<path d="M521.6281986236572 190 L525.7581262588501 190" fill="none" stroke="#405C73" stroke-width="1.7"/>
+<circle cx="522.8914036750793" cy="190" r="3" fill="#006F68"/>
+<text x="36" y="237" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">按顺序做</text>
+<rect x="201" y="215" width="568.8815689086914" height="32" rx="3" fill="#AF431E" stroke="none" stroke-width="1.7"/>
+<text x="900" y="237" text-anchor="end" font-size="19" fill="#AF431E" font-weight="normal">13.875</text>
+<path d="M768.4863405227661 253 L853.2599840164185 253" fill="none" stroke="#405C73" stroke-width="1.7"/>
+<circle cx="769.8815689086914" cy="253" r="3" fill="#AF431E"/>
+<text x="36" y="300" text-anchor="start" font-size="18" fill="#102e43" font-weight="normal">异步发起后计算</text>
+<rect x="201" y="278" width="326.5797667503357" height="32" rx="3" fill="#006F68" stroke="none" stroke-width="1.7"/>
+<text x="900" y="300" text-anchor="end" font-size="19" fill="#006F68" font-weight="normal">7.965</text>
+<path d="M524.3829956054688 316 L529.0623264312744 316" fill="none" stroke="#405C73" stroke-width="1.7"/>
+<circle cx="527.5797667503357" cy="316" r="3" fill="#006F68"/>
+<text x="904" y="368" text-anchor="end" font-size="16" fill="#405C73" font-weight="normal">柱长为 13 次中位数，细线为最小到最大。计算不读取正在传输的张量。</text>
+</svg>

@@ -1,0 +1,193 @@
+{
+  "commit": "f0946f38c807869a1b8ff904b2e0044c8b8d8e76",
+  "committed": "2026-12-15T12:49:31Z",
+  "files": {
+    "docs/design/architecture_overview.md": {
+      "git": "8b7168824cf6ac12f9e75cb89d5df4909ab6bb84",
+      "lines": 472,
+      "sha256": "c7d964e5d63588bf079f4de8930138861cd52e6beba5db095e999c9a3ff6f42b"
+    },
+    "docs/design/feature/cfg_parallel.md": {
+      "git": "6efb3c4c783b7f767bf3ccd4983c3cdc9738d1b0",
+      "lines": 378,
+      "sha256": "d749e3d27b20738ead0d24f0480055289d2580de0bbb57f9563495706fe49cba"
+    },
+    "docs/design/feature/omni_connectors/stage_payload.md": {
+      "git": "7cc429400adc3ffdd10fdfcc02a56604fdbcf608",
+      "lines": 280,
+      "sha256": "4ded7934cdfb9b7caed5199d5f2b0048b3b0e2664caec9bfaabfbee5df0ba56d"
+    },
+    "docs/design/feature/sequence_parallel.md": {
+      "git": "a9211d45857df77a0da298c4872783096fbb3741",
+      "lines": 652,
+      "sha256": "d36cd5b304d2518ba40763a5f81267c7a559eb6f16da16f7ee44d87a3bf1e10a"
+    },
+    "docs/design/module/stage_runtime.md": {
+      "git": "9124fefa9f2d537939f071af369c0184176d83b7",
+      "lines": 211,
+      "sha256": "fff820c16df74255f0bfa7d5c5646ff503e61298ae952eb317933364bac38a4d"
+    },
+    "docs/user_guide/diffusion/parallelism/sequence_parallel.md": {
+      "git": "fcf5acc558ead08a6a64ae963356dea599e67724",
+      "lines": 340,
+      "sha256": "1bb7fba5529b30a8a1eb83d968e452cea46486b0e71fd8c57be3ecc1fc3b7390"
+    },
+    "docs/user_guide/diffusion/parallelism/tensor_parallel.md": {
+      "git": "21922d49bfad56102c964bc3036bbb36197869a3",
+      "lines": 167,
+      "sha256": "32168c2baef2661e5c0a413d68984d7aade07b380bed0e154c7976b000bf4453"
+    },
+    "docs/user_guide/diffusion/parallelism/vae_parallelism.md": {
+      "git": "8fe26f2001089196826cdd4031c2e827acb16f13",
+      "lines": 375,
+      "sha256": "127f3f785525138cb853d9fdf0edd97c4b9012f5665a71493d846467c0ba1731"
+    },
+    "recipes/models/nvidia/Cosmos3-Nano.yaml": {
+      "git": "e07d7191218c1fea609876d6a848ee5531e4f891",
+      "lines": 194,
+      "sha256": "e00f6681eb176edae62ee09efe9252f537c3fd514d0d26228d95b24111006297"
+    },
+    "recipes/models/nvidia/Cosmos3-Super-Image2Video.yaml": {
+      "git": "0b6ab55442d44d719095aa513f46da6cbb75698b",
+      "lines": 152,
+      "sha256": "476d55e939cc7fe78ddec115d2e7969f811307941329aa6cb6bfdacbce821e72"
+    },
+    "vllm_omni/config/stage_config.py": {
+      "git": "ec50db3c5deee4080312b3053f9aadced7023be6",
+      "lines": 2254,
+      "sha256": "fa000ac901d6df81be273e93d3a5ce5d8eaae62d01cc97e39f2bf92db13f9278"
+    },
+    "vllm_omni/deploy/cosmos3_omni.yaml": {
+      "git": "4995c52f5ea65924b7bfe10eb26bf7ee252bffa3",
+      "lines": 30,
+      "sha256": "3a3e965577e7e3a94d8e7519e858429c0df8f80c13f9504bfeda998565a8f9a0"
+    },
+    "vllm_omni/deploy/cosmos3_policy_droid.yaml": {
+      "git": "cbcbcb42c01724d3d2274a1215b2084bff9b3ca8",
+      "lines": 49,
+      "sha256": "60e3ebf6dbca5fb8abd29a028f14f1756c6c7faba3355e344a79593eb0bab095"
+    },
+    "vllm_omni/deploy/qwen3_omni_moe.yaml": {
+      "git": "848cd44747ded35d4c0f4806967b32afbc05c925",
+      "lines": 211,
+      "sha256": "387b0cfd40b1cb77d355031b05e25e1b54fe0919e33aa0e3dbba32df8dca44a3"
+    },
+    "vllm_omni/diffusion/diffusion_engine.py": {
+      "git": "cdcbc0bf351a62a4cc6c2e685f64dc614588de83",
+      "lines": 2484,
+      "sha256": "d0c0b33e4a2b56ffa24ca8521df9a8c1b4c0ac0e4ad0373c98b892fbf48f0fb0"
+    },
+    "vllm_omni/diffusion/distributed/cfg_parallel.py": {
+      "git": "c1c129c22eee093503d17787d57914cecc854be3",
+      "lines": 787,
+      "sha256": "6ecab6e6484531d88046d88f9c08ac747d552834d9b4ca07f66b4bae2bd424e7"
+    },
+    "vllm_omni/diffusion/models/cosmos3/action.py": {
+      "git": "f9a2ebdcc534c4f66c4849ff7606e8ad7bc31179",
+      "lines": 186,
+      "sha256": "24d74c7b2f9272c2e6389706d56f32fba8a52b004217dedecfb48153575b3470"
+    },
+    "vllm_omni/diffusion/models/cosmos3/pipeline_cosmos3.py": {
+      "git": "36ca3662489a792ada4ca42f62839a7d915dcede",
+      "lines": 4998,
+      "sha256": "5574fdc1b5b00e446038ac4409353bff9a31fea19a84de22e00cc7c17e838afc"
+    },
+    "vllm_omni/diffusion/models/cosmos3/resolution.py": {
+      "git": "986ca89678becc3cab6584ddd5099bd98e8c66ca",
+      "lines": 54,
+      "sha256": "75f6d2df674896db99595e8780b6beceb45994e2a84375933695559eec610baa"
+    },
+    "vllm_omni/diffusion/models/cosmos3/rope.py": {
+      "git": "055b2e3cfdb2ec27c652ba8149d7f1c11eec46f9",
+      "lines": 58,
+      "sha256": "bdebf4e0b86d9cf03b0e2a5916bfeaf8664ddef5133c97196abf81e166fe157d"
+    },
+    "vllm_omni/diffusion/models/cosmos3/transformer_cosmos3.py": {
+      "git": "ac46c452e497ae4d2e935d2d4a643c742bdbf88d",
+      "lines": 2994,
+      "sha256": "e9a1d555aaa9683c530ff713974a7138ad27bd126ef478734f41cdedc681d0ee"
+    },
+    "vllm_omni/diffusion/models/cosmos3/utils.py": {
+      "git": "823152faa098b52985c73eef4e627f0c8dcb31ae",
+      "lines": 417,
+      "sha256": "013f1c14c29db6f00a066be4f842641cd09d0e42615c6aa0ee12e6ead394f617"
+    },
+    "vllm_omni/diffusion/sched/base_scheduler.py": {
+      "git": "a226e3a46ada5815075ab767648cc3026e999205",
+      "lines": 844,
+      "sha256": "1d24e91649cb0f937f2805a2e217e0e6801a0bdd2c0c5cdae929660aa503a246"
+    },
+    "vllm_omni/diffusion/sched/request_scheduler.py": {
+      "git": "c01e8889a232661accad3f0d34d950ecebaea39a",
+      "lines": 261,
+      "sha256": "91f0683b868ce71979d5fbf1e2d1bccb4533a08a037cd228b3fa78b82e137a52"
+    },
+    "vllm_omni/diffusion/sched/step_scheduler.py": {
+      "git": "01a25de2e62f4ce3b14d5ae19491df90a3038cd6",
+      "lines": 242,
+      "sha256": "0387caea0b7151740c5a657d3f500fa041435382f3f292cffad621ab7d0f4724"
+    },
+    "vllm_omni/diffusion/worker/diffusion_model_runner.py": {
+      "git": "d79c06a1e97e161da9bcc9d95cbbcb6dcc2d67f1",
+      "lines": 2077,
+      "sha256": "064e7d189606385bd9d4968302ebbf5be4f38c726500eab0ab9333359832adea"
+    },
+    "vllm_omni/distributed/omni_connectors/adapter.py": {
+      "git": "bc30ad4f6f87f8eb16493341517366c8f2fbdb58",
+      "lines": 424,
+      "sha256": "f3c095ef76dffe302b3069bf51c1c299270d104ebf6c14f0e6e7f62ee1e716a4"
+    },
+    "vllm_omni/distributed/omni_connectors/connectors/base.py": {
+      "git": "d1a390a7966e254e377e355438bd2b8bf3a29abc",
+      "lines": 134,
+      "sha256": "92ded669efcacbb143f6384d1f3a4aaa8ac73eb5b93400f2999deade4a03b161"
+    },
+    "vllm_omni/distributed/omni_connectors/connectors/shm_connector.py": {
+      "git": "f69e0da35324a8bfa78a83ae8339e657ac82087e",
+      "lines": 559,
+      "sha256": "c09f58a169f4aae4def0a7962767332439a11a646927c84ccadcaf4dec87e860"
+    },
+    "vllm_omni/distributed/omni_connectors/factory.py": {
+      "git": "f9e2fc57df58a81f853d06d61b33d428acd9e94d",
+      "lines": 150,
+      "sha256": "c547c368dc4e2a5af2e2a685180e6488cf667eedd95d29f89daeb9c0bb03e116"
+    },
+    "vllm_omni/engine/async_omni_engine.py": {
+      "git": "0f1a9add9165776aeb039feed7c4ce7a78f92851",
+      "lines": 1105,
+      "sha256": "d1c9454214d8269207a7435f0d9b0e51ef48e631f67ffd9f42ed88d55ec4f91b"
+    },
+    "vllm_omni/engine/orchestrator.py": {
+      "git": "594ba16b3194ff00bd410665fe28aa440b07d6be",
+      "lines": 4922,
+      "sha256": "c6876cd534d19565e29b78f6e00a6e4e9cb3400f9a184707511295e54c3865c4"
+    },
+    "vllm_omni/engine/stage_admission.py": {
+      "git": "c7d6c3e13f8704930e650dd225666a1d6fc9c070",
+      "lines": 316,
+      "sha256": "1f813b84a38e62fb3de7840165c5383407532d9ca39290041985d73ae5b727ec"
+    },
+    "vllm_omni/engine/stage_client.py": {
+      "git": "526b2031a09a6f84f9819d55a1ee556602c7639c",
+      "lines": 129,
+      "sha256": "f1b7d7ff5aa082fb9600a4b2f0c26dc704c293dd1de658278d900727d4aba436"
+    },
+    "vllm_omni/entrypoints/async_omni.py": {
+      "git": "f333efa6237afca4ff19d6ffb2e0917448dedaa3",
+      "lines": 2063,
+      "sha256": "18a59330338080cbe51a0daf63274bf4dfa02c9230354667b563e521b1d17ca0"
+    },
+    "vllm_omni/model_executor/models/cosmos3/pipeline.py": {
+      "git": "6ed61b5853e101769fbc9c33acc4d932a44c016c",
+      "lines": 66,
+      "sha256": "c6f36358c8bd0557163fa6faa02adf5dd628e0c8f2bffb1b3d4dd494cc5c943c"
+    },
+    "vllm_omni/model_executor/models/qwen3_omni/pipeline.py": {
+      "git": "1e17935b36398b46819f8b4345aa109a6a01ecce",
+      "lines": 174,
+      "sha256": "e00f601415583fdcd11342125114a9ebca158a112f772e98cda4b395ea565d39"
+    }
+  },
+  "repo": "vllm-project/vllm-omni",
+  "tree": "f0946f38c807869a1b8ff904b2e0044c8b8d8e76"
+}
