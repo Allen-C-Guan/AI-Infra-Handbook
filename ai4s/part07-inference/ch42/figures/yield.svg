@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="352" viewBox="0 0 960 352" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="352" fill="#ffffff"/><title>一次让位</title><desc>一次让位</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="25" y="58" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">easy</text>
+<rect x="128.0" y="32" width="20.343172" height="42" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="149.343172" y="32" width="10.855119999999998" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="161.198292" y="32" width="43.976316000000004" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="206.174608" y="32" width="209.73427999999996" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="416.908888" y="32" width="9.433812000000005" height="42" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="427.3427" y="32" width="39.27686399999999" height="42" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="467.61956399999997" y="32" width="210.80975999999998" height="42" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="25" y="132" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">hard</text>
+<rect x="128.0" y="106" width="219.52409200000002" height="42" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="348.524092" y="106" width="11.36029199999997" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="360.88438399999995" y="106" width="43.90722400000003" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="405.791608" y="106" width="214.004092" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="620.7957" y="106" width="9.559759999999976" height="42" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="631.35546" y="106" width="40.61454400000003" height="42" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="672.970004" y="106" width="211.53573199999994" height="42" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="25" y="206" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">yield</text>
+<rect x="128.0" y="180" width="18.346771999999998" height="42" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="147.346772" y="180" width="10.387760000000002" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="158.734532" y="180" width="44.122595999999994" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="203.857128" y="180" width="214.13648" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="418.993608" y="180" width="10.694211999999988" height="42" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="430.68782" y="180" width="41.789383999999984" height="42" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="473.477204" y="180" width="211.675572" height="42" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="686.152776" y="180" width="202.5426400000001" height="42" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="121" y="256" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="149" y="271" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">求解器</text>
+<rect x="371" y="256" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="399" y="271" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">第一组</text>
+<rect x="620" y="256" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="648" y="271" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">第二组</text>
+<path d="M28 298 L932 298" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="330" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">首个正式轮次。第三行橙色被分成两段，求解者要等末段才收到结果。</text></svg>

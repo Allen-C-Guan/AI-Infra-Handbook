@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="448" viewBox="0 0 960 448" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="448" fill="#ffffff"/><title>同步完成时间和额外分配量</title><desc>同步完成时间和额外分配量</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M114 280.0 L866 280.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="105" y="286.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">2</text>
+<path d="M114 214.0 L866 214.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="105" y="220.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">4</text>
+<path d="M114 148.0 L866 148.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="105" y="154.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">6</text>
+<path d="M114 82.0 L866 82.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="105" y="88.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">8</text>
+<path d="M114.0 313 L114.0 319" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="114.0" y="339" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">48</text>
+<path d="M250.72727272727272 313 L250.72727272727272 319" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="250.72727272727272" y="339" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">52</text>
+<path d="M387.45454545454544 313 L387.45454545454544 319" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="387.45454545454544" y="339" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">56</text>
+<path d="M524.1818181818182 313 L524.1818181818182 319" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="524.1818181818182" y="339" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">60</text>
+<path d="M660.9090909090909 313 L660.9090909090909 319" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="660.9090909090909" y="339" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">64</text>
+<path d="M797.6363636363636 313 L797.6363636363636 319" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="797.6363636363636" y="339" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">68</text>
+<path d="M114 49 L114 313 L866 313" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M250.72727272727272 49 L250.72727272727272 313" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M524.1818181818182 49 L524.1818181818182 313" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M797.6363636363636 49 L797.6363636363636 313" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<circle cx="660.9591619318181" cy="266.923387" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="674.9591619318181" y="258.923387" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">root</text>
+<circle cx="182.41370738636363" cy="105.325984" r="10" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="196.41370738636363" y="135.325984" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">split</text>
+<circle cx="387.50461647727275" cy="173.115211" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="401.50461647727275" y="167.115211" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">keep</text>
+<circle cx="182.41370738636363" cy="104.03433100000001" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="196.41370738636363" y="90.03433100000001" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">next</text>
+<circle cx="319.1409801136364" cy="103.72911399999998" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="334.1409801136364" y="94.72911399999998" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">ahead</text>
+<text x="20" y="35" fill="#445E6B" text-anchor="start" font-size="16" font-weight="600">耗时 / ms</text>
+<text x="487" y="369" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">额外峰值 / MiB</text>
+<path d="M28 394 L932 394" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="426" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">种子 341。越靠左需要的空间越少，越靠下越快。split 与 next 两点极近。</text></svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="345" viewBox="0 0 960 345" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="345" fill="#ffffff"/><title>右侧查询找第一项严格大于序号的累计长度</title><desc>右侧查询找第一项严格大于序号的累计长度</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="281" y="34" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">行 0</text>
+<rect x="232" y="47" width="98" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="281.0" y="77.35" fill="#315C83" text-anchor="middle" font-size="21" font-weight="600">1</text>
+<text x="406" y="34" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">行 1</text>
+<rect x="357" y="47" width="98" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="406.0" y="77.35" fill="#315C83" text-anchor="middle" font-size="21" font-weight="600">1</text>
+<text x="531" y="34" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">行 2</text>
+<rect x="482" y="47" width="98" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="531.0" y="77.35" fill="#315C83" text-anchor="middle" font-size="21" font-weight="600">3</text>
+<text x="656" y="34" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">行 3</text>
+<rect x="607" y="47" width="98" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="656.0" y="77.35" fill="#315C83" text-anchor="middle" font-size="21" font-weight="600">3</text>
+<text x="29" y="139" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">消息 0</text>
+<rect x="232" y="108" width="98" height="43" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="281.0" y="135.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">命中</text>
+<rect x="357" y="108" width="98" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="406.0" y="135.45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">·</text>
+<rect x="482" y="108" width="98" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="531.0" y="135.45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">·</text>
+<rect x="607" y="108" width="98" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="656.0" y="135.45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">·</text>
+<path d="M723 130 L764 130" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="775" y="108" width="147" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="848.5" y="136.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">读行 0</text>
+<text x="29" y="196" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">消息 1</text>
+<rect x="232" y="165" width="98" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="281.0" y="192.45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">跳过</text>
+<rect x="357" y="165" width="98" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="406.0" y="192.45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">跳过</text>
+<rect x="482" y="165" width="98" height="43" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="531.0" y="192.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">命中</text>
+<rect x="607" y="165" width="98" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="656.0" y="192.45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">·</text>
+<path d="M723 187 L764 187" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="775" y="165" width="147" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="848.5" y="193.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">读行 2</text>
+<text x="29" y="253" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">消息 2</text>
+<rect x="232" y="222" width="98" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="281.0" y="249.45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">跳过</text>
+<rect x="357" y="222" width="98" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="406.0" y="249.45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">跳过</text>
+<rect x="482" y="222" width="98" height="43" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="531.0" y="249.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">命中</text>
+<rect x="607" y="222" width="98" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="656.0" y="249.45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">·</text>
+<path d="M723 244 L764 244" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="775" y="222" width="147" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="848.5" y="250.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">读行 2</text>
+<path d="M28 291 L932 291" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="323" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">序号 1 不能停在累计长度 1。使用左侧查询，会把它错误地留在行 0。</text></svg>

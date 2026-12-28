@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="265" viewBox="0 0 960 265" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="265" fill="#ffffff"/><title>一张索引表的主机时间线</title><desc>一张索引表的主机时间线</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="175.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M175.0 40 L175.0 202" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="336.77777777777777" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">2</text>
+<path d="M336.77777777777777 40 L336.77777777777777 202" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="498.55555555555554" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">4</text>
+<path d="M498.55555555555554 40 L498.55555555555554 202" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="660.3333333333333" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">6</text>
+<path d="M660.3333333333333 40 L660.3333333333333 202" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="822.1111111111111" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">8</text>
+<path d="M822.1111111111111 40 L822.1111111111111 202" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="903.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">9</text>
+<path d="M903.0 40 L903.0 202" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="30" y="29" fill="#445E6B" text-anchor="start" font-size="16" font-weight="600">ms</text>
+<text x="26" y="73" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">工作进程</text>
+<rect x="221.815496" y="50" width="233.76662400000004" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="338.698808" y="73" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">读取与整理</text>
+<rect x="455.58212000000003" y="50" width="3.2679111111111183" height="34" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="26" y="125" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">待查区间</text>
+<rect x="458.85003111111115" y="102" width="406.6552995555555" height="34" rx="3" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="662.1776808888889" y="125" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">准备好到被取回</text>
+<text x="26" y="177" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">主进程</text>
+<rect x="208.41050844444445" y="154" width="657.0948222222222" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="536.9579195555556" y="177" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">next</text>
+<rect x="865.5053306666666" y="154" width="12.483663111111014" height="34" rx="3" fill="#142F40" stroke="none" stroke-width="1.5"/>
+<path d="M28 211 L932 211" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="243" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">同机时钟，单位 ms。空白中可能有传递与调度成本，不能直接归给某次复制。</text></svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="376" viewBox="0 0 960 376" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="376" fill="#ffffff"/><title>现场的有效表项</title><desc>现场的有效表项</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="163" y="31" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">ATen</text>
+<text x="428" y="31" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">普通键</text>
+<text x="638" y="31" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">稀疏键</text>
+<text x="839" y="31" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">压缩稀疏键</text>
+<rect x="20" y="56" width="295" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="167.5" y="84.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">mul.Tensor</text>
+<rect x="338" y="56" width="185" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="430.5" y="85.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">直接</text>
+<rect x="540" y="56" width="185" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="632.5" y="85.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">直接</text>
+<rect x="742" y="56" width="185" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="834.5" y="85.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">直接</text>
+<rect x="20" y="118" width="295" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="167.5" y="146.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">scatter_add</text>
+<rect x="338" y="118" width="185" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="430.5" y="147.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">直接</text>
+<rect x="540" y="118" width="185" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="632.5" y="147.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">兜底</text>
+<rect x="742" y="118" width="185" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="834.5" y="147.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">默认</text>
+<rect x="20" y="180" width="295" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="167.5" y="208.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">segment_reduce</text>
+<rect x="338" y="180" width="185" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="430.5" y="209.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">兜底</text>
+<rect x="540" y="180" width="185" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="632.5" y="209.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">兜底</text>
+<rect x="742" y="180" width="185" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="834.5" y="209.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">未读到</text>
+<rect x="20" y="242" width="295" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="167.5" y="270.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">sparse_sampled_addmm</text>
+<rect x="338" y="242" width="185" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="430.5" y="271.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">兜底</text>
+<rect x="540" y="242" width="185" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="632.5" y="271.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">兜底</text>
+<rect x="742" y="242" width="185" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="834.5" y="271.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">未读到</text>
+<path d="M28 322 L932 322" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="354" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">直接查表需要完整的域与操作名。看见底层登记以后，还要确认具体请求有没有到达。</text></svg>

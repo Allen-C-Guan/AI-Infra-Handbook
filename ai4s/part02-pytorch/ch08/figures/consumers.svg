@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="371" viewBox="0 0 960 371" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="371" fill="#ffffff"/><title>访问模型的时机</title><desc>访问模型的时机</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="24.0" y="28" width="199.0" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="123.5" y="62.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">网络求值</text>
+<rect x="259.0" y="28" width="199.0" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="358.5" y="62.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">第一次坐标求导</text>
+<path d="M227.0 56.0 L254.0 56.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="494.0" y="28" width="199.0" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="593.5" y="62.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">第二次坐标求导</text>
+<path d="M462.0 56.0 L489.0 56.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="729.0" y="28" width="199.0" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="828.5" y="62.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">参数反向</text>
+<path d="M697.0 56.0 L724.0 56.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="24" y="148" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">普通</text>
+<rect x="190" y="119" width="171" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="275.5" y="146.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">call</text>
+<rect x="378" y="119" width="171" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="463.5" y="146.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">无新入口</text>
+<rect x="566" y="119" width="171" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="651.5" y="146.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">无新入口</text>
+<rect x="754" y="119" width="171" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="839.5" y="146.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">无新入口</text>
+<text x="24" y="210" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">只包网络</text>
+<rect x="190" y="181" width="171" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="275.5" y="208.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">call</text>
+<rect x="378" y="181" width="171" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="463.5" y="208.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">first</text>
+<rect x="566" y="181" width="171" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="651.5" y="208.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">second</text>
+<rect x="754" y="181" width="171" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="839.5" y="208.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">parameters</text>
+<text x="24" y="272" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">包住残差</text>
+<rect x="190" y="243" width="171" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="275.5" y="270.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">call</text>
+<rect x="378" y="243" width="171" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="463.5" y="270.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">call</text>
+<rect x="566" y="243" width="171" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="651.5" y="270.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">call</text>
+<rect x="754" y="243" width="171" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="839.5" y="270.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">parameters</text>
+<path d="M28 317 L932 317" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="349" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">上方是任务阶段，下方按入口出现的顺序列出记录。call 表示仍在被调用的一段内。</text></svg>

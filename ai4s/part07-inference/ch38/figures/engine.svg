@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="286" viewBox="0 0 960 286" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="286" fill="#ffffff"/><title>调度器的两次入口</title><desc>调度器的两次入口</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="25" y="64" width="144" height="55" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="97.0" y="97.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">原请求</text>
+<path d="M173 91 L207 91" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="215" y="64" width="182" height="55" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="306.0" y="97.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">schedule</text>
+<path d="M401 91 L440 91" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="447" y="64" width="200" height="55" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="547.0" y="97.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">execute_model</text>
+<path d="M651 91 L687 91" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="692" y="64" width="243" height="55" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="813.5" y="97.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">update_from_output</text>
+<path d="M308 62 L308 28 L815 28 L815 61" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="499" y="10" width="103" height="35" rx="7" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<text x="550" y="34" fill="#096764" text-anchor="middle" font-size="17" font-weight="500">本轮计划</text>
+<rect x="219" y="158" width="211" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="324.5" y="188.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">执行期间收到中止</text>
+<path d="M435 182 L813 182 L813 123" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M28 232 L932 232" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="264" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">计划沿上方保留。执行结果与中止决定返回后，再确认交给谁。</text></svg>

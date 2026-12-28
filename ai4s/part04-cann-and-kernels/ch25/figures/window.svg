@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="265" viewBox="0 0 960 265" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="265" fill="#ffffff"/><title>明确两个终点</title><desc>明确两个终点</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="20" y="63" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">冻结 B</text>
+<rect x="152" y="30" width="134" height="50" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="219.0" y="61.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">准备</text>
+<rect x="299" y="30" width="134" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="366.0" y="61.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">前向</text>
+<rect x="446" y="30" width="134" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="513.0" y="61.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">三份导数</text>
+<path d="M593 22 L593 87" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<text x="608" y="62" fill="#096764" text-anchor="start" font-size="19" font-weight="600">交四张表</text>
+<text x="20" y="148" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">学习 B</text>
+<rect x="152" y="115" width="134" height="50" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="219.0" y="146.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">准备</text>
+<rect x="299" y="115" width="134" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="366.0" y="146.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">前向</text>
+<rect x="446" y="115" width="134" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="513.0" y="146.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">三份导数</text>
+<rect x="593" y="115" width="134" height="50" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="660.0" y="146.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">dB</text>
+<path d="M740 107 L740 172" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<text x="755" y="147" fill="#096764" text-anchor="start" font-size="19" font-weight="600">交五张表</text>
+<path d="M152 191 L892 191" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 211 L932 211" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="243" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">训练时 U 已经给定。掩码准备计入每次调用，额外校准和优化器更新不在此处。</text></svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="304" viewBox="0 0 960 304" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="304" fill="#ffffff"/><title>一个在表内的错误边界</title><desc>一个在表内的错误边界</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="27" y="79" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">正确</text>
+<rect x="145" y="49" width="75" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="182.5" y="78.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="232" y="49" width="75" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="269.5" y="78.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="319" y="49" width="75" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="356.5" y="78.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="406" y="49" width="75" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="443.5" y="78.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<rect x="493" y="49" width="75" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="530.5" y="78.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">8</text>
+<rect x="580" y="49" width="75" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="617.5" y="78.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">40</text>
+<text x="617" y="40" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">p5</text>
+<rect x="667" y="49" width="75" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="704.5" y="78.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">137</text>
+<text x="704" y="40" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">p6</text>
+<rect x="754" y="49" width="75" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="791.5" y="78.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">138</text>
+<rect x="841" y="49" width="75" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="878.5" y="78.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">140</text>
+<text x="27" y="178" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">错误</text>
+<rect x="145" y="148" width="75" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="182.5" y="177.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="232" y="148" width="75" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="269.5" y="177.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="319" y="148" width="75" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="356.5" y="177.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="406" y="148" width="75" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="443.5" y="177.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<rect x="493" y="148" width="75" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="530.5" y="177.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">8</text>
+<rect x="580" y="148" width="75" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="617.5" y="177.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">139</text>
+<text x="617" y="139" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">p5</text>
+<rect x="667" y="148" width="75" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="704.5" y="177.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">137</text>
+<text x="704" y="139" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">p6</text>
+<rect x="754" y="148" width="75" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="791.5" y="177.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">138</text>
+<rect x="841" y="148" width="75" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="878.5" y="177.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">140</text>
+<text x="657" y="227" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="500">137 − 139 = −2</text>
+<path d="M28 250 L932 250" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="282" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">只查最小地址和最大地址都看不出这次倒退。要对相邻边界做差。</text></svg>

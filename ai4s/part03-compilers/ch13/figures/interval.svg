@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="349" viewBox="0 0 960 349" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="349" fill="#ffffff"/><title>五个边界，四个区间</title><desc>五个边界，四个区间</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<circle cx="129" cy="48" r="19" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="129" y="54" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<path d="M129 70 L129 91" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M129 91 L311 91" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M311 91 L311 70" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="137" y="99" width="166" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="220.0" y="130.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">行 0  ·  1 条</text>
+<circle cx="311" cy="48" r="19" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="311" y="54" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<path d="M311 70 L311 91" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M311 91 L493 91" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M493 91 L493 70" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="319" y="99" width="166" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="402.0" y="130.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">行 1  ·  0 条</text>
+<circle cx="493" cy="48" r="19" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="493" y="54" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<path d="M493 70 L493 91" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M493 91 L675 91" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M675 91 L675 70" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="501" y="99" width="166" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="584.0" y="130.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">行 2  ·  2 条</text>
+<circle cx="675" cy="48" r="19" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="675" y="54" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<path d="M675 70 L675 91" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M675 91 L857 91" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M857 91 L857 70" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="683" y="99" width="166" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="766.0" y="130.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">行 3  ·  0 条</text>
+<circle cx="857" cy="48" r="19" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="857" y="54" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<text x="21" y="54" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">起点</text>
+<text x="21" y="188" fill="#096764" text-anchor="start" font-size="19" font-weight="600">活跃</text>
+<rect x="137" y="171" width="166" height="23" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="319" y="171" width="166" height="23" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="501" y="171" width="166" height="23" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="683" y="171" width="166" height="23" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="896" y="188" fill="#096764" text-anchor="middle" font-size="21" font-weight="700">2</text>
+<text x="21" y="227" fill="#315C83" text-anchor="start" font-size="19" font-weight="600">最小</text>
+<rect x="137" y="210" width="166" height="23" rx="4" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="319" y="210" width="166" height="23" rx="4" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="501" y="210" width="166" height="23" rx="4" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="683" y="210" width="166" height="23" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="896" y="227" fill="#315C83" text-anchor="middle" font-size="21" font-weight="700">3</text>
+<text x="21" y="266" fill="#B04A21" text-anchor="start" font-size="19" font-weight="600">完整</text>
+<rect x="137" y="249" width="166" height="23" rx="4" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="319" y="249" width="166" height="23" rx="4" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="501" y="249" width="166" height="23" rx="4" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="683" y="249" width="166" height="23" rx="4" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="896" y="266" fill="#B04A21" text-anchor="middle" font-size="21" font-weight="700">4</text>
+<path d="M28 295 L932 295" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="327" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">三次选择使用同一份边界。最小域包含内部空行，完整域还保留尾空行。</text></svg>

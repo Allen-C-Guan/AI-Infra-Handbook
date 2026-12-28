@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="444" viewBox="0 0 960 444" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="444" fill="#ffffff"/><title>按第一组 64³ 修正表与反馈估算。横轴是同一分组的复用次数。</title><desc>按第一组 64³ 修正表与反馈估算。横轴是同一分组的复用次数。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M91 273.6896551724138 L901 273.6896551724138" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="279.6896551724138" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">-10</text>
+<path d="M91 230.41379310344828 L901 230.41379310344828" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="236.41379310344828" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">-5</text>
+<path d="M91 187.13793103448276 L901 187.13793103448276" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="193.13793103448276" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M91 143.86206896551724 L901 143.86206896551724" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="149.86206896551724" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">5</text>
+<path d="M91 100.58620689655172 L901 100.58620689655172" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="106.58620689655172" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">10</text>
+<path d="M91 57.31034482758622 L901 57.31034482758622" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="63.31034482758622" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">15</text>
+<path d="M91.0 291 L91.0 297" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="91.0" y="317" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M226.0 291 L226.0 297" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="226.0" y="317" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">2</text>
+<path d="M361.0 291 L361.0 297" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="361.0" y="317" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">4</text>
+<path d="M496.0 291 L496.0 297" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="496.0" y="317" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">6</text>
+<path d="M631.0 291 L631.0 297" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="631.0" y="317" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">8</text>
+<path d="M766.0 291 L766.0 297" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="766.0" y="317" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">10</text>
+<path d="M901.0 291 L901.0 297" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="901.0" y="317" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">12</text>
+<path d="M91 40 L91 291 L901 291" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M571.5786382147342 40 L571.5786382147342 291" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M91.0 55.99250827586209 L158.5 74.41262796551723 L226.0 92.83274765517243 L293.5 111.25286734482756 L361.0 129.6729870344828 L428.5 148.0931067241379 L496.0 166.51322641379312 L563.5 184.9333461034483 L631.0 203.35346579310345 L698.5 221.77358548275862 L766.0 240.1937051724138 L833.5 258.61382486206895 L901.0 277.0339445517242" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="91.0" cy="55.99250827586209" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="158.5" cy="74.41262796551723" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="226.0" cy="92.83274765517243" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="293.5" cy="111.25286734482756" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="361.0" cy="129.6729870344828" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="428.5" cy="148.0931067241379" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="496.0" cy="166.51322641379312" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="563.5" cy="184.9333461034483" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="631.0" cy="203.35346579310345" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="698.5" cy="221.77358548275862" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="766.0" cy="240.1937051724138" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="833.5" cy="258.61382486206895" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="901.0" cy="277.0339445517242" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<rect x="103" y="352" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="131" y="367" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">累计多付，毫秒</text>
+<path d="M28 390 L932 390" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="422" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">按第一组 64³ 修正表与反馈估算。横轴是同一分组的复用次数。</text></svg>

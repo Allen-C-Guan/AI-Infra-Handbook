@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="444" viewBox="0 0 960 444" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="444" fill="#ffffff"/><title>横轴是首次之后的重复数。过零以后，前面多付的时间才收回。</title><desc>横轴是首次之后的重复数。过零以后，前面多付的时间才收回。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M91 291.0 L901 291.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="297.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">-200</text>
+<path d="M91 252.3846153846154 L901 252.3846153846154" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="258.38461538461536" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M91 155.84615384615384 L901 155.84615384615384" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="161.84615384615384" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">500</text>
+<path d="M91 59.30769230769232 L901 59.30769230769232" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="65.30769230769232" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">1000</text>
+<path d="M91.0 291 L91.0 297" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="91.0" y="317" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M158.5 291 L158.5 297" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="158.5" y="317" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">1000</text>
+<path d="M428.5 291 L428.5 297" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="428.5" y="317" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">5000</text>
+<path d="M766.0 291 L766.0 297" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="766.0" y="317" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">10000</text>
+<path d="M901.0 291 L901.0 297" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="901.0" y="317" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">12000</text>
+<path d="M91 40 L91 291 L901 291" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M786.8170257244503 40 L786.8170257244503 291" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M91.0 56.018223392307675 L158.5 75.06738569999996 L428.5 151.2640349307692 L766.0 246.50984646923075 L901.0 284.6081710846154" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="91.0" cy="56.018223392307675" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="158.5" cy="75.06738569999996" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="428.5" cy="151.2640349307692" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="766.0" cy="246.50984646923075" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="901.0" cy="284.6081710846154" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<rect x="103" y="352" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="131" y="367" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">尚待收回，毫秒</text>
+<path d="M28 390 L932 390" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="422" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">横轴是首次之后的重复数。过零以后，前面多付的时间才收回。</text></svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="245" viewBox="0 0 960 245" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="245" fill="#ffffff"/><title>检查点从键走到更新</title><desc>检查点从键走到更新</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="24.0" y="17" width="206.5" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="127.25" y="51.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">样本键和次数</text>
+<rect x="256.5" y="17" width="206.5" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="359.75" y="51.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">分子与分母</text>
+<path d="M234.5 45.0 L251.5 45.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="489.0" y="17" width="206.5" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="592.25" y="51.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">桶的合并规则</text>
+<path d="M467.0 45.0 L484.0 45.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="721.5" y="17" width="206.5" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="824.75" y="51.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">参数与状态</text>
+<path d="M699.5 45.0 L716.5 45.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M124 79 L124 112" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="24" y="120" width="204" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="126.0" y="150.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0、1、2、3</text>
+<path d="M357 79 L357 112" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="257" y="120" width="204" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="359.0" y="150.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">18 和 13.5</text>
+<path d="M590 79 L590 112" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="490" y="120" width="204" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="592.0" y="150.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">求和还是平均</text>
+<path d="M823 79 L823 112" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="723" y="120" width="204" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="825.0" y="150.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">参数是否一致</text>
+<path d="M28 191 L932 191" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="223" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">从左向右找第一处不同。跨端参数一致无法代替前三项检查。</text></svg>

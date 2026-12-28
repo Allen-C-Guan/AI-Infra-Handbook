@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="274" viewBox="0 0 960 274" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="274" fill="#ffffff"/><title>交换图和独立的数值检查</title><desc>交换图和独立的数值检查</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="21" y="18" width="171" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="106.5" y="50.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">原始坐标</text>
+<rect x="21" y="146" width="171" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="106.5" y="178.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">变换坐标</text>
+<rect x="408" y="18" width="171" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="493.5" y="50.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">原始答案</text>
+<rect x="408" y="146" width="171" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="493.5" y="178.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">待比答案</text>
+<path d="M199 44 L399 44" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="298" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">执行同一实现</text>
+<path d="M199 172 L399 172" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="298" y="162" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">执行同一实现</text>
+<path d="M106 77 L106 140" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="118" y="114" fill="#315C83" text-anchor="start" font-size="19" font-weight="600">应用约定</text>
+<path d="M494 77 L494 140" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="506" y="114" fill="#315C83" text-anchor="start" font-size="19" font-weight="600">应用约定</text>
+<path d="M610 12 L610 205" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="645" y="17" width="285" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="787.5" y="47.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">扰动一个坐标 ± ε</text>
+<path d="M673 70 L673 137" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="800" y="113" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">用两次能量估计力</text>
+<rect x="645" y="145" width="285" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="787.5" y="175.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">与已知非零的参照比</text>
+<path d="M28 220 L932 220" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="252" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">满足左图的实现可能永远输出零。右边要加入独立参照，不能只问它自己。</text></svg>

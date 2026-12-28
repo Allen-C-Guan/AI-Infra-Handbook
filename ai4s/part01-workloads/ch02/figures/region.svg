@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="496" viewBox="0 0 960 496" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="496" fill="#ffffff"/><title>在哪些位置能通过六表检查</title><desc>在哪些位置能通过六表检查</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M104 372.0 L874 372.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="95" y="378.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M104 333.84000000000003 L874 333.84000000000003" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="95" y="339.84000000000003" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">126</text>
+<path d="M104 294.4685714285714 L874 294.4685714285714" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="95" y="300.4685714285714" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">256</text>
+<path d="M104 236.32 L874 236.32" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="95" y="242.32" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">448</text>
+<path d="M104 181.2 L874 181.2" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="95" y="187.2" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">630</text>
+<path d="M104 129.71428571428572 L874 129.71428571428572" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="95" y="135.71428571428572" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">800</text>
+<path d="M104 81.25714285714287 L874 81.25714285714287" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="95" y="87.25714285714287" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">960</text>
+<path d="M104.0 372 L104.0 378" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="104.0" y="398" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M195.25925925925924 372 L195.25925925925924 378" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="195.25925925925924" y="398" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">128</text>
+<path d="M332.14814814814815 372 L332.14814814814815 378" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="332.14814814814815" y="398" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">320</text>
+<path d="M469.037037037037 372 L469.037037037037 378" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="469.037037037037" y="398" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">512</text>
+<path d="M651.5555555555555 372 L651.5555555555555 378" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="651.5555555555555" y="398" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">768</text>
+<path d="M834.074074074074 372 L834.074074074074 378" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="834.074074074074" y="398" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">1024</text>
+<path d="M104 54 L104 372 L874 372" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<polygon points="104.0,372.0 104.0,181.2 834.1,372.0" fill="#D6ECE6" stroke="none" stroke-width="1"/>
+<path d="M104.0 181.15340659340657 L834.074074074074 372.0" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="149.62962962962962" cy="333.84000000000003" r="7" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="171.62962962962962" y="339.84000000000003" fill="#315C83" text-anchor="start" font-size="17" font-weight="400">A B D F H L</text>
+<circle cx="149.62962962962962" cy="313.8514285714286" r="7" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="171.62962962962962" y="304.8514285714286" fill="#315C83" text-anchor="start" font-size="17" font-weight="400">E</text>
+<circle cx="149.62962962962962" cy="236.32" r="7" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="171.62962962962962" y="237.32" fill="#315C83" text-anchor="start" font-size="17" font-weight="400">C I</text>
+<circle cx="106.85185185185185" cy="370.18285714285713" r="7" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="125.85185185185185" y="358.18285714285713" fill="#315C83" text-anchor="start" font-size="17" font-weight="400">G</text>
+<circle cx="149.62962962962962" cy="81.25714285714287" r="7" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="169.62962962962962" y="86.25714285714287" fill="#B04A21" text-anchor="start" font-size="17" font-weight="400">J</text>
+<circle cx="834.074074074074" cy="372.0" r="7" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="823.074074074074" y="354.0" fill="#315C83" text-anchor="start" font-size="17" font-weight="400">K</text>
+<text x="31" y="31" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">有向边数 E</text>
+<text x="758" y="428" fill="#142F40" text-anchor="start" font-size="17" font-weight="400">节点数 N</text>
+<text x="531" y="226" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">128N + 208E = 131,072</text>
+<path d="M28 442 L932 442" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="474" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">浅绿区域连同边界可以通过。K 恰好压线。J 已经位于区域外，即使单独提交也不够。</text></svg>

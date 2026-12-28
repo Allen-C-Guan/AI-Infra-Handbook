@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="284" viewBox="0 0 960 284" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="284" fill="#ffffff"/><title>第一条矩阵乘的交叠区间</title><desc>第一条矩阵乘的交叠区间</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="183.0" y="30" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">1400</text>
+<path d="M183.0 43 L183.0 210" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="303.0" y="30" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">1500</text>
+<path d="M303.0 43 L303.0 210" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="423.0" y="30" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">1600</text>
+<path d="M423.0 43 L423.0 210" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="543.0" y="30" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">1700</text>
+<path d="M543.0 43 L543.0 210" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="663.0" y="30" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">1800</text>
+<path d="M663.0 43 L663.0 210" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="783.0" y="30" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">1900</text>
+<path d="M783.0 43 L783.0 210" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="903.0" y="30" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">2000</text>
+<path d="M903.0 43 L903.0 210" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="24" y="94" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">AllGather</text>
+<rect x="252.7895999999999" y="64" width="589.1279999999999" height="45" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="547.3535999999999" y="94" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="500">490.94</text>
+<text x="24" y="175" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">MatMulV3</text>
+<rect x="376.52040000000005" y="145" width="101.0244" height="45" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="427.03260000000006" y="175" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="500">84.187</text>
+<path d="M376.52040000000005 45 L376.52040000000005 210" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M477.54480000000007 45 L477.54480000000007 210" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M28 230 L932 230" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="262" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">单位微秒。相交长度取较晚的起点到较早的终点，分离时记零。</text></svg>

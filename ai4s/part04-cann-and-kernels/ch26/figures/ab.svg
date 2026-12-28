@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="526" viewBox="0 0 960 526" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="526" fill="#ffffff"/><title>改动一次只允许一个因素</title><desc>改动一次只允许一个因素</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="26" y="15" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="54" y="30" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">第一套</text>
+<rect x="238" y="15" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="266" y="30" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">第二套</text>
+<text x="932" y="30" fill="#445E6B" text-anchor="end" font-size="18" font-weight="400">仅前向 · μs</text>
+<text x="25" y="98" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">单槽</text>
+<rect x="201" y="49" width="553.7334543710605" height="27" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="766.7334543710605" y="69" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">272.59</text>
+<rect x="201" y="93" width="563.788777747328" height="27" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="776.788777747328" y="113" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">277.54</text>
+<text x="25" y="203" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">双槽</text>
+<rect x="201" y="154" width="376.1503494107974" height="27" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="589.1503494107974" y="174" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">185.17</text>
+<rect x="201" y="198" width="379.9693409153192" height="27" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="592.9693409153192" y="218" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">187.05</text>
+<text x="25" y="308" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">提前搬入</text>
+<rect x="201" y="259" width="387.30261715538495" height="27" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="600.302617155385" y="279" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">190.66</text>
+<rect x="201" y="303" width="379.9693409153192" height="27" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="592.9693409153192" y="323" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">187.05</text>
+<text x="25" y="413" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">额外等待</text>
+<rect x="201" y="364" width="583.7978555768702" height="27" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="796.7978555768702" y="384" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">287.39</text>
+<rect x="201" y="408" width="592.9999999999999" height="27" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="805.9999999999999" y="428" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">291.92</text>
+<path d="M28 472 L932 472" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="504" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">三处比较从上向下依次改变缓冲数、发出位置与额外屏障。</text></svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="340" fill="#ffffff"/><title>点 5 在两端分别处于哪一行</title><desc>点 5 在两端分别处于哪一行</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="122" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">1 号原表</text>
+<text x="348" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">发送与到达</text>
+<text x="581" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0 号扩展表</text>
+<text x="815" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">使用它的边</text>
+<rect x="24" y="58" width="189" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="118.5" y="88.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">行 0　点 3</text>
+<rect x="24" y="122" width="189" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="118.5" y="152.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">行 1　点 4</text>
+<rect x="24" y="186" width="189" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="118.5" y="216.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">行 2　点 5</text>
+<rect x="487" y="47" width="185" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="579.5" y="76.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">行 0　点 0</text>
+<rect x="487" y="104" width="185" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="579.5" y="133.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">行 1　点 1</text>
+<rect x="487" y="161" width="185" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="579.5" y="190.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">行 2　点 2</text>
+<rect x="487" y="218" width="185" height="45" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="579.5" y="247.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">行 3　点 5</text>
+<rect x="274" y="186" width="156" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="352.0" y="216.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">第 0 项　32</text>
+<path d="M219 210 L270 210" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M435 210 L481 239" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="740" y="118" width="174" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="827.0" y="149.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">原边 0</text>
+<path d="M677 238 L735 143" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="740" y="218" width="174" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="827.0" y="249.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">原边 9</text>
+<path d="M677 238 L735 243" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 286 L932 286" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="318" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">从发送者的本地行 2 出发，接收区偏移为 0，最终在扩展表的第 3 行供两条边读取。</text></svg>

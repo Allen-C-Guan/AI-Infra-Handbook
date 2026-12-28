@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="444" viewBox="0 0 960 444" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="444" fill="#ffffff"/><title>哪份日程同时守住两次承诺</title><desc>哪份日程同时守住两次承诺</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M358.9 54 L358.9 374" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="358.9" y="41" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">H 截止 30</text>
+<path d="M753.3 54 L753.3 374" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="753.3" y="41" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">G 截止 110</text>
+<text x="20" y="102" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">固定两份</text>
+<text x="166" y="88" fill="#096764" text-anchor="start" font-size="18" font-weight="400">H</text>
+<rect x="319.46" y="72" width="24.650000000000034" height="19" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="372.11" y="88" fill="#096764" text-anchor="start" font-size="17" font-weight="400">27</text>
+<text x="166" y="114" fill="#B04A21" text-anchor="start" font-size="18" font-weight="400">G</text>
+<rect x="319.46" y="98" width="443.7" height="19" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="771.16" y="114" fill="#B04A21" text-anchor="start" font-size="17" font-weight="400">112</text>
+<text x="20" y="177" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">按字节</text>
+<text x="166" y="163" fill="#096764" text-anchor="start" font-size="18" font-weight="400">H</text>
+<rect x="718.79" y="147" width="24.649999999999977" height="19" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="781.4399999999999" y="163" fill="#096764" text-anchor="start" font-size="17" font-weight="400">108</text>
+<text x="166" y="189" fill="#B04A21" text-anchor="start" font-size="18" font-weight="400">G</text>
+<rect x="265.23" y="173" width="453.55999999999995" height="19" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="756.79" y="189" fill="#B04A21" text-anchor="start" font-size="17" font-weight="400">103</text>
+<text x="20" y="252" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">短请求优先</text>
+<text x="166" y="238" fill="#096764" text-anchor="start" font-size="18" font-weight="400">H</text>
+<rect x="299.74" y="222" width="24.649999999999977" height="19" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="332.39" y="238" fill="#096764" text-anchor="start" font-size="17" font-weight="400">23</text>
+<text x="166" y="264" fill="#B04A21" text-anchor="start" font-size="18" font-weight="400">G</text>
+<rect x="408.2" y="248" width="443.7" height="19" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="859.9" y="264" fill="#B04A21" text-anchor="start" font-size="17" font-weight="400">130</text>
+<text x="20" y="327" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">只提前 H</text>
+<text x="166" y="313" fill="#096764" text-anchor="start" font-size="18" font-weight="400">H</text>
+<rect x="265.23" y="297" width="34.50999999999999" height="19" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="307.74" y="313" fill="#096764" text-anchor="start" font-size="17" font-weight="400">18</text>
+<text x="166" y="339" fill="#B04A21" text-anchor="start" font-size="18" font-weight="400">G</text>
+<rect x="299.74" y="323" width="443.69999999999993" height="19" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="781.4399999999999" y="339" fill="#B04A21" text-anchor="start" font-size="17" font-weight="400">108</text>
+<path d="M28 390 L932 390" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="422" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每条从第一次运行画到自身完成。最下方 H 在 18 返回，G 在 108 返回。最后一项工作仍到 130。</text></svg>

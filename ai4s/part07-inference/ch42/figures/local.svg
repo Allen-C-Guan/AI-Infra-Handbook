@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="285" viewBox="0 0 960 285" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="285" fill="#ffffff"/><title>左点差分</title><desc>左点差分</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="26" y="51" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">左点 0.75</text>
+<path d="M307.5 45 L681 45" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="307.5" cy="45" r="10" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="681" cy="45" r="10" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="494.25" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">间距 2.25</text>
+<text x="728" y="52" fill="#B04A21" text-anchor="start" font-size="19" font-weight="600">能量 5.0625</text>
+<text x="26" y="124" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">左点 1</text>
+<path d="M349 118 L681 118" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="349" cy="118" r="10" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="681" cy="118" r="10" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="515.0" y="106" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">间距 2</text>
+<text x="728" y="125" fill="#B04A21" text-anchor="start" font-size="19" font-weight="600">能量 4</text>
+<text x="26" y="197" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">左点 1.25</text>
+<path d="M390.5 191 L681 191" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="390.5" cy="191" r="10" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="681" cy="191" r="10" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="535.75" y="179" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">间距 1.75</text>
+<text x="728" y="198" fill="#B04A21" text-anchor="start" font-size="19" font-weight="600">能量 3.0625</text>
+<path d="M28 231 L932 231" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="263" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">右点固定在 3。左点向右移动，能量下降，负梯度指向右方。</text></svg>

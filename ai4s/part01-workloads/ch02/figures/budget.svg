@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="374" viewBox="0 0 960 374" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="374" fill="#ffffff"/><title>相同节点总数下的两笔申请</title><desc>相同节点总数下的两笔申请</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="30" y="114" fill="#142F40" text-anchor="start" font-size="22" font-weight="600">AB</text>
+<rect x="120" y="81" width="70.21714285714286" height="52" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="190.21714285714285" y="81" width="224.64000000000001" height="52" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="757" y="114" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">68,800 B</text>
+<text x="30" y="210" fill="#142F40" text-anchor="start" font-size="22" font-weight="600">CD</text>
+<rect x="120" y="177" width="70.21714285714286" height="52" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="190.21714285714285" y="177" width="511.68" height="52" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="757" y="210" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">135,776 B</text>
+<text x="681.7371428571429" y="39" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">128 KiB</text>
+<path d="M681.7371428571429 49 L681.7371428571429 253" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<rect x="140" y="274" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="168" y="289" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">128 B × 节点数</text>
+<rect x="452" y="274" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="480" y="289" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">208 B × 有向边数</text>
+<path d="M28 320 L932 320" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="352" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两份都有 128 个节点。上方余量 62,272 B，下方超出 4,704 B。</text></svg>

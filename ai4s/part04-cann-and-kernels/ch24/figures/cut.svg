@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="299" viewBox="0 0 960 299" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="299" fill="#ffffff"/><title>第四次执行是否应该出现</title><desc>第四次执行是否应该出现</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="133.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">读出与反馈</text>
+<rect x="23" y="57" width="222" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="134.0" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">只取线性项</text>
+<rect x="23" y="116" width="222" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="134.0" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">含平方项</text>
+<rect x="23" y="175" width="222" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="134.0" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">含平方却断反馈</text>
+<text x="373.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">程序序列</text>
+<rect x="252" y="57" width="244" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="374.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">3 → 6 → 7</text>
+<rect x="252" y="116" width="244" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="374.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">3 → 6 → 7 → 6</text>
+<rect x="252" y="175" width="244" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="374.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">3 → 6 → 7</text>
+<text x="605.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">应交回的梯度</text>
+<rect x="503" y="57" width="206" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="606.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1.04112245</text>
+<rect x="503" y="116" width="206" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="606.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0.79251057</text>
+<rect x="503" y="175" width="206" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="606.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0.79251057</text>
+<text x="822.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">实际交回</text>
+<rect x="716" y="57" width="214" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="823.0" y="86.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1.04112232</text>
+<rect x="716" y="116" width="214" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="823.0" y="145.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0.79251057</text>
+<rect x="716" y="175" width="214" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="823.0" y="204.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">0.81782210</text>
+<path d="M28 245 L932 245" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="277" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">检查的是 Θ[0, 18]。三行都能给对应的能量和力，最后一行仍未完成训练交付。</text></svg>

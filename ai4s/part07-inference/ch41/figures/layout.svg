@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="231" viewBox="0 0 960 231" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="231" fill="#ffffff"/><title>甲的三个偏移从 0、1、2 变成 0、2、4。</title><desc>甲的三个偏移从 0、1、2 变成 0、2、4。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="56" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">按份</text>
+<rect x="165.0" y="24" width="121.83333333333333" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="225.91666666666666" y="54.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">甲1</text>
+<rect x="291.8333333333333" y="24" width="121.83333333333333" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="352.75" y="54.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">甲2</text>
+<rect x="418.66666666666663" y="24" width="121.83333333333333" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="479.5833333333333" y="54.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">甲3</text>
+<rect x="545.5" y="24" width="121.83333333333333" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="606.4166666666666" y="54.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">乙1</text>
+<rect x="672.3333333333333" y="24" width="121.83333333333333" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="733.2499999999999" y="54.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">乙2</text>
+<rect x="799.1666666666666" y="24" width="121.83333333333333" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="860.0833333333333" y="54.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">乙3</text>
+<text x="28" y="122" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">按分量</text>
+<rect x="165.0" y="90" width="121.83333333333333" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="225.91666666666666" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">甲1</text>
+<rect x="291.8333333333333" y="90" width="121.83333333333333" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="352.75" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">乙1</text>
+<rect x="418.66666666666663" y="90" width="121.83333333333333" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="479.5833333333333" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">甲2</text>
+<rect x="545.5" y="90" width="121.83333333333333" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="606.4166666666666" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">乙2</text>
+<rect x="672.3333333333333" y="90" width="121.83333333333333" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="733.2499999999999" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">甲3</text>
+<rect x="799.1666666666666" y="90" width="121.83333333333333" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="860.0833333333333" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">乙3</text>
+<path d="M28 177 L932 177" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="209" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">甲的三个偏移从 0、1、2 变成 0、2、4。</text></svg>

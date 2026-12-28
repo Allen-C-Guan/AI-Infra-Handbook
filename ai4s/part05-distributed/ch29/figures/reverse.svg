@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="385" viewBox="0 0 960 385" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="385" fill="#ffffff"/><title>给所有副本各一份反馈</title><desc>给所有副本各一份反馈</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="238" y="31" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">STAR</text>
+<rect x="48" y="62" width="181" height="55" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="138.5" y="96.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0 号　·</text>
+<rect x="234" y="62" width="181" height="55" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="324.5" y="96.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1 号　1</text>
+<rect x="48" y="125" width="181" height="55" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="138.5" y="159.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2 号　1</text>
+<rect x="234" y="125" width="181" height="55" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="324.5" y="159.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">3 号　1</text>
+<path d="M140 191 L233 244" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M326 191 L233 244" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="120" y="252" width="230" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="235.0" y="282.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">(4,4) 得到 3</text>
+<text x="710" y="31" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">BOX</text>
+<rect x="520" y="62" width="181" height="55" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="610.5" y="96.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0 号　1</text>
+<rect x="706" y="62" width="181" height="55" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="796.5" y="96.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1 号　1</text>
+<rect x="520" y="125" width="181" height="55" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="610.5" y="159.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2 号　1</text>
+<rect x="706" y="125" width="181" height="55" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="796.5" y="159.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">3 号　1</text>
+<path d="M612 191 L705 244" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M798 191 L705 244" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="592" y="252" width="230" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="707.0" y="282.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">(4,4) 得到 4</text>
+<path d="M28 331 L932 331" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="363" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">目标向量先清零，反向采用 ADD_VALUES。0 号的角点在左图没有加入映射。</text></svg>

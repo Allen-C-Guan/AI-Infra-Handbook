@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="365" viewBox="0 0 960 365" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="365" fill="#ffffff"/><title>读出源和目标</title><desc>读出源和目标</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="50" y="102" width="172" height="64" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="136.0" y="140.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0 到 15 列</text>
+<rect x="192" y="103" width="29" height="62" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="206.5" y="140.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600"></text>
+<text x="133" y="201" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">分片 0</text>
+<path d="M224 133 L269 133" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="276" y="102" width="172" height="64" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="362.0" y="140.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">16 到 31 列</text>
+<rect x="418" y="103" width="29" height="62" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="432.5" y="140.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600"></text>
+<text x="359" y="201" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">分片 1</text>
+<path d="M450 133 L495 133" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="502" y="102" width="172" height="64" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="588.0" y="140.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">32 到 47 列</text>
+<rect x="644" y="103" width="29" height="62" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="658.5" y="140.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600"></text>
+<text x="585" y="201" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">分片 2</text>
+<path d="M676 133 L721 133" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="728" y="102" width="172" height="64" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="814.0" y="140.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">48 到 63 列</text>
+<rect x="870" y="103" width="29" height="62" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="884.5" y="140.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600"></text>
+<text x="811" y="201" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">分片 3</text>
+<path d="M884 96 L884 42 L57 42 L57 95" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="465" y="77" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">3 → 0</text>
+<rect x="40.0" y="229" width="204.0" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="142.0" y="263.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">8 个 FP32</text>
+<rect x="268.0" y="229" width="204.0" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="370.0" y="263.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">每份送出 32 B</text>
+<path d="M248.0 257.0 L263.0 257.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="496.0" y="229" width="204.0" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="598.0" y="263.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">一轮合计 128 B</text>
+<path d="M476.0 257.0 L491.0 257.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="724.0" y="229" width="204.0" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="826.0" y="263.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">16 轮共 2048 B</text>
+<path d="M704.0 257.0 L719.0 257.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 311 L932 311" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="343" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">橙色标出每人送出的最右列。按每个发送者计一次有效数据，不含协议和物理拓扑。</text></svg>

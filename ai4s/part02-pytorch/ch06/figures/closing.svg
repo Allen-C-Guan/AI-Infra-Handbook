@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="264" viewBox="0 0 960 264" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="264" fill="#ffffff"/><title>向下查执行者，向上查读者</title><desc>向下查执行者，向上查读者</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="23" y="61" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">调用向下</text>
+<rect x="153.0" y="30" width="172.75" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="239.375" y="59.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">完整重载</text>
+<rect x="353.75" y="30" width="172.75" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="440.125" y="59.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">有效表项</text>
+<path d="M328.75 53 L350.75 53" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="554.5" y="30" width="172.75" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="640.875" y="59.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">后续调用</text>
+<path d="M529.5 53 L551.5 53" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="755.25" y="30" width="172.75" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="841.625" y="59.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">实际执行</text>
+<path d="M730.25 53 L752.25 53" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="23" y="157" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">沿结果回看</text>
+<rect x="153.0" y="126" width="172.75" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="239.375" y="155.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">最后完成</text>
+<rect x="353.75" y="126" width="172.75" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="440.125" y="155.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">输入保护</text>
+<path d="M328.75 149 L350.75 149" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="554.5" y="126" width="172.75" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="640.875" y="155.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">原来地址</text>
+<path d="M529.5 149 L551.5 149" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="755.25" y="126" width="172.75" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="841.625" y="155.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">旧值读者</text>
+<path d="M730.25 149 L752.25 149" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M843 80 L843 122" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M28 210 L932 210" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="242" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">先保住 16 和 10 同时成立，再确认哪一步改变用户拿到结果的时刻。</text></svg>

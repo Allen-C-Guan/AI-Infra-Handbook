@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="417" viewBox="0 0 960 417" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="417" fill="#ffffff"/><title>从主表的第一套数据选路</title><desc>从主表的第一套数据选路</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="99.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">请求</text>
+<rect x="23" y="57" width="154" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="100.0" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">仅前向</text>
+<rect x="23" y="116" width="154" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="100.0" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">含反向</text>
+<rect x="23" y="175" width="154" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="100.0" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">含反向</text>
+<rect x="23" y="234" width="154" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="100.0" y="263.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">含反向</text>
+<rect x="23" y="293" width="154" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="100.0" y="322.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">含反向</text>
+<text x="274.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">输入保证</text>
+<rect x="184" y="57" width="182" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="275.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">保证有限</text>
+<rect x="184" y="116" width="182" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="275.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">保证有限</text>
+<rect x="184" y="175" width="182" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="275.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">保证有限</text>
+<rect x="184" y="234" width="182" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="275.0" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">允许异常</text>
+<rect x="184" y="293" width="182" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="275.0" y="322.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">允许异常</text>
+<text x="453.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">增量上限</text>
+<rect x="373" y="57" width="162" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="454.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">128 MiB</text>
+<rect x="373" y="116" width="162" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="454.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">128 MiB</text>
+<rect x="373" y="175" width="162" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="454.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">16 MiB</text>
+<rect x="373" y="234" width="162" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="454.0" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">16 MiB</text>
+<rect x="373" y="293" width="162" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="454.0" y="322.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">128 MiB</text>
+<text x="622.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">主表所选</text>
+<rect x="542" y="57" width="161" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="622.5" y="86.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">page</text>
+<rect x="542" y="116" width="161" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="622.5" y="145.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">matrix</text>
+<rect x="542" y="175" width="161" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="622.5" y="204.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">无</text>
+<rect x="542" y="234" width="161" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="622.5" y="263.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">无</text>
+<rect x="542" y="293" width="161" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="622.5" y="322.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">page</text>
+<text x="818.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">依据</text>
+<rect x="710" y="57" width="217" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="818.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">时间规则通过</text>
+<rect x="710" y="116" width="217" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="818.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">保留基线</text>
+<rect x="710" y="175" width="217" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="818.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">放不下</text>
+<rect x="710" y="234" width="217" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="818.5" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">放不下</text>
+<rect x="710" y="293" width="217" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="818.5" y="322.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">时间规则通过</text>
+<path d="M28 363 L932 363" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="395" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">按行每次只改一项。回到上一图，主表推荐还需要在新的程序集合里复核。</text></svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="338" viewBox="0 0 960 338" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="338" fill="#ffffff"/><title>在三次已预热的请求中找同一份模型</title><desc>在三次已预热的请求中找同一份模型</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="103" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">路线</text>
+<text x="299" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">网格 0</text>
+<text x="551" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">网格 1</text>
+<text x="814" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">网格 2</text>
+<text x="31" y="80" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">固定</text>
+<rect x="177" y="49" width="240" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="297.0" y="77.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">模型标识 1</text>
+<text x="297" y="113" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">物理行数 1896</text>
+<rect x="431" y="49" width="240" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="551.0" y="77.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">模型标识 1</text>
+<text x="551" y="113" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">物理行数 1896</text>
+<rect x="685" y="49" width="240" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="805.0" y="77.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">模型标识 2</text>
+<text x="805" y="113" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">物理行数 1980</text>
+<text x="31" y="156" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">全动态</text>
+<rect x="177" y="125" width="240" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="297.0" y="153.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">模型标识 9</text>
+<text x="297" y="189" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">物理行数 1896</text>
+<rect x="431" y="125" width="240" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="551.0" y="153.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">模型标识 9</text>
+<text x="551" y="189" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">物理行数 1896</text>
+<rect x="685" y="125" width="240" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="805.0" y="153.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">模型标识 9</text>
+<text x="805" y="189" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">物理行数 1980</text>
+<text x="31" y="232" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">双桶</text>
+<rect x="177" y="201" width="240" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="297.0" y="229.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">模型标识 11</text>
+<text x="297" y="265" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">物理行数 1920</text>
+<rect x="431" y="201" width="240" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="551.0" y="229.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">模型标识 11</text>
+<text x="551" y="265" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">物理行数 1920</text>
+<rect x="685" y="201" width="240" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="805.0" y="229.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">模型标识 12</text>
+<text x="805" y="265" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">物理行数 2112</text>
+<path d="M28 284 L932 284" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="316" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">同一路线内横向比较。模型标识来自同一次采集，不作为跨进程的全局编号。</text></svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="319" viewBox="0 0 960 319" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="319" fill="#ffffff"/><title>单项队列</title><desc>单项队列</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="50.0" y="24" width="186.75" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="143.375" y="58.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">循环开始</text>
+<rect x="272.75" y="24" width="186.75" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="366.125" y="58.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">调用一步</text>
+<path d="M240.75 52.0 L267.75 52.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="495.5" y="24" width="186.75" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="588.875" y="58.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">下一步</text>
+<path d="M463.5 52.0 L490.5 52.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="718.25" y="24" width="186.75" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="811.625" y="58.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">交回末态</text>
+<path d="M686.25 52.0 L713.25 52.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="50.0" y="123" width="186.75" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="143.375" y="157.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">单项出队</text>
+<rect x="272.75" y="123" width="186.75" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="366.125" y="157.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">检查边界</text>
+<path d="M240.75 151.0 L267.75 151.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="495.5" y="123" width="186.75" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="588.875" y="157.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">调用一步</text>
+<path d="M463.5 151.0 L490.5 151.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="718.25" y="123" width="186.75" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="811.625" y="157.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">到达终点？</text>
+<path d="M686.25 151.0 L713.25 151.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M815 185 L815 239 L140 239 L140 185" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="476" y="224" fill="#315C83" text-anchor="middle" font-size="19" font-weight="500">未到终点，带着新的进度重新入队</text>
+<path d="M28 265 L932 265" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="297" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">只有一项时，从队列不可能获得跨请求调度收益。</text></svg>

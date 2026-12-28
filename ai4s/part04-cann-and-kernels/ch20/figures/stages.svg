@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="370" viewBox="0 0 960 370" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="370" fill="#ffffff"/><title>先遮住最后一段</title><desc>先遮住最后一段</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="231" y="22" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="259" y="37" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">第一阶段</text>
+<rect x="463" y="22" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="491" y="37" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">第二阶段</text>
+<rect x="683" y="22" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="711" y="37" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">清零</text>
+<text x="35" y="91" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">整行</text>
+<rect x="154" y="65" width="438.011" height="40" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="373.0055" y="91" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="500">89.39</text>
+<text x="35" y="152" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">切 32</text>
+<rect x="154" y="126" width="487.99100000000004" height="40" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="397.9955" y="152" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="500">99.59</text>
+<rect x="641.991" y="126" width="80.066" height="40" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="682.024" y="152" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="500">16.34</text>
+<text x="35" y="213" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">切 35</text>
+<rect x="154" y="187" width="675.416" height="40" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="491.708" y="213" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="500">137.84</text>
+<rect x="829.416" y="187" width="80.164" height="40" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="869.498" y="213" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="500">16.36</text>
+<text x="35" y="274" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">原子</text>
+<rect x="154" y="248" width="20.629" height="40" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="162" y="243" fill="#B04A21" text-anchor="middle" font-size="15" font-weight="500">4.21</text>
+<rect x="174.629" y="248" width="511.903" height="40" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="430.58050000000003" y="274" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="500">104.47</text>
+<path d="M592.011 57 L592.011 297" fill="none" stroke="#142F40" stroke-width="1.7" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M28 316 L932 316" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="348" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">2048 份，首轮设备各项中位数，单位微秒。相邻色块只用于比较长度，未画出提交间隙。</text></svg>

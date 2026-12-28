@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="228" viewBox="0 0 960 228" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="228" fill="#ffffff"/><title>一次还原要搬动的列数</title><desc>一次还原要搬动的列数</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="52" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">先排权重</text>
+<rect x="188.0" y="21" width="230.0" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="303.0" y="51.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">131072 个权重</text>
+<rect x="443.0" y="21" width="230.0" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="558.0" y="51.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">按源序取 X</text>
+<path d="M422.0 45.5 L438.0 45.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="698.0" y="21" width="230.0" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="813.0" y="51.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">按新目标表加回</text>
+<path d="M677.0 45.5 L693.0 45.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="24" y="131" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">先取后还原</text>
+<rect x="188.0" y="100" width="230.0" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="303.0" y="130.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">按源序取 X</text>
+<rect x="443.0" y="100" width="230.0" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="558.0" y="130.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">还原 4849664 个数</text>
+<path d="M422.0 124.5 L438.0 124.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="698.0" y="100" width="230.0" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="813.0" y="130.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">沿旧目标表加回</text>
+<path d="M677.0 124.5 L693.0 124.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 174 L932 174" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="206" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第一条路移动权重，第二条路移动整行。后者只在读取阶段保留源序。</text></svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="340" fill="#ffffff"/><title>零步幅共享一个整数</title><desc>零步幅共享一个整数</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="47" y="64" width="95" height="43" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="94.5" y="92.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="295" y="64" width="65" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="327.5" y="92.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="637" y="64" width="65" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="669.5" y="92.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<path d="M144 85 L175 85 L175 56 L327 56 L327 62" fill="none" stroke="#647C86" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="373" y="64" width="65" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="405.5" y="92.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="715" y="64" width="65" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="747.5" y="92.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<path d="M144 85 L198 85 L198 56 L405 56 L405 62" fill="none" stroke="#647C86" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="451" y="64" width="65" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="483.5" y="92.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="793" y="64" width="65" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="825.5" y="92.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<path d="M144 85 L221 85 L221 56 L483 56 L483 62" fill="none" stroke="#647C86" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="47" y="138" width="95" height="43" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="94.5" y="166.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="295" y="138" width="65" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="327.5" y="166.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="637" y="138" width="65" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="669.5" y="166.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<path d="M144 159 L175 159 L175 130 L327 130 L327 136" fill="none" stroke="#647C86" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="373" y="138" width="65" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="405.5" y="166.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="715" y="138" width="65" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="747.5" y="166.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<path d="M144 159 L198 159 L198 130 L405 130 L405 136" fill="none" stroke="#647C86" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="451" y="138" width="65" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="483.5" y="166.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="793" y="138" width="65" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="825.5" y="166.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<path d="M144 159 L221 159 L221 130 L483 130 L483 136" fill="none" stroke="#647C86" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="47" y="212" width="95" height="43" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="94.5" y="240.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="295" y="212" width="65" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="327.5" y="240.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="637" y="212" width="65" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="669.5" y="240.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<path d="M144 233 L175 233 L175 204 L327 204 L327 210" fill="none" stroke="#647C86" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="373" y="212" width="65" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="405.5" y="240.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="715" y="212" width="65" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="747.5" y="240.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<path d="M144 233 L198 233 L198 204 L405 204 L405 210" fill="none" stroke="#647C86" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="451" y="212" width="65" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="483.5" y="240.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="793" y="212" width="65" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="825.5" y="240.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<path d="M144 233 L221 233 L221 204 L483 204 L483 210" fill="none" stroke="#647C86" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="96" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">原向量</text>
+<text x="404" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">视图的前三列</text>
+<text x="748" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">独立副本的前三列</text>
+<path d="M28 286 L932 286" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="318" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">三行都只画出 37 列中的前三列。视图列步幅为零，连续副本的列步幅为一。</text></svg>

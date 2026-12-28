@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="298" viewBox="0 0 960 298" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="298" fill="#ffffff"/><title>一份坐标表的三条求导路径</title><desc>一份坐标表的三条求导路径</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="19" y="95" width="141" height="53" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="89.5" y="128.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">点坐标 p</text>
+<path d="M161 122 L183 122 L183 44 L207 44" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="211" y="19" width="240" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="331.0" y="50.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">点的相对位置、点属性</text>
+<path d="M456 44 L484 44" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="489" y="19" width="107" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="542.5" y="50.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">X × 8</text>
+<path d="M598 44 L620 44 L620 122 L644 122" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M161 122 L183 122 L183 121 L207 121" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="211" y="96" width="240" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="331.0" y="127.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">边的相对位移与方向</text>
+<path d="M456 121 L484 121" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="489" y="96" width="107" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="542.5" y="127.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">Y × 4</text>
+<path d="M598 121 L620 121 L620 122 L644 122" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M161 122 L183 122 L183 198 L207 198" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="211" y="173" width="240" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="331.0" y="204.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">距离及参数 Θ</text>
+<path d="M456 198 L484 198" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="489" y="173" width="107" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="542.5" y="204.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">W × 24</text>
+<path d="M598 198 L620 198 L620 122 L644 122" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="647" y="95" width="123" height="53" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="708.5" y="128.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">Z × 19</text>
+<path d="M777 122 L804 122" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="810" y="95" width="129" height="53" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="874.5" y="128.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">按点合并</text>
+<path d="M28 244 L932 244" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="276" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每条边的 Z 都要汇入接收点。求力时，三条路都可能把反馈送回原来那张点表。</text></svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="269" viewBox="0 0 960 269" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="269" fill="#ffffff"/><title>将同一格展开到两个进程的接口</title><desc>将同一格展开到两个进程的接口</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="155" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0 号进程</text>
+<text x="480" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">每行 32 列</text>
+<text x="803" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">1 号进程</text>
+<rect x="40" y="57" width="230" height="50" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="155.0" y="88.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">发 [0, 8]</text>
+<rect x="688" y="57" width="230" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="803.0" y="88.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">收 [8, 0]</text>
+<path d="M282 83 L676 83" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="363" y="57" width="233" height="50" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="479.5" y="88.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">8 × 32 = 256 项</text>
+<rect x="40" y="138" width="230" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="155.0" y="169.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">收 [0, 64]</text>
+<rect x="688" y="138" width="230" height="50" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="803.0" y="169.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">发 [64, 0]</text>
+<path d="M676 164 L282 164" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="363" y="138" width="233" height="50" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="479.5" y="169.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">64 × 32 = 2048 项</text>
+<path d="M28 215 L932 215" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="247" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">从 0 号发到 1 号，查发送表的第二格，再查对方接收表的第一格。</text></svg>

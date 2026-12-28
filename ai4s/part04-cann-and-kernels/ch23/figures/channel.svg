@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="329" viewBox="0 0 960 329" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="329" fill="#ffffff"/><title>一个频率沿着两份共享因子传播</title><desc>一个频率沿着两份共享因子传播</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="22" y="71" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">频率 0</text>
+<path d="M178 31 L354 37" fill="none" stroke="#096764" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M178 31 L354 93" fill="none" stroke="#096764" stroke-width="1.7" stroke-linejoin="round"/>
+<circle cx="178" cy="31" r="15" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="178" y="37" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<path d="M178 65 L354 37" fill="none" stroke="#096764" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M178 65 L354 93" fill="none" stroke="#096764" stroke-width="1.7" stroke-linejoin="round"/>
+<circle cx="178" cy="65" r="15" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="178" y="71" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<path d="M178 99 L354 37" fill="none" stroke="#096764" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M178 99 L354 93" fill="none" stroke="#096764" stroke-width="1.7" stroke-linejoin="round"/>
+<circle cx="178" cy="99" r="15" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="178" y="105" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<path d="M635 37 L839 37" fill="none" stroke="#315C83" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M635 37 L839 93" fill="none" stroke="#315C83" stroke-width="1.7" stroke-linejoin="round"/>
+<circle cx="839" cy="37" r="16" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="839" y="43" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<path d="M354 37 L635 37" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="354" cy="37" r="14" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="354" y="43" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<circle cx="635" cy="37" r="14" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="635" y="43" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<path d="M635 93 L839 37" fill="none" stroke="#315C83" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M635 93 L839 93" fill="none" stroke="#315C83" stroke-width="1.7" stroke-linejoin="round"/>
+<circle cx="839" cy="93" r="16" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="839" y="99" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<path d="M354 93 L635 93" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="354" cy="93" r="14" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="354" y="99" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<circle cx="635" cy="93" r="14" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="635" y="99" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="397" y="42" width="195" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="494.5" y="72.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">G[0] = (1, 1)</text>
+<text x="22" y="183" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">频率 1</text>
+<path d="M178 143 L354 149" fill="none" stroke="#096764" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M178 143 L354 205" fill="none" stroke="#096764" stroke-width="1.7" stroke-linejoin="round"/>
+<circle cx="178" cy="143" r="15" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="178" y="149" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<path d="M178 177 L354 149" fill="none" stroke="#096764" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M178 177 L354 205" fill="none" stroke="#096764" stroke-width="1.7" stroke-linejoin="round"/>
+<circle cx="178" cy="177" r="15" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="178" y="183" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<path d="M178 211 L354 149" fill="none" stroke="#096764" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M178 211 L354 205" fill="none" stroke="#096764" stroke-width="1.7" stroke-linejoin="round"/>
+<circle cx="178" cy="211" r="15" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="178" y="217" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<path d="M635 149 L839 149" fill="none" stroke="#315C83" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M635 149 L839 205" fill="none" stroke="#315C83" stroke-width="1.7" stroke-linejoin="round"/>
+<circle cx="839" cy="149" r="16" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="839" y="155" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<path d="M354 149 L635 149" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="354" cy="149" r="14" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="354" y="155" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<circle cx="635" cy="149" r="14" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="635" y="155" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<path d="M635 205 L839 149" fill="none" stroke="#315C83" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M635 205 L839 205" fill="none" stroke="#315C83" stroke-width="1.7" stroke-linejoin="round"/>
+<circle cx="839" cy="205" r="16" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="839" y="211" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<path d="M354 205 L635 205" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="354" cy="205" r="14" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="354" y="211" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<circle cx="635" cy="205" r="14" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="635" y="211" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="397" y="154" width="195" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="494.5" y="184.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">G[1] = (1, −1)</text>
+<text x="259" y="254" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">同一份 A</text>
+<text x="497" y="254" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">各自的 G</text>
+<text x="730" y="254" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">同一份 W</text>
+<path d="M28 275 L932 275" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="307" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两行的通道与连线相同。只有第二个频率的中间通道 1 要翻转符号。</text></svg>

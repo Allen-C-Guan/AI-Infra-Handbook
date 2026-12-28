@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="378" viewBox="0 0 960 378" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="378" fill="#ffffff"/><title>探针与整轮分开</title><desc>探针与整轮分开</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="105.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">布局</text>
+<text x="256.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">一块</text>
+<text x="395.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">两块</text>
+<text x="534.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">四块</text>
+<text x="673.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">八块</text>
+<text x="838.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">合计访问</text>
+<rect x="26" y="72" width="158" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="105.0" y="102.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">slab</text>
+<rect x="190" y="72" width="133" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="256.5" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">623</text>
+<rect x="329" y="72" width="133" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="395.5" y="102.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">108</text>
+<rect x="468" y="72" width="133" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="534.5" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="607" y="72" width="133" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="673.5" y="102.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="746" y="72" width="185" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="838.5" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">839</text>
+<rect x="26" y="132" width="158" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="105.0" y="162.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">frame</text>
+<rect x="190" y="132" width="133" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="256.5" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="329" y="132" width="133" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="395.5" y="162.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="468" y="132" width="133" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="534.5" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">731</text>
+<rect x="607" y="132" width="133" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="673.5" y="162.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="746" y="132" width="185" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="838.5" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">2924</text>
+<rect x="26" y="192" width="158" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="105.0" y="222.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">patch</text>
+<rect x="190" y="192" width="133" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="256.5" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">192</text>
+<rect x="329" y="192" width="133" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="395.5" y="222.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">539</text>
+<rect x="468" y="192" width="133" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="534.5" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="607" y="192" width="133" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="673.5" y="222.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="746" y="192" width="185" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="838.5" y="222.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">1270</text>
+<rect x="26" y="252" width="158" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="105.0" y="282.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">middle</text>
+<rect x="190" y="252" width="133" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="256.5" y="282.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">159</text>
+<rect x="329" y="252" width="133" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="395.5" y="282.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">324</text>
+<rect x="468" y="252" width="133" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="534.5" y="282.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">206</text>
+<rect x="607" y="252" width="133" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="673.5" y="282.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">42</text>
+<rect x="746" y="252" width="185" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="838.5" y="282.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1967</text>
+<path d="M28 324 L932 324" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="356" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">中间四列为窗口份数。每行合计 731 份，最右列是乘了块数的访问次数。</text></svg>

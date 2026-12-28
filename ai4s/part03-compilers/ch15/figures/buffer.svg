@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="341" viewBox="0 0 960 341" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="341" fill="#ffffff"/><title>一次函数调用，两种中间存储</title><desc>一次函数调用，两种中间存储</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="190" y="21" width="739" height="111" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="25" y="64" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">全动态</text>
+<text x="24" y="95" fill="#445E6B" text-anchor="start" font-size="17" font-weight="400">F 在运行时给出</text>
+<rect x="208" y="50" width="178" height="53" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="297.0" y="83.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">读两端坐标</text>
+<rect x="468" y="50" width="186" height="53" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="561.0" y="83.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">[E, 1]</text>
+<path d="M388 76 L465 76" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M657 76 L724 76" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="560" y="43" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="500">另开缓冲</text>
+<rect x="727" y="50" width="184" height="53" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="819.0" y="83.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">[N, 1] 结果</text>
+<rect x="190" y="150" width="739" height="111" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="25" y="193" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">标变化轴</text>
+<text x="24" y="224" fill="#445E6B" text-anchor="start" font-size="17" font-weight="400">F 固定为 2</text>
+<rect x="208" y="179" width="178" height="53" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="297.0" y="212.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">读两端坐标</text>
+<path d="M388 205 L724 205" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="558" y="194" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">未单独申请边表</text>
+<rect x="727" y="179" width="184" height="53" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="819.0" y="212.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">[N, 1] 结果</text>
+<path d="M28 287 L932 287" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="319" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">灰底框各代表一次主要生成调用。首个样本多出的边表需要 43632 字节的元素存储。</text></svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="317" viewBox="0 0 960 317" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="317" fill="#ffffff"/><title>反向走到的中点和实际前向中点</title><desc>反向走到的中点和实际前向中点</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="216" y="33" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">时刻 0</text>
+<text x="527" y="33" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">时刻 0.5</text>
+<text x="838" y="33" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">时刻 1</text>
+<text x="12" y="87" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">前向</text>
+<rect x="135" y="57" width="162" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="216.0" y="88.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="446" y="57" width="162" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="527.0" y="88.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0.5</text>
+<path d="M305 81 L440 81" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="373" y="70" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">× 0.5</text>
+<rect x="757" y="57" width="162" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="838.0" y="88.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0.25</text>
+<path d="M616 81 L751 81" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="684" y="70" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">× 0.5</text>
+<text x="12" y="180" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">反推</text>
+<rect x="135" y="150" width="162" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="216.0" y="181.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">0.5625</text>
+<rect x="446" y="150" width="162" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="527.0" y="181.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">0.375</text>
+<path d="M440 174 L305 174" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="373" y="163" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">× 1.5</text>
+<rect x="757" y="150" width="162" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="838.0" y="181.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0.25</text>
+<path d="M751 174 L616 174" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="684" y="163" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">× 1.5</text>
+<text x="386" y="238" fill="#315C83" text-anchor="middle" font-size="19" font-weight="500">第二段贡献 −0.1875</text>
+<text x="731" y="238" fill="#315C83" text-anchor="middle" font-size="19" font-weight="500">第一段贡献 −0.25</text>
+<path d="M28 263 L932 263" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="295" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">从右端反推，起点处的 0.5625 是最后重置以前的估计。右往左两段累积得到 −0.4375。</text></svg>

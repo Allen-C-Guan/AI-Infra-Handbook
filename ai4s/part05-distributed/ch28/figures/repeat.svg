@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="402" viewBox="0 0 960 402" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="402" fill="#ffffff"/><title>单层边数与访问次数</title><desc>单层边数与访问次数</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="29" y="10" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="57" y="25" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">单层</text>
+<rect x="199" y="10" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="227" y="25" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">按 1、16、1 轮</text>
+<text x="931" y="28" fill="#445E6B" text-anchor="end" font-size="18" font-weight="400">本机生成的图</text>
+<text x="30" y="96" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">入口</text>
+<rect x="187" y="61" width="180.02133366141732" height="26" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="376.0213336614173" y="81" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">1,618,821</text>
+<rect x="187" y="98" width="180.02133366141732" height="26" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="376.0213336614173" y="118" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">1,618,821</text>
+<text x="30" y="188" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">网格内部</text>
+<rect x="187" y="153" width="36.4375" height="26" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="232.4375" y="173" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">327,660</text>
+<rect x="187" y="190" width="583.0" height="26" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="779.0" y="210" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">5,242,560</text>
+<text x="30" y="280" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">出口</text>
+<rect x="187" y="245" width="346.37310016480495" height="26" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="542.373100164805" y="265" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">3,114,720</text>
+<rect x="187" y="282" width="346.37310016480495" height="26" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="542.373100164805" y="302" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">3,114,720</text>
+<path d="M28 348 L932 348" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="380" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">同一张网格关系重复取用。这里按访问次数计，不假定各类边计算时间相同。</text></svg>

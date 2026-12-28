@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="342" viewBox="0 0 960 342" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="342" fill="#ffffff"/><title>把各阶段的内存事件累加</title><desc>把各阶段的内存事件累加</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="258" y="29" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">full  ·  1147016 B</text>
+<path d="M68 228.0 L434 228.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="59" y="234.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M68 154.61333333333334 L434 154.61333333333334" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="59" y="160.61333333333334" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">512</text>
+<path d="M68 81.22666666666666 L434 81.22666666666666" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="59" y="87.22666666666666" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">1024</text>
+<path d="M68 56 L68 228 L434 228" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M157.67000000000002 50 L157.67000000000002 239" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M68.0 228.0 L104.6 228.0 L104.6 218.82666666666665 L141.2 218.82666666666665 L141.2 218.82610677083332 L177.8 218.82610677083332 L177.8 218.825546875 L214.4 218.825546875 L214.4 72.05221354166667 L251.0 72.05221354166667 L251.0 67.465546875 L287.6 67.465546875 L287.6 67.44763020833332 L324.2 67.44763020833332 L324.2 214.22096354166666 L360.8 214.22096354166666 L360.8 223.394296875 L397.4 223.394296875 L397.4 223.39485677083334 L434.0 223.39485677083334" fill="none" stroke="#096764" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="250" y="268" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">前向末尾　65540 B</text>
+<text x="728" y="29" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">low  ·  1147016 B</text>
+<path d="M538 228.0 L904 228.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="529" y="234.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M538 154.61333333333334 L904 154.61333333333334" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="529" y="160.61333333333334" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">512</text>
+<path d="M538 81.22666666666666 L904 81.22666666666666" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="529" y="87.22666666666666" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">1024</text>
+<path d="M538 56 L538 228 L904 228" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M643.225 50 L643.225 239" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M538.0 228.0 L568.5 228.0 L568.5 218.82666666666665 L599.0 218.82666666666665 L599.0 218.82610677083332 L629.5 218.82610677083332 L629.5 227.99944010416667 L660.0 227.99944010416667 L660.0 227.99888020833333 L690.5 227.99888020833333 L690.5 218.825546875 L721.0 218.825546875 L721.0 72.05221354166667 L751.5 72.05221354166667 L751.5 67.465546875 L782.0 67.465546875 L782.0 67.44763020833332 L812.5 67.44763020833332 L812.5 76.62096354166667 L843.0 76.62096354166667 L843.0 223.394296875 L873.5 223.394296875 L873.5 223.39485677083334 L904.0 223.39485677083334" fill="none" stroke="#315C83" stroke-width="2.4" stroke-linejoin="round"/>
+<text x="720" y="268" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">前向末尾　4 B</text>
+<path d="M28 288 L932 288" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="320" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">纵轴为 KiB。竖线为交接时刻，横轴按各自分配事件顺序排列，曲线在最高处相遇。</text></svg>

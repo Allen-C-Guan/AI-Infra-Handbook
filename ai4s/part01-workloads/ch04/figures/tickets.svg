@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="315" viewBox="0 0 960 315" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="315" fill="#ffffff"/><title>两种任务的公共部分</title><desc>两种任务的公共部分</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="23" y="31" width="222" height="53" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="134.0" y="64.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">固定网格端点</text>
+<path d="M252 59 L351 132" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M602 132 L702 59" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="711" y="31" width="222" height="53" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="822.0" y="64.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">交一份预测场</text>
+<rect x="23" y="180" width="222" height="53" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="134.0" y="213.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">逐帧更新的邻域</text>
+<path d="M252 208 L351 132" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M602 132 L702 208" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="711" y="180" width="222" height="53" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="822.0" y="213.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">能量、力与更新</text>
+<rect x="359" y="101" width="235" height="61" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="476.5" y="139.2" fill="#B04A21" text-anchor="middle" font-size="22" font-weight="600">按目的行求和</text>
+<path d="M28 261 L932 261" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="293" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">可以共享逐行求和的数值参照。何时重建连接、是否需要高阶导数，要分别判断。</text></svg>

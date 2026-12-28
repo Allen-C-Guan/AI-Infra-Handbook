@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="301" viewBox="0 0 960 301" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="301" fill="#ffffff"/><title>前三条消息的接收编号是 2、0、2</title><desc>前三条消息的接收编号是 2、0、2</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="115" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">原始位置 e</text>
+<text x="352" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">前向按 p 取行</text>
+<text x="588" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">接收行</text>
+<text x="831" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">按原始 d 取反馈</text>
+<rect x="26" y="52" width="177" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="114.5" y="81.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">X[0]    d = 2</text>
+<rect x="265" y="117" width="176" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="353.0" y="146.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">q = 1    p = 0</text>
+<path d="M205 75 L260 140" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M443 140 L501 172.5" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M673 172.5 L738 75" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="742" y="52" width="178" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="831.0" y="81.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">dX[0] = G[2]</text>
+<rect x="26" y="117" width="177" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="114.5" y="146.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">X[1]    d = 0</text>
+<rect x="265" y="52" width="176" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="353.0" y="81.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">q = 0    p = 1</text>
+<path d="M205 140 L260 75" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M443 75 L501 75" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M673 75 L738 140" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="742" y="117" width="178" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="831.0" y="146.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">dX[1] = G[0]</text>
+<rect x="26" y="182" width="177" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="114.5" y="211.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">X[2]    d = 2</text>
+<rect x="265" y="182" width="176" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="353.0" y="211.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">q = 2    p = 2</text>
+<path d="M205 205 L260 205" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M443 205 L501 172.5" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M673 172.5 L738 205" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="742" y="182" width="178" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="831.0" y="211.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">dX[2] = G[2]</text>
+<rect x="505" y="52" width="165" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="587.5" y="81.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">Y[0]  与  G[0]</text>
+<rect x="505" y="149.5" width="165" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="587.5" y="179.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">Y[2]  与  G[2]</text>
+<path d="M28 247 L932 247" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="279" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">中间按 0、2、2 分段。最右侧直接查 d，避免把已排序的梯度再还原一遍。</text></svg>

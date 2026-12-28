@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="284" viewBox="0 0 960 284" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="284" fill="#ffffff"/><title>三维地址的临时区片段</title><desc>三维地址的临时区片段</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="40" y="95" width="106" height="65" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="93.0" y="133.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">768 KiB</text>
+<text x="50" y="69" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<rect x="150" y="95" width="106" height="65" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="203.0" y="133.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">768 KiB</text>
+<text x="156" y="195" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">786432</text>
+<rect x="260" y="95" width="106" height="65" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="313.0" y="133.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">768 KiB</text>
+<text x="270" y="69" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">1572864</text>
+<rect x="370" y="95" width="106" height="65" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="423.0" y="133.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">768 KiB</text>
+<text x="376" y="195" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">2359296</text>
+<rect x="480" y="95" width="106" height="65" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="533.0" y="133.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">768 KiB</text>
+<text x="490" y="69" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">3145728</text>
+<rect x="590" y="95" width="106" height="65" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="643.0" y="133.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">768 KiB</text>
+<text x="596" y="195" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">3932160</text>
+<rect x="700" y="95" width="106" height="65" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="753.0" y="133.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">768 KiB</text>
+<text x="710" y="69" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">4718592</text>
+<rect x="810" y="95" width="106" height="65" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="863.0" y="133.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">768 KiB</text>
+<text x="816" y="195" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">5505024</text>
+<text x="485" y="29" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">同一份临时分配，标出各地址段的字节起点</text>
+<path d="M28 230 L932 230" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="262" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">此处只画匹配到的八段。相同偏移的重复引用没有再画一遍。</text></svg>

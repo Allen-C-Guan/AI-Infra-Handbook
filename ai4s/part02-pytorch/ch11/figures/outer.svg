@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="371" viewBox="0 0 960 371" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="371" fill="#ffffff"/><title>顶层的四项把单步带去了哪里</title><desc>顶层的四项把单步带去了哪里</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="175" y="42" width="40" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="195.0" y="71.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">移</text>
+<rect x="219" y="42" width="40" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="239.0" y="71.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">减</text>
+<rect x="263" y="42" width="40" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="283.0" y="71.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">乘</text>
+<rect x="307" y="42" width="40" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="327.0" y="71.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">加</text>
+<text x="261" y="28" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">步 1</text>
+<rect x="363" y="42" width="40" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="383.0" y="71.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">移</text>
+<rect x="407" y="42" width="40" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="427.0" y="71.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">减</text>
+<rect x="451" y="42" width="40" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="471.0" y="71.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">乘</text>
+<rect x="495" y="42" width="40" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="515.0" y="71.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">加</text>
+<text x="449" y="28" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">步 2</text>
+<rect x="551" y="42" width="40" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="571.0" y="71.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">移</text>
+<rect x="595" y="42" width="40" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="615.0" y="71.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">减</text>
+<rect x="639" y="42" width="40" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="659.0" y="71.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">乘</text>
+<rect x="683" y="42" width="40" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="703.0" y="71.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">加</text>
+<text x="637" y="28" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">步 3</text>
+<rect x="739" y="42" width="40" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="759.0" y="71.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">移</text>
+<rect x="783" y="42" width="40" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="803.0" y="71.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">减</text>
+<rect x="827" y="42" width="40" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="847.0" y="71.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">乘</text>
+<rect x="871" y="42" width="40" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="891.0" y="71.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">加</text>
+<text x="825" y="28" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">步 4</text>
+<text x="24" y="73" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">展开</text>
+<path d="M28 108 L932 108" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="24" y="169" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">顶层</text>
+<rect x="175" y="136" width="184" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="267.0" y="167.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">展开参数</text>
+<rect x="363" y="136" width="184" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="455.0" y="167.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">scan</text>
+<rect x="551" y="136" width="184" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="643.0" y="167.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">取状态</text>
+<rect x="739" y="136" width="184" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="831.0" y="167.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">取序列</text>
+<path d="M454 189 L454 210 L230 210 L230 232" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="24" y="268" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">子图</text>
+<rect x="175" y="241" width="147" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="248.5" y="272.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">移位</text>
+<rect x="326" y="241" width="147" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="399.5" y="272.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">减</text>
+<rect x="477" y="241" width="147" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="550.5" y="272.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">乘</text>
+<rect x="628" y="241" width="147" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="701.5" y="272.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">加</text>
+<rect x="779" y="241" width="147" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="852.5" y="272.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">复制</text>
+<path d="M28 317 L932 317" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="349" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">实录为 16 步。顶层从 16 × 4 = 64 项变成 4 项，另有单步图的 5 项。</text></svg>

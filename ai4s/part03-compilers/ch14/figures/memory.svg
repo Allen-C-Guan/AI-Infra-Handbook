@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="343" viewBox="0 0 960 343" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="343" fill="#ffffff"/><title>从梯度的读者沿边向左追</title><desc>从梯度的读者沿边向左追</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="15" y="30" width="360" height="225" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="585" y="30" width="360" height="225" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="198" y="65" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">前向已知</text>
+<text x="763" y="65" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">反向真正需要</text>
+<path d="M480 22 L480 270" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<rect x="31" y="81" width="274" height="43" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="168.0" y="109.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">节点表 Y</text>
+<rect x="657" y="81" width="269" height="43" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="791.5" y="109.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">平方的响应</text>
+<path d="M655 102 L309 102" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="408" y="82" width="145" height="41" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="480.5" y="108.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">保留多久</text>
+<rect x="31" y="137" width="274" height="43" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="168.0" y="165.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">当时的编号</text>
+<rect x="657" y="137" width="269" height="43" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="791.5" y="165.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">每条消息的行号</text>
+<path d="M655 158 L309 158" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="408" y="138" width="145" height="41" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="480.5" y="164.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">哪一版</text>
+<rect x="31" y="193" width="274" height="43" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="168.0" y="221.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">参数与输入</text>
+<rect x="657" y="193" width="269" height="43" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="791.5" y="221.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">力对参数的响应</text>
+<path d="M655 214 L309 214" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="408" y="194" width="145" height="41" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="480.5" y="220.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">如何恢复</text>
+<path d="M28 289 L932 289" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="321" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">箭头表示读者的回查方向。每越过一条线，就写下不能丢失的那项承诺。</text></svg>

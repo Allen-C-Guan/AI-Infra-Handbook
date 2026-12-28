@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="231" viewBox="0 0 960 231" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="231" fill="#ffffff"/><title>左侧是进入优先组的等待阈值。深色为长请求，浅色为依次到来的短请求。</title><desc>左侧是进入优先组的等待阈值。深色为长请求，浅色为依次到来的短请求。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="56" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">99</text>
+<rect x="99.0" y="24" width="50.13333333333333" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="124.06666666666666" y="54.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">L0</text>
+<rect x="154.13333333333333" y="24" width="50.13333333333333" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="179.2" y="54.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">S0</text>
+<rect x="209.26666666666665" y="24" width="50.13333333333333" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="234.33333333333331" y="54.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">S1</text>
+<rect x="264.4" y="24" width="50.13333333333333" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="289.46666666666664" y="54.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">S2</text>
+<rect x="319.5333333333333" y="24" width="50.13333333333333" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="344.59999999999997" y="54.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">S3</text>
+<rect x="374.6666666666667" y="24" width="50.13333333333333" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="399.73333333333335" y="54.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">S4</text>
+<rect x="429.8" y="24" width="50.13333333333333" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="454.8666666666667" y="54.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">S5</text>
+<rect x="484.93333333333334" y="24" width="50.13333333333333" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="510.0" y="54.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">S6</text>
+<rect x="540.0666666666666" y="24" width="50.13333333333333" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="565.1333333333333" y="54.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">S7</text>
+<rect x="595.2" y="24" width="50.13333333333333" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="620.2666666666668" y="54.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">S8</text>
+<rect x="650.3333333333334" y="24" width="50.13333333333333" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="675.4000000000001" y="54.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">S9</text>
+<rect x="705.4666666666667" y="24" width="50.13333333333333" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="730.5333333333334" y="54.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">L0</text>
+<rect x="760.6" y="24" width="50.13333333333333" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="785.6666666666667" y="54.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">L0</text>
+<rect x="815.7333333333333" y="24" width="50.13333333333333" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="840.8000000000001" y="54.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">L0</text>
+<rect x="870.8666666666667" y="24" width="50.13333333333333" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="895.9333333333334" y="54.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">L0</text>
+<text x="28" y="122" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">2</text>
+<rect x="99.0" y="90" width="50.13333333333333" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="124.06666666666666" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">L0</text>
+<rect x="154.13333333333333" y="90" width="50.13333333333333" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="179.2" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">S0</text>
+<rect x="209.26666666666665" y="90" width="50.13333333333333" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="234.33333333333331" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">S1</text>
+<rect x="264.4" y="90" width="50.13333333333333" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="289.46666666666664" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">L0</text>
+<rect x="319.5333333333333" y="90" width="50.13333333333333" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="344.59999999999997" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">S2</text>
+<rect x="374.6666666666667" y="90" width="50.13333333333333" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="399.73333333333335" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">S3</text>
+<rect x="429.8" y="90" width="50.13333333333333" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="454.8666666666667" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">L0</text>
+<rect x="484.93333333333334" y="90" width="50.13333333333333" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="510.0" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">S4</text>
+<rect x="540.0666666666666" y="90" width="50.13333333333333" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="565.1333333333333" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">S5</text>
+<rect x="595.2" y="90" width="50.13333333333333" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="620.2666666666668" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">L0</text>
+<rect x="650.3333333333334" y="90" width="50.13333333333333" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="675.4000000000001" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">S6</text>
+<rect x="705.4666666666667" y="90" width="50.13333333333333" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="730.5333333333334" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">S7</text>
+<rect x="760.6" y="90" width="50.13333333333333" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="785.6666666666667" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">S8</text>
+<rect x="815.7333333333333" y="90" width="50.13333333333333" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="840.8000000000001" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">L0</text>
+<rect x="870.8666666666667" y="90" width="50.13333333333333" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="895.9333333333334" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">S9</text>
+<path d="M28 177 L932 177" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="209" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">左侧是进入优先组的等待阈值。深色为长请求，浅色为依次到来的短请求。</text></svg>

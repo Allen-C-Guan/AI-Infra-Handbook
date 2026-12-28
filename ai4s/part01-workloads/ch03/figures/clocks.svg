@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="393" viewBox="0 0 960 393" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="393" fill="#ffffff"/><title>三处终点</title><desc>三处终点</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="56" fill="#142F40" text-anchor="start" font-size="21" font-weight="400">提交者</text>
+<rect x="164" y="26" width="265" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="296.5" y="56.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">任务已排入</text>
+<path d="M429 78 L429 110" fill="none" stroke="#315C83" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M429 175 L429 290" fill="none" stroke="#315C83" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="429" y="317" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">提交终点</text>
+<text x="24" y="145" fill="#142F40" text-anchor="start" font-size="21" font-weight="400">设备</text>
+<rect x="277" y="115" width="408" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="481.0" y="145.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">计算已经完成</text>
+<path d="M685 167 L685 290" fill="none" stroke="#096764" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="685" y="317" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">设备终点</text>
+<text x="24" y="234" fill="#142F40" text-anchor="start" font-size="21" font-weight="400">使用者</text>
+<rect x="687" y="204" width="192" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="783.0" y="234.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">结果可验收</text>
+<path d="M879 256 L879 290" fill="none" stroke="#B04A21" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="879" y="317" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">交付终点</text>
+<path d="M28 338 L932 338" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="371" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">同一请求的三个区间不能相加。主机可继续提交时，设备可能还在执行更早的工作。</text></svg>

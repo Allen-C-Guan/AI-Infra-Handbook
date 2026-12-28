@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="315" viewBox="0 0 960 315" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="315" fill="#ffffff"/><title>将 lag 与 one 以同一时钟比较</title><desc>将 lag 与 one 以同一时钟比较</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="98" y="60" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">描述已备</text>
+<rect x="274" y="29" width="10.0659" height="21" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="218" y="46" fill="#445E6B" text-anchor="end" font-size="18" font-weight="400">one</text>
+<text x="296.0659" y="46" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">25.81</text>
+<rect x="274" y="60" width="10.4169" height="21" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="218" y="77" fill="#445E6B" text-anchor="end" font-size="18" font-weight="400">lag</text>
+<text x="296.4169" y="77" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">26.71</text>
+<text x="98" y="135" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">每次重建</text>
+<rect x="274" y="104" width="543.543" height="21" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="218" y="121" fill="#445E6B" text-anchor="end" font-size="18" font-weight="400">one</text>
+<text x="829.543" y="121" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">1393.70</text>
+<rect x="274" y="135" width="179.9148" height="21" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="218" y="152" fill="#445E6B" text-anchor="end" font-size="18" font-weight="400">lag</text>
+<text x="465.9148" y="152" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">461.32</text>
+<text x="98" y="210" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">再交导数</text>
+<rect x="274" y="179" width="187.43400000000003" height="21" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="218" y="196" fill="#445E6B" text-anchor="end" font-size="18" font-weight="400">one</text>
+<text x="473.434" y="196" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">480.60</text>
+<rect x="274" y="210" width="255.4734" height="21" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="218" y="227" fill="#445E6B" text-anchor="end" font-size="18" font-weight="400">lag</text>
+<text x="541.4734" y="227" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">655.06</text>
+<path d="M28 264 L932 264" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="480" y="296" fill="#445E6B" text-anchor="middle" font-size="20" font-weight="500">第一套 long，微秒。只测最后一次乘法，看不出两条路径怎样造表。</text></svg>

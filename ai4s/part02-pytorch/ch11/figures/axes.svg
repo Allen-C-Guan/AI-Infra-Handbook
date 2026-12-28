@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="285" viewBox="0 0 960 285" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="285" fill="#ffffff"/><title>把批量轴和时间轴画成两种边</title><desc>把批量轴和时间轴画成两种边</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="81" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">A</text>
+<rect x="94" y="48" width="207" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="197.5" y="79.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">A　初值</text>
+<rect x="389" y="48" width="207" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="492.5" y="79.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">A　更新 1</text>
+<path d="M310 72 L381 72" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="684" y="48" width="207" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="787.5" y="79.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">A　更新 2</text>
+<path d="M605 72 L676 72" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="24" y="184" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">B</text>
+<rect x="94" y="151" width="207" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="197.5" y="182.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">B　初值</text>
+<rect x="389" y="151" width="207" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="492.5" y="182.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">B　更新 1</text>
+<path d="M310 175 L381 175" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="684" y="151" width="207" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="787.5" y="182.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">B　更新 2</text>
+<path d="M605 175 L676 175" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M355 17 L355 220" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M648 17 L648 220" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M197 42 L197 15 L788 15 L788 40" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="6 5"/>
+<text x="498" y="131" fill="#096764" text-anchor="middle" font-size="17" font-weight="500">这两次更新可以合批</text>
+<text x="785" y="131" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="500">橙线漏读了 A 的更新 1</text>
+<path d="M28 231 L932 231" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="263" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">上下两行没有相互读取。沿时间的两次更新之间却必须先产生第一步结果。</text></svg>

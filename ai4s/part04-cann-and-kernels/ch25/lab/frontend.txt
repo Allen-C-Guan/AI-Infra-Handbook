@@ -1,0 +1,4 @@
+cuequivariance==0.14.0
+cuequivariance-torch==0.14.0
+opt_einsum==3.4.0
+scipy==1.17.1

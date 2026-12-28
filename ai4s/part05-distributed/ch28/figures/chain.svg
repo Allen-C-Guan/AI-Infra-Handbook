@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="241" viewBox="0 0 960 241" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="241" fill="#ffffff"/><title>保留入口交出的第二份状态</title><desc>保留入口交出的第二份状态</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="19.0" y="36" width="163.2" height="55" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="100.6" y="70.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">格点输入</text>
+<rect x="209.2" y="36" width="163.2" height="55" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="290.79999999999995" y="70.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">入口网络</text>
+<path d="M186.2 63.5 L204.2 63.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="399.4" y="36" width="163.2" height="55" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="481.0" y="70.5" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">网格处理 ×16</text>
+<path d="M376.4 63.5 L394.4 63.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="589.5999999999999" y="36" width="163.2" height="55" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="671.1999999999999" y="70.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">出口网络</text>
+<path d="M566.5999999999999 63.5 L584.5999999999999 63.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="779.8" y="36" width="163.2" height="55" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="861.4" y="70.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">格点输出</text>
+<path d="M756.8 63.5 L774.8 63.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M295 95 L295 170 L668 170 L668 96" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="481" y="150" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">仍要使用的格点隐状态</text>
+<text x="481" y="212" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">这一段只更新网格点，出口还要查原来的格点表</text></svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="306" viewBox="0 0 960 306" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="306" fill="#ffffff"/><title>对空维和单项单独试验</title><desc>对空维和单项单独试验</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="108" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">N ＼ E</text>
+<text x="338" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<text x="570" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<text x="803" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">至少 2</text>
+<rect x="21" y="53" width="178" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="110.0" y="83.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="229" y="53" width="215" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="336.5" y="83.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">图 4</text>
+<rect x="462" y="53" width="215" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="569.5" y="83.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">非法</text>
+<rect x="695" y="53" width="215" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="802.5" y="83.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">非法</text>
+<rect x="21" y="114" width="178" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="110.0" y="144.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="229" y="114" width="215" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="336.5" y="144.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">未测</text>
+<rect x="462" y="114" width="215" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="569.5" y="144.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">图 3</text>
+<rect x="695" y="114" width="215" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="802.5" y="144.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">未测</text>
+<rect x="21" y="175" width="178" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="110.0" y="205.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">至少 2</text>
+<rect x="229" y="175" width="215" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="336.5" y="205.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">图 2</text>
+<rect x="462" y="175" width="215" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="569.5" y="205.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">图 1</text>
+<rect x="695" y="175" width="215" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="802.5" y="205.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">图 0</text>
+<path d="M28 252 L932 252" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="284" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">格内编号来自同一条全动态试验。空表是合法的形状，有边却没有节点则不符合输入协议。</text></svg>

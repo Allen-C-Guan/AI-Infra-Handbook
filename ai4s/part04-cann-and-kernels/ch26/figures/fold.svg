@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="452" viewBox="0 0 960 452" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="452" fill="#ffffff"/><title>五条消息有一行暂时轮空</title><desc>五条消息有一行暂时轮空</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="27" y="50" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">剩 5 行</text>
+<rect x="177" y="19" width="128" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="241.0" y="48.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="310" y="19" width="128" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="374.0" y="48.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="443" y="19" width="128" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="507.0" y="48.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="576" y="19" width="128" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="640.0" y="48.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">4</text>
+<rect x="709" y="19" width="128" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="773.0" y="48.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">5</text>
+<path d="M240 71 L240 117" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M373 71 L373 117" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M506 71 L506 117" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M639 71 L240 117" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M772 71 L373 117" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="863" y="97" fill="#315C83" text-anchor="middle" font-size="19" font-weight="500">1+4、2+5</text>
+<text x="27" y="154" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">剩 3 行</text>
+<rect x="177" y="123" width="128" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="241.0" y="152.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">5</text>
+<rect x="310" y="123" width="128" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="374.0" y="152.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">7</text>
+<rect x="443" y="123" width="128" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="507.0" y="152.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<path d="M240 175 L240 221" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M373 175 L373 221" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M506 175 L240 221" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="863" y="201" fill="#315C83" text-anchor="middle" font-size="19" font-weight="500">5+3</text>
+<text x="27" y="258" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">剩 2 行</text>
+<rect x="177" y="227" width="128" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="241.0" y="256.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">8</text>
+<rect x="310" y="227" width="128" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="374.0" y="256.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">7</text>
+<path d="M240 279 L240 325" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M373 279 L240 325" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="863" y="305" fill="#315C83" text-anchor="middle" font-size="19" font-weight="500">8+7</text>
+<text x="27" y="362" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">剩 1 行</text>
+<rect x="177" y="331" width="128" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="241.0" y="360.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">15</text>
+<path d="M28 398 L932 398" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="430" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">橙色的 3 先留下来，再参加第二轮加法。每一轮只覆盖仍然有效的前缀。</text></svg>

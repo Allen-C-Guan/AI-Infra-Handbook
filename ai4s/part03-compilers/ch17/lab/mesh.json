@@ -1,0 +1,24 @@
+{
+ "sha": "79171fa282fcd4fd5ff93d13e04ade43e83c1b11a0b96eee0951e4e0ed37f3ca",
+ "sample": {
+  "record": 0,
+  "nodes": 1896,
+  "triangles": 3558,
+  "edges": 10908,
+  "frames": 600,
+  "degree": [
+   0,
+   0,
+   2,
+   4,
+   224,
+   143,
+   1386,
+   131,
+   6
+  ],
+  "faces_sha": "baa9a4430112c105b30a47414cc6f75ce327d3c4500ba089738385c3af7b872c",
+  "pos_sha": "620cd6dfae08736d50bdc9b17f84e4a84e86f3c9653234bc16baed2ef9b177d4",
+  "edge_sha": "29917ada722ee2b4248d36e4c2b6ec480e05fb78b4628fc300f91c78bcb933e1"
+ }
+}

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="370" viewBox="0 0 960 370" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="370" fill="#ffffff"/><title>能看见节点，还要能读到 y</title><desc>能看见节点，还要能读到 y</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="31" y="84" fill="#142F40" text-anchor="start" font-size="21" font-weight="400">保留</text>
+<rect x="151" y="54" width="202" height="54" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="252.0" y="87.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">正向算出 y</text>
+<circle cx="250" cy="133" r="9" fill="#096764" stroke="none" stroke-width="2"/>
+<rect x="425" y="54" width="202" height="54" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="526.0" y="87.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">第一次反向</text>
+<path d="M357 81 L419 81" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<circle cx="524" cy="133" r="9" fill="#096764" stroke="none" stroke-width="2"/>
+<rect x="699" y="54" width="202" height="54" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="800.0" y="87.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">第二次反向</text>
+<path d="M631 81 L693 81" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<circle cx="798" cy="133" r="9" fill="#096764" stroke="none" stroke-width="2"/>
+<path d="M250 133 L795 133" fill="none" stroke="#096764" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="827" y="164" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">能取回</text>
+<text x="31" y="222" fill="#142F40" text-anchor="start" font-size="21" font-weight="400">释放</text>
+<rect x="151" y="192" width="202" height="54" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="252.0" y="225.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">正向算出 y</text>
+<circle cx="250" cy="271" r="9" fill="#096764" stroke="none" stroke-width="2"/>
+<rect x="425" y="192" width="202" height="54" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="526.0" y="225.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">第一次反向</text>
+<path d="M357 219 L419 219" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<circle cx="524" cy="271" r="9" fill="#096764" stroke="none" stroke-width="2"/>
+<rect x="699" y="192" width="202" height="54" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="800.0" y="225.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">第二次反向</text>
+<path d="M631 219 L693 219" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<circle cx="798" cy="271" r="9" fill="#FFFFFF" stroke="#B04A21" stroke-width="2"/>
+<path d="M250 271 L795 271" fill="none" stroke="#647C86" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="827" y="302" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">缺少保存量</text>
+<text x="30" y="347" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">以 tanh 为例。这里只比较同一次前向被两份上游权重先后使用的情况。</text></svg>

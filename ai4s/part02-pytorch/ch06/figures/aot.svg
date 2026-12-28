@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="356" viewBox="0 0 960 356" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="356" fill="#ffffff"/><title>两张图间的数据</title><desc>两张图间的数据</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="22" y="46" width="210" height="55" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="127.0" y="80.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">底表、索引、消息</text>
+<rect x="307" y="46" width="173" height="55" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="393.5" y="80.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">前向图</text>
+<path d="M238 74 L301 74" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="620" y="20" width="211" height="53" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="725.5" y="53.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">用户输出 Y</text>
+<path d="M485 64 L614 43" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="621" y="116" width="211" height="53" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="726.5" y="149.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">保留索引 I</text>
+<path d="M485 89 L614 144" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="22" y="219" width="210" height="55" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="127.0" y="253.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">上游矩阵 G</text>
+<rect x="307" y="219" width="173" height="55" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="393.5" y="253.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">反向图</text>
+<path d="M238 245 L301 245" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M629 168 L478 222" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="589" y="219" width="341" height="55" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="759.5" y="253.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">G、空位、按 I 取出的 G</text>
+<path d="M486 245 L583 245" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M28 302 L932 302" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="334" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">保留索引没有梯度。它决定了另一位输入从哪一行读取。</text></svg>

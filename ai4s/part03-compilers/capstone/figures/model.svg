@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="252" viewBox="0 0 960 252" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="252" fill="#ffffff"/><title>传感器和查询坐标有不同的行</title><desc>传感器和查询坐标有不同的行</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="25" y="17" width="222" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="136.0" y="49.7" fill="#096764" text-anchor="middle" font-size="22" font-weight="600">工况表　8 × 9</text>
+<path d="M254 42 L296 42" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="304" y="17" width="161" height="50" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="384.5" y="49.7" fill="#FFFFFF" text-anchor="middle" font-size="22" font-weight="600">分支网络</text>
+<path d="M472 42 L515 42" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="522" y="17" width="147" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="595.5" y="49.7" fill="#096764" text-anchor="middle" font-size="22" font-weight="600">8 × 32</text>
+<path d="M675 42 L715 42 L715 94 L754 94" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="25" y="121" width="222" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="136.0" y="153.7" fill="#315C83" text-anchor="middle" font-size="22" font-weight="600">位置表　128 × 2</text>
+<path d="M254 146 L296 146" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="304" y="121" width="161" height="50" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="384.5" y="153.7" fill="#FFFFFF" text-anchor="middle" font-size="22" font-weight="600">主干网络</text>
+<path d="M472 146 L515 146" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="522" y="121" width="147" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="595.5" y="153.7" fill="#315C83" text-anchor="middle" font-size="22" font-weight="600">128 × 32</text>
+<path d="M675 146 L715 146 L715 94 L754 94" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="762" y="65" width="174" height="59" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="849.0" y="102.2" fill="#B04A21" text-anchor="middle" font-size="22" font-weight="600">组合两行</text>
+<path d="M28 196 L932 196" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="480" y="232" fill="#445E6B" text-anchor="middle" font-size="21" font-weight="500">9 个传感器与 128 处查询位置不需要一一对应。</text></svg>

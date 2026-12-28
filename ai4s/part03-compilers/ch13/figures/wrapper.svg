@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="388" viewBox="0 0 960 388" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="388" fill="#ffffff"/><title>生成包装与 CPU 事件</title><desc>生成包装与 CPU 事件</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="165" y="32" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">完整 FX</text>
+<text x="443" y="32" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">包装行号</text>
+<text x="757" y="32" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">本次 CPU 记录</text>
+<rect x="19" y="52" width="292" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="165.0" y="79.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">最大值</text>
+<rect x="373" y="52" width="140" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="443.0" y="79.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">7</text>
+<rect x="570" y="52" width="368" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="754.0" y="79.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">fused_max</text>
+<path d="M315 74 L370 74" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M517 74 L567 74" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="19" y="105" width="292" height="43" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="165.0" y="132.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">item</text>
+<rect x="373" y="105" width="140" height="43" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="443.0" y="132.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">8</text>
+<rect x="570" y="105" width="368" height="43" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="754.0" y="132.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">item → _local_scalar_dense</text>
+<path d="M315 127 L370 127" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M517 127 L567 127" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="19" y="158" width="292" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="165.0" y="185.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">两项尺寸断言</text>
+<rect x="373" y="158" width="140" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="443.0" y="185.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">11、14</text>
+<rect x="570" y="158" width="368" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="754.0" y="185.45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">检查非负条件</text>
+<path d="M315 180 L370 180" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M517 180 L567 180" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="19" y="211" width="292" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="165.0" y="238.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">零表</text>
+<rect x="373" y="211" width="140" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="443.0" y="238.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">17</text>
+<rect x="570" y="211" width="368" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="754.0" y="238.45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">根据 1 + u0 分配</text>
+<path d="M315 233 L370 233" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M517 233 L567 233" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="19" y="264" width="292" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="165.0" y="291.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">index_add</text>
+<rect x="373" y="264" width="140" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="443.0" y="291.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">18</text>
+<rect x="570" y="264" width="368" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="754.0" y="291.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">fused_index_add_new_zeros</text>
+<path d="M315 286 L370 286" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M517 286 L567 286" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 334 L932 334" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="366" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">蓝色是生成的计算调用，橙色是标量读取。灰色步骤直接从包装代码查证。</text></svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="548" viewBox="0 0 960 548" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="548" fill="#ffffff"/><title>前向末端与两个阶段的最高点</title><desc>前向末端与两个阶段的最高点</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="195" y="14" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="223" y="29" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">前向末端</text>
+<rect x="433" y="14" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="461" y="29" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">前向最高点</text>
+<rect x="671" y="14" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="699" y="29" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">反向最高点</text>
+<text x="24" y="104" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">full</text>
+<rect x="190" y="56" width="125.54588819392052" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="325.5458881939205" y="75" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">16.250</text>
+<rect x="190" y="86" width="496.5024702475115" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="696.5024702475115" y="105" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">64.267</text>
+<rect x="190" y="116" width="620.0" height="24" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="820.0" y="135" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">80.252</text>
+<text x="24" y="214" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">split</text>
+<rect x="190" y="166" width="125.54588819392052" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="325.5458881939205" y="185" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">16.250</text>
+<rect x="190" y="196" width="280.1875197741488" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="480.1875197741488" y="215" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">36.267</text>
+<rect x="190" y="226" width="295.5219158412227" height="24" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="495.5219158412227" y="245" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">38.252</text>
+<text x="24" y="324" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">recompute</text>
+<rect x="190" y="276" width="1.9351894667672613" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="201.93518946676727" y="295" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">0.250</text>
+<rect x="190" y="306" width="372.89177152035825" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="572.8917715203582" y="325" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">48.267</text>
+<rect x="190" y="336" width="620.0" height="24" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="820.0" y="355" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">80.252</text>
+<text x="24" y="434" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">tiles</text>
+<rect x="190" y="386" width="1.9351894667672613" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="201.93518946676727" y="405" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">0.250</text>
+<rect x="190" y="416" width="156.57682104699555" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="356.5768210469955" y="435" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">20.267</text>
+<rect x="190" y="446" width="190.98396164423568" height="24" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="390.9839616442357" y="465" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">24.721</text>
+<path d="M28 494 L932 494" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="526" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">单位 MiB。所有值都减去本次执行开始前的已分配量。</text></svg>

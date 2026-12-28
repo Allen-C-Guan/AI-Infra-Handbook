@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="358" viewBox="0 0 960 358" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="358" fill="#ffffff"/><title>三个独立的判断</title><desc>三个独立的判断</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="147.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">一行两块</text>
+<rect x="23" y="57" width="249" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="147.5" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">all · 11 11</text>
+<rect x="23" y="116" width="249" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="147.5" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">holes · 10 10</text>
+<rect x="23" y="175" width="249" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="147.5" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">empty · 00 00</text>
+<rect x="23" y="234" width="249" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="147.5" y="263.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">另例 · 11 00</text>
+<text x="371.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">有有效键</text>
+<rect x="279" y="57" width="185" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="371.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">是</text>
+<rect x="279" y="116" width="185" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="371.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">是</text>
+<rect x="279" y="175" width="185" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="371.5" y="204.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">否</text>
+<rect x="279" y="234" width="185" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="371.5" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">是</text>
+<text x="576.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">前缀成立</text>
+<rect x="471" y="57" width="212" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="577.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">是</text>
+<rect x="471" y="116" width="212" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="577.0" y="145.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">否</text>
+<rect x="471" y="175" width="212" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="577.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">是</text>
+<rect x="471" y="234" width="212" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="577.0" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">是</text>
+<text x="809.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">可跳过整块</text>
+<rect x="690" y="57" width="239" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="809.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">无</text>
+<rect x="690" y="116" width="239" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="809.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">无</text>
+<rect x="690" y="175" width="239" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="809.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">两块</text>
+<rect x="690" y="234" width="239" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="809.5" y="263.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">第二块</text>
+<path d="M28 304 L932 304" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="336" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">示意每两个键一块。全空行通过前缀检查，却不能打开保证每行非空的选项。</text></svg>

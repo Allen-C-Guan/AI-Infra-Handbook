@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="316" viewBox="0 0 960 316" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="316" fill="#ffffff"/><title>同一份输入与交付条件下的相对次序</title><desc>同一份输入与交付条件下的相对次序</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="26" y="15" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="54" y="30" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">slim</text>
+<rect x="238" y="15" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="266" y="30" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">panel</text>
+<text x="932" y="30" fill="#445E6B" text-anchor="end" font-size="18" font-weight="400">微秒</text>
+<text x="25" y="98" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">medium</text>
+<rect x="201" y="49" width="334.00651141235085" height="27" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="547.0065114123508" y="69" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">243.07</text>
+<rect x="201" y="93" width="522.4940794809409" height="27" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="735.4940794809409" y="113" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">380.24</text>
+<text x="25" y="203" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">deep</text>
+<rect x="201" y="154" width="593.0" height="27" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="806.0" y="174" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">431.55</text>
+<rect x="201" y="198" width="525.530877071023" height="27" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="738.530877071023" y="218" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">382.45</text>
+<path d="M28 262 L932 262" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="294" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">首套 17 轮。两端只须各有一半结果，若要再次收齐，必须重测。</text></svg>

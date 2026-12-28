@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="383" viewBox="0 0 960 383" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="383" fill="#ffffff"/><title>相同的数值交付</title><desc>相同的数值交付</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="63" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">直接</text>
+<rect x="155" y="30" width="183.930406" height="24" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="348.930406" y="49" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">1520.1</text>
+<rect x="155" y="61" width="239.301579" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="404.301579" y="80" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">1977.7</text>
+<text x="28" y="147" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">预排</text>
+<rect x="155" y="114" width="48.287712" height="24" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="213.287712" y="133" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">399.1</text>
+<rect x="155" y="145" width="247.00455999999997" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="412.00455999999997" y="164" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">2041.4</text>
+<text x="28" y="231" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">逐步</text>
+<rect x="155" y="198" width="125.47022399999999" height="24" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="290.470224" y="217" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">1036.9</text>
+<rect x="155" y="229" width="635.6883829999999" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="800.6883829999999" y="248" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">5253.6</text>
+<rect x="125" y="289" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="153" y="304" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">短单等待</text>
+<rect x="413" y="289" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="441" y="304" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">最后结果时刻</text>
+<path d="M28 329 L932 329" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="361" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第一组，单位微秒。两条简化路径不承担完整的收件确认。</text></svg>

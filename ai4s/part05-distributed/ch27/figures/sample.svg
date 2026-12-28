@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="371" viewBox="0 0 960 371" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="371" fill="#ffffff"/><title>先看哪一张图还在本地保持完整</title><desc>先看哪一张图还在本地保持完整</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="103" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">独立样本</text>
+<text x="362" y="34" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">0 号进程</text>
+<rect x="231" y="48" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="264" y="48" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="297" y="48" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="330" y="48" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="363" y="48" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="396" y="48" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="429" y="48" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="462" y="48" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="231" y="73" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="264" y="73" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="297" y="73" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="330" y="73" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="363" y="73" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="396" y="73" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="429" y="73" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="462" y="73" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="231" y="98" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="264" y="98" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="297" y="98" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="330" y="98" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="363" y="98" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="396" y="98" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="429" y="98" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="462" y="98" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="231" y="123" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="264" y="123" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="297" y="123" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="330" y="123" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="363" y="123" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="396" y="123" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="429" y="123" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="462" y="123" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="308" y="73" width="109" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="362.5" y="103.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">场 A</text>
+<text x="738" y="34" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">1 号进程</text>
+<rect x="607" y="48" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="640" y="48" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="673" y="48" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="706" y="48" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="739" y="48" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="772" y="48" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="805" y="48" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="838" y="48" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="607" y="73" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="640" y="73" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="673" y="73" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="706" y="73" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="739" y="73" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="772" y="73" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="805" y="73" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="838" y="73" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="607" y="98" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="640" y="98" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="673" y="98" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="706" y="98" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="739" y="98" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="772" y="98" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="805" y="98" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="838" y="98" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="607" y="123" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="640" y="123" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="673" y="123" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="706" y="123" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="739" y="123" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="772" y="123" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="805" y="123" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="838" y="123" width="30" height="22" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="684" y="73" width="109" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="738.5" y="103.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">场 B</text>
+<text x="28" y="251" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">同一份场</text>
+<text x="362" y="182" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">0 号进程</text>
+<rect x="231" y="196" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="264" y="196" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="297" y="196" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="330" y="196" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="363" y="196" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="396" y="196" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="429" y="196" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="462" y="196" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="231" y="221" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="264" y="221" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="297" y="221" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="330" y="221" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="363" y="221" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="396" y="221" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="429" y="221" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="462" y="221" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="231" y="246" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="264" y="246" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="297" y="246" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="330" y="246" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="363" y="246" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="396" y="246" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="429" y="246" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="462" y="246" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="231" y="271" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="264" y="271" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="297" y="271" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="330" y="271" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="363" y="271" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="396" y="271" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="429" y="271" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="462" y="271" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="308" y="221" width="109" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="362.5" y="251.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">A 左半</text>
+<rect x="462" y="196" width="30" height="22" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="462" y="221" width="30" height="22" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="462" y="246" width="30" height="22" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="462" y="271" width="30" height="22" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="738" y="182" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">1 号进程</text>
+<rect x="607" y="196" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="640" y="196" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="673" y="196" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="706" y="196" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="739" y="196" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="772" y="196" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="805" y="196" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="838" y="196" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="607" y="221" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="640" y="221" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="673" y="221" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="706" y="221" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="739" y="221" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="772" y="221" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="805" y="221" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="838" y="221" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="607" y="246" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="640" y="246" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="673" y="246" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="706" y="246" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="739" y="246" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="772" y="246" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="805" y="246" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="838" y="246" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="607" y="271" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="640" y="271" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="673" y="271" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="706" y="271" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="739" y="271" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="772" y="271" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="805" y="271" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="838" y="271" width="30" height="22" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="684" y="221" width="109" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="738.5" y="251.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">A 右半</text>
+<rect x="607" y="196" width="30" height="22" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="607" y="221" width="30" height="22" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="607" y="246" width="30" height="22" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="607" y="271" width="30" height="22" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<path d="M498 233 L602 233" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M602 258 L498 258" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M28 317 L932 317" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="349" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">示意图中的区域分别缩放。只有下排两个橙色边界属于同一个时刻的场 A。</text></svg>

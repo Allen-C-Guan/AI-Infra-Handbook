@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="332" viewBox="0 0 960 332" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="332" fill="#ffffff"/><title>不同字段的步幅</title><desc>不同字段的步幅</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="30" y="85" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">行 0</text>
+<rect x="138" y="55" width="191" height="52" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="233.5" y="87.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">x</text>
+<rect x="334" y="55" width="191" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="429.5" y="87.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">v</text>
+<rect x="530" y="55" width="191" height="52" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="625.5" y="87.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">u</text>
+<rect x="726" y="55" width="191" height="52" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="821.5" y="87.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">z</text>
+<text x="234" y="45" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">0</text>
+<text x="430" y="45" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">1024</text>
+<text x="626" y="45" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">2048</text>
+<text x="822" y="45" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">3072</text>
+<text x="30" y="191" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">行 1</text>
+<rect x="138" y="161" width="191" height="52" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="233.5" y="193.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">x</text>
+<rect x="334" y="161" width="191" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="429.5" y="193.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">v</text>
+<rect x="530" y="161" width="191" height="52" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="625.5" y="193.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">u</text>
+<rect x="726" y="161" width="191" height="52" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="821.5" y="193.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">z</text>
+<text x="234" y="151" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">4096</text>
+<text x="430" y="151" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">5120</text>
+<text x="626" y="151" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">6144</text>
+<text x="822" y="151" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">7168</text>
+<path d="M135 81 L104 81 L104 188 L134 188" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="482" y="254" fill="#142F40" text-anchor="middle" font-size="20" font-weight="500">沿行走 4096 个元素     ·     沿字段走 1024 个元素</text>
+<path d="M28 278 L932 278" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="310" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">此处标注元素偏移。把第二行 x 的偏移写成 1024，就会进入第一行 v。</text></svg>

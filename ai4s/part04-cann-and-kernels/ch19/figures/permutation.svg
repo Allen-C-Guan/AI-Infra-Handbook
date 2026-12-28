@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="275" viewBox="0 0 960 275" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="275" fill="#ffffff"/><title>p 与 inv 指向相反</title><desc>p 与 inv 指向相反</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="160" y="19" width="108" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="214.0" y="48.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="287" y="19" width="108" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="341.0" y="48.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="414" y="19" width="108" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="468.0" y="48.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="541" y="19" width="108" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="595.0" y="48.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<rect x="668" y="19" width="108" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="722.0" y="48.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">4</text>
+<rect x="795" y="19" width="108" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="849.0" y="48.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<rect x="160" y="154" width="108" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="214.0" y="183.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<rect x="287" y="154" width="108" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="341.0" y="183.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="414" y="154" width="108" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="468.0" y="183.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="541" y="154" width="108" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="595.0" y="183.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="668" y="154" width="108" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="722.0" y="183.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<rect x="795" y="154" width="108" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="849.0" y="183.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">4</text>
+<text x="24" y="49" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">原边号</text>
+<text x="24" y="184" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">新序取边</text>
+<path d="M595 68 L214 151" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M341 68 L341 151" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M214 68 L468 151" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M468 68 L595 151" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M849 68 L722 151" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M722 68 L849 151" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M28 221 L932 221" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="253" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">新位置 0 拿原边 3。找回原边 0 的消息要到新位置 2。</text></svg>

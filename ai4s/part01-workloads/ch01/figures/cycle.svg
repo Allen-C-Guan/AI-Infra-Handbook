@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="325" viewBox="0 0 960 325" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="325" fill="#ffffff"/><title>第四次调用从哪里取输入</title><desc>第四次调用从哪里取输入</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="35" y="40" width="162" height="55" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="116.0" y="74.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">起报</text>
+<rect x="265" y="40" width="162" height="55" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="346.0" y="74.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">6 h</text>
+<path d="M204 68 L258 68" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="495" y="40" width="162" height="55" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="576.0" y="74.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">12 h</text>
+<path d="M434 68 L488 68" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="725" y="40" width="162" height="55" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="806.0" y="74.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">18 h</text>
+<path d="M664 68 L718 68" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M116 100 L116 211 L717 211" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="725" y="183" width="162" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="806.0" y="218.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">24 h</text>
+<text x="430" y="193" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">24 小时会话读取起报状态</text>
+<text x="430" y="123" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">6 小时会话连续工作三次</text>
+<path d="M28 269 L932 269" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="304" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两个会话可以同时依赖起报数据。这里画的是所需结果之间的依赖，未假设硬件能够并行。</text></svg>

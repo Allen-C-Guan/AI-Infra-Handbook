@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="361" viewBox="0 0 960 361" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="361" fill="#ffffff"/><title>偏斜输入的四个块</title><desc>偏斜输入的四个块</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M124.0 263 L124.0 269" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="124.0" y="289" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M199.2 263 L199.2 269" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="199.2" y="289" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">10</text>
+<path d="M274.4 263 L274.4 269" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="274.4" y="289" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">20</text>
+<path d="M349.6 263 L349.6 269" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="349.6" y="289" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">30</text>
+<path d="M424.8 263 L424.8 269" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="424.8" y="289" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">40</text>
+<path d="M500.0 263 L500.0 269" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="500.0" y="289" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">50</text>
+<path d="M575.2 263 L575.2 269" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="575.2" y="289" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">60</text>
+<path d="M650.4 263 L650.4 269" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="650.4" y="289" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">70</text>
+<path d="M725.6 263 L725.6 269" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="725.6" y="289" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">80</text>
+<path d="M800.8 263 L800.8 269" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="800.8" y="289" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">90</text>
+<path d="M876.0 263 L876.0 269" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="876.0" y="289" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">100</text>
+<path d="M124 30 L124 263 L876 263" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="29" y="65.125" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">块 0</text>
+<rect x="124.0" y="41.125" width="736.96" height="36" rx="3" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="124.0" y="41.125" width="240.64" height="36" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="341.64" y="65.125" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="500">32</text>
+<text x="29" y="123.375" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">块 1</text>
+<rect x="124.0" y="99.375" width="736.96" height="36" rx="3" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="124.0" y="99.375" width="736.96" height="36" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="884.96" y="123.375" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">98</text>
+<text x="29" y="181.625" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">块 2</text>
+<rect x="124.0" y="157.625" width="736.96" height="36" rx="3" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="124.0" y="157.625" width="22.560000000000002" height="36" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="170.56" y="181.625" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">3</text>
+<text x="29" y="239.875" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">块 3</text>
+<rect x="124.0" y="215.875" width="736.96" height="36" rx="3" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="124.0" y="215.875" width="52.639999999999986" height="36" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="200.64" y="239.875" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">7</text>
+<path d="M387.2 25 L387.2 259" fill="none" stroke="#315C83" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M28 307 L932 307" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="339" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">虚线是平均 35。横轴是理想时间格，灰色只表示模型里的空闲。</text></svg>

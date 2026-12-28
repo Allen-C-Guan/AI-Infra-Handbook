@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="279" viewBox="0 0 960 279" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="279" fill="#ffffff"/><title>第一轮的两个端点</title><desc>第一轮的两个端点</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="21" y="47" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">host</text>
+<rect x="169" y="15" width="595.40307" height="43" rx="0" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="764.40307" y="15" width="12.5925" height="43" rx="0" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="466.701535" y="44" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="500">返回 862.903</text>
+<text x="789.9955699999999" y="44" fill="#B04A21" text-anchor="start" font-size="19" font-weight="600">881.153</text>
+<text x="21" y="119" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">event</text>
+<rect x="169" y="87" width="444.7063799999999" height="43" rx="0" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="613.7063799999999" y="87" width="15.69819000000006" height="43" rx="0" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="391.3531899999999" y="116" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="500">返回 644.502</text>
+<text x="642.4045699999999" y="116" fill="#B04A21" text-anchor="start" font-size="19" font-weight="600">667.253</text>
+<text x="21" y="191" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">separate</text>
+<rect x="169" y="159" width="466.75946999999996" height="43" rx="0" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="635.75947" y="159" width="15.207600000000053" height="43" rx="0" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="402.379735" y="188" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="500">返回 676.463</text>
+<text x="663.9670699999999" y="188" fill="#B04A21" text-anchor="start" font-size="19" font-weight="600">698.503</text>
+<path d="M28 225 L932 225" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="257" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第一轮的两次读数，单位微秒。右端为八次工作全部完成。</text></svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="356" viewBox="0 0 960 356" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="356" fill="#ffffff"/><title>同一份工作，换交付顺序</title><desc>同一份工作，换交付顺序</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="29" y="83" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">按包交付</text>
+<rect x="154" y="52" width="224.97018749999998" height="28" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="389.97018749999995" y="73" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">32.604</text>
+<rect x="154" y="87" width="160.7570625" height="28" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="325.75706249999996" y="108" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">23.298</text>
+<text x="29" y="189" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">跨包还原</text>
+<rect x="154" y="158" width="325.1625" height="28" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="490.1625" y="179" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">47.125</text>
+<rect x="154" y="193" width="668.0623125000001" height="28" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="833.0623125000001" y="214" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">96.821</text>
+<rect x="228" y="259" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="256" y="274" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">原生行号</text>
+<rect x="499" y="259" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="527" y="274" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">片上取数，按需还原</text>
+<path d="M28 302 L932 302" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="334" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">2048 包，首轮连发折算微秒。下面一对都要交付跨包打乱后的结果。</text></svg>

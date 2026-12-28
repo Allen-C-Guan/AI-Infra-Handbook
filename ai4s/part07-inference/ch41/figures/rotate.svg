@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="338" viewBox="0 0 960 338" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="338" fill="#ffffff"/><title>旧版退出之前</title><desc>旧版退出之前</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="26" y="48" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">旧代构造</text>
+<rect x="184" y="18" width="295.8" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="331.9" y="48.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">旧 64</text>
+<text x="492.8" y="49" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">64 B</text>
+<text x="26" y="112" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">两者在建</text>
+<rect x="184" y="82" width="295.8" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="331.9" y="112.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">旧 64</text>
+<rect x="484.8" y="82" width="295.8" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="632.7" y="112.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">新 64</text>
+<text x="793.6" y="113" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">128 B</text>
+<text x="26" y="176" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">新版已好</text>
+<rect x="184" y="146" width="295.8" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="331.9" y="176.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">旧 64</text>
+<rect x="484.8" y="146" width="220.60000000000002" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="595.1" y="176.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">新 48</text>
+<text x="718.4000000000001" y="177" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">112 B</text>
+<text x="26" y="240" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">旧版撤回</text>
+<rect x="184" y="210" width="220.60000000000002" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="294.3" y="240.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">新 48</text>
+<text x="417.6" y="241" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">48 B</text>
+<path d="M28 284 L932 284" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="316" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">只画 A 两代的预留。另一个 D 在换代时已经可以移除。</text></svg>

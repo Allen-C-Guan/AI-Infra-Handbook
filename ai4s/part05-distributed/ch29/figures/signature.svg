@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="379" viewBox="0 0 960 379" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="379" fill="#ffffff"/><title>从两格的位置反推内部转移量</title><desc>从两格的位置反推内部转移量</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="252" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">位置 4</text>
+<text x="467" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">向右转移</text>
+<text x="682" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">位置 5</text>
+<text x="855" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">两格之和</text>
+<text x="24" y="83" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">先记本地</text>
+<rect x="170" y="52" width="164" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="252.0" y="82.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">57.25</text>
+<rect x="600" y="52" width="164" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="682.0" y="82.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">23</text>
+<path d="M342 77 L591 77" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="405" y="55" width="124" height="42" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="467.0" y="82.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">暂缺</text>
+<rect x="782" y="52" width="149" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="856.5" y="82.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">80.25</text>
+<text x="24" y="149" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">逐格参考</text>
+<rect x="170" y="118" width="164" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="252.0" y="148.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">52.375</text>
+<rect x="600" y="118" width="164" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="682.0" y="148.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">27.875</text>
+<path d="M342 143 L591 143" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="405" y="121" width="124" height="42" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="467.0" y="148.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">4.875</text>
+<rect x="782" y="118" width="149" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="856.5" y="148.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">80.25</text>
+<text x="24" y="215" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">故障甲</text>
+<rect x="170" y="184" width="164" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="252.0" y="214.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">57.25</text>
+<rect x="600" y="184" width="164" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="682.0" y="214.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">23</text>
+<path d="M342 209 L591 209" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="405" y="187" width="124" height="42" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="467.0" y="214.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="782" y="184" width="149" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="856.5" y="214.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">80.25</text>
+<text x="24" y="281" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">故障乙</text>
+<rect x="170" y="250" width="164" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="252.0" y="280.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">49.25</text>
+<rect x="600" y="250" width="164" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="682.0" y="280.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">31</text>
+<path d="M342 275 L591 275" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="405" y="253" width="124" height="42" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="467.0" y="280.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">8</text>
+<rect x="782" y="250" width="149" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="856.5" y="280.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">80.25</text>
+<path d="M28 325 L932 325" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="357" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两处误差方向相反。哪怕保留了每一帧的和，也无法从中恢复中间这根箭头。</text></svg>

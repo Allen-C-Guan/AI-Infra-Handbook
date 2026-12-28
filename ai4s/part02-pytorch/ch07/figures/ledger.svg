@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="347" viewBox="0 0 960 347" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="347" fill="#ffffff"/><title>探针怎样避免延长观测对象的寿命</title><desc>探针怎样避免延长观测对象的寿命</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="24.0" y="46" width="199.0" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="123.5" y="80.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">反向节点</text>
+<rect x="259.0" y="46" width="199.0" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="358.5" y="80.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">保存载荷 Ticket</text>
+<path d="M227.0 74.0 L254.0 74.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="494.0" y="46" width="199.0" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="593.5" y="80.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">分离的张量别名</text>
+<path d="M462.0 74.0 L489.0 74.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="729.0" y="46" width="199.0" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="828.5" y="80.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">底层存储</text>
+<path d="M697.0 74.0 L724.0 74.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="230" y="211" width="241" height="53" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="350.5" y="244.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">按编号记账</text>
+<rect x="543" y="211" width="251" height="53" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="668.5" y="244.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">日志只留元数据</text>
+<path d="M339 109 L339 204" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M477 238 L537 238" fill="none" stroke="#647C86" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M674 203 L674 156 L398 156 L398 110" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="6 5"/>
+<text x="701" y="142" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">禁止放回强引用</text>
+<text x="30" y="322" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">框架放开载荷时，记录器更新活跃计数。探针不持有回指载荷的列表。</text></svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="335" viewBox="0 0 960 335" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="335" fill="#ffffff"/><title>只计算每种问题一次，再按编号返回</title><desc>只计算每种问题一次，再按编号返回</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="23" y="11" width="163" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="104.5" y="43.7" fill="#096764" text-anchor="middle" font-size="22" font-weight="600">地址 1</text>
+<path d="M104 64 L365 138" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="103" y="254" fill="#142F40" text-anchor="middle" font-size="24" font-weight="600">1</text>
+<rect x="209" y="11" width="163" height="50" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="290.5" y="43.7" fill="#B04A21" text-anchor="middle" font-size="22" font-weight="600">地址 4</text>
+<path d="M290 64 L788.5 138" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="289" y="254" fill="#142F40" text-anchor="middle" font-size="24" font-weight="600">3</text>
+<rect x="395" y="11" width="163" height="50" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="476.5" y="43.7" fill="#B04A21" text-anchor="middle" font-size="22" font-weight="600">地址 4</text>
+<path d="M476 64 L829.5 138" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="475" y="254" fill="#142F40" text-anchor="middle" font-size="24" font-weight="600">3</text>
+<rect x="581" y="11" width="163" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="662.5" y="43.7" fill="#096764" text-anchor="middle" font-size="22" font-weight="600">地址 2</text>
+<path d="M662 64 L587 138" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="661" y="254" fill="#142F40" text-anchor="middle" font-size="24" font-weight="600">2</text>
+<rect x="767" y="11" width="163" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="848.5" y="43.7" fill="#096764" text-anchor="middle" font-size="22" font-weight="600">地址 0</text>
+<path d="M848 64 L143 138" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="847" y="254" fill="#142F40" text-anchor="middle" font-size="24" font-weight="600">0</text>
+<rect x="42" y="144" width="202" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="143.0" y="176.7" fill="#315C83" text-anchor="middle" font-size="22" font-weight="600">代表 0　值 2</text>
+<rect x="264" y="144" width="202" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="365.0" y="176.7" fill="#315C83" text-anchor="middle" font-size="22" font-weight="600">代表 1　值 7</text>
+<rect x="486" y="144" width="202" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="587.0" y="176.7" fill="#315C83" text-anchor="middle" font-size="22" font-weight="600">代表 2　值 3</text>
+<rect x="708" y="144" width="202" height="50" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="809.0" y="176.7" fill="#B04A21" text-anchor="middle" font-size="22" font-weight="600">代表 3　值 0</text>
+<text x="483" y="222" fill="#445E6B" text-anchor="middle" font-size="21" font-weight="500">还原原请求顺序时要读的代表编号</text>
+<path d="M28 279 L932 279" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="480" y="315" fill="#445E6B" text-anchor="middle" font-size="21" font-weight="500">压缩不改变交付长度。反向还要把两份回执送回代表 3。</text></svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="306" viewBox="0 0 960 306" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="306" fill="#ffffff"/><title>默认前向的三个返回项</title><desc>默认前向的三个返回项</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="24" y="25" width="182" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="115.0" y="55.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">div</text>
+<path d="M214 49 L266 49" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="273" y="25" width="240" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="393.0" y="55.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">22.5</text>
+<path d="M524 49 L604 49" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="613" y="25" width="308" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="767.0" y="55.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">调用者</text>
+<rect x="24" y="98" width="182" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="115.0" y="128.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">primals_2</text>
+<path d="M214 122 L266 122" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="273" y="98" width="240" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="393.0" y="128.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">五个边界</text>
+<path d="M524 122 L604 122" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="613" y="98" width="308" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="767.0" y="128.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">在反向里生成编号</text>
+<rect x="24" y="171" width="182" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="115.0" y="201.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">reduce</text>
+<path d="M214 195 L266 195" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="273" y="171" width="240" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="393.0" y="201.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">四行两列的结果</text>
+<path d="M524 195 L604 195" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="613" y="171" width="308" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="767.0" y="201.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">平方损失的反向</text>
+<path d="M924 94 L937 94 L937 225 L924 225" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round"/>
+<path d="M28 252 L932 252" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="284" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">用户只有一个输出。训练所需的两个返回项归下一张图使用，它们的最后读者各不相同。</text></svg>

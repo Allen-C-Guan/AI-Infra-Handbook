@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="372" viewBox="0 0 960 372" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="372" fill="#ffffff"/><title>接收编号与通信位置</title><desc>接收编号与通信位置</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="33" y="40" fill="#142F40" text-anchor="start" font-size="22" font-weight="700">先按下标找到目的行</text>
+<text x="533" y="40" fill="#142F40" text-anchor="start" font-size="22" font-weight="700">相同位置上的求和</text>
+<rect x="33" y="73" width="93" height="37" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="79.5" y="97.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">消息 0</text>
+<path d="M131 92 L239 173" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="33" y="120" width="93" height="37" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="79.5" y="144.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">消息 1</text>
+<path d="M131 139 L239 105" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="33" y="167" width="93" height="37" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="79.5" y="191.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">消息 2</text>
+<path d="M131 186 L239 173" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="33" y="214" width="93" height="37" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="79.5" y="238.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">消息 3</text>
+<path d="M131 233 L239 173" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="33" y="261" width="93" height="37" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="79.5" y="285.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">消息 4</text>
+<path d="M131 280 L239 105" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="246" y="85" width="155" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="323.5" y="111.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">接收者 0</text>
+<rect x="246" y="153" width="155" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="323.5" y="179.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">接收者 2</text>
+<path d="M455 18 L455 302" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="520" y="73" width="73" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="556.5" y="104.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="597" y="73" width="73" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="633.5" y="104.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<path d="M684 97 L753 139" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="520" y="155" width="73" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="556.5" y="186.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<rect x="597" y="155" width="73" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="633.5" y="186.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">7</text>
+<path d="M684 179 L753 139" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="759" y="112" width="159" height="53" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="838.5" y="145.5" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">[7, 10]</text>
+<text x="520" y="287" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">两位都取得这份结果</text>
+<path d="M28 318 L932 318" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="350" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">左图只画两条非空行。右图输入对应位置已对齐。集合操作不会替上层寻找接收者。</text></svg>

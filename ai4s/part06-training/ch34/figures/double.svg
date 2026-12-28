@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="378" viewBox="0 0 960 378" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="378" fill="#ffffff"/><title>相同参数片的两份副本</title><desc>相同参数片的两份副本</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="124.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">做法</text>
+<text x="338.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">进程 0</text>
+<text x="564.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">进程 1</text>
+<text x="800.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">更新前判断</text>
+<rect x="26" y="72" width="196" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="124.0" y="102.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">partition</text>
+<rect x="228" y="72" width="220" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="338.0" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1.347656</text>
+<rect x="454" y="72" width="220" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="564.0" y="102.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1.347656</text>
+<rect x="680" y="72" width="240" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="800.0" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">正确</text>
+<rect x="26" y="132" width="196" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="124.0" y="162.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">omit</text>
+<rect x="228" y="132" width="220" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="338.0" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0.193359</text>
+<rect x="454" y="132" width="220" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="564.0" y="162.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1.154297</text>
+<rect x="680" y="132" width="240" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="800.0" y="162.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">副本互异</text>
+<rect x="26" y="192" width="196" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="124.0" y="222.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">replica</text>
+<rect x="228" y="192" width="220" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="338.0" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1.347656</text>
+<rect x="454" y="192" width="220" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="564.0" y="222.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1.347656</text>
+<rect x="680" y="192" width="240" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="800.0" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">正确</text>
+<rect x="26" y="252" width="196" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="124.0" y="282.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">double</text>
+<rect x="228" y="252" width="220" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="338.0" y="282.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">2.695312</text>
+<rect x="454" y="252" width="220" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="564.0" y="282.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">2.695312</text>
+<rect x="680" y="252" width="240" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="800.0" y="282.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">都多一倍</text>
+<path d="M28 324 L932 324" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="356" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">四个进程都对照完整样本。此处只取权重左上角。</text></svg>

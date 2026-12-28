@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="418" viewBox="0 0 960 418" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="418" fill="#ffffff"/><title>四行三列的归属关系</title><desc>四行三列的归属关系</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="82" y="35" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">接收者</text>
+<text x="231" y="35" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">消息 0</text>
+<text x="383" y="35" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">消息 1</text>
+<text x="535" y="35" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">消息 2</text>
+<text x="686" y="35" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">前向 Y</text>
+<text x="849" y="35" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">上游 G</text>
+<rect x="24" y="51" width="111" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="79.5" y="78.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">行 0</text>
+<rect x="167" y="51" width="127" height="42" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="230.5" y="78.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="319" y="51" width="127" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="382.5" y="78.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="471" y="51" width="127" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="534.5" y="78.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="619" y="51" width="136" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="687.0" y="78.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">(2, −1)</text>
+<rect x="779" y="51" width="141" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="849.5" y="78.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">(5, −2)</text>
+<rect x="24" y="107" width="111" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="79.5" y="134.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">行 1</text>
+<rect x="167" y="107" width="127" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="230.5" y="134.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="319" y="107" width="127" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="382.5" y="134.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="471" y="107" width="127" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="534.5" y="134.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="619" y="107" width="136" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="687.0" y="134.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">(0, 0)</text>
+<rect x="779" y="107" width="141" height="42" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="849.5" y="134.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">(7, 3)</text>
+<rect x="24" y="163" width="111" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="79.5" y="190.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">行 2</text>
+<rect x="167" y="163" width="127" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="230.5" y="190.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="319" y="163" width="127" height="42" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="382.5" y="190.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="471" y="163" width="127" height="42" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="534.5" y="190.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="619" y="163" width="136" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="687.0" y="190.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">(2, 6)</text>
+<rect x="779" y="163" width="141" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="849.5" y="190.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">(−3, 4)</text>
+<rect x="24" y="219" width="111" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="79.5" y="246.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">行 3</text>
+<rect x="167" y="219" width="127" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="230.5" y="246.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="319" y="219" width="127" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="382.5" y="246.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="471" y="219" width="127" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="534.5" y="246.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="619" y="219" width="136" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="687.0" y="246.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">(0, 0)</text>
+<rect x="779" y="219" width="141" height="42" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="849.5" y="246.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">(9, −1)</text>
+<text x="31" y="330" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">消息梯度</text>
+<path d="M230 271 L230 295" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="167" y="302" width="127" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="230.5" y="330.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">(5, −2)</text>
+<path d="M382 271 L382 295" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="319" y="302" width="127" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="382.5" y="330.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">(−3, 4)</text>
+<path d="M534 271 L534 295" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="471" y="302" width="127" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="534.5" y="330.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">(−3, 4)</text>
+<text x="772" y="329" fill="#315C83" text-anchor="middle" font-size="19" font-weight="500">第 2 行被读取两次</text>
+<path d="M28 364 L932 364" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="396" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每列有且仅有一个 1。沿该列回去读 G，空行虽有上游，却没有可以返回的消息。</text></svg>

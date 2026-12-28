@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="449" viewBox="0 0 960 449" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="449" fill="#ffffff"/><title>独立差分与两份参数方向导数</title><desc>独立差分与两份参数方向导数</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M247.28571428571428 293 L247.28571428571428 299" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="247.28571428571428" y="319" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">-0.2</text>
+<path d="M394.42857142857144 293 L394.42857142857144 299" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="394.42857142857144" y="319" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">-0.1</text>
+<path d="M541.5714285714287 293 L541.5714285714287 299" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="541.5714285714287" y="319" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M688.7142857142858 293 L688.7142857142858 299" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="688.7142857142858" y="319" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0.1</text>
+<path d="M835.8571428571429 293 L835.8571428571429 299" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="835.8571428571429" y="319" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0.2</text>
+<path d="M159 36 L159 293 L880 293" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M541.5714285714287 36 L541.5714285714287 293" fill="none" stroke="#647C86" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="28" y="75.125" fill="#142F40" text-anchor="start" font-size="21" font-weight="400">全部</text>
+<path d="M399.0876459190787 68.125 L464.66589370029607 68.125" fill="none" stroke="#445E6B" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="399.0876459181661" cy="68.125" r="10" fill="#FFFFFF" stroke="#315C83" stroke-width="2"/>
+<circle cx="399.0876459190787" cy="68.125" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="464.66589370029607" cy="68.125" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="28" y="139.375" fill="#142F40" text-anchor="start" font-size="21" font-weight="400">第一层</text>
+<path d="M828.1251901401439 132.375 L676.3647890362506 132.375" fill="none" stroke="#445E6B" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="828.1251901211951" cy="132.375" r="10" fill="#FFFFFF" stroke="#315C83" stroke-width="2"/>
+<circle cx="828.1251901401439" cy="132.375" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="676.3647890362506" cy="132.375" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="28" y="203.625" fill="#142F40" text-anchor="start" font-size="21" font-weight="400">第二层</text>
+<path d="M404.90359371368913 196.625 L458.2979400876876 196.625" fill="none" stroke="#445E6B" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="404.9035937305625" cy="196.625" r="10" fill="#FFFFFF" stroke="#315C83" stroke-width="2"/>
+<circle cx="404.90359371368913" cy="196.625" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="458.2979400876876" cy="196.625" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="28" y="267.875" fill="#142F40" text-anchor="start" font-size="21" font-weight="400">输出层</text>
+<path d="M202.45512152580977 260.875 L392.1145855442354 260.875" fill="none" stroke="#445E6B" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="202.45512154425072" cy="260.875" r="10" fill="#FFFFFF" stroke="#315C83" stroke-width="2"/>
+<circle cx="202.45512152580977" cy="260.875" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="392.1145855442354" cy="260.875" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="143" cy="368" r="9" fill="#FFFFFF" stroke="#315C83" stroke-width="2"/>
+<text x="162" y="374" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">中心差分</text>
+<circle cx="392" cy="368" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="410" y="374" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">完整梯度</text>
+<circle cx="627" cy="368" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="648" y="374" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">断开曲率</text>
+<text x="30" y="422" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">横轴为损失沿各行指定单位方向的变化率，扰动步长 0.00001。</text></svg>

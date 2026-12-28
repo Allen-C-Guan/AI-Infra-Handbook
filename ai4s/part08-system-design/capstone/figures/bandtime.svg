@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="278" viewBox="0 0 960 278" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="278" fill="#ffffff"/><title>追加单卡试验，所有位置都不同。单位微秒。</title><desc>追加单卡试验，所有位置都不同。单位微秒。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="26" y="40" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">已备逐条</text>
+<rect x="221" y="20" width="177.06495914276027" height="25" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="410.06495914276024" y="39" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">575.323</text>
+<text x="26" y="92" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">已备分组</text>
+<rect x="221" y="72" width="179.73636954241258" height="25" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="412.7363695424126" y="91" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">584.003</text>
+<text x="26" y="144" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">已备系数</text>
+<rect x="221" y="124" width="74.4274018845985" height="25" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="307.4274018845985" y="143" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">241.831</text>
+<text x="26" y="196" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">现场建系数</text>
+<rect x="221" y="176" width="541.0" height="25" rx="3" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="774.0" y="195" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">1757.828</text>
+<path d="M28 224 L932 224" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="255" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">追加单卡试验，所有位置都不同。单位微秒。</text></svg>

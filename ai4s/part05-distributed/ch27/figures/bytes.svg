@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="417" viewBox="0 0 960 417" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="417" fill="#ffffff"/><title>dense 的本端非本地数据需求</title><desc>dense 的本端非本地数据需求</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="118.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">路线</text>
+<rect x="23" y="57" width="192" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="119.0" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">feature</text>
+<rect x="23" y="116" width="192" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="119.0" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">scatter</text>
+<rect x="23" y="175" width="192" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="119.0" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">rebuild</text>
+<rect x="23" y="234" width="192" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="119.0" y="263.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">wide</text>
+<rect x="23" y="293" width="192" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="119.0" y="322.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">slim</text>
+<text x="335.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">补齐输入</text>
+<rect x="222" y="57" width="227" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="335.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">已有整场</text>
+<rect x="222" y="116" width="227" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="335.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">已有整场</text>
+<rect x="222" y="175" width="227" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="335.5" y="204.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">4 MiB</text>
+<rect x="222" y="234" width="227" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="335.5" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">无需补齐</text>
+<rect x="222" y="293" width="227" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="335.5" y="322.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">无需补齐</text>
+<text x="572.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">求齐贡献</text>
+<rect x="456" y="57" width="234" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="573.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">8 MiB</text>
+<rect x="456" y="116" width="234" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="573.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">4 MiB</text>
+<rect x="456" y="175" width="234" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="573.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">4 MiB</text>
+<rect x="456" y="234" width="234" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="573.0" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">无需合并</text>
+<rect x="456" y="293" width="234" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="573.0" y="322.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">无需合并</text>
+<text x="809.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">借一行</text>
+<rect x="697" y="57" width="225" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="809.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">无需借</text>
+<rect x="697" y="116" width="225" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="809.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">32 KiB</text>
+<rect x="697" y="175" width="225" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="809.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">32 KiB</text>
+<rect x="697" y="234" width="225" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="809.5" y="263.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">512 KiB</text>
+<rect x="697" y="293" width="225" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="809.5" y="322.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">32 KiB</text>
+<path d="M28 363 L932 363" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="395" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">按逻辑依赖列出对端的有效数据量，不能直接读成通信库在物理链路上的字节。</text></svg>

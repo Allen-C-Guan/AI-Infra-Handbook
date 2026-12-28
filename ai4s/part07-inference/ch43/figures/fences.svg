@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="300" fill="#ffffff"/><title>位置示意依赖，不代表实测时间比例。</title><desc>位置示意依赖，不代表实测时间比例。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="493.75" y="23" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">生产完成</text>
+<path d="M493.75 31 L493.75 238" fill="none" stroke="#C9D6D9" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="765.5500000000001" y="23" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">最后读完</text>
+<path d="M765.5500000000001 31 L765.5500000000001 238" fill="none" stroke="#C9D6D9" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="24" y="69" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">CPU</text>
+<path d="M154 62 L909 62" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="154" y="40" width="140.45" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="224.225" y="67.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">发出计算</text>
+<rect x="297.45" y="40" width="178.2" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="386.54999999999995" y="67.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">安排等待与复制</text>
+<rect x="478.65" y="40" width="283.9" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="620.5999999999999" y="67.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">等复制事件</text>
+<rect x="765.5500000000001" y="40" width="140.45" height="44" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="835.7750000000001" y="67.95" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">可归还</text>
+<text x="24" y="134" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">写流</text>
+<path d="M154 127 L909 127" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="221.95" y="105" width="268.8" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="356.35" y="132.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">图写共享输出</text>
+<text x="24" y="199" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">读流</text>
+<path d="M154 192 L909 192" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="395.6" y="170" width="95.15" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="443.175" y="197.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">等写</text>
+<rect x="493.75" y="170" width="268.8" height="44" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="628.15" y="197.95" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">复制到私有输出</text>
+<path d="M28 246 L932 246" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="278" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">位置示意依赖，不代表实测时间比例。</text></svg>

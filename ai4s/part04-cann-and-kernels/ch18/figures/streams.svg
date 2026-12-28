@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="415" viewBox="0 0 960 415" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="415" fill="#ffffff"/><title>每次提交的微秒数</title><desc>每次提交的微秒数</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M119.0 276 L119.0 282" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="119.0" y="302" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M218.33333333333331 276 L218.33333333333331 282" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="218.33333333333331" y="302" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">5</text>
+<path d="M317.66666666666663 276 L317.66666666666663 282" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="317.66666666666663" y="302" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">10</text>
+<path d="M417.0 276 L417.0 282" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="417.0" y="302" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">15</text>
+<path d="M119 67 L119 276 L417 276" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="268.0" y="36" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">每块 1 批</text>
+<text x="111.0" y="99.125" fill="#142F40" text-anchor="end" font-size="18" font-weight="400">普通 单</text>
+<path d="M119.0 86.125 L225.6095 86.125" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="225.6095" cy="86.125" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<path d="M119.0 100.125 L225.63433333333333 100.125" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="225.63433333333333" cy="100.125" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="111.0" y="151.375" fill="#142F40" text-anchor="end" font-size="18" font-weight="400">普通 双</text>
+<path d="M119.0 138.375 L228.24183333333332 138.375" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="228.24183333333332" cy="138.375" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<path d="M119.0 152.375 L226.56558333333334 152.375" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="226.56558333333334" cy="152.375" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="111.0" y="203.625" fill="#142F40" text-anchor="end" font-size="18" font-weight="400">紧排 单</text>
+<path d="M119.0 190.625 L226.61525 190.625" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="226.61525" cy="190.625" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<path d="M119.0 204.625 L225.29908333333333 204.625" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="225.29908333333333" cy="204.625" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="111.0" y="255.875" fill="#142F40" text-anchor="end" font-size="18" font-weight="400">紧排 双</text>
+<path d="M119.0 242.875 L225.11283333333333 242.875" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="225.11283333333333" cy="242.875" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<path d="M119.0 256.875 L224.44233333333335 256.875" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="224.44233333333335" cy="256.875" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<path d="M592.0 276 L592.0 282" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="592.0" y="302" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M691.3333333333334 276 L691.3333333333334 282" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="691.3333333333334" y="302" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">5</text>
+<path d="M790.6666666666666 276 L790.6666666666666 282" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="790.6666666666666" y="302" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">10</text>
+<path d="M890.0 276 L890.0 282" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="890.0" y="302" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">15</text>
+<path d="M592 67 L592 276 L890 276" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="741.0" y="36" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">每块 16 批</text>
+<text x="584.0" y="99.125" fill="#142F40" text-anchor="end" font-size="18" font-weight="400">普通 单</text>
+<path d="M592.0 86.125 L854.9353333333333 86.125" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="854.9353333333333" cy="86.125" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<path d="M592.0 100.125 L843.9465833333334 100.125" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="843.9465833333334" cy="100.125" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="584.0" y="151.375" fill="#142F40" text-anchor="end" font-size="18" font-weight="400">普通 双</text>
+<path d="M592.0 138.375 L802.1148333333333 138.375" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="802.1148333333333" cy="138.375" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<path d="M592.0 152.375 L796.577 152.375" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="796.577" cy="152.375" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="584.0" y="203.625" fill="#142F40" text-anchor="end" font-size="18" font-weight="400">紧排 单</text>
+<path d="M592.0 190.625 L765.0386666666667 190.625" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="765.0386666666667" cy="190.625" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<path d="M592.0 204.625 L758.5323333333333 204.625" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="758.5323333333333" cy="204.625" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="584.0" y="255.875" fill="#142F40" text-anchor="end" font-size="18" font-weight="400">紧排 双</text>
+<path d="M592.0 242.875 L739.0878333333334 242.875" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="739.0878333333334" cy="242.875" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<path d="M592.0 256.875 L738.0324166666667 256.875" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="738.0324166666667" cy="256.875" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<rect x="326" y="326" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="354" y="341" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">第一次</text>
+<rect x="492" y="326" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="520" y="341" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">第二次</text>
+<path d="M28 361 L932 361" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="393" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每点取 31 轮中位数。单份和双份每次都处理同样多的行。</text></svg>

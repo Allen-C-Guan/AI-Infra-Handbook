@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="297" viewBox="0 0 960 297" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="297" fill="#ffffff"/><title>从首批后到 B0 所需分别为八批、四批和一批。</title><desc>从首批后到 B0 所需分别为八批、四批和一批。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="56" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">串行</text>
+<rect x="158.0" y="24" width="80.33333333333333" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="198.16666666666666" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">A0</text>
+<rect x="243.33333333333331" y="24" width="80.33333333333333" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="283.5" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">A0</text>
+<rect x="328.66666666666663" y="24" width="80.33333333333333" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="368.8333333333333" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">A0</text>
+<rect x="414.0" y="24" width="80.33333333333333" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="454.1666666666667" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">A0</text>
+<rect x="499.3333333333333" y="24" width="80.33333333333333" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="539.5" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">A1</text>
+<rect x="584.6666666666666" y="24" width="80.33333333333333" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="624.8333333333333" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">A1</text>
+<rect x="670.0" y="24" width="80.33333333333333" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="710.1666666666666" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">A1</text>
+<rect x="755.3333333333333" y="24" width="80.33333333333333" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="795.4999999999999" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">A1</text>
+<rect x="840.6666666666666" y="24" width="80.33333333333333" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="880.8333333333333" y="54.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">B0</text>
+<text x="28" y="122" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">固定批</text>
+<rect x="158.0" y="90" width="80.33333333333333" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="198.16666666666666" y="120.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">A0  A1</text>
+<rect x="243.33333333333331" y="90" width="80.33333333333333" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="283.5" y="120.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">A0  A1</text>
+<rect x="328.66666666666663" y="90" width="80.33333333333333" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="368.8333333333333" y="120.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">A0  A1</text>
+<rect x="414.0" y="90" width="80.33333333333333" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="454.1666666666667" y="120.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">A0  A1</text>
+<rect x="499.3333333333333" y="90" width="80.33333333333333" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="539.5" y="120.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">B0</text>
+<rect x="584.6666666666666" y="90" width="80.33333333333333" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="624.8333333333333" y="120.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">·</text>
+<rect x="670.0" y="90" width="80.33333333333333" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="710.1666666666666" y="120.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">·</text>
+<rect x="755.3333333333333" y="90" width="80.33333333333333" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="795.4999999999999" y="120.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">·</text>
+<rect x="840.6666666666666" y="90" width="80.33333333333333" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="880.8333333333333" y="120.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">·</text>
+<text x="28" y="188" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">逐步</text>
+<rect x="158.0" y="156" width="80.33333333333333" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="198.16666666666666" y="186.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">A0  A1</text>
+<rect x="243.33333333333331" y="156" width="80.33333333333333" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="283.5" y="186.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">B0  A0</text>
+<rect x="328.66666666666663" y="156" width="80.33333333333333" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="368.8333333333333" y="186.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">A1  A0</text>
+<rect x="414.0" y="156" width="80.33333333333333" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="454.1666666666667" y="186.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">A1  A0</text>
+<rect x="499.3333333333333" y="156" width="80.33333333333333" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="539.5" y="186.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">A1</text>
+<rect x="584.6666666666666" y="156" width="80.33333333333333" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="624.8333333333333" y="186.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">·</text>
+<rect x="670.0" y="156" width="80.33333333333333" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="710.1666666666666" y="186.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">·</text>
+<rect x="755.3333333333333" y="156" width="80.33333333333333" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="795.4999999999999" y="186.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">·</text>
+<rect x="840.6666666666666" y="156" width="80.33333333333333" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="880.8333333333333" y="186.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">·</text>
+<path d="M28 243 L932 243" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="275" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">从首批后到 B0 所需分别为八批、四批和一批。</text></svg>

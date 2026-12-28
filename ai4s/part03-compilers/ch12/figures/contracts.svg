@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="358" viewBox="0 0 960 358" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="358" fill="#ffffff"/><title>给每项改写留一个能失败的条件</title><desc>给每项改写留一个能失败的条件</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="85.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">样本</text>
+<rect x="23" y="57" width="126" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="86.0" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">网格</text>
+<rect x="23" y="116" width="126" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="86.0" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">频域</text>
+<rect x="23" y="175" width="126" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="86.0" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">训练</text>
+<rect x="23" y="234" width="126" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="86.0" y="263.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">多步</text>
+<text x="274.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">保留不变</text>
+<rect x="156" y="57" width="238" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="275.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">当前零消息</text>
+<rect x="156" y="116" width="238" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="275.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">五个复数槽</text>
+<rect x="156" y="175" width="238" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="275.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">损失 64.125</text>
+<rect x="156" y="234" width="238" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="275.0" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">初始四格</text>
+<text x="528.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">刻意改变</text>
+<rect x="401" y="57" width="255" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="528.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">是否保留边</text>
+<rect x="401" y="116" width="255" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="528.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">原始场宽度</text>
+<rect x="401" y="175" width="255" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="528.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">曲率回传</text>
+<rect x="401" y="234" width="255" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="528.5" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">判断阈值</text>
+<text x="799.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">查哪一项</text>
+<rect x="663" y="57" width="274" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="800.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">梯度 −17</text>
+<rect x="663" y="116" width="274" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="800.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">8 还是 9 项</text>
+<rect x="663" y="175" width="274" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="800.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">少了 117</text>
+<rect x="663" y="234" width="274" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="800.0" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">第一或第二帧</text>
+<path d="M28 304 L932 304" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="336" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">若这份输入无法区分两个解释，先改试验。数更多行或者收集更长的日志并不能补上缺失的对照。</text></svg>

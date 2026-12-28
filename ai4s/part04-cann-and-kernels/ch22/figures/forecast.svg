@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="299" viewBox="0 0 960 299" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="299" fill="#ffffff"/><title>预测分解后的宽度</title><desc>预测分解后的宽度</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="80.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">长度</text>
+<rect x="23" y="57" width="115" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="80.5" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">512</text>
+<rect x="23" y="116" width="115" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="80.5" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">513</text>
+<rect x="23" y="175" width="115" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="80.5" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">480</text>
+<text x="253.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">因子</text>
+<rect x="145" y="57" width="218" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="254.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">16 × 32</text>
+<rect x="145" y="116" width="218" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="254.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">19 × 27</text>
+<rect x="145" y="175" width="218" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="254.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">16 × 30</text>
+<text x="469.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">预测行距</text>
+<rect x="370" y="57" width="199" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="469.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">16 × 17</text>
+<rect x="370" y="116" width="199" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="469.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">19 × 14</text>
+<rect x="370" y="175" width="199" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="469.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">16 × 16</text>
+<text x="662.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">实测行距</text>
+<rect x="576" y="57" width="174" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="663.0" y="86.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">272</text>
+<rect x="576" y="116" width="174" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="663.0" y="145.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">266</text>
+<rect x="576" y="175" width="174" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="663.0" y="204.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">256</text>
+<text x="843.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">交付长度</text>
+<rect x="757" y="57" width="173" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="843.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">257</text>
+<rect x="757" y="116" width="173" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="843.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">257</text>
+<rect x="757" y="175" width="173" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="843.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">241</text>
+<path d="M28 245 L932 245" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="277" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">长度增加一点，行距还可能减小。480 点留给练习复算。</text></svg>

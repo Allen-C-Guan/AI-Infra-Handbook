@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="299" viewBox="0 0 960 299" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="299" fill="#ffffff"/><title>17 个样本的设备核验</title><desc>17 个样本的设备核验</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="127.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">表</text>
+<rect x="23" y="57" width="210" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="128.0" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">局部结果</text>
+<rect x="23" y="116" width="210" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="128.0" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">最终结果</text>
+<rect x="23" y="175" width="210" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="128.0" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">消息梯度</text>
+<text x="320.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">行数</text>
+<rect x="240" y="57" width="162" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="321.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">68</text>
+<rect x="240" y="116" width="162" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="321.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">136</text>
+<rect x="240" y="175" width="162" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="321.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">2380</text>
+<text x="528.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">有效字节</text>
+<rect x="409" y="57" width="239" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="528.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">10,064</text>
+<rect x="409" y="116" width="239" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="528.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">20,128</text>
+<rect x="409" y="175" width="239" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="528.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">352,240</text>
+<text x="792.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">检查时刻</text>
+<rect x="655" y="57" width="275" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="792.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">合并前后</text>
+<rect x="655" y="116" width="275" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="792.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">合并前后</text>
+<rect x="655" y="175" width="275" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="792.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">返程结束</text>
+<path d="M28 245 L932 245" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="277" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">三组表的列数都是 37。第一阶段停下时，17 个最终长行仍应保留原标记。</text></svg>

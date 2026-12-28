@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="332" viewBox="0 0 960 332" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="332" fill="#ffffff"/><title>原长度关系</title><desc>原长度关系</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="26" y="66" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">长度 8</text>
+<rect x="140" y="35" width="39" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="159.5" y="63.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">0</text>
+<rect x="182" y="35" width="39" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="201.5" y="63.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">1</text>
+<rect x="224" y="35" width="39" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="243.5" y="63.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">2</text>
+<rect x="266" y="35" width="39" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="285.5" y="63.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">3</text>
+<rect x="308" y="35" width="39" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="327.5" y="63.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">4</text>
+<rect x="350" y="35" width="39" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="369.5" y="63.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">5</text>
+<rect x="392" y="35" width="39" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="411.5" y="63.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">6</text>
+<rect x="434" y="35" width="39" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="453.5" y="63.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">7</text>
+<path d="M532 58 L628 58" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="643" y="35" width="51" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="668.5" y="64.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="698" y="35" width="51" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="723.5" y="64.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="753" y="35" width="51" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="778.5" y="64.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="808" y="35" width="51" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="833.5" y="64.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="863" y="35" width="51" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="888.5" y="64.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">4</text>
+<text x="26" y="150" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">长度 9</text>
+<rect x="140" y="119" width="39" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="159.5" y="147.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">0</text>
+<rect x="182" y="119" width="39" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="201.5" y="147.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">1</text>
+<rect x="224" y="119" width="39" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="243.5" y="147.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">2</text>
+<rect x="266" y="119" width="39" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="285.5" y="147.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">3</text>
+<rect x="308" y="119" width="39" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="327.5" y="147.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">4</text>
+<rect x="350" y="119" width="39" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="369.5" y="147.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">5</text>
+<rect x="392" y="119" width="39" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="411.5" y="147.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">6</text>
+<rect x="434" y="119" width="39" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="453.5" y="147.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">7</text>
+<rect x="476" y="119" width="39" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="495.5" y="147.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">8</text>
+<path d="M532 142 L628 142" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="643" y="119" width="51" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="668.5" y="148.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="698" y="119" width="51" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="723.5" y="148.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="753" y="119" width="51" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="778.5" y="148.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="808" y="119" width="51" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="833.5" y="148.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="863" y="119" width="51" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="888.5" y="148.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">4</text>
+<text x="25" y="235" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">频点 k</text>
+<rect x="148" y="204" width="195" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="245.5" y="234.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">实部  4 B</text>
+<rect x="347" y="204" width="195" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="444.5" y="234.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">虚部  4 B</text>
+<path d="M552 229 L627 229" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="643" y="204" width="269" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="777.5" y="234.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">complex64  共 8 B</text>
+<path d="M28 278 L932 278" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="310" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">前两行左右均为下标。存储的频点数相同，末频点的含义随原长度变化。</text></svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="295" viewBox="0 0 960 295" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="295" fill="#ffffff"/><title>同表的两个切口</title><desc>同表的两个切口</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="30" y="76" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">按三行切</text>
+<rect x="230" y="41" width="99" height="55" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="279.5" y="74.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">100</text>
+<rect x="334" y="41" width="99" height="55" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="383.5" y="74.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">25</text>
+<rect x="438" y="41" width="99" height="55" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="487.5" y="74.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">25</text>
+<rect x="542" y="41" width="99" height="55" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="591.5" y="74.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">25</text>
+<rect x="646" y="41" width="99" height="55" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="695.5" y="74.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">25</text>
+<path d="M539 25 L539 117" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<rect x="777" y="41" width="152" height="55" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="853.0" y="75.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">150 / 50</text>
+<text x="30" y="186" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">按一行切</text>
+<rect x="230" y="151" width="99" height="55" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="279.5" y="184.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">100</text>
+<rect x="334" y="151" width="99" height="55" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="383.5" y="184.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">25</text>
+<rect x="438" y="151" width="99" height="55" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="487.5" y="184.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">25</text>
+<rect x="542" y="151" width="99" height="55" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="591.5" y="184.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">25</text>
+<rect x="646" y="151" width="99" height="55" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="695.5" y="184.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">25</text>
+<path d="M331 135 L331 227" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<rect x="777" y="151" width="152" height="55" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="853.0" y="185.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">100 / 100</text>
+<path d="M28 241 L932 241" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="273" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">小格是各行入边数，右端是两进程入边总量。行数的均衡与工作量的均衡可以相反。</text></svg>

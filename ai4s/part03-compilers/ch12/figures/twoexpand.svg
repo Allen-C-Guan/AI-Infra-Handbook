@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="252" viewBox="0 0 960 252" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="252" fill="#ffffff"/><title>两种广播的来源</title><desc>两种广播的来源</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="23" y="21" width="187" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="116.5" y="52.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">边权 4 × 1</text>
+<path d="M217 45 L255 45" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="262" y="21" width="207" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="365.5" y="52.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">expand_as</text>
+<path d="M476 45 L517 45" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="524" y="21" width="205" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="626.5" y="52.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">BroadcastTo</text>
+<path d="M736 45 L777 45" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="785" y="21" width="148" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="859.0" y="52.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">给乘法</text>
+<rect x="23" y="120" width="187" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="116.5" y="151.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">消息 4 × 2</text>
+<path d="M217 144 L255 144" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="262" y="120" width="207" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="365.5" y="151.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">index_add 转换</text>
+<path d="M476 144 L517 144" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="524" y="120" width="205" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="626.5" y="151.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">BroadcastTo</text>
+<path d="M736 144 L777 144" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="785" y="120" width="148" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="859.0" y="151.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">给累加</text>
+<text x="623" y="102" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">目标都为 4 × 2</text>
+<path d="M28 198 L932 198" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="230" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">删掉上面一条显式扩展，下面的转换仍会根据底表和编号构造广播尺寸。</text></svg>

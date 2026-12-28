@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="365" viewBox="0 0 960 365" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="365" fill="#ffffff"/><title>旋转时一起移动的两支箭头</title><desc>旋转时一起移动的两支箭头</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M76 55 L76 258" fill="none" stroke="#F0F3F5" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M125 55 L125 258" fill="none" stroke="#F0F3F5" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M174 55 L174 258" fill="none" stroke="#F0F3F5" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M223 55 L223 258" fill="none" stroke="#F0F3F5" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M272 55 L272 258" fill="none" stroke="#F0F3F5" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M321 55 L321 258" fill="none" stroke="#F0F3F5" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M370 55 L370 258" fill="none" stroke="#F0F3F5" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M69 78 L377 78" fill="none" stroke="#F0F3F5" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M69 127 L377 127" fill="none" stroke="#F0F3F5" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M69 176 L377 176" fill="none" stroke="#F0F3F5" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M69 225 L377 225" fill="none" stroke="#F0F3F5" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M50 176 L394 176" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M223 292 L223 34" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="410" y="182" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">x</text>
+<text x="223" y="26" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">y</text>
+<path d="M223 176 L264.8445824720007 92.31083505599865" fill="none" stroke="#096764" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="272.0,78.0 272.0,95.9 257.7,88.7" fill="#096764" stroke="#096764" stroke-width="1"/>
+<path d="M288 86 L246.15541752799933 169.68916494400133" fill="none" stroke="#B04A21" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="239.0,184.0 239.0,166.1 253.3,173.3" fill="#B04A21" stroke="#B04A21" stroke-width="1"/>
+<circle cx="223" cy="176" r="4" fill="#142F40" stroke="none" stroke-width="2"/>
+<text x="272" y="60" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">(1, 2)</text>
+<text x="314" y="149" fill="#B04A21" text-anchor="middle" font-size="21" font-weight="600">F1</text>
+<text x="319" y="274" fill="#315C83" text-anchor="middle" font-size="22" font-weight="600">E = 2.5</text>
+<path d="M586 55 L586 258" fill="none" stroke="#F0F3F5" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M635 55 L635 258" fill="none" stroke="#F0F3F5" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M684 55 L684 258" fill="none" stroke="#F0F3F5" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M733 55 L733 258" fill="none" stroke="#F0F3F5" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M782 55 L782 258" fill="none" stroke="#F0F3F5" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M831 55 L831 258" fill="none" stroke="#F0F3F5" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M880 55 L880 258" fill="none" stroke="#F0F3F5" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M579 78 L887 78" fill="none" stroke="#F0F3F5" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M579 127 L887 127" fill="none" stroke="#F0F3F5" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M579 176 L887 176" fill="none" stroke="#F0F3F5" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M579 225 L887 225" fill="none" stroke="#F0F3F5" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M560 176 L904 176" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M733 292 L733 34" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="920" y="182" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">x</text>
+<text x="733" y="26" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">y</text>
+<path d="M733 176 L649.3108350559986 134.15541752799933" fill="none" stroke="#096764" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="635.0,127.0 652.9,127.0 645.7,141.3" fill="#096764" stroke="#096764" stroke-width="1"/>
+<path d="M643 111 L726.6891649440014 152.84458247200067" fill="none" stroke="#B04A21" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="741.0,160.0 723.1,160.0 730.3,145.7" fill="#B04A21" stroke="#B04A21" stroke-width="1"/>
+<circle cx="733" cy="176" r="4" fill="#142F40" stroke="none" stroke-width="2"/>
+<text x="608" y="94" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">(-2, 1)</text>
+<text x="685" y="93" fill="#B04A21" text-anchor="middle" font-size="21" font-weight="600">F1</text>
+<text x="829" y="274" fill="#315C83" text-anchor="middle" font-size="22" font-weight="600">E = 2.5</text>
+<path d="M429 149 L534 149" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="481" y="130" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">转 90°</text>
+<path d="M28 311 L932 311" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="343" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">绿色从原点指向点 1，橙色从点 1 指回原点。两支箭头都在 xy 平面内。</text></svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="378" viewBox="0 0 960 378" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="378" fill="#ffffff"/><title>两个零的含义</title><desc>两个零的含义</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="127.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">位置</text>
+<text x="301.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<text x="441.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<text x="581.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<text x="721.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<text x="861.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">4</text>
+<rect x="26" y="72" width="202" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="127.0" y="102.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">真实输入</text>
+<rect x="234" y="72" width="134" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="301.0" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="374" y="72" width="134" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="441.0" y="102.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">4</text>
+<rect x="514" y="72" width="134" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="581.0" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">6</text>
+<rect x="654" y="72" width="134" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="721.0" y="102.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="794" y="72" width="134" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="861.0" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="26" y="132" width="202" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="127.0" y="162.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">能被读取</text>
+<rect x="234" y="132" width="134" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="301.0" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="374" y="132" width="134" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="441.0" y="162.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="514" y="132" width="134" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="581.0" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="654" y="132" width="134" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="721.0" y="162.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="794" y="132" width="134" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="861.0" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="26" y="192" width="202" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="127.0" y="222.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">监督权重</text>
+<rect x="234" y="192" width="134" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="301.0" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="374" y="192" width="134" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="441.0" y="222.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="514" y="192" width="134" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="581.0" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="654" y="192" width="134" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="721.0" y="222.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="794" y="192" width="134" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="861.0" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="26" y="252" width="202" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="127.0" y="282.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">第一行内积</text>
+<rect x="234" y="252" width="134" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="301.0" y="282.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">4</text>
+<rect x="374" y="252" width="134" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="441.0" y="282.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">8</text>
+<rect x="514" y="252" width="134" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="581.0" y="282.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">12</text>
+<rect x="654" y="252" width="134" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="721.0" y="282.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="794" y="252" width="134" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="861.0" y="282.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<path d="M28 324 L932 324" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="356" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第 1 个位置虽不计分，它的 8 仍要进入均值。除以 3 得 8，除以 5 只得 4.8。</text></svg>

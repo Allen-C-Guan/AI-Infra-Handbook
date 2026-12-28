@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="391" viewBox="0 0 960 391" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="391" fill="#ffffff"/><title>16 × 16 分块容量</title><desc>16 × 16 分块容量</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="185.0" y="31" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">17 × 31　4 块</text>
+<rect x="73" y="55" width="224" height="224" rx="1" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<rect x="73" y="55" width="217" height="119" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<path d="M185 55 L185 279" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+<path d="M73 167 L297 167" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+<text x="185.0" y="312" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">497 个未用槽位</text>
+<text x="666.0" y="31" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">17 × 33　6 块</text>
+<rect x="498" y="55" width="336" height="224" rx="1" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<rect x="498" y="55" width="231" height="119" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<path d="M610 55 L610 279" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+<path d="M722 55 L722 279" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+<path d="M498 167 L834 167" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+<text x="666.0" y="312" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">975 个未用槽位</text>
+<rect x="862" y="98" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="890" y="113" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">有效</text>
+<rect x="862" y="140" width="20" height="15" rx="2" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="890" y="155" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">补齐</text>
+<path d="M28 337 L932 337" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="369" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">只画候选 FP16 形状助手推得的容量。右侧增加两列，多出两个完整的块。</text></svg>

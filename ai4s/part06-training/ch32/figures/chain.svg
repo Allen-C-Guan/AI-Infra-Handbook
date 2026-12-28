@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="317" viewBox="0 0 960 317" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="317" fill="#ffffff"/><title>从谁的时钟看等待</title><desc>从谁的时钟看等待</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="175.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M175.0 40 L175.0 254" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="357.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">25</text>
+<path d="M357.0 40 L357.0 254" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="539.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">50</text>
+<path d="M539.0 40 L539.0 254" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="721.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">75</text>
+<path d="M721.0 40 L721.0 254" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="903.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">100</text>
+<path d="M903.0 40 L903.0 254" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="30" y="29" fill="#445E6B" text-anchor="start" font-size="16" font-weight="600">顺序示意</text>
+<text x="26" y="73" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">采样与读取</text>
+<rect x="175.0" y="50" width="131.03999999999996" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="240.51999999999998" y="73" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">生成键</text>
+<rect x="306.03999999999996" y="50" width="225.68000000000006" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="418.88" y="73" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">取块与拼批</text>
+<text x="26" y="125" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">主线程</text>
+<rect x="175.0" y="102" width="262.08" height="34" rx="3" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="306.03999999999996" y="125" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">上一批更新</text>
+<rect x="437.08" y="102" width="131.04000000000002" height="34" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="502.6" y="125" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">等待</text>
+<rect x="568.12" y="102" width="58.24000000000001" height="34" rx="3" fill="#142F40" stroke="none" stroke-width="1.5"/>
+<text x="26" y="177" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">设备</text>
+<rect x="619.0799999999999" y="154" width="87.36000000000013" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="662.76" y="177" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">复制</text>
+<rect x="706.44" y="154" width="196.55999999999995" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="804.72" y="177" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">更新</text>
+<text x="26" y="229" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">用户</text>
+<rect x="175.0" y="206" width="728.0" height="34" rx="3" fill="#142F40" stroke="none" stroke-width="1.5"/>
+<text x="539.0" y="229" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">从请求到提交的一轮工作</text>
+<path d="M28 263 L932 263" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="295" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">区间示意。读取可以与上一批并行，主线程实际等待的只是一部分。</text></svg>

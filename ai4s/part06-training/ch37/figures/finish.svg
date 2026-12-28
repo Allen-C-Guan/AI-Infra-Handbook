@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="378" viewBox="0 0 960 378" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="378" fill="#ffffff"/><title>停止点如何被移动</title><desc>停止点如何被移动</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="143.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">验收条件</text>
+<text x="341.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">首次版本</text>
+<text x="526.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">确认时刻 / s</text>
+<text x="776.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">缺少的核对</text>
+<rect x="26" y="72" width="235" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="143.5" y="102.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">短时效</text>
+<rect x="267" y="72" width="149" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="341.5" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="422" y="72" width="208" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="526.0" y="102.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">20</text>
+<rect x="636" y="72" width="280" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="776.0" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">24 和 48 小时</text>
+<rect x="26" y="132" width="235" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="143.5" y="162.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">按格点等权</text>
+<rect x="267" y="132" width="149" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="341.5" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="422" y="132" width="208" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="526.0" y="162.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">30</text>
+<rect x="636" y="132" width="280" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="776.0" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">实际覆盖面积</text>
+<rect x="26" y="192" width="235" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="143.5" y="222.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">逐次先开方</text>
+<rect x="267" y="192" width="149" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="341.5" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="422" y="192" width="208" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="526.0" y="222.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">40</text>
+<rect x="636" y="192" width="280" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="776.0" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">起报聚合次序</text>
+<rect x="26" y="252" width="235" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="143.5" y="282.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">规定的全部条件</text>
+<rect x="267" y="252" width="149" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="341.5" y="282.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">4</text>
+<rect x="422" y="252" width="208" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="526.0" y="282.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">50</text>
+<rect x="636" y="252" width="280" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="776.0" y="282.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">已满足</text>
+<path d="M28 324 L932 324" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="356" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">六个版本的训练顺序和每次评估成本保持不变。</text></svg>

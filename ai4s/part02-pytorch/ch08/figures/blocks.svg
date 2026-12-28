@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="462" viewBox="0 0 960 462" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="462" fill="#ffffff"/><title>每一块里的二阶与离开时刻</title><desc>每一块里的二阶与离开时刻</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M151 319.0 L892 319.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="142" y="325.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M151 255.31147540983608 L892 255.31147540983608" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="142" y="261.3114754098361" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">150</text>
+<path d="M151 191.62295081967213 L892 191.62295081967213" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="142" y="197.62295081967213" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">300</text>
+<path d="M151 127.9344262295082 L892 127.9344262295082" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="142" y="133.9344262295082" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">450</text>
+<path d="M151 64.24590163934425 L892 64.24590163934425" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="142" y="70.24590163934425" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">600</text>
+<path d="M151 60 L151 319 L892 319" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M151.0 319.0 L225.1 261.05872786885243 L299.2 261.31008524590163 L373.3 203.3688131147541 L447.4 203.62017049180326 L521.5 145.67889836065572 L595.6 145.93025573770493 L669.7 87.98898360655738 L743.8 88.24034098360653 L817.9 69.44628196721314 L892.0 69.52780327868857" fill="none" stroke="#315C83" stroke-width="2.8" stroke-linejoin="round"/>
+<circle cx="151.0" cy="319.0" r="4.5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="225.1" cy="261.05872786885243" r="4.5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="299.2" cy="261.31008524590163" r="4.5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="373.3" cy="203.3688131147541" r="4.5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="447.4" cy="203.62017049180326" r="4.5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="521.5" cy="145.67889836065572" r="4.5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="595.6" cy="145.93025573770493" r="4.5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="669.7" cy="87.98898360655738" r="4.5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="743.8" cy="88.24034098360653" r="4.5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="817.9" cy="69.44628196721314" r="4.5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="892.0" cy="69.52780327868857" r="4.5" fill="#315C83" stroke="none" stroke-width="2"/>
+<path d="M151.0 319.0 L225.1 261.05872786885243 L299.2 319.0 L373.3 261.05872786885243 L447.4 319.0 L521.5 261.05872786885243 L595.6 319.0 L669.7 261.05872786885243 L743.8 319.0 L817.9 300.2059409836066 L892.0 319.0" fill="none" stroke="#096764" stroke-width="2.8" stroke-linejoin="round"/>
+<circle cx="151.0" cy="319.0" r="4.5" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="225.1" cy="261.05872786885243" r="4.5" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="299.2" cy="319.0" r="4.5" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="373.3" cy="261.05872786885243" r="4.5" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="447.4" cy="319.0" r="4.5" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="521.5" cy="261.05872786885243" r="4.5" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="595.6" cy="319.0" r="4.5" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="669.7" cy="261.05872786885243" r="4.5" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="743.8" cy="319.0" r="4.5" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="817.9" cy="300.2059409836066" r="4.5" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="892.0" cy="319.0" r="4.5" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="225.1" y="349" fill="#647C86" text-anchor="middle" font-size="16" font-weight="500">二阶</text>
+<text x="299.2" y="349" fill="#647C86" text-anchor="middle" font-size="16" font-weight="500">离开</text>
+<text x="262.15" y="382" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">块 1</text>
+<text x="373.3" y="349" fill="#647C86" text-anchor="middle" font-size="16" font-weight="500">二阶</text>
+<text x="447.4" y="349" fill="#647C86" text-anchor="middle" font-size="16" font-weight="500">离开</text>
+<text x="410.35" y="382" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">块 2</text>
+<text x="521.5" y="349" fill="#647C86" text-anchor="middle" font-size="16" font-weight="500">二阶</text>
+<text x="595.6" y="349" fill="#647C86" text-anchor="middle" font-size="16" font-weight="500">离开</text>
+<text x="558.55" y="382" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">块 3</text>
+<text x="669.7" y="349" fill="#647C86" text-anchor="middle" font-size="16" font-weight="500">二阶</text>
+<text x="743.8" y="349" fill="#647C86" text-anchor="middle" font-size="16" font-weight="500">离开</text>
+<text x="706.75" y="382" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">块 4</text>
+<text x="817.9" y="349" fill="#647C86" text-anchor="middle" font-size="16" font-weight="500">二阶</text>
+<text x="892.0" y="349" fill="#647C86" text-anchor="middle" font-size="16" font-weight="500">离开</text>
+<text x="854.95" y="382" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">块 5</text>
+<rect x="291" y="18" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="319" y="33" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">延迟反向</text>
+<rect x="556" y="18" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="584" y="33" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">即时反向</text>
+<text x="22" y="36" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">千字节</text>
+<path d="M28 408 L932 408" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="440" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">延迟方案的全局反向在最右边之后结束。即时方案的零点只表示该块的非参数保存已释放。</text></svg>

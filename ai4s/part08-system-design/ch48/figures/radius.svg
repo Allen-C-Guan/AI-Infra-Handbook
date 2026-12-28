@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="401" viewBox="0 0 960 401" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="401" fill="#ffffff"/><title>同半径的不同方向</title><desc>同半径的不同方向</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<circle cx="206" cy="179" r="132" fill="#F0F3F5" stroke="#C9D6D9" stroke-width="2"/>
+<path d="M206 29 L206 329" fill="none" stroke="#647C86" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M49 179 L360 179" fill="none" stroke="#647C86" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M206 179 L265 61" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<circle cx="265" cy="61" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="299" y="52" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="500">(1, 2)</text>
+<path d="M206 179 L324 120" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<circle cx="324" cy="120" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="358" y="111" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="500">(2, 1)</text>
+<path d="M206 179 L147 297" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<circle cx="147" cy="297" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="107" y="288" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="500">(-1, -2)</text>
+<rect x="452" y="49" width="438" height="58" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="671.0" y="84.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">平方和都是 5</text>
+<path d="M671 114 L671 139" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="452" y="145" width="438" height="58" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="671.0" y="180.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">同一时刻，合用一份倍率</text>
+<path d="M671 210 L671 235" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="452" y="241" width="438" height="58" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="671.0" y="276.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">三个方向分别取自己的分量</text>
+<path d="M28 347 L932 347" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="379" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">图中第三个频率分量为 0。不同轴的间距改变后，先重新审查分组。</text></svg>

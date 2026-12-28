@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="386" viewBox="0 0 960 386" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="386" fill="#ffffff"/><title>按峰值上限挑选</title><desc>按峰值上限挑选</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M116 268.0 L857 268.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="107" y="274.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M116 216.4090909090909 L857 216.4090909090909" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="107" y="222.4090909090909" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">2</text>
+<path d="M116 164.8181818181818 L857 164.8181818181818" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="107" y="170.8181818181818" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">4</text>
+<path d="M116 113.22727272727275 L857 113.22727272727275" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="107" y="119.22727272727275" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">6</text>
+<path d="M116 61.636363636363654 L857 61.636363636363654" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="107" y="67.63636363636365" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">8</text>
+<path d="M116.0 268 L116.0 274" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="116.0" y="294" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">3000</text>
+<path d="M261.2941176470588 268 L261.2941176470588 274" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="261.2941176470588" y="294" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">4000</text>
+<path d="M406.5882352941176 268 L406.5882352941176 274" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="406.5882352941176" y="294" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">5000</text>
+<path d="M551.8823529411765 268 L551.8823529411765 274" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="551.8823529411765" y="294" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">6000</text>
+<path d="M697.1764705882352 268 L697.1764705882352 274" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="697.1764705882352" y="294" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">7000</text>
+<path d="M842.4705882352941 268 L842.4705882352941 274" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="842.4705882352941" y="294" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">8000</text>
+<path d="M116 41 L116 268 L857 268" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="20" y="22" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">峰值 MiB</text>
+<text x="878" y="315" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">时间 μs</text>
+<path d="M115 216.4090909090909 L856 216.4090909090909" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="224" y="205.4090909090909" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">2 MiB 上限</text>
+<circle cx="209.1480588235294" cy="87.43162137811836" r="7" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="232.1480588235294" y="74.43162137811836" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">eager</text>
+<circle cx="455.1716823529412" cy="87.30724143981936" r="7" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="455.1716823529412" y="74.30724143981936" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">checkpoint</text>
+<circle cx="579.2179882352941" cy="239.7828759280118" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="579.2179882352941" y="211.7828759280118" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">full</text>
+<circle cx="768.9909941176471" cy="239.7828759280118" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="768.9909941176471" y="211.7828759280118" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">low</text>
+<circle cx="162.42728235294118" cy="87.43162137811836" r="7" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="162.42728235294118" y="113.43162137811836" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">small</text>
+<path d="M28 332 L932 332" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="364" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">取第一进程的 CPU 时间和独立复查的内存事件。横轴从 3000 微秒起，越靠左耗时越短。</text></svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="231" viewBox="0 0 960 231" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="231" fill="#ffffff"/><title>动态组的缓存字典同时持有八份表。第一批多出的七份共 114688 B。</title><desc>动态组的缓存字典同时持有八份表。第一批多出的七份共 114688 B。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="56" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">逐步重建</text>
+<rect x="158.0" y="24" width="91.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="203.5" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">当前表</text>
+<rect x="254.0" y="24" width="91.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="299.5" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">—</text>
+<rect x="350.0" y="24" width="91.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="395.5" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">—</text>
+<rect x="446.0" y="24" width="91.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="491.5" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">—</text>
+<rect x="542.0" y="24" width="91.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="587.5" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">—</text>
+<rect x="638.0" y="24" width="91.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="683.5" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">—</text>
+<rect x="734.0" y="24" width="91.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="779.5" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">—</text>
+<rect x="830.0" y="24" width="91.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="875.5" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">—</text>
+<text x="28" y="122" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">按版本</text>
+<rect x="158.0" y="90" width="91.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="203.5" y="120.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="254.0" y="90" width="91.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="299.5" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="350.0" y="90" width="91.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="395.5" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="446.0" y="90" width="91.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="491.5" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="542.0" y="90" width="91.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="587.5" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">4</text>
+<rect x="638.0" y="90" width="91.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="683.5" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">5</text>
+<rect x="734.0" y="90" width="91.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="779.5" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">6</text>
+<rect x="830.0" y="90" width="91.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="875.5" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">7</text>
+<path d="M28 177 L932 177" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="209" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">动态组的缓存字典同时持有八份表。第一批多出的七份共 114688 B。</text></svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="256" viewBox="0 0 960 256" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="256" fill="#ffffff"/><title>四个交接时间戳</title><desc>四个交接时间戳</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="81" y="45" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">权重完成</text>
+<path d="M81 65 L81 174" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<rect x="93" y="97" width="236" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="211.0" y="128.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">准备与传送</text>
+<text x="341" y="45" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">提交评估队列</text>
+<path d="M341 65 L341 174" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<rect x="353" y="97" width="236" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="471.0" y="128.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">排队等待</text>
+<text x="601" y="45" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">开始评估</text>
+<path d="M601 65 L601 174" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<rect x="613" y="97" width="236" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="731.0" y="128.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">评估与结果交付</text>
+<text x="861" y="45" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">停止逻辑收到</text>
+<path d="M861 65 L861 174" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M28 202 L932 202" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="234" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">只有起止时间时，尚不能把排队、传输与实际验证分别定价。</text></svg>

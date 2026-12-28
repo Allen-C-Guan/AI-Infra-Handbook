@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="298" viewBox="0 0 960 298" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="298" fill="#ffffff"/><title>窗口 8 的五项工作</title><desc>窗口 8 的五项工作</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="58.0" y="110" width="840.1049999999999" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="115.09123000000062" y="110" width="43.67979" height="48" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="95" y="57" fill="#096764" text-anchor="middle" font-size="17" font-weight="650">GatherV2</text>
+<path d="M136.93112500000063 108 L95 64" fill="none" stroke="#096764" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="158.81260000000026" y="110" width="29.63142" height="48" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="177" y="213" fill="#315C83" text-anchor="middle" font-size="17" font-weight="650">Mul</text>
+<path d="M173.62831000000025 160 L177 191" fill="none" stroke="#315C83" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="250.0693599999996" y="110" width="6.96843" height="48" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="297" y="57" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="650">ZerosLike</text>
+<path d="M253.5535749999996 108 L297 64" fill="none" stroke="#B04A21" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="637.8406599999997" y="110" width="180.1737" height="48" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="667" y="213" fill="#096764" text-anchor="middle" font-size="17" font-weight="650">InplaceIndexAdd</text>
+<path d="M727.9275099999998 160 L667 191" fill="none" stroke="#096764" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="818.0559399999994" y="110" width="7.1007299999999995" height="48" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="835" y="57" fill="#315C83" text-anchor="middle" font-size="17" font-weight="650">MatMulV3</text>
+<path d="M821.6063049999995 108 L835 64" fill="none" stroke="#315C83" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="446" y="140" fill="#142F40" text-anchor="middle" font-size="19" font-weight="650">201.483 μs</text>
+<text x="67" y="189" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">起点</text>
+<text x="890" y="189" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">结束</text>
+<path d="M28 244 L932 244" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="276" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">五个任务合计的持续时间少于整个窗口。灰色时段里没有这一组的设备任务。</text></svg>

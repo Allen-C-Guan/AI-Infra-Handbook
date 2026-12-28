@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="301" viewBox="0 0 960 301" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="301" fill="#ffffff"/><title>保留每次出现的位置</title><desc>保留每次出现的位置</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="25" y="54" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">原请求</text>
+<rect x="174" y="24" width="174" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="261.0" y="53.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">甲</text>
+<rect x="353" y="24" width="174" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="440.0" y="53.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">乙</text>
+<rect x="532" y="24" width="174" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="619.0" y="53.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">甲</text>
+<rect x="711" y="24" width="174" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="798.0" y="53.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">丙</text>
+<text x="25" y="146" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">按块读取</text>
+<rect x="174" y="116" width="174" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="261.0" y="145.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">甲</text>
+<rect x="353" y="116" width="174" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="440.0" y="145.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">甲</text>
+<rect x="532" y="116" width="174" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="619.0" y="145.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">丙</text>
+<rect x="711" y="116" width="174" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="798.0" y="145.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">乙</text>
+<text x="25" y="203" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">恢复位置</text>
+<rect x="174" y="173" width="174" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="261.0" y="202.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="353" y="173" width="174" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="440.0" y="202.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="532" y="173" width="174" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="619.0" y="202.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<rect x="711" y="173" width="174" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="798.0" y="202.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<path d="M261 72 L261 113" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M619 72 L440 113" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M798 72 L619 113" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M440 72 L798 113" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 247 L932 247" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="279" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">存储读取可以复用甲，交付仍要有第 0 和第 2 两个位置。</text></svg>

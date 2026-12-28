@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="268" viewBox="0 0 960 268" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="268" fill="#ffffff"/><title>同一次整表计算</title><desc>同一次整表计算</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="195" y="14" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="223" y="29" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">段内最高点</text>
+<rect x="433" y="14" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="461" y="29" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">结束时当前量</text>
+<text x="24" y="89" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">前向</text>
+<rect x="190" y="56" width="496.5024702475115" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="696.5024702475115" y="75" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">64.267</text>
+<rect x="190" y="86" width="125.54588819392052" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="325.5458881939205" y="105" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">16.250</text>
+<text x="24" y="169" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">反向</text>
+<rect x="190" y="136" width="620.0" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="820.0" y="155" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">80.252</text>
+<rect x="190" y="166" width="3.8967850276229647" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="203.89678502762297" y="185" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">0.504</text>
+<path d="M28 214 L932 214" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="246" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">单位 MiB。只在函数返回后检查当前量，会把排查次序颠倒。</text></svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="361" viewBox="0 0 960 361" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="361" fill="#ffffff"/><title>三种编译范围</title><desc>三种编译范围</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="64" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">field</text>
+<rect x="165" y="22" width="183" height="72" rx="7" fill="#FFFFFF" stroke="#B04A21" stroke-width="1.5"/>
+<rect x="175.0" y="31" width="169.0" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="259.5" y="63.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">网络</text>
+<rect x="364.0" y="31" width="169.0" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="448.5" y="63.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">坐标求导</text>
+<path d="M348.0 57.0 L359.0 57.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="553.0" y="31" width="169.0" height="52" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="637.5" y="63.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">损失</text>
+<path d="M537.0 57.0 L548.0 57.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="742.0" y="31" width="169.0" height="52" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="826.5" y="63.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">参数反向</text>
+<path d="M726.0 57.0 L737.0 57.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="24" y="157" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">region</text>
+<rect x="165" y="115" width="376" height="72" rx="7" fill="#FFFFFF" stroke="#B04A21" stroke-width="1.5"/>
+<rect x="175.0" y="124" width="169.0" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="259.5" y="156.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">网络</text>
+<rect x="364.0" y="124" width="169.0" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="448.5" y="156.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">grad 求导</text>
+<path d="M348.0 150.0 L359.0 150.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="553.0" y="124" width="169.0" height="52" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="637.5" y="156.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">损失</text>
+<path d="M537.0 150.0 L548.0 150.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="742.0" y="124" width="169.0" height="52" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="826.5" y="156.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">参数反向</text>
+<path d="M726.0 150.0 L737.0 150.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="24" y="250" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">directions</text>
+<rect x="165" y="208" width="376" height="72" rx="7" fill="#FFFFFF" stroke="#B04A21" stroke-width="1.5"/>
+<rect x="175.0" y="217" width="169.0" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="259.5" y="249.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">网络</text>
+<rect x="364.0" y="217" width="169.0" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="448.5" y="249.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">方向变换</text>
+<path d="M348.0 243.0 L359.0 243.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="553.0" y="217" width="169.0" height="52" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="637.5" y="249.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">损失</text>
+<path d="M537.0 243.0 L548.0 243.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="742.0" y="217" width="169.0" height="52" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="826.5" y="249.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">参数反向</text>
+<path d="M726.0 243.0 L737.0 243.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 307 L932 307" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="339" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">橙框里的函数要求完整捕获，框外仍有工作要完成。方向变换会在内部调用网络。</text></svg>

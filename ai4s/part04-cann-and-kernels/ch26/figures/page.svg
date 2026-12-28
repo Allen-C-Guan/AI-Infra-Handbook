@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="393" viewBox="0 0 960 393" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="393" fill="#ffffff"/><title>总字节相同，交接次数不同</title><desc>总字节相同，交接次数不同</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="229" y="31" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">每行单独处理</text>
+<rect x="264" y="56" width="118" height="24" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="323.0" y="73.6" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">行 0</text>
+<rect x="55" y="56" width="130" height="24" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="120.0" y="73.6" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">段 0</text>
+<path d="M189 68 L256 68" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="264" y="84" width="118" height="24" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="323.0" y="101.6" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">行 1</text>
+<rect x="55" y="84" width="130" height="24" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="120.0" y="101.6" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">段 1</text>
+<path d="M189 96 L256 96" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="264" y="112" width="118" height="24" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="323.0" y="129.6" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">行 2</text>
+<rect x="55" y="112" width="130" height="24" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="120.0" y="129.6" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">段 2</text>
+<path d="M189 124 L256 124" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="264" y="140" width="118" height="24" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="323.0" y="157.6" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">行 3</text>
+<rect x="55" y="140" width="130" height="24" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="120.0" y="157.6" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">段 3</text>
+<path d="M189 152 L256 152" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="264" y="168" width="118" height="24" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="323.0" y="185.6" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">行 4</text>
+<rect x="55" y="168" width="130" height="24" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="120.0" y="185.6" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">段 4</text>
+<path d="M189 180 L256 180" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="264" y="196" width="118" height="24" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="323.0" y="213.6" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">行 5</text>
+<rect x="55" y="196" width="130" height="24" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="120.0" y="213.6" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">段 5</text>
+<path d="M189 208 L256 208" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="264" y="224" width="118" height="24" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="323.0" y="241.6" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">行 6</text>
+<rect x="55" y="224" width="130" height="24" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="120.0" y="241.6" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">段 6</text>
+<path d="M189 236 L256 236" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="264" y="252" width="118" height="24" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="323.0" y="269.6" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">行 7</text>
+<rect x="55" y="252" width="130" height="24" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="120.0" y="269.6" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">段 7</text>
+<path d="M189 264 L256 264" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="227" y="311" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">四块各领两行</text>
+<text x="705" y="31" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">整图搬入一次</text>
+<rect x="740" y="56" width="118" height="24" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="799.0" y="73.6" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">行 0</text>
+<rect x="740" y="84" width="118" height="24" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="799.0" y="101.6" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">行 1</text>
+<rect x="740" y="112" width="118" height="24" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="799.0" y="129.6" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">行 2</text>
+<rect x="740" y="140" width="118" height="24" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="799.0" y="157.6" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">行 3</text>
+<rect x="740" y="168" width="118" height="24" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="799.0" y="185.6" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">行 4</text>
+<rect x="740" y="196" width="118" height="24" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="799.0" y="213.6" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">行 5</text>
+<rect x="740" y="224" width="118" height="24" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="799.0" y="241.6" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">行 6</text>
+<rect x="740" y="252" width="118" height="24" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="799.0" y="269.6" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">行 7</text>
+<rect x="531" y="56" width="129" height="220" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="595.5" y="172.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">140 条</text>
+<path d="M665 166 L733 68" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M665 166 L733 96" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M665 166 L733 124" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M665 166 L733 152" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M665 166 L733 180" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M665 166 L733 208" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M665 166 L733 236" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M665 166 L733 264" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="703" y="311" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">一个块领一份网格</text>
+<path d="M477 27 L477 321" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M28 339 L932 339" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="371" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">左图中行 0 没有输入，仍要写零。右图减少的是队列交接，实际搬运可能分多次完成。</text></svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="326" viewBox="0 0 960 326" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="326" fill="#ffffff"/><title>两个站号能否写成一个</title><desc>两个站号能否写成一个</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="25" y="87" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">站 0</text>
+<rect x="96" y="58" width="104" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="148.0" y="85.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">12</text>
+<rect x="211" y="58" width="104" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="263.0" y="85.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">4</text>
+<text x="25" y="151" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">站 1</text>
+<rect x="96" y="122" width="104" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="148.0" y="149.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">18</text>
+<rect x="211" y="122" width="104" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="263.0" y="149.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<text x="25" y="215" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">站 2</text>
+<rect x="96" y="186" width="104" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="148.0" y="213.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">21</text>
+<rect x="211" y="186" width="104" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="263.0" y="213.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">8</text>
+<text x="148" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">温度</text>
+<text x="263" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">风速</text>
+<text x="568" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">绑在一起</text>
+<text x="812" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">分开选站</text>
+<text x="369" y="86" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">取站号</text>
+<rect x="496" y="58" width="150" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="571.0" y="86.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2，2</text>
+<rect x="733" y="58" width="150" height="43" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="808.0" y="86.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">2，1</text>
+<text x="369" y="150" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">结果</text>
+<rect x="496" y="122" width="150" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="571.0" y="150.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">21，8</text>
+<rect x="733" y="122" width="150" height="43" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="808.0" y="150.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">21，5</text>
+<text x="369" y="214" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">下一组</text>
+<rect x="496" y="186" width="150" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="571.0" y="214.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0，0</text>
+<rect x="733" y="186" width="150" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="808.0" y="214.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0，0</text>
+<path d="M28 272 L932 272" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="304" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">21 和 5 在不同的源行。单个行号不能描述这份请求。</text></svg>

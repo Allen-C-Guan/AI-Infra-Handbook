@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="421" viewBox="0 0 960 421" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="421" fill="#ffffff"/><title>三次测量</title><desc>三次测量</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="29" y="47" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">普通环</text>
+<path d="M144 38 L911 38" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<circle cx="701.7215" cy="16" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="712.7215" y="22" fill="#096764" text-anchor="start" font-size="16" font-weight="600">142.481</text>
+<circle cx="689.5250000000001" cy="38" r="6" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="700.5250000000001" y="44" fill="#315C83" text-anchor="start" font-size="16" font-weight="600">134.350</text>
+<circle cx="690.5015" cy="60" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="701.5015" y="66" fill="#B04A21" text-anchor="start" font-size="16" font-weight="600">135.001</text>
+<text x="29" y="124" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">多六层</text>
+<path d="M144 115 L911 115" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<circle cx="762.7862" cy="93" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="773.7862" y="99" fill="#096764" text-anchor="start" font-size="16" font-weight="600">1831.908</text>
+<circle cx="768.1547" cy="115" r="6" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="779.1547" y="121" fill="#315C83" text-anchor="start" font-size="16" font-weight="600">1867.698</text>
+<circle cx="764.3446999999999" cy="137" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="775.3446999999999" y="143" fill="#B04A21" text-anchor="start" font-size="16" font-weight="600">1842.298</text>
+<text x="29" y="201" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">只加一</text>
+<path d="M144 192 L911 192" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<circle cx="287.8399999999999" cy="170" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="298.8399999999999" y="176" fill="#096764" text-anchor="start" font-size="16" font-weight="600">−11.120</text>
+<circle cx="480.7999999999994" cy="192" r="6" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="491.7999999999994" y="198" fill="#315C83" text-anchor="start" font-size="16" font-weight="600">−0.400</text>
+<circle cx="345.8000000000004" cy="214" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="356.8000000000004" y="220" fill="#B04A21" text-anchor="start" font-size="16" font-weight="600">−7.900</text>
+<text x="29" y="278" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">三项轮换</text>
+<path d="M144 269 L911 269" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<circle cx="259.889" cy="247" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="270.889" y="253" fill="#096764" text-anchor="start" font-size="16" font-weight="600">−456.222</text>
+<circle cx="272.884" cy="269" r="6" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="283.884" y="275" fill="#315C83" text-anchor="start" font-size="16" font-weight="600">−430.232</text>
+<circle cx="252.86899999999997" cy="291" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="263.86899999999997" y="297" fill="#B04A21" text-anchor="start" font-size="16" font-weight="600">−470.262</text>
+<path d="M488 9 L488 302" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round"/>
+<rect x="175" y="329" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="203" y="344" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">411</text>
+<rect x="402" y="329" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="430" y="344" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">412</text>
+<rect x="629" y="329" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="657" y="344" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">413</text>
+<path d="M28 367 L932 367" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="399" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每行单独缩放，单位微秒。只在行内比较位置与零线，不能跨行比距离。</text></svg>

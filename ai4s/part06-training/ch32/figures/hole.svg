@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="309" viewBox="0 0 960 309" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="309" fill="#ffffff"/><title>目标无效与历史缺测</title><desc>目标无效与历史缺测</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="27" y="48" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">起点 11</text>
+<rect x="143" y="18" width="84" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="185.0" y="46.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">11</text>
+<rect x="231" y="18" width="84" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="273.0" y="46.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">12</text>
+<rect x="319" y="18" width="84" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="361.0" y="46.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">13</text>
+<rect x="407" y="18" width="84" height="43" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="449.0" y="46.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">14</text>
+<rect x="495" y="18" width="84" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="537.0" y="46.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="583" y="18" width="84" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="625.0" y="46.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="671" y="18" width="84" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="713.0" y="46.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<text x="781" y="46" fill="#B04A21" text-anchor="start" font-size="17" font-weight="600">剔除</text>
+<text x="27" y="104" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">起点 12</text>
+<rect x="143" y="74" width="84" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="185.0" y="102.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="231" y="74" width="84" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="273.0" y="102.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">12</text>
+<rect x="319" y="74" width="84" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="361.0" y="102.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">13</text>
+<rect x="407" y="74" width="84" height="43" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="449.0" y="102.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">14</text>
+<rect x="495" y="74" width="84" height="43" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="537.0" y="102.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">15</text>
+<rect x="583" y="74" width="84" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="625.0" y="102.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="671" y="74" width="84" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="713.0" y="102.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<text x="781" y="102" fill="#096764" text-anchor="start" font-size="17" font-weight="600">保留标记</text>
+<text x="27" y="160" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">起点 13</text>
+<rect x="143" y="130" width="84" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="185.0" y="158.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="231" y="130" width="84" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="273.0" y="158.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="319" y="130" width="84" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="361.0" y="158.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">13</text>
+<rect x="407" y="130" width="84" height="43" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="449.0" y="158.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">14</text>
+<rect x="495" y="130" width="84" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="537.0" y="158.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">15</text>
+<rect x="583" y="130" width="84" height="43" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="625.0" y="158.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">16</text>
+<rect x="671" y="130" width="84" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="713.0" y="158.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<text x="781" y="158" fill="#096764" text-anchor="start" font-size="17" font-weight="600">保留标记</text>
+<text x="27" y="216" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">起点 14</text>
+<rect x="143" y="186" width="84" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="185.0" y="214.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="231" y="186" width="84" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="273.0" y="214.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="319" y="186" width="84" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="361.0" y="214.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="407" y="186" width="84" height="43" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="449.0" y="214.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">14</text>
+<rect x="495" y="186" width="84" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="537.0" y="214.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">15</text>
+<rect x="583" y="186" width="84" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="625.0" y="214.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">16</text>
+<rect x="671" y="186" width="84" height="43" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="713.0" y="214.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">17</text>
+<text x="781" y="214" fill="#096764" text-anchor="start" font-size="17" font-weight="600">保留标记</text>
+<path d="M28 255 L932 255" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="287" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">最后一片在第 14 帧全部缺测。相同的一帧扮演目标或历史，决定不同。</text></svg>

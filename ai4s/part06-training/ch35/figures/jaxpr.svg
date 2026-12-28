@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="284" viewBox="0 0 960 284" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="284" fill="#ffffff"/><title>展开 Jaxpr 内的子程序</title><desc>展开 Jaxpr 内的子程序</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="289.125" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">保留条目</text>
+<text x="471.375" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">外层点积</text>
+<text x="653.625" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">内部点积</text>
+<text x="835.875" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">点积合计</text>
+<text x="22" y="85" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">plain</text>
+<rect x="200.0" y="54" width="177.25" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="288.625" y="81.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">15</text>
+<rect x="382.25" y="54" width="177.25" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="470.875" y="81.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">9</text>
+<rect x="564.5" y="54" width="177.25" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="653.125" y="81.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">0</text>
+<rect x="746.75" y="54" width="177.25" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="835.375" y="81.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">9</text>
+<text x="22" y="140" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">region</text>
+<rect x="200.0" y="109" width="177.25" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="288.625" y="136.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">4</text>
+<rect x="382.25" y="109" width="177.25" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="470.875" y="136.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">3</text>
+<rect x="564.5" y="109" width="177.25" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="653.125" y="136.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">9</text>
+<rect x="746.75" y="109" width="177.25" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="835.375" y="136.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">12</text>
+<text x="22" y="195" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">dots</text>
+<rect x="200.0" y="164" width="177.25" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="288.625" y="191.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">7</text>
+<rect x="382.25" y="164" width="177.25" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="470.875" y="191.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">3</text>
+<rect x="564.5" y="164" width="177.25" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="653.125" y="191.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">6</text>
+<rect x="746.75" y="164" width="177.25" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="835.375" y="191.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">9</text>
+<path d="M28 230 L932 230" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="262" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">保留条目中还包含字面量。展开内层才能看到重放的额外计算。</text></svg>

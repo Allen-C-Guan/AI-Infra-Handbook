@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="478" viewBox="0 0 960 478" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="478" fill="#ffffff"/><title>改变 A，保持 B 为 24</title><desc>改变 A，保持 B 为 24</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M116 343.0 L874 343.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="107" y="349.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M116 281.0 L874 281.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="107" y="287.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">10</text>
+<path d="M116 219.0 L874 219.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="107" y="225.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">20</text>
+<path d="M116 157.0 L874 157.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="107" y="163.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">30</text>
+<path d="M116 132.2 L874 132.2" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="107" y="138.2" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">34</text>
+<path d="M116 95.0 L874 95.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="107" y="101.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">40</text>
+<path d="M116.0 343 L116.0 349" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="116.0" y="369" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M269.96875 343 L269.96875 349" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="269.96875" y="369" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">6.5</text>
+<path d="M400.25 343 L400.25 349" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="400.25" y="369" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">12</text>
+<path d="M542.375 343 L542.375 349" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="542.375" y="369" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">18</text>
+<path d="M684.5 343 L684.5 349" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="684.5" y="369" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">24</text>
+<path d="M731.875 343 L731.875 349" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="731.875" y="369" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">26</text>
+<path d="M874.0 343 L874.0 349" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="874.0" y="369" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">32</text>
+<path d="M116 64 L116 343 L874 343" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M116.0 132.2 L684.5 132.2 L874.0 82.60000000000002" fill="none" stroke="#096764" stroke-width="4" stroke-linejoin="round"/>
+<path d="M269.96875 343.0 L269.96875 132.2" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<circle cx="269.96875" cy="132.2" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<path d="M684.5 343.0 L684.5 132.2" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<circle cx="684.5" cy="132.2" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<path d="M731.875 343.0 L731.875 119.80000000000001" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<circle cx="731.875" cy="119.80000000000001" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="269.96875" y="112.19999999999999" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">A = 6.5，交付 34</text>
+<text x="684.5" y="170.2" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">两支同时抵达</text>
+<text x="25" y="29" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">交付 / ms</text>
+<text x="729" y="401" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">A 的耗时 / ms</text>
+<path d="M28 423 L932 423" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="456" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">从 26 向左移动，交付先减小 2 毫秒。到达折点以后，只缩短 A 不再提前交付。</text></svg>

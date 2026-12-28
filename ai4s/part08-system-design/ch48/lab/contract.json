@@ -1,0 +1,22 @@
+{
+ "id": "review48.v1",
+ "terms": "512^3 unit cells and one movable particle per cell at initialization, periodic. FP32, 24 GiB usable for the stated single-device plan. Velocity and position at the end, plus derivative of one scalar terminal functional with respect to starting positions, velocities and all parameters. No observational claim about a physical target.",
+ "clock": "Teaching counterfactual only: 4 calls at 12 ms + 32 ms. New program 9 ms per call, extra 2 ms per call plus 7 ms delivery. Require >=5% end-to-end saving with correct results. Materialized budget scenario stores position, velocity, eight triples or eight linear int32 indices, eight weights, three real field components, output at particles, three complex64 spectra. Other live memory accounted separately.",
+ "steps": "two explicit midpoint steps with h=1/16, time a0=.5. dx/da=v and dv/da=field. State unwrapped, only the lookup wraps. Classroom integrator independent of upstream physical units. All inputs synthetic, not trained.",
+ "field": "one periodic trilinear deposition, exact signed Fourier kernel with zero mode removed, JaxPM default Haiku spline initialized from seed. corrected potential multiplied by 1+spline, three discrete derivatives, inverse transform, read back. Diagonal Nyquist factors follow the sine stencil.",
+ "models": "compare C ordered coordinates vs flat address, independent vs batched inverse yielding 2x2, same grid and weights. For all, terminal state and reverse derivative of the same scalar. Extra explicit table and checkpoint are separate diagnostic experiments. Rollout including four field evaluations, not serial branch timings.",
+ "sizes": [
+  4,
+  8,
+  16,
+  24
+ ],
+ "seeds": [
+  481,
+  482
+ ],
+ "replica": 483,
+ "checks": "JAX CPU FP64. Small direct reference, permutation and zero checks. Terminal values and gradients within 1e-8 max against baseline. Independent directional differences with normalized directions, gradient error <=2e-6, binary64. FP32 PyTorch and assigned NPU compare against the saved binary64 evidence, absolute errors at most 3e-4. Mismatches and exceptions remain in the record.",
+ "method": "Per-size new compilation boundary; lowering, compilation and first blocked execution reported separately. Warm twice then seven shuffled trials with block_until_ready. Compile statistics, selected actual HLO, SHA256. Timings are descriptive. No timing claim at 512^3.",
+ "go": "Consider a CPU tactic only if terminal and directional gradients pass and median blocked time drops at least 5% on sizes 16 and 24 in both primary processes, with compiler-reported temporary bytes not increasing by over 10%. Device and full product decisions separate."
+}

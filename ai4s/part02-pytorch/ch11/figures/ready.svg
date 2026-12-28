@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="396" viewBox="0 0 960 396" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="396" fill="#ffffff"/><title>首轮两种计时终点，微秒</title><desc>首轮两种计时终点，微秒</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="256" y="31" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">返回对象</text>
+<text x="555" y="31" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">结果就绪</text>
+<text x="849" y="31" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">第二进程就绪</text>
+<text x="23" y="81" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">JAX 展开</text>
+<rect x="175" y="61" width="297.63" height="26" rx="3" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<path d="M226.72 57 L226.72 92" fill="none" stroke="#142F40" stroke-width="3" stroke-linejoin="round"/>
+<text x="484.63" y="82" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">99.21</text>
+<text x="851" y="81" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">104.63</text>
+<text x="23" y="138" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">JAX 扫描</text>
+<rect x="175" y="118" width="149.73" height="26" rx="3" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<path d="M233.65 114 L233.65 149" fill="none" stroke="#142F40" stroke-width="3" stroke-linejoin="round"/>
+<text x="336.73" y="139" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">49.91</text>
+<text x="851" y="138" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">46.88</text>
+<text x="23" y="195" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">即时</text>
+<rect x="175" y="175" width="518.91" height="26" rx="3" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<path d="M692.92 171 L692.92 206" fill="none" stroke="#142F40" stroke-width="3" stroke-linejoin="round"/>
+<text x="705.91" y="196" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">172.97</text>
+<text x="851" y="195" fill="#315C83" text-anchor="middle" font-size="19" font-weight="500">172.57</text>
+<text x="23" y="252" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">整段</text>
+<rect x="175" y="232" width="176.34" height="26" rx="3" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<path d="M350.83 228 L350.83 263" fill="none" stroke="#142F40" stroke-width="3" stroke-linejoin="round"/>
+<text x="363.34000000000003" y="253" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">58.78</text>
+<text x="851" y="252" fill="#315C83" text-anchor="middle" font-size="19" font-weight="500">58.81</text>
+<text x="23" y="309" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">四步块</text>
+<rect x="175" y="289" width="361.89" height="26" rx="3" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<path d="M536.14 285 L536.14 320" fill="none" stroke="#142F40" stroke-width="3" stroke-linejoin="round"/>
+<text x="548.89" y="310" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">120.63</text>
+<text x="851" y="309" fill="#315C83" text-anchor="middle" font-size="19" font-weight="500">121.10</text>
+<path d="M784 41 L784 327" fill="none" stroke="#647C86" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M28 342 L932 342" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="374" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">黑线标返回，条形末端标就绪。单位为微秒。第一进程的两种 JAX 写法排序反转。</text></svg>

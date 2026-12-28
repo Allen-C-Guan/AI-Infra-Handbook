@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="318" viewBox="0 0 960 318" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="318" fill="#ffffff"/><title>跳过与零梯度更新</title><desc>跳过与零梯度更新</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="115.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">空步前后</text>
+<text x="300.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">参数</text>
+<text x="458.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">步数</text>
+<text x="623.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">一阶矩</text>
+<text x="827.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">二阶矩</text>
+<rect x="26" y="72" width="179" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="115.5" y="102.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">之前</text>
+<rect x="211" y="72" width="178" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="300.0" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0.989000</text>
+<rect x="395" y="72" width="126" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="458.0" y="102.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="527" y="72" width="192" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="623.0" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0.200000</text>
+<rect x="725" y="72" width="205" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="827.5" y="102.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0.004000</text>
+<rect x="26" y="132" width="179" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="115.5" y="162.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">跳过</text>
+<rect x="211" y="132" width="178" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="300.0" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0.989000</text>
+<rect x="395" y="132" width="126" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="458.0" y="162.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="527" y="132" width="192" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="623.0" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0.200000</text>
+<rect x="725" y="132" width="205" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="827.5" y="162.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0.004000</text>
+<rect x="26" y="192" width="179" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="115.5" y="222.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">再走一步</text>
+<rect x="211" y="192" width="178" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="300.0" y="222.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">0.981310</text>
+<rect x="395" y="192" width="126" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="458.0" y="222.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="527" y="192" width="192" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="623.0" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0.180000</text>
+<rect x="725" y="192" width="205" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="827.5" y="222.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0.003996</text>
+<path d="M28 264 L932 264" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="296" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">有历史状态时，数值为零的梯度仍能引起参数和时间步变化。</text></svg>

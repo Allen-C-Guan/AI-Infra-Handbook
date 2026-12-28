@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="283" viewBox="0 0 960 283" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="283" fill="#ffffff"/><title>128 个线程一块，最多 64 块</title><desc>128 个线程一块，最多 64 块</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="27" y="66" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">第一轮</text>
+<rect x="173" y="33" width="114" height="51" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="230.0" y="65.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<path d="M230 90 L230 144" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="299" y="33" width="114" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="356.0" y="65.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<path d="M356 90 L356 144" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="425" y="33" width="114" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="482.0" y="65.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<path d="M482 90 L482 144" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="551" y="33" width="114" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="608.0" y="65.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">…</text>
+<path d="M608 90 L608 144" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="677" y="33" width="114" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="734.0" y="65.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">8190</text>
+<path d="M734 90 L734 144" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="803" y="33" width="114" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="860.0" y="65.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">8191</text>
+<path d="M860 90 L860 144" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="27" y="184" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">第二轮</text>
+<rect x="173" y="151" width="114" height="51" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="230.0" y="183.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">8192</text>
+<rect x="299" y="151" width="114" height="51" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="356.0" y="183.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">停止</text>
+<rect x="425" y="151" width="114" height="51" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="482.0" y="183.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">停止</text>
+<rect x="551" y="151" width="114" height="51" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="608.0" y="183.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">…</text>
+<rect x="677" y="151" width="114" height="51" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="734.0" y="183.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">停止</text>
+<rect x="803" y="151" width="114" height="51" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="860.0" y="183.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">停止</text>
+<path d="M28 229 L932 229" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="261" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">编号每次前进 8192。共 8193 条边时，第二轮只有 0 号线程再处理一条。</text></svg>

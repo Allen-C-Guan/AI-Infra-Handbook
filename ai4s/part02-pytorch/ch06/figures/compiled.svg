@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="325" viewBox="0 0 960 325" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="325" fill="#ffffff"/><title>重载字段把两个默认包装连起来</title><desc>重载字段把两个默认包装连起来</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="142" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">入口</text>
+<text x="445" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">事件名</text>
+<text x="705" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">重载</text>
+<text x="858" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">底表复制</text>
+<rect x="23" y="51" width="239" height="51" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="142.5" y="83.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">普通 CPU 原位</text>
+<rect x="280" y="51" width="332" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="446.0" y="83.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">aten::index_add_</text>
+<rect x="634" y="51" width="140" height="51" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="704.0" y="83.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">空</text>
+<rect x="792" y="51" width="135" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="859.5" y="83.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0 次</text>
+<rect x="23" y="121" width="239" height="51" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="142.5" y="153.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">默认原位</text>
+<rect x="280" y="121" width="332" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="446.0" y="153.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">aten::index_add</text>
+<rect x="634" y="121" width="140" height="51" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="704.0" y="153.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">out</text>
+<rect x="792" y="121" width="135" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="859.5" y="153.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0 次</text>
+<rect x="23" y="191" width="239" height="51" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="142.5" y="223.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">默认函数式</text>
+<rect x="280" y="191" width="332" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="446.0" y="223.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">aten::index_add</text>
+<rect x="634" y="191" width="140" height="51" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="704.0" y="223.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">out</text>
+<rect x="792" y="191" width="135" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="859.5" y="223.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1 次</text>
+<path d="M28 271 L932 271" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="303" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">这是已编译 CPU 调用记录。只导出事件名会看不见 out。</text></svg>

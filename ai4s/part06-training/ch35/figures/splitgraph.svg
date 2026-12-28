@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="369" viewBox="0 0 960 369" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="369" fill="#ffffff"/><title>联合图拆开之后</title><desc>联合图拆开之后</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="31" y="84" width="213" height="57" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="137.5" y="119.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">输入 X 与 W</text>
+<path d="M254 112 L344 112" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="354" y="84" width="196" height="57" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="452.0" y="119.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">前向图</text>
+<path d="M561 104 L694 47" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M561 123 L694 179" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="705" y="18" width="217" height="57" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="813.5" y="53.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">用户损失</text>
+<rect x="705" y="151" width="217" height="57" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="813.5" y="186.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">额外交接项</text>
+<path d="M928 47 L943 47 L943 286 L558 286" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="354" y="233" width="196" height="57" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="452.0" y="268.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">反向图</text>
+<path d="M702 187 L560 258" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M343 260 L253 260" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="31" y="233" width="213" height="57" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="137.5" y="268.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">两份梯度</text>
+<path d="M28 315 L932 315" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="347" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">将第一个用户结果单独计数。反向还需要损失梯度与额外保存的内容。</text></svg>

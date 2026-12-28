@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="301" viewBox="0 0 960 301" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="301" fill="#ffffff"/><title>相同的键，不同的函数</title><desc>相同的键，不同的函数</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="20" y="92" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">第一次</text>
+<rect x="164.0" y="64" width="235.33333333333334" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="281.6666666666667" y="93.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">CPU, AutogradCPU</text>
+<rect x="427.33333333333337" y="64" width="235.33333333333334" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="545.0" y="93.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">CPU</text>
+<path d="M402.33333333333337 87 L424.33333333333337 87" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="690.6666666666667" y="64" width="235.33333333333334" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="808.3333333333334" y="93.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">组合默认实现</text>
+<path d="M665.6666666666667 87 L687.6666666666667 87" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="20" y="197" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">登记 CPU 后</text>
+<rect x="164.0" y="169" width="235.33333333333334" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="281.6666666666667" y="198.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">CPU, AutogradCPU</text>
+<rect x="427.33333333333337" y="169" width="235.33333333333334" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="545.0" y="198.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">CPU</text>
+<path d="M402.33333333333337 192 L424.33333333333337 192" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="690.6666666666667" y="169" width="235.33333333333334" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="808.3333333333334" y="198.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">直接实现</text>
+<path d="M665.6666666666667 192 L687.6666666666667 192" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="283" y="35" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">包装收到</text>
+<text x="546" y="35" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">向下传递</text>
+<text x="809" y="35" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">内层日志</text>
+<path d="M28 247 L932 247" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="279" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">six_lab::route 两次调用都从内层回到包装。两次返回的数值也相同。</text></svg>

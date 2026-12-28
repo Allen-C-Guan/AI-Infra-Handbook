@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="411" viewBox="0 0 960 411" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="411" fill="#ffffff"/><title>相同 kz 区间的进程互相补齐 x</title><desc>相同 kz 区间的进程互相补齐 x</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="242" y="31" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">kz = 0 到 2</text>
+<text x="26" y="103" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">0 号</text>
+<rect x="99" y="72" width="162" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="180.0" y="101.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">给 0　18</text>
+<rect x="266" y="72" width="162" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="347.0" y="101.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">给 2　18</text>
+<text x="26" y="305" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">2 号</text>
+<rect x="99" y="274" width="162" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="180.0" y="303.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">给 0　18</text>
+<rect x="266" y="274" width="162" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="347.0" y="303.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">给 2　18</text>
+<path d="M347 129 L331 262" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M192 262 L192 129" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="262" y="201" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">18 项</text>
+<text x="712" y="31" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">kz = 3 到 4</text>
+<text x="496" y="103" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">1 号</text>
+<rect x="569" y="72" width="162" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="650.0" y="101.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">给 1　12</text>
+<rect x="736" y="72" width="162" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="817.0" y="101.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">给 3　12</text>
+<text x="496" y="305" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">3 号</text>
+<rect x="569" y="274" width="162" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="650.0" y="303.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">给 1　12</text>
+<rect x="736" y="274" width="162" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="817.0" y="303.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">给 3　12</text>
+<path d="M817 129 L801 262" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M662 262 L662 129" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="732" y="201" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">12 项</text>
+<path d="M477 49 L477 339" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M28 357 L932 357" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="389" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">按 ky 的前半和后半分。列内等长，两列之间的包长不相同。</text></svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="321" viewBox="0 0 960 321" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="321" fill="#ffffff"/><title>两个端点并排取数</title><desc>两个端点并排取数</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="167" y="35" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">输入</text>
+<text x="477" y="35" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">边 71 的行号</text>
+<text x="787" y="35" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">传给消息的参数</text>
+<rect x="32.0" y="61" width="274.6666666666667" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="169.33333333333334" y="92.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">源表，三行</text>
+<rect x="342.6666666666667" y="61" width="274.6666666666667" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="480.0" y="92.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">发送行 1</text>
+<path d="M310.6666666666667 85.5 L337.6666666666667 85.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="653.3333333333334" y="61" width="274.6666666666667" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="790.6666666666667" y="92.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">x_j = (−2, 3)</text>
+<path d="M621.3333333333334 85.5 L648.3333333333334 85.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="32.0" y="132" width="274.6666666666667" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="169.33333333333334" y="163.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">目标表，五行</text>
+<rect x="342.6666666666667" y="132" width="274.6666666666667" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="480.0" y="163.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">接收行 0</text>
+<path d="M310.6666666666667 156.5 L337.6666666666667 156.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="653.3333333333334" y="132" width="274.6666666666667" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="790.6666666666667" y="163.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">x_i = (3, 0)</text>
+<path d="M621.3333333333334 156.5 L648.3333333333334 156.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="470" y="240" fill="#B04A21" text-anchor="middle" font-size="21" font-weight="500">2 × ((−2, 3) − (3, 0)) = (−10, 6)</text>
+<path d="M28 267 L932 267" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="299" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">上面用源编号，下面用目的编号。B 的两种节点使用不同的表。</text></svg>

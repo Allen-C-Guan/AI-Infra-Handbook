@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="264" viewBox="0 0 960 264" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="264" fill="#ffffff"/><title>8 行输入，第一个通道所在的偏移</title><desc>8 行输入，第一个通道所在的偏移</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="23" y="54" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">行号</text>
+<rect x="205.0" y="24" width="85.875" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="247.9375" y="53.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="294.875" y="24" width="85.875" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="337.8125" y="53.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="384.75" y="24" width="85.875" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="427.6875" y="53.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="474.625" y="24" width="85.875" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="517.5625" y="53.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="564.5" y="24" width="85.875" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="607.4375" y="53.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">4</text>
+<rect x="654.375" y="24" width="85.875" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="697.3125" y="53.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">5</text>
+<rect x="744.25" y="24" width="85.875" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="787.1875" y="53.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">6</text>
+<rect x="834.125" y="24" width="85.875" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="877.0625" y="53.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">7</text>
+<text x="23" y="114" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">行连续</text>
+<rect x="205.0" y="84" width="85.875" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="247.9375" y="113.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="294.875" y="84" width="85.875" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="337.8125" y="113.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="384.75" y="84" width="85.875" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="427.6875" y="113.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">6</text>
+<rect x="474.625" y="84" width="85.875" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="517.5625" y="113.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">9</text>
+<rect x="564.5" y="84" width="85.875" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="607.4375" y="113.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">12</text>
+<rect x="654.375" y="84" width="85.875" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="697.3125" y="113.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">15</text>
+<rect x="744.25" y="84" width="85.875" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="787.1875" y="113.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">18</text>
+<rect x="834.125" y="84" width="85.875" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="877.0625" y="113.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">21</text>
+<text x="23" y="174" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">频率连续</text>
+<rect x="205.0" y="144" width="85.875" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="247.9375" y="173.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="294.875" y="144" width="85.875" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="337.8125" y="173.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="384.75" y="144" width="85.875" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="427.6875" y="173.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="474.625" y="144" width="85.875" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="517.5625" y="173.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="564.5" y="144" width="85.875" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="607.4375" y="173.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">12</text>
+<rect x="654.375" y="144" width="85.875" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="697.3125" y="173.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">13</text>
+<rect x="744.25" y="144" width="85.875" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="787.1875" y="173.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">14</text>
+<rect x="834.125" y="144" width="85.875" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="877.0625" y="173.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">15</text>
+<path d="M28 210 L932 210" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="242" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两份样本、四个频率、三个通道。下排平常跨 1，跨样本却要从偏移 3 跳到 12。</text></svg>

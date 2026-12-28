@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="395" viewBox="0 0 960 395" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="395" fill="#ffffff"/><title>把失败钉在最早的证据上</title><desc>把失败钉在最早的证据上</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="23" y="55" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">分片不一致</text>
+<rect x="178.0" y="22" width="232.66666666666666" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="294.3333333333333" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">全局起止</text>
+<rect x="436.66666666666663" y="22" width="232.66666666666666" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="553.0" y="54.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">收发区间</text>
+<path d="M414.66666666666663 48.0 L431.66666666666663 48.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="695.3333333333333" y="22" width="232.66666666666666" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="811.6666666666666" y="54.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">进入通信以前</text>
+<path d="M673.3333333333333 48.0 L690.3333333333333 48.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="23" y="135" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">成对调换</text>
+<rect x="178.0" y="102" width="232.66666666666666" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="294.3333333333333" y="134.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">标记次序</text>
+<rect x="436.66666666666663" y="102" width="232.66666666666666" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="553.0" y="134.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">复数系数</text>
+<path d="M414.66666666666663 128.0 L431.66666666666663 128.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="695.3333333333333" y="102" width="232.66666666666666" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="811.6666666666666" y="134.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">每次交换以后</text>
+<path d="M673.3333333333333 128.0 L690.3333333333333 128.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="23" y="215" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">筛错零频</text>
+<rect x="178.0" y="182" width="232.66666666666666" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="294.3333333333333" y="214.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">全局起点</text>
+<rect x="436.66666666666663" y="182" width="232.66666666666666" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="553.0" y="214.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">均值线方向</text>
+<path d="M414.66666666666663 208.0 L431.66666666666663 208.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="695.3333333333333" y="182" width="232.66666666666666" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="811.6666666666666" y="214.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">交付真实读者</text>
+<path d="M673.3333333333333 208.0 L690.3333333333333 208.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="23" y="295" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">反馈遗漏</text>
+<rect x="178.0" y="262" width="232.66666666666666" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="294.3333333333333" y="294.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">位置导数</text>
+<rect x="436.66666666666663" y="262" width="232.66666666666666" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="553.0" y="294.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">权重完整和</text>
+<path d="M414.66666666666663 288.0 L431.66666666666663 288.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="695.3333333333333" y="262" width="232.66666666666666" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="811.6666666666666" y="294.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">求导返回以后</text>
+<path d="M673.3333333333333 288.0 L690.3333333333333 288.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 341 L932 341" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="373" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">所有候选都要先验数学与位置。不能把只交正确输入重建的实现签成通用频域层。</text></svg>

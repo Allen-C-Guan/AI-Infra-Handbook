@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="498" viewBox="0 0 960 498" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="498" fill="#ffffff"/><title>用字节筛选再比较完整时间</title><desc>用字节筛选再比较完整时间</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="114.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">候选</text>
+<text x="325.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">峰值 / MiB</text>
+<text x="565.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">第一套 / ms</text>
+<text x="803.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">第二套 / ms</text>
+<rect x="26" y="72" width="177" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="114.5" y="102.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">k10</text>
+<rect x="209" y="72" width="232" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="325.0" y="102.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">22.628</text>
+<rect x="447" y="72" width="236" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="565.0" y="102.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">417.258</text>
+<rect x="689" y="72" width="228" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="803.0" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">408.753</text>
+<rect x="26" y="132" width="177" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="114.5" y="162.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">k4</text>
+<rect x="209" y="132" width="232" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="325.0" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">24.128</text>
+<rect x="447" y="132" width="236" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="565.0" y="162.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">428.757</text>
+<rect x="689" y="132" width="228" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="803.0" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">412.929</text>
+<rect x="26" y="192" width="177" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="114.5" y="222.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">k20</text>
+<rect x="209" y="192" width="232" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="325.0" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">25.128</text>
+<rect x="447" y="192" width="236" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="565.0" y="222.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">409.843</text>
+<rect x="689" y="192" width="228" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="803.0" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">408.657</text>
+<rect x="26" y="252" width="177" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="114.5" y="282.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">k40</text>
+<rect x="209" y="252" width="232" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="325.0" y="282.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">32.003</text>
+<rect x="447" y="252" width="236" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="565.0" y="282.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">407.036</text>
+<rect x="689" y="252" width="228" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="803.0" y="282.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">406.189</text>
+<rect x="26" y="312" width="177" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="114.5" y="342.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">k100</text>
+<rect x="209" y="312" width="232" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="325.0" y="342.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">54.128</text>
+<rect x="447" y="312" width="236" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="565.0" y="342.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">400.335</text>
+<rect x="689" y="312" width="228" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="803.0" y="342.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">406.919</text>
+<rect x="26" y="372" width="177" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="114.5" y="402.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">plain</text>
+<rect x="209" y="372" width="232" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="325.0" y="402.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">166.376</text>
+<rect x="447" y="372" width="236" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="565.0" y="402.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">269.753</text>
+<rect x="689" y="372" width="228" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="803.0" y="402.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">266.464</text>
+<path d="M28 444 L932 444" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="476" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">四百步。24 MiB 只容得下段长 10。普通执行最快，所需空间也最大。</text></svg>

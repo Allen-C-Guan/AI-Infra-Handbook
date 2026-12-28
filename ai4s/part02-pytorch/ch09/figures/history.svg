@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="299" viewBox="0 0 960 299" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="299" fill="#ffffff"/><title>大表来自哪个位置</title><desc>大表来自哪个位置</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="121.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">权重到矩阵</text>
+<rect x="23" y="57" width="197" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="121.5" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">直接 COO</text>
+<rect x="23" y="116" width="197" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="121.5" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">直接 CSR</text>
+<rect x="23" y="175" width="197" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="121.5" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">COO 转 CSR</text>
+<text x="326.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">乘法反向</text>
+<rect x="227" y="57" width="199" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="326.5" y="86.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">完整点积</text>
+<rect x="227" y="116" width="199" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="326.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">采样点积</text>
+<rect x="227" y="175" width="199" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="326.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">采样点积</text>
+<text x="565.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">沿构造路线回传</text>
+<rect x="433" y="57" width="266" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="566.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">COO 掩码</text>
+<rect x="433" y="116" width="266" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="566.0" y="145.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">构造反向转稠密</text>
+<rect x="433" y="175" width="266" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="566.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">回到 COO 匹配</text>
+<text x="817.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">观察到大表</text>
+<rect x="706" y="57" width="224" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="818.0" y="86.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">是</text>
+<rect x="706" y="116" width="224" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="818.0" y="145.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">是</text>
+<rect x="706" y="175" width="224" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="818.0" y="204.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">未见</text>
+<path d="M28 245 L932 245" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="277" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">三条路线均要求原始权重的梯度。表中大表特指实测的稠密方阵。</text></svg>

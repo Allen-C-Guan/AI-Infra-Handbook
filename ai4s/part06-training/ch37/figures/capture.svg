@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="285" viewBox="0 0 960 285" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="285" fill="#ffffff"/><title>固定的地址和变化的内容</title><desc>固定的地址和变化的内容</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="44" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">录制期间</text>
+<rect x="176.0" y="12" width="236.0" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="294.0" y="42.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">准备静态输入</text>
+<rect x="437.0" y="12" width="236.0" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="555.0" y="42.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">预热与捕获</text>
+<path d="M416.0 36.5 L432.0 36.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="698.0" y="12" width="236.0" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="816.0" y="42.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">记录输出所在地址</text>
+<path d="M677.0 36.5 L693.0 36.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="28" y="117" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">借用输出</text>
+<rect x="176.0" y="85" width="236.0" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="294.0" y="115.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">拷入新数据</text>
+<rect x="437.0" y="85" width="236.0" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="555.0" y="115.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">重放任务</text>
+<path d="M416.0 109.5 L432.0 109.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="698.0" y="85" width="236.0" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="816.0" y="115.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">旧引用已读到新值</text>
+<path d="M677.0 109.5 L693.0 109.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="28" y="190" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">保留旧结果</text>
+<rect x="176.0" y="158" width="236.0" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="294.0" y="188.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">在覆盖之前复制</text>
+<rect x="437.0" y="158" width="236.0" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="555.0" y="188.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">交给独立读者</text>
+<path d="M416.0 182.5 L432.0 182.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="698.0" y="158" width="236.0" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="816.0" y="188.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">再接下一份请求</text>
+<path d="M677.0 182.5 L693.0 182.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 231 L932 231" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="263" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">若有效长度改变，先查图里是否已把除数固定。</text></svg>

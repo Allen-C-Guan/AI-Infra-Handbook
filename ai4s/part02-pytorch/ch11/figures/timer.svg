@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="304" viewBox="0 0 960 304" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="304" fill="#ffffff"/><title>从准备到可交付</title><desc>从准备到可交付</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="20" y="67" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">JAX</text>
+<rect x="167" y="34" width="165" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="249.5" y="65.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">放置输入</text>
+<rect x="362" y="34" width="165" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="444.5" y="65.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">追踪与编译</text>
+<path d="M336 58 L357 58" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="557" y="34" width="165" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="639.5" y="65.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">返回对象</text>
+<path d="M531 58 L552 58" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="752" y="34" width="165" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="834.5" y="65.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">等到就绪</text>
+<path d="M726 58 L747 58" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="20" y="161" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">CPU 即时</text>
+<rect x="167" y="128" width="165" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="249.5" y="159.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">放置输入</text>
+<rect x="362" y="128" width="165" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="444.5" y="159.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">预热</text>
+<path d="M336 152 L357 152" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="557" y="128" width="165" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="639.5" y="159.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">同步返回</text>
+<path d="M531 152 L552 152" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="752" y="128" width="165" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="834.5" y="159.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">记录结束</text>
+<path d="M726 152 L747 152" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M541 14 L541 206" fill="none" stroke="#315C83" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="541" y="231" fill="#315C83" text-anchor="middle" font-size="17" font-weight="500">开始</text>
+<path d="M735 14 L735 206" fill="none" stroke="#315C83" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="735" y="231" fill="#315C83" text-anchor="middle" font-size="17" font-weight="500">返回</text>
+<path d="M923 14 L923 206" fill="none" stroke="#315C83" stroke-width="1.6" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="923" y="231" fill="#315C83" text-anchor="middle" font-size="17" font-weight="500">就绪</text>
+<path d="M28 250 L932 250" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="282" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">图示热态区间，宽度不表示时长。首次运行另记，结果核对发生在就绪之后。</text></svg>

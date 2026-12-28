@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="417" viewBox="0 0 960 417" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="417" fill="#ffffff"/><title>逐行接收</title><desc>逐行接收</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="89.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">接收行</text>
+<rect x="23" y="57" width="133" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="89.5" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="23" y="116" width="133" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="89.5" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="23" y="175" width="133" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="89.5" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="23" y="234" width="133" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="89.5" y="263.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="23" y="293" width="133" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="89.5" y="322.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">4</text>
+<text x="249.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">原边号</text>
+<rect x="163" y="57" width="173" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="249.5" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">无</text>
+<rect x="163" y="116" width="173" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="249.5" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0, 2, 3</text>
+<rect x="163" y="175" width="173" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="249.5" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">1, 5</text>
+<rect x="163" y="234" width="173" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="249.5" y="263.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">4, 6</text>
+<rect x="163" y="293" width="173" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="249.5" y="322.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">无</text>
+<text x="543.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">到达这一行的消息</text>
+<rect x="343" y="57" width="401" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="543.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">空行</text>
+<rect x="343" y="116" width="401" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="543.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">(3, −2) + (−6, 4) + (0, 0)</text>
+<rect x="343" y="175" width="401" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="543.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">(−12, 15) + (−1, −8)</text>
+<rect x="343" y="234" width="401" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="543.5" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">(−20, −30) + (20, 30)</text>
+<rect x="343" y="293" width="401" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="543.5" y="322.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">空行</text>
+<text x="842.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">最终结果</text>
+<rect x="751" y="57" width="183" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="842.5" y="86.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">(0, 0)</text>
+<rect x="751" y="116" width="183" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="842.5" y="145.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">(−3, 2)</text>
+<rect x="751" y="175" width="183" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="842.5" y="204.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">(−13, 7)</text>
+<rect x="751" y="234" width="183" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="842.5" y="263.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">(0, 0)</text>
+<rect x="751" y="293" width="183" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="842.5" y="322.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">(0, 0)</text>
+<path d="M28 363 L932 363" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="395" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第 3 行有两笔正好抵消的消息。另两行连边也没有。</text></svg>

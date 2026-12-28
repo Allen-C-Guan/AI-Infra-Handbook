@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="260" fill="#ffffff"/><title>给两个微批分票</title><desc>给两个微批分票</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="23" y="56" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">两个微批等权</text>
+<rect x="206" y="24" width="114" height="57" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="263.0" y="59.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">位置 0</text>
+<rect x="324" y="24" width="114" height="57" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="381.0" y="59.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">位置 1</text>
+<rect x="442" y="24" width="114" height="57" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="499.0" y="59.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">位置 2</text>
+<rect x="560" y="24" width="350" height="57" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="735.0" y="59.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">位置 3</text>
+<text x="23" y="148" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">四点等权</text>
+<rect x="206" y="116" width="173" height="57" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="292.5" y="151.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">位置 0</text>
+<rect x="383" y="116" width="173" height="57" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="469.5" y="151.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">位置 1</text>
+<rect x="560" y="116" width="173" height="57" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="646.5" y="151.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">位置 2</text>
+<rect x="737" y="116" width="173" height="57" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="823.5" y="151.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">位置 3</text>
+<path d="M28 206 L932 206" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="238" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">绿色位置同在第一行。第二行仅含位置 3，按行平均时它拿走了一半权重。</text></svg>

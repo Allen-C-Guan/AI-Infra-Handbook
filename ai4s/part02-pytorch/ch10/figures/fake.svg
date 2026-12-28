@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="292" viewBox="0 0 960 292" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="292" fill="#ffffff"/><title>不需要真实边界的五项承诺</title><desc>不需要真实边界的五项承诺</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="22" y="25" width="182" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="113.0" y="54.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">X　[3, 2]</text>
+<text x="113" y="97" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">FP64　CPU</text>
+<path d="M209 50 L246 50 L246 113 L299 113" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="22" y="129" width="182" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="113.0" y="158.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">p　[5]</text>
+<text x="113" y="201" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">int64　CPU</text>
+<path d="M209 154 L246 154 L246 113 L299 113" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="307" y="83" width="137" height="60" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="375.5" y="120.35" fill="#FFFFFF" text-anchor="middle" font-size="21" font-weight="600">fake</text>
+<rect x="536" y="21" width="192" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="632.0" y="53.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">形状　[4, 2]</text>
+<rect x="746" y="21" width="192" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="842.0" y="53.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">类型　FP64</text>
+<rect x="536" y="92" width="192" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="632.0" y="124.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">设备　CPU</text>
+<rect x="746" y="92" width="192" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="842.0" y="124.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">步幅　(2, 1)</text>
+<rect x="536" y="163" width="192" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="632.0" y="195.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">起点　0</text>
+<path d="M450 113 L524 113" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M28 238 L932 238" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="270" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">能从五项边界推断四个接收者。首项是否为零、是否单调不减，仍要在数据可见时查验。</text></svg>

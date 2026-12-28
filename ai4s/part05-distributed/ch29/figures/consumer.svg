@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="394" viewBox="0 0 960 394" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="394" fill="#ffffff"/><title>把接收值交给另一条计算流</title><desc>把接收值交给另一条计算流</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="26" y="73" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">默认流</text>
+<path d="M119 65 L942 65" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="26" y="179" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">通信流</text>
+<path d="M119 171 L942 171" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="26" y="285" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">消费流</text>
+<path d="M119 277 L942 277" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="134" y="41" width="150" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="209.0" y="71.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">发起交换</text>
+<rect x="351" y="147" width="194" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="448.0" y="177.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">收到 30、31</text>
+<rect x="590" y="252" width="164" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="672.0" y="282.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">乘 2</text>
+<rect x="793" y="41" width="135" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="860.5" y="71.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">加 1</text>
+<path d="M271 95 L271 171 L345 171" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M164 95 L164 278 L582 278" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M481 203 L481 241 L657 241 L657 249" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M710 245 L710 65 L787 65" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="824" y="220" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">60、62</text>
+<text x="860" y="29" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">61、63</text>
+<path d="M28 340 L932 340" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="372" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第一条流再次接手以前，还要等乘法结束。图上省略与本次取数无关的任务。</text></svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="300" fill="#ffffff"/><title>若只在轮次边界观察名单，两份回信都在边界 1 第一次出现。</title><desc>若只在轮次边界观察名单，两份回信都在边界 1 第一次出现。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="154" y="23" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">0</text>
+<path d="M154 31 L154 238" fill="none" stroke="#C9D6D9" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="531.5" y="23" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">1</text>
+<path d="M531.5 31 L531.5 238" fill="none" stroke="#C9D6D9" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="909" y="23" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">2</text>
+<path d="M909 31 L909 238" fill="none" stroke="#C9D6D9" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="24" y="69" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">前台</text>
+<path d="M154 62 L909 62" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="154" y="40" width="374.5" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="341.25" y="67.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">第一轮</text>
+<rect x="531.5" y="40" width="374.5" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="718.75" y="67.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">第二轮</text>
+<text x="24" y="134" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">回信甲</text>
+<path d="M154 127 L909 127" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="221.95" y="105" width="306.54999999999995" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="375.22499999999997" y="132.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">已经就绪</text>
+<text x="24" y="199" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">回信乙</text>
+<path d="M154 192 L909 192" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="403.15" y="170" width="125.35000000000002" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="465.825" y="197.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">刚就绪</text>
+<path d="M28 246 L932 246" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="278" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">若只在轮次边界观察名单，两份回信都在边界 1 第一次出现。</text></svg>

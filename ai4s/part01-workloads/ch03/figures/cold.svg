@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="479" viewBox="0 0 960 479" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="479" fill="#ffffff"/><title>新进程中的前五次观察</title><desc>新进程中的前五次观察</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="23" y="86" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">1　512 × 16</text>
+<rect x="208" y="55" width="329.439393939394" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="545.439393939394" y="73" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">1,087.15</text>
+<rect x="208" y="82" width="386.33333333333337" height="22" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="602.3333333333334" y="100" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">1,274.90</text>
+<text x="23" y="158" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">2　512 × 64</text>
+<rect x="208" y="127" width="606.7333333333333" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="822.7333333333333" y="145" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">2,002.22</text>
+<rect x="208" y="154" width="615.1121212121212" height="22" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="831.1121212121212" y="172" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">2,029.87</text>
+<text x="23" y="230" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">3　512 × 16</text>
+<rect x="208" y="199" width="107.13939393939394" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="323.1393939393939" y="217" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">353.56</text>
+<rect x="208" y="226" width="105.45454545454545" height="22" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="321.45454545454544" y="244" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">348.00</text>
+<text x="23" y="302" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">4　513 × 16</text>
+<rect x="208" y="271" width="108.96060606060607" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="324.9606060606061" y="289" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">359.57</text>
+<rect x="208" y="298" width="115.60606060606061" height="22" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="331.6060606060606" y="316" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">381.50</text>
+<text x="23" y="374" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">5　512 × 64</text>
+<rect x="208" y="343" width="533.3212121212122" height="22" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="749.3212121212122" y="361" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">1,759.96</text>
+<rect x="208" y="370" width="533.6696969696969" height="22" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="749.6696969696969" y="388" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">1,761.11</text>
+<rect x="202" y="14" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="230" y="29" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">首轮</text>
+<rect x="411" y="14" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="439" y="29" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">独立重启</text>
+<text x="720" y="30" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">每次调用 / µs</text>
+<path d="M28 424 L932 424" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="457" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第一笔只含首次消息层调用。权重、输入、边表和导入库已经就绪。</text></svg>

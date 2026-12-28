@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="302" viewBox="0 0 960 302" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="302" fill="#ffffff"/><title>四个全局编号与两组局部编号</title><desc>四个全局编号与两组局部编号</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="72" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">全局号</text>
+<text x="315" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">组内 0</text>
+<text x="619" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">组内 1</text>
+<text x="866" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">全局号</text>
+<rect x="22" y="63" width="113" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="78.5" y="93.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="814" y="63" width="113" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="870.5" y="93.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="193" y="63" width="241" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="313.5" y="93.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">进程 0　发 1 项</text>
+<rect x="503" y="63" width="241" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="623.5" y="93.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">进程 2　发 2 项</text>
+<path d="M139 87 L187 87" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M808 87 L750 87" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M438 78 L497 78" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M497 98 L438 98" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="22" y="158" width="113" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="78.5" y="188.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="814" y="158" width="113" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="870.5" y="188.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<rect x="193" y="158" width="241" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="313.5" y="188.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">进程 1　发 1 项</text>
+<rect x="503" y="158" width="241" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="623.5" y="188.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">进程 3　发 2 项</text>
+<path d="M139 182 L187 182" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M808 182 L750 182" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M438 173 L497 173" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M497 193 L438 193" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M28 248 L932 248" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="280" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">蓝色子组全局成员是 1 与 3。进程 1 找组内 1，接通的是全局 3。</text></svg>

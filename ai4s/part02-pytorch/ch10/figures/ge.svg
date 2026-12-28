@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="314" viewBox="0 0 960 314" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="314" fill="#ffffff"/><title>已准备好编号的子图</title><desc>已准备好编号的子图</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="22" y="106" width="161" height="50" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="102.5" y="137.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">140 项行号</text>
+<path d="M191 131 L222 131 L222 50 L254 50" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="261" y="26" width="170" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="346.0" y="56.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">index_add</text>
+<path d="M438 50 L481 50" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="488" y="26" width="201" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="588.5" y="56.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">InplaceIndexAdd</text>
+<path d="M696 50 L729 50" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="737" y="26" width="191" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="832.5" y="56.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">输出 8 × 37</text>
+<path d="M191 131 L222 131 L222 208 L254 208" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="261" y="184" width="170" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="346.0" y="214.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">index_select</text>
+<path d="M438 208 L481 208" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="488" y="184" width="201" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="588.5" y="214.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">GatherV2</text>
+<path d="M696 208 L729 208" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="737" y="184" width="191" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="832.5" y="214.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">梯度 140 × 37</text>
+<text x="587" y="111" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">前向还涉及形状、广播与底表保护</text>
+<text x="587" y="150" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">最后的同形状 expand 未增加节点</text>
+<path d="M28 260 L932 260" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="292" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">只画两个主要读者。实录含 4 个 Data 在内共 18 项，尚未计入主机生成与上传。</text></svg>

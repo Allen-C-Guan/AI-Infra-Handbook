@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="318" viewBox="0 0 960 318" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="318" fill="#ffffff"/><title>起点都指向第 18 个复数之后</title><desc>起点都指向第 18 个复数之后</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="166.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">发送区的类型</text>
+<text x="415.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">数据单位</text>
+<text x="624.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">数值偏移</text>
+<text x="830.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">字节偏移</text>
+<rect x="26" y="72" width="280" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="166.0" y="102.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">双精度复数</text>
+<rect x="312" y="72" width="206" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="415.0" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">16 B</text>
+<rect x="524" y="72" width="200" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="624.0" y="102.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">18</text>
+<rect x="730" y="72" width="200" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="830.0" y="102.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">288 B</text>
+<rect x="26" y="132" width="280" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="166.0" y="162.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">单精度复数</text>
+<rect x="312" y="132" width="206" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="415.0" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">8 B</text>
+<rect x="524" y="132" width="200" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="624.0" y="162.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">18</text>
+<rect x="730" y="132" width="200" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="830.0" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">144 B</text>
+<rect x="26" y="192" width="280" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="166.0" y="222.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">单精度实分量</text>
+<rect x="312" y="192" width="206" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="415.0" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">4 B</text>
+<rect x="524" y="192" width="200" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="624.0" y="222.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">36</text>
+<rect x="730" y="192" width="200" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="830.0" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">144 B</text>
+<path d="M28 264 L932 264" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="296" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">只改底层表示，最后两行仍指向同一份复数边界。</text></svg>

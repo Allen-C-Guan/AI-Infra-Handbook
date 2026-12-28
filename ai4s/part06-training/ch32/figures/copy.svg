@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="213" viewBox="0 0 960 213" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="213" fill="#ffffff"/><title>前两批的复制与设备任务</title><desc>前两批的复制与设备任务</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="175.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M175.0 40 L175.0 150" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="280.8909090909091" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">160</text>
+<path d="M280.8909090909091 40 L280.8909090909091 150" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="395.38545454545454" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">333</text>
+<path d="M395.38545454545454 40 L395.38545454545454 150" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="615.7709090909091" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">666</text>
+<path d="M615.7709090909091 40 L615.7709090909091 150" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="770.6363636363636" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">900</text>
+<path d="M770.6363636363636 40 L770.6363636363636 150" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="903.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">1100</text>
+<path d="M903.0 40 L903.0 150" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="30" y="29" fill="#445E6B" text-anchor="start" font-size="16" font-weight="600">μs</text>
+<text x="26" y="73" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">复制流 59</text>
+<rect x="280.76383999999996" y="50" width="2" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="616.0654181818181" y="50" width="2" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="26" y="125" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">计算流 61</text>
+<rect x="395.5317163636364" y="102" width="2" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="404.66282181818184" y="102" width="2" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="418.0116945454546" y="102" width="2" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="420.33467636363633" y="102" width="2" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="425.80658909090914" y="102" width="2" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="432.12562909090906" y="102" width="2" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="440.5605018181818" y="102" width="2" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="453.0569527272727" y="102" width="2" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="465.7572436363636" y="102" width="2" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="475.2073454545455" y="102" width="2" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="489.77793454545457" y="102" width="2" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="701.1487636363637" y="102" width="2" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="712.4221745454546" y="102" width="2" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="722.4877672727273" y="102" width="2" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="725.06952" y="102" width="2" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="731.9729454545454" y="102" width="2" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="736.6109672727273" y="102" width="2" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="743.4680654545455" y="102" width="2" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="753.4555636363636" y="102" width="2" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="766.8646618181818" y="102" width="2" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="775.6364" y="102" width="2" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="786.7158981818181" y="102" width="2" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<path d="M28 159 L932 159" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="191" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第一批 side。按相同原点叠放两种设备事件，细线表示短任务。两段间空白不等于整卡空闲。</text></svg>

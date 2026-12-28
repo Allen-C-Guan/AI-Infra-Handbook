@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="333" viewBox="0 0 960 333" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="333" fill="#ffffff"/><title>找第一项尚未完成的工作</title><desc>找第一项尚未完成的工作</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="102" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">程序</text>
+<text x="293" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">前向转换</text>
+<text x="476" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">前向读回</text>
+<text x="662" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">反向转换</text>
+<text x="846" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">反向读回</text>
+<text x="26" y="88" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">direct</text>
+<rect x="206" y="56" width="172" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="292.0" y="87.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">完成</text>
+<rect x="390" y="56" width="172" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="87.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">45</text>
+<rect x="574" y="56" width="172" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="660.0" y="87.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">完成</text>
+<rect x="758" y="56" width="172" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="844.0" y="87.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">(4, 12)</text>
+<text x="26" y="161" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">dual</text>
+<rect x="206" y="129" width="172" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="292.0" y="160.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">完成</text>
+<rect x="390" y="129" width="172" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="160.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">45</text>
+<rect x="574" y="129" width="172" height="50" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="660.0" y="160.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">重复编号</text>
+<rect x="758" y="129" width="172" height="50" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="844.0" y="160.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">未进入</text>
+<text x="26" y="234" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">segmented</text>
+<rect x="206" y="202" width="172" height="50" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="292.0" y="233.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">分段归约</text>
+<rect x="390" y="202" width="172" height="50" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="233.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">未返回</text>
+<rect x="574" y="202" width="172" height="50" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="660.0" y="233.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">未进入</text>
+<rect x="758" y="202" width="172" height="50" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="844.0" y="233.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">未进入</text>
+<path d="M28 279 L932 279" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="311" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">橙色标出实际停止的操作。失败以前的记录仍有价值，灰色区没有相应的执行证据。</text></svg>

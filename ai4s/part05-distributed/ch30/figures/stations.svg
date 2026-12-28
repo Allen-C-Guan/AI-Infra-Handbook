@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="349" viewBox="0 0 960 349" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="349" fill="#ffffff"/><title>在五个阶段分别取数</title><desc>在五个阶段分别取数</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="260" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">z 变换</text>
+<text x="378" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">换一</text>
+<text x="496" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">y 变换</text>
+<text x="614" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">换二</text>
+<text x="732" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">x 变换</text>
+<text x="850" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">复原</text>
+<text x="30" y="93" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">正常</text>
+<rect x="203" y="63" width="113" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="259.5" y="92.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="321" y="63" width="113" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="377.5" y="92.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="439" y="63" width="113" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="495.5" y="92.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="557" y="63" width="113" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="613.5" y="92.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="675" y="63" width="113" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="731.5" y="92.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="793" y="63" width="113" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="849.5" y="92.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">≈ 0</text>
+<text x="30" y="167" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">只错正向</text>
+<rect x="203" y="137" width="113" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="259.5" y="166.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="321" y="137" width="113" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="377.5" y="166.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="439" y="137" width="113" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="495.5" y="166.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="557" y="137" width="113" height="46" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="613.5" y="166.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="675" y="137" width="113" height="46" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="731.5" y="166.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="793" y="137" width="113" height="46" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="849.5" y="166.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">0.3125</text>
+<text x="30" y="241" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">两次同错</text>
+<rect x="203" y="211" width="113" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="259.5" y="240.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="321" y="211" width="113" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="377.5" y="240.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="439" y="211" width="113" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="495.5" y="240.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="557" y="211" width="113" height="46" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="613.5" y="240.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="675" y="211" width="113" height="46" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="731.5" y="240.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="793" y="211" width="113" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="849.5" y="240.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">≈ 0</text>
+<path d="M28 295 L932 295" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="327" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">前五栏是 0 号最大绝对误差。最后一栏在四端取最大，正向错误可能消失。</text></svg>

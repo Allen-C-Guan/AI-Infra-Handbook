@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="332" viewBox="0 0 960 332" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="332" fill="#ffffff"/><title>把一个数送回去</title><desc>把一个数送回去</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="61" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">编号</text>
+<rect x="127.0" y="28" width="178.5" height="54" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="216.25" y="61.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">外部对象</text>
+<rect x="334.5" y="28" width="178.5" height="54" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="423.75" y="61.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">局部行号</text>
+<path d="M309.5 55.0 L329.5 55.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="542.0" y="28" width="178.5" height="54" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="631.25" y="61.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">批内行号</text>
+<path d="M517.0 55.0 L537.0 55.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="749.5" y="28" width="178.5" height="54" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="838.75" y="61.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">还原对象</text>
+<path d="M724.5 55.0 L744.5 55.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="24" y="146" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">地址</text>
+<rect x="127.0" y="113" width="178.5" height="54" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="216.25" y="146.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">存储起点</text>
+<rect x="334.5" y="113" width="178.5" height="54" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="423.75" y="146.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">步幅和偏移</text>
+<path d="M309.5 140.0 L329.5 140.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="542.0" y="113" width="178.5" height="54" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="631.25" y="146.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">共享或复制</text>
+<path d="M517.0 140.0 L537.0 140.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="749.5" y="113" width="178.5" height="54" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="838.75" y="146.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">格式与容量</text>
+<path d="M724.5 140.0 L744.5 140.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M122 248 L917 248" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<circle cx="170" cy="248" r="7" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="170" y="222" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">发布</text>
+<circle cx="504" cy="248" r="7" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="504" y="222" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">最后一位读者完成</text>
+<circle cx="827" cy="248" r="7" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="827" y="222" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">允许复写</text>
+<text x="24" y="254" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">时间</text>
+<path d="M28 278 L932 278" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="310" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">一次正确交付要把上面两条路线绑定在同一代请求上。</text></svg>

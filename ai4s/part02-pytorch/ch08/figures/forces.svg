@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="352" viewBox="0 0 960 352" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="352" fill="#ffffff"/><title>依赖关系决定要写出什么</title><desc>依赖关系决定要写出什么</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="164" y="35" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">对角位置</text>
+<rect x="53" y="59" width="54" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="109" y="59" width="54" height="42" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="165" y="59" width="54" height="42" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="221" y="59" width="54" height="42" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="53" y="103" width="54" height="42" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="109" y="103" width="54" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="165" y="103" width="54" height="42" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="221" y="103" width="54" height="42" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="53" y="147" width="54" height="42" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="109" y="147" width="54" height="42" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="165" y="147" width="54" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="221" y="147" width="54" height="42" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="53" y="191" width="54" height="42" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="109" y="191" width="54" height="42" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="165" y="191" width="54" height="42" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="221" y="191" width="54" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="164" y="263" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">每点各取一格</text>
+<text x="475" y="35" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">按输出加总</text>
+<rect x="364" y="59" width="54" height="42" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="420" y="59" width="54" height="42" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="476" y="59" width="54" height="42" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="532" y="59" width="54" height="42" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="364" y="103" width="54" height="42" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="420" y="103" width="54" height="42" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="476" y="103" width="54" height="42" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="532" y="103" width="54" height="42" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="364" y="147" width="54" height="42" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="420" y="147" width="54" height="42" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="476" y="147" width="54" height="42" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="532" y="147" width="54" height="42" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="364" y="191" width="54" height="42" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="420" y="191" width="54" height="42" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="476" y="191" width="54" height="42" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="532" y="191" width="54" height="42" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<path d="M390 65 L390 242" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M446 65 L446 242" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M502 65 L502 242" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M558 65 L558 242" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="364" y="250" width="53" height="19" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="420" y="250" width="53" height="19" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="476" y="250" width="53" height="19" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="532" y="250" width="53" height="19" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="786" y="35" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">保留分项</text>
+<rect x="675" y="59" width="54" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="731" y="59" width="54" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="787" y="59" width="54" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="843" y="59" width="54" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="675" y="103" width="54" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="731" y="103" width="54" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="787" y="103" width="54" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="843" y="103" width="54" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="675" y="147" width="54" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="731" y="147" width="54" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="787" y="147" width="54" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="843" y="147" width="54" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="675" y="191" width="54" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="731" y="191" width="54" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="787" y="191" width="54" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="843" y="191" width="54" height="42" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="786" y="263" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">两条位置轴都在</text>
+<path d="M28 298 L932 298" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="330" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">行是输出项，列是位置。中间一幅要收集每个位置对所有相关能量项的影响。</text></svg>

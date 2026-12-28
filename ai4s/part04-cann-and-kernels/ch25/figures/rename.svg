@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="332" viewBox="0 0 960 332" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="332" fill="#ffffff"/><title>重编号把上三角的记录带到下三角</title><desc>重编号把上三角的记录带到下三角</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="213" y="31" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">原表</text>
+<text x="124" y="71" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">旧 0</text>
+<text x="72" y="118" fill="#445E6B" text-anchor="end" font-size="19" font-weight="400">旧 0</text>
+<text x="212" y="71" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">旧 1</text>
+<text x="72" y="175" fill="#445E6B" text-anchor="end" font-size="19" font-weight="400">旧 1</text>
+<text x="300" y="71" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">旧 2</text>
+<text x="72" y="232" fill="#445E6B" text-anchor="end" font-size="19" font-weight="400">旧 2</text>
+<rect x="83" y="85" width="84" height="53" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="125.0" y="117.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">13</text>
+<rect x="171" y="85" width="84" height="53" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="213.0" y="117.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">20</text>
+<rect x="259" y="85" width="84" height="53" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="301.0" y="117.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">31</text>
+<rect x="83" y="142" width="84" height="53" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="125.0" y="174.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">34</text>
+<rect x="171" y="142" width="84" height="53" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="213.0" y="174.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">47</text>
+<rect x="259" y="142" width="84" height="53" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="301.0" y="174.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">76</text>
+<rect x="83" y="199" width="84" height="53" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="125.0" y="231.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">55</text>
+<rect x="171" y="199" width="84" height="53" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="213.0" y="231.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">74</text>
+<rect x="259" y="199" width="84" height="53" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="301.0" y="231.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">121</text>
+<text x="745" y="31" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">新表</text>
+<text x="656" y="71" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">旧 1</text>
+<text x="604" y="118" fill="#445E6B" text-anchor="end" font-size="19" font-weight="400">旧 1</text>
+<text x="744" y="71" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">旧 2</text>
+<text x="604" y="175" fill="#445E6B" text-anchor="end" font-size="19" font-weight="400">旧 2</text>
+<text x="832" y="71" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">旧 0</text>
+<text x="604" y="232" fill="#445E6B" text-anchor="end" font-size="19" font-weight="400">旧 0</text>
+<rect x="615" y="85" width="84" height="53" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="657.0" y="117.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">47</text>
+<rect x="703" y="85" width="84" height="53" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="745.0" y="117.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">76</text>
+<rect x="791" y="85" width="84" height="53" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="833.0" y="117.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">34</text>
+<rect x="615" y="142" width="84" height="53" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="657.0" y="174.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">74</text>
+<rect x="703" y="142" width="84" height="53" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="745.0" y="174.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">121</text>
+<rect x="791" y="142" width="84" height="53" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="833.0" y="174.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">55</text>
+<rect x="615" y="199" width="84" height="53" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="657.0" y="231.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">20</text>
+<rect x="703" y="199" width="84" height="53" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="745.0" y="231.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">31</text>
+<rect x="791" y="199" width="84" height="53" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="833.0" y="231.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">13</text>
+<rect x="363.0" y="132" width="71.5" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="398.75" y="160.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">(0, 1)</text>
+<rect x="463.5" y="132" width="71.5" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="499.25" y="160.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">(2, 0)</text>
+<path d="M438.5 154.5 L458.5 154.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 278 L932 278" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="310" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">同一个 20 随端点移动。若按新编号保留下三角，它的资格就会改变。</text></svg>

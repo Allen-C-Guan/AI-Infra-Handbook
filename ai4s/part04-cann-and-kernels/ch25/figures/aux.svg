@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="328" viewBox="0 0 960 328" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="328" fill="#ffffff"/><title>从 96 个位置跨到第 97 个</title><desc>从 96 个位置跨到第 97 个</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="27" y="56" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">L = 96</text>
+<rect x="157" y="22" width="119" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="216.5" y="53.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1–32</text>
+<rect x="289" y="22" width="119" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="348.5" y="53.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">33–64</text>
+<rect x="421" y="22" width="119" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="480.5" y="53.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">65–96</text>
+<rect x="553" y="22" width="119" height="50" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="612.5" y="53.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">97–128</text>
+<path d="M680 47 L731 47" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="736" y="22" width="182" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="827.0" y="53.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">96 个槽</text>
+<text x="27" y="133" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">L = 97</text>
+<rect x="157" y="99" width="119" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="216.5" y="130.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1–32</text>
+<rect x="289" y="99" width="119" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="348.5" y="130.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">33–64</text>
+<rect x="421" y="99" width="119" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="480.5" y="130.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">65–96</text>
+<rect x="553" y="99" width="119" height="50" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="612.5" y="130.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">97–128</text>
+<path d="M680 124 L731 124" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="736" y="99" width="182" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="827.0" y="130.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">128 个槽</text>
+<path d="M28 170 L932 170" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="24.0" y="193" width="277.3333333333333" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="162.66666666666666" y="227.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">前向 LSE</text>
+<rect x="337.3333333333333" y="193" width="277.3333333333333" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="227.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">反向 delta 同形</text>
+<path d="M305.3333333333333 221.0 L332.3333333333333 221.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="650.6666666666666" y="193" width="277.3333333333333" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="789.3333333333333" y="227.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">另查反向工作区</text>
+<path d="M618.6666666666666 221.0 L645.6666666666666 221.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 274 L932 274" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="306" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">G=96、H=4、N=1、L=97 时，一份行统计占 196608 B。工作区独立申请。</text></svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="329" viewBox="0 0 960 329" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="329" fill="#ffffff"/><title>共享前缀的四次引用变化</title><desc>共享前缀的四次引用变化</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="33" y="104" width="177" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="121.5" y="134.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">共享 4</text>
+<rect x="291" y="28" width="112" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="347.0" y="58.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">左 2</text>
+<path d="M216 128 L286 52" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="291" y="176" width="112" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="347.0" y="206.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">右 2</text>
+<path d="M216 128 L286 200" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="528" y="248" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">借左</text>
+<text x="528" y="76" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">6</text>
+<rect x="500" y="86" width="56" height="114" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="634" y="248" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">借右</text>
+<text x="634" y="38" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">8</text>
+<rect x="606" y="48" width="56" height="152" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="740" y="248" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">还左</text>
+<text x="740" y="76" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">6</text>
+<rect x="712" y="86" width="56" height="114" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="846" y="248" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">还右</text>
+<text x="846" y="190" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">0</text>
+<path d="M480 201 L908 201" fill="none" stroke="#647C86" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M28 275 L932 275" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="307" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第二位借用者只新保护两个单位。第一位退出也只解开两个。</text></svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="342" viewBox="0 0 960 342" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="342" fill="#ffffff"/><title>新目录、原目录、另一新目录</title><desc>新目录、原目录、另一新目录</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="104" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">条件</text>
+<text x="323" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">记录 0</text>
+<text x="561" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">记录 7</text>
+<text x="804" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">记录 8</text>
+<text x="25" y="83" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">空 A</text>
+<rect x="209" y="56" width="225" height="41" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="321.5" y="82.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">11499.60 ms</text>
+<text x="321" y="117" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">新增 8 份目标文件</text>
+<rect x="447" y="56" width="225" height="41" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="559.5" y="82.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">5827.28 ms</text>
+<text x="559" y="117" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">新增 8 份目标文件</text>
+<rect x="685" y="56" width="225" height="41" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="797.5" y="82.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">5799.08 ms</text>
+<text x="797" y="117" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">新增 8 份目标文件</text>
+<text x="25" y="156" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">沿用 A</text>
+<rect x="209" y="129" width="225" height="41" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="321.5" y="155.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">109.96 ms</text>
+<text x="321" y="190" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">新增 0 份目标文件</text>
+<rect x="447" y="129" width="225" height="41" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="559.5" y="155.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">72.87 ms</text>
+<text x="559" y="190" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">新增 0 份目标文件</text>
+<rect x="685" y="129" width="225" height="41" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="797.5" y="155.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">74.02 ms</text>
+<text x="797" y="190" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">新增 0 份目标文件</text>
+<text x="25" y="229" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">空 B</text>
+<rect x="209" y="202" width="225" height="41" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="321.5" y="228.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">12179.93 ms</text>
+<text x="321" y="263" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">新增 8 份目标文件</text>
+<rect x="447" y="202" width="225" height="41" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="559.5" y="228.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">5899.81 ms</text>
+<text x="559" y="263" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">新增 8 份目标文件</text>
+<rect x="685" y="202" width="225" height="41" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="797.5" y="228.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">5774.78 ms</text>
+<text x="797" y="263" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">新增 8 份目标文件</text>
+<path d="M28 288 L932 288" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="320" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第一轮目录干预中的三次 GE 编译。三行分别起新进程，未切换本章指定的设备。</text></svg>

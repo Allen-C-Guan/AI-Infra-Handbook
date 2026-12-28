@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="280" fill="#ffffff"/><title>点 30 的两步累加</title><desc>点 30 的两步累加</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="34" y="27" width="218" height="53" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="143.0" y="60.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">点 40 的 2 × 3</text>
+<path d="M258 53 L328 94" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="34" y="110" width="218" height="53" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="143.0" y="143.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">点 10 的 1 × 2</text>
+<path d="M258 136 L328 94" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="335" y="68" width="173" height="55" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="421.5" y="102.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">远端合计 8</text>
+<path d="M516 95 L779 95" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="639" y="71" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">交回原主人</text>
+<rect x="551" y="150" width="185" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="643.5" y="182.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">本地 2 × 4 = 8</text>
+<path d="M742 177 L850 177 L850 133" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="784" y="65" width="143" height="61" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="855.5" y="103.9" fill="#B04A21" text-anchor="middle" font-size="24" font-weight="600">16</text>
+<path d="M28 226 L932 226" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="258" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">一条传回的反馈属于源点。回到它的主人后还要合入本地使用产生的贡献。</text></svg>

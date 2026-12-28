@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="273" viewBox="0 0 960 273" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="273" fill="#ffffff"/><title>从 2048 跨入新的一段</title><desc>从 2048 跨入新的一段</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M40 127 L916 127" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M95.0 107 L95.0 150" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<text x="95.0" y="184" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">2046</text>
+<path d="M223.33333333333334 107 L223.33333333333334 150" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<text x="223.33333333333334" y="184" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">2047</text>
+<path d="M351.6666666666667 107 L351.6666666666667 150" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<text x="351.6666666666667" y="184" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">2048</text>
+<path d="M608.3333333333334 107 L608.3333333333334 150" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<text x="608.3333333333334" y="184" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">2050</text>
+<path d="M865.0 107 L865.0 150" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<text x="865.0" y="184" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">2052</text>
+<text x="480.0" y="34" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">2049</text>
+<circle cx="480.0" cy="127" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<path d="M480.0 47 L351.6666666666667 103" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M28 219 L932 219" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="251" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">2048 左边的最后一格宽 1，右边的第一格宽 2。</text></svg>

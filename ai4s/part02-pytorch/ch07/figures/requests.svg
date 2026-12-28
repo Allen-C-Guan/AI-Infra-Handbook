@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="345" viewBox="0 0 960 345" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="345" fill="#ffffff"/><title>同一份模型的三类交付</title><desc>同一份模型的三类交付</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="23" y="62" fill="#142F40" text-anchor="start" font-size="20" font-weight="400">能量查询</text>
+<rect x="158" y="28" width="134" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="225.0" y="60.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">位置 R</text>
+<rect x="318" y="28" width="134" height="52" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="385.0" y="60.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">能量 U</text>
+<path d="M296 54 L315 54" fill="none" stroke="#647C86" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="23" y="150" fill="#142F40" text-anchor="start" font-size="20" font-weight="400">力查询</text>
+<rect x="158" y="116" width="134" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="225.0" y="148.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">位置 R</text>
+<rect x="318" y="116" width="134" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="385.0" y="148.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">能量 U</text>
+<path d="M296 142 L315 142" fill="none" stroke="#647C86" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="478" y="116" width="134" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="545.0" y="148.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">位置梯度</text>
+<path d="M456 142 L475 142" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="638" y="116" width="134" height="52" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="705.0" y="148.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">力 F</text>
+<path d="M616 142 L635 142" fill="none" stroke="#647C86" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="23" y="238" fill="#142F40" text-anchor="start" font-size="20" font-weight="400">用力训练</text>
+<rect x="158" y="204" width="134" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="225.0" y="236.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">位置 R</text>
+<rect x="318" y="204" width="134" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="385.0" y="236.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">能量 U</text>
+<path d="M296 230 L315 230" fill="none" stroke="#647C86" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="478" y="204" width="134" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="545.0" y="236.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">位置梯度</text>
+<path d="M456 230 L475 230" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="638" y="204" width="134" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="705.0" y="236.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">力损失</text>
+<path d="M616 230 L635 230" fill="none" stroke="#647C86" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="798" y="204" width="134" height="52" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="865.0" y="236.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">参数梯度</text>
+<path d="M776 230 L795 230" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="30" y="321" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">深色框是每位用户的交付终点。共同的模型计算到 U 已经结束。</text></svg>

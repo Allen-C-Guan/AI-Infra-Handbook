@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="329" viewBox="0 0 960 329" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="329" fill="#ffffff"/><title>原位调用的两种包装</title><desc>原位调用的两种包装</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="290" y="12" width="380" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="480.0" y="42.0" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">原位调用的两种包装</text>
+<path d="M447 61 L240 97" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="240" y="121" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">CPU 直接登记</text>
+<rect x="60" y="142" width="360" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="240.0" y="170.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">以 self 准备输出</text>
+<rect x="60" y="206" width="360" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="240.0" y="234.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">进入 op.impl</text>
+<path d="M240 186 L240 203" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M513 61 L720 97" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="720" y="121" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">组合默认登记</text>
+<rect x="540" y="142" width="360" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="720.0" y="170.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">以 self 准备输出</text>
+<rect x="540" y="206" width="360" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="720.0" y="234.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">再发出 index_add.out</text>
+<path d="M720 186 L720 203" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 275 L932 275" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="307" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">重新请求 out 时，需要继续查它在相应后端的表项。</text></svg>

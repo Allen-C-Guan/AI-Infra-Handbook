@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="395" viewBox="0 0 960 395" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="395" fill="#ffffff"/><title>反向索取一份静态输入</title><desc>反向索取一份静态输入</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="37" y="22" width="93" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="83.5" y="51.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="135" y="22" width="93" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="181.5" y="51.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="233" y="22" width="93" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="279.5" y="51.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="37" y="75" width="93" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="83.5" y="104.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<rect x="135" y="75" width="93" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="181.5" y="104.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">4</text>
+<rect x="233" y="75" width="93" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="279.5" y="104.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<rect x="37" y="128" width="93" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="83.5" y="157.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">6</text>
+<rect x="135" y="128" width="93" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="181.5" y="157.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">7</text>
+<rect x="233" y="128" width="93" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="279.5" y="157.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">8</text>
+<rect x="37" y="181" width="93" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="83.5" y="210.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">9</text>
+<rect x="135" y="181" width="93" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="181.5" y="210.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">10</text>
+<rect x="233" y="181" width="93" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="279.5" y="210.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">11</text>
+<path d="M83 230 L83 266" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M181 230 L181 266" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M279 230 L279 266" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="37" y="273" width="93" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="83.5" y="302.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">18</text>
+<rect x="135" y="273" width="93" height="46" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="181.5" y="302.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">22</text>
+<rect x="233" y="273" width="93" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="279.5" y="302.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">26</text>
+<rect x="394" y="34" width="517" height="59" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="652.5" y="70.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">前向只训练 3 个增益</text>
+<rect x="394" y="131" width="517" height="59" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="652.5" y="167.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">每个增益的导数是列和</text>
+<rect x="394" y="228" width="517" height="59" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="652.5" y="264.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">读完整张静态表才能求列和</text>
+<path d="M28 341 L932 341" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="373" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">左侧数字为四行三列的小例子。实测改为 4096 行、16 列。</text></svg>

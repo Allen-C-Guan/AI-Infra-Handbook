@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="347" viewBox="0 0 960 347" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="347" fill="#ffffff"/><title>同样四个端，分两轮组队</title><desc>同样四个端，分两轮组队</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="224" y="32" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">第一轮　同行</text>
+<rect x="37" y="70" width="142" height="57" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="108.0" y="105.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">0 号</text>
+<rect x="277" y="70" width="142" height="57" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="348.0" y="105.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">1 号</text>
+<rect x="37" y="207" width="142" height="57" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="108.0" y="242.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">2 号</text>
+<rect x="277" y="207" width="142" height="57" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="348.0" y="242.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">3 号</text>
+<path d="M188 90 L267 90" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M267 108 L188 108" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M188 227 L267 227" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M267 245 L188 245" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="699" y="32" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">第二轮　同列</text>
+<rect x="512" y="70" width="142" height="57" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="583.0" y="105.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">0 号</text>
+<rect x="752" y="70" width="142" height="57" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="823.0" y="105.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">1 号</text>
+<rect x="512" y="207" width="142" height="57" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="583.0" y="242.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">2 号</text>
+<rect x="752" y="207" width="142" height="57" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="823.0" y="242.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">3 号</text>
+<path d="M571 134 L571 198" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M595 198 L595 134" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M811 134 L811 198" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M835 198 L835 134" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M477 36 L477 266" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M28 293 L932 293" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="325" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">2 号先在 [2,3] 中排第一，再到 [0,2] 中排第二。</text></svg>

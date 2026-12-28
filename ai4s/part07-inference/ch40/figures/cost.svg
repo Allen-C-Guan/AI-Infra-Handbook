@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="484" viewBox="0 0 960 484" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="484" fill="#ffffff"/><title>工作流与耗时</title><desc>工作流与耗时</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="20" y="58" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">混合</text>
+<rect x="169" y="22" width="570.430833" height="19" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="750.430833" y="38" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">2448.201</text>
+<rect x="169" y="46" width="571.5119530000001" height="19" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="751.5119530000001" y="62" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">2452.841</text>
+<rect x="169" y="70" width="534.2550200000001" height="19" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="714.2550200000001" y="86" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">2292.940</text>
+<text x="20" y="146" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">可补两轮</text>
+<rect x="169" y="110" width="282.667445" height="19" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="462.667445" y="126" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">1213.165</text>
+<rect x="169" y="134" width="207.808972" height="19" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="387.80897200000004" y="150" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">891.884</text>
+<rect x="169" y="158" width="208.90873200000001" height="19" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="388.908732" y="174" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">896.604</text>
+<text x="20" y="234" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">分桶</text>
+<rect x="169" y="198" width="608.2420730000001" height="19" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="788.2420730000001" y="214" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">2610.481</text>
+<rect x="169" y="222" width="608.8248060000001" height="19" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="788.8248060000001" y="238" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">2612.982</text>
+<rect x="169" y="246" width="609.2884760000001" height="19" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="789.2884760000001" y="262" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">2614.972</text>
+<text x="20" y="322" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">等长</text>
+<rect x="169" y="286" width="303.679618" height="19" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="483.679618" y="302" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">1303.346</text>
+<rect x="169" y="310" width="306.15640800000006" height="19" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="486.15640800000006" y="326" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">1313.976</text>
+<rect x="169" y="334" width="306.26358799999997" height="19" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="486.26358799999997" y="350" fill="#142F40" text-anchor="start" font-size="16" font-weight="600">1314.436</text>
+<rect x="125" y="392" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="153" y="407" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">fixed</text>
+<rect x="390" y="392" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="418" y="407" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">fill</text>
+<rect x="655" y="392" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="683" y="407" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">age</text>
+<path d="M28 430 L932 430" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="462" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每组是一个独立输入，单位微秒。组内核对的是同一份有效工作。</text></svg>

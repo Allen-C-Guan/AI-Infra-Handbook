@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="408" viewBox="0 0 960 408" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="408" fill="#ffffff"/><title>实数与频谱分开计价</title><desc>实数与频谱分开计价</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="185" y="16" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="213" y="31" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">频谱相关</text>
+<rect x="481" y="16" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="509" y="31" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">用户布局转换</text>
+<text x="23" y="102" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">xy　铅笔</text>
+<rect x="184" y="84" width="402.1875" height="28" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="596.1875" y="105" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">18.28</text>
+<text x="23" y="170" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">xy　条带</text>
+<rect x="184" y="152" width="301.640625" height="28" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="485.640625" y="152" width="198.0" height="28" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="693.640625" y="173" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">22.71</text>
+<text x="23" y="238" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">x　条带</text>
+<rect x="184" y="220" width="301.640625" height="28" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="495.640625" y="241" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">13.71</text>
+<text x="23" y="306" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">x　铅笔</text>
+<rect x="184" y="288" width="402.1875" height="28" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="586.1875" y="288" width="198.0" height="28" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="794.1875" y="309" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">27.28</text>
+<path d="M28 354 L932 354" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="386" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">64 × 96 × 128，单位 MiB。每根蓝条代表四端合计的一整份实数输入大小。</text></svg>

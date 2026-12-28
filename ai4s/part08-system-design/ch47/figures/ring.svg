@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="376" viewBox="0 0 960 376" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="376" fill="#ffffff"/><title>环首的两个通道</title><desc>环首的两个通道</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="176" y="36" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">位置 15</text>
+<rect x="82" y="52" width="188" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="176.0" y="82.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">−1</text>
+<text x="478" y="36" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">位置 0</text>
+<rect x="384" y="52" width="188" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="478.0" y="82.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0.75</text>
+<text x="780" y="36" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">位置 1</text>
+<rect x="686" y="52" width="188" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="780.0" y="82.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">−0.5</text>
+<path d="M173 105 L253 151" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M432 105 L293 151" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="114" y="157" width="305" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="266.5" y="187.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">−1 − 0.75 − 1/32</text>
+<path d="M264 211 L264 245" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="114" y="250" width="305" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="266.5" y="280.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">ReLU 得 0</text>
+<path d="M597 105 L677 151" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M856 105 L717 151" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="538" y="157" width="305" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="690.5" y="187.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0.75 − (−0.5) + 0</text>
+<path d="M688 211 L688 245" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="538" y="250" width="305" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="690.5" y="280.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">ReLU 得 1.25</text>
+<path d="M28 322 L932 322" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="354" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">A0 的第 0 格。加回旧值后得 0.59375。</text></svg>

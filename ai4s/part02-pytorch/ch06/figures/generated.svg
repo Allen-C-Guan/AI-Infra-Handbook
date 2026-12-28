@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="322" viewBox="0 0 960 322" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="322" fill="#ffffff"/><title>三个 CPU 包装</title><desc>三个 CPU 包装</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="23" y="30" width="162" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="104.0" y="60.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">函数式</text>
+<path d="M190 54 L232 54" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="239" y="30" width="154" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="316.0" y="60.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">新结果</text>
+<path d="M399 54 L493 132" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="23" y="108" width="162" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="104.0" y="138.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">原位</text>
+<path d="M190 132 L232 132" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="239" y="108" width="154" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="316.0" y="138.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">self</text>
+<path d="M399 132 L493 132" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="23" y="186" width="162" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="104.0" y="216.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">指定输出</text>
+<path d="M190 210 L232 210" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="239" y="186" width="154" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="316.0" y="216.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">out</text>
+<path d="M399 210 L493 132" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="502" y="107" width="168" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="586.0" y="138.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">op.meta</text>
+<path d="M677 132 L739 132" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="743" y="107" width="176" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="831.0" y="138.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">op.impl</text>
+<text x="823" y="196" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">CPU 共享实现</text>
+<path d="M28 268 L932 268" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="300" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">实际生成了三个包装。各自给出目的位置，调用同一份底层计算。</text></svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="400" fill="#ffffff"/><title>从位置 0 到位置 2</title><desc>从位置 0 到位置 2</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="235" y="33" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">位置 0</text>
+<text x="421" y="33" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">位置 1</text>
+<text x="607" y="33" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">位置 2</text>
+<text x="793" y="33" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">位置 3</text>
+<text x="25" y="86" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">初始</text>
+<rect x="161" y="54" width="148" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="235.0" y="85.35" fill="#B04A21" text-anchor="middle" font-size="21" font-weight="600">4</text>
+<rect x="347" y="54" width="148" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="421.0" y="85.35" fill="#142F40" text-anchor="middle" font-size="21" font-weight="600">0</text>
+<rect x="533" y="54" width="148" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="607.0" y="85.35" fill="#142F40" text-anchor="middle" font-size="21" font-weight="600">0</text>
+<rect x="719" y="54" width="148" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="793.0" y="85.35" fill="#142F40" text-anchor="middle" font-size="21" font-weight="600">0</text>
+<text x="25" y="196" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">第 1 步</text>
+<path d="M235 107 L235 158" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M255 107 L393 158" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="361" y="127" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">× ¼</text>
+<rect x="161" y="164" width="148" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="235.0" y="195.35" fill="#096764" text-anchor="middle" font-size="21" font-weight="600">3</text>
+<rect x="347" y="164" width="148" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="421.0" y="195.35" fill="#B04A21" text-anchor="middle" font-size="21" font-weight="600">1</text>
+<rect x="533" y="164" width="148" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="607.0" y="195.35" fill="#142F40" text-anchor="middle" font-size="21" font-weight="600">0</text>
+<rect x="719" y="164" width="148" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="793.0" y="195.35" fill="#142F40" text-anchor="middle" font-size="21" font-weight="600">0</text>
+<text x="25" y="306" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">第 2 步</text>
+<path d="M235 217 L235 268" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M255 217 L393 268" fill="none" stroke="#647C86" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M421 217 L421 268" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M441 217 L579 268" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="547" y="237" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">× ¼</text>
+<rect x="161" y="274" width="148" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="235.0" y="305.35" fill="#096764" text-anchor="middle" font-size="21" font-weight="600">2.25</text>
+<rect x="347" y="274" width="148" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="421.0" y="305.35" fill="#096764" text-anchor="middle" font-size="21" font-weight="600">1.5</text>
+<rect x="533" y="274" width="148" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="607.0" y="305.35" fill="#B04A21" text-anchor="middle" font-size="21" font-weight="600">0.25</text>
+<rect x="719" y="274" width="148" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="793.0" y="305.35" fill="#142F40" text-anchor="middle" font-size="21" font-weight="600">0</text>
+<path d="M28 346 L932 346" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="378" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">只画有贡献的连接。每次留下 3/4，交出 1/4。第二步时第一次把非零值送到位置 2。</text></svg>

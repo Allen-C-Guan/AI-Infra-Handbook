@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="319" viewBox="0 0 960 319" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="319" fill="#ffffff"/><title>把验收加深一层</title><desc>把验收加深一层</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="52" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">原生索引加</text>
+<rect x="189.0" y="21" width="229.66666666666666" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="303.8333333333333" y="51.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">损失 503</text>
+<rect x="443.66666666666663" y="21" width="229.66666666666666" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="558.5" y="51.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">一次梯度吻合</text>
+<path d="M422.66666666666663 45.5 L438.66666666666663 45.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="698.3333333333333" y="21" width="229.66666666666666" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="813.1666666666666" y="51.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">方向结果 3、2、3、3、2</text>
+<path d="M677.3333333333333 45.5 L693.3333333333333 45.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="24" y="137" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">提前排列分段</text>
+<rect x="189.0" y="106" width="229.66666666666666" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="303.8333333333333" y="136.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">损失 503</text>
+<rect x="443.66666666666663" y="106" width="229.66666666666666" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="558.5" y="136.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">一次梯度吻合</text>
+<path d="M422.66666666666663 130.5 L438.66666666666663 130.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="698.3333333333333" y="106" width="229.66666666666666" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="813.1666666666666" y="136.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">第二次求导报错</text>
+<path d="M677.3333333333333 130.5 L693.3333333333333 130.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="24" y="222" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">JAX 数组更新</text>
+<rect x="189.0" y="191" width="229.66666666666666" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="303.8333333333333" y="221.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">损失 503</text>
+<rect x="443.66666666666663" y="191" width="229.66666666666666" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="558.5" y="221.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">一次梯度吻合</text>
+<path d="M422.66666666666663 215.5 L438.66666666666663 215.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="698.3333333333333" y="191" width="229.66666666666666" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="813.1666666666666" y="221.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">方向结果 3、2、3、3、2</text>
+<path d="M677.3333333333333 215.5 L693.3333333333333 215.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 265 L932 265" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="297" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">表中为本章 CPU 的教学输入。两列方向结果相同，仅列每行第一项。</text></svg>

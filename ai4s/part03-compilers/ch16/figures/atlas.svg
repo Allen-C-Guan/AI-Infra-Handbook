@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="358" viewBox="0 0 960 358" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="358" fill="#ffffff"/><title>同样的直接 int32 标本</title><desc>同样的直接 int32 标本</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="124.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">路线</text>
+<rect x="23" y="57" width="204" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="125.0" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">Inductor</text>
+<rect x="23" y="116" width="204" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="125.0" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">XLA</text>
+<rect x="23" y="175" width="204" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="125.0" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">TorchAir 与 GE</text>
+<rect x="23" y="234" width="204" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="125.0" y="263.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">CUDA</text>
+<text x="338.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">转换后观察</text>
+<rect x="234" y="57" width="210" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="339.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">两项调度</text>
+<rect x="234" y="116" width="210" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="339.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">有 140 轮循环</text>
+<rect x="234" y="175" width="210" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="339.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">Build 中九项</text>
+<rect x="234" y="234" width="210" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="339.0" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">未采集</text>
+<text x="568.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">执行证据</text>
+<rect x="451" y="57" width="235" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="568.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">一次 C++ 进入</text>
+<rect x="451" y="116" width="235" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="568.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">四个具名事件</text>
+<rect x="451" y="175" width="235" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="568.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">三项设备任务</text>
+<rect x="451" y="234" width="235" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="568.5" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">未采集</text>
+<text x="812.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">存储观察</text>
+<rect x="693" y="57" width="239" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="812.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">CPU 活跃增量</text>
+<rect x="693" y="116" width="239" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="812.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">编译计划估计</text>
+<rect x="693" y="175" width="239" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="812.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">NPU 活跃增量</text>
+<rect x="693" y="234" width="239" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="812.5" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">未采集</text>
+<path d="M28 304 L932 304" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="336" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每行从转换到执行。同行内还要找出谁使用了这一行号。</text></svg>

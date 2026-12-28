@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="355" viewBox="0 0 960 355" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="355" fill="#ffffff"/><title>每行一个布尔量。被选中的丙要保留整行场。</title><desc>每行一个布尔量。被选中的丙要保留整行场。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="18" y="45" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">第 5 帧</text>
+<rect x="140.0" y="17" width="258.3333333333333" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="269.16666666666663" y="44.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">甲</text>
+<rect x="403.3333333333333" y="17" width="258.3333333333333" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="532.5" y="44.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">乙</text>
+<rect x="666.6666666666666" y="17" width="258.3333333333333" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="795.8333333333333" y="44.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">丙</text>
+<text x="18" y="101" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">已有帧号</text>
+<rect x="140.0" y="73" width="258.3333333333333" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="269.16666666666663" y="100.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="403.3333333333333" y="73" width="258.3333333333333" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="532.5" y="100.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="666.6666666666666" y="73" width="258.3333333333333" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="795.8333333333333" y="100.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<text x="18" y="157" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">达到 4</text>
+<rect x="140.0" y="129" width="258.3333333333333" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="269.16666666666663" y="156.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">否</text>
+<rect x="403.3333333333333" y="129" width="258.3333333333333" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="532.5" y="156.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">否</text>
+<rect x="666.6666666666666" y="129" width="258.3333333333333" height="42" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="795.8333333333333" y="156.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">是</text>
+<text x="18" y="213" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">本次选中</text>
+<rect x="140.0" y="185" width="258.3333333333333" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="269.16666666666663" y="212.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">否</text>
+<rect x="403.3333333333333" y="185" width="258.3333333333333" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="532.5" y="212.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">否</text>
+<rect x="666.6666666666666" y="185" width="258.3333333333333" height="42" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="795.8333333333333" y="212.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">是</text>
+<text x="18" y="269" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">新的帧号</text>
+<rect x="140.0" y="241" width="258.3333333333333" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="269.16666666666663" y="268.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="403.3333333333333" y="241" width="258.3333333333333" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="532.5" y="268.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="666.6666666666666" y="241" width="258.3333333333333" height="42" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="795.8333333333333" y="268.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">5</text>
+<path d="M28 301 L932 301" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="332" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每行一个布尔量。被选中的丙要保留整行场。</text></svg>

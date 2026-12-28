@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="349" viewBox="0 0 960 349" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="349" fill="#ffffff"/><title>两个成员，三个外层步，四层处理</title><desc>两个成员，三个外层步，四层处理</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="277" y="41" fill="#142F40" text-anchor="middle" font-size="20" font-weight="500">步 1</text>
+<text x="30" y="107" fill="#142F40" text-anchor="start" font-size="20" font-weight="400">成员 1</text>
+<rect x="170" y="78" width="51" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="195.5" y="106.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">1</text>
+<rect x="225" y="78" width="51" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="250.5" y="106.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">2</text>
+<rect x="280" y="78" width="51" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="305.5" y="106.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">3</text>
+<rect x="335" y="78" width="51" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="360.5" y="106.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">4</text>
+<path d="M390 100 L422 100" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="30" y="201" fill="#142F40" text-anchor="start" font-size="20" font-weight="400">成员 2</text>
+<rect x="170" y="172" width="51" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="195.5" y="200.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">1</text>
+<rect x="225" y="172" width="51" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="250.5" y="200.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">2</text>
+<rect x="280" y="172" width="51" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="305.5" y="200.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">3</text>
+<rect x="335" y="172" width="51" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="360.5" y="200.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">4</text>
+<path d="M390 194 L422 194" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="537" y="41" fill="#142F40" text-anchor="middle" font-size="20" font-weight="500">步 2</text>
+<rect x="430" y="78" width="51" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="455.5" y="106.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">1</text>
+<rect x="485" y="78" width="51" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="510.5" y="106.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">2</text>
+<rect x="540" y="78" width="51" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="565.5" y="106.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">3</text>
+<rect x="595" y="78" width="51" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="620.5" y="106.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">4</text>
+<path d="M650 100 L682 100" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="430" y="172" width="51" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="455.5" y="200.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">1</text>
+<rect x="485" y="172" width="51" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="510.5" y="200.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">2</text>
+<rect x="540" y="172" width="51" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="565.5" y="200.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">3</text>
+<rect x="595" y="172" width="51" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="620.5" y="200.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">4</text>
+<path d="M650 194 L682 194" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="797" y="41" fill="#142F40" text-anchor="middle" font-size="20" font-weight="500">步 3</text>
+<rect x="690" y="78" width="51" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="715.5" y="106.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">1</text>
+<rect x="745" y="78" width="51" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="770.5" y="106.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">2</text>
+<rect x="800" y="78" width="51" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="825.5" y="106.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">3</text>
+<rect x="855" y="78" width="51" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="880.5" y="106.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">4</text>
+<rect x="690" y="172" width="51" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="715.5" y="200.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">1</text>
+<rect x="745" y="172" width="51" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="770.5" y="200.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">2</text>
+<rect x="800" y="172" width="51" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="825.5" y="200.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">3</text>
+<rect x="855" y="172" width="51" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="880.5" y="200.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">4</text>
+<rect x="483" y="66" width="56" height="164" rx="3" fill="none" stroke="#B04A21" stroke-width="1.5"/>
+<text x="510" y="270" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">纵向合批</text>
+<path d="M28 295 L932 295" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="327" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每个数字对应一层。两位成员如果始终能合批，24 份成员工作可以在 12 次层调用中完成。</text></svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="323" viewBox="0 0 960 323" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="323" fill="#ffffff"/><title>八帧更新</title><desc>八帧更新</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="25" y="52" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">重建</text>
+<rect x="145" y="22" width="82" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="186.0" y="51.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">查 1</text>
+<rect x="230" y="22" width="55" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="257.5" y="52.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">加</text>
+<path d="M287 45 L300 45" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="304" y="22" width="82" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="345.0" y="51.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">查 2</text>
+<rect x="389" y="22" width="55" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="416.5" y="52.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">加</text>
+<path d="M446 45 L459 45" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="463" y="22" width="82" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="504.0" y="51.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">查 3</text>
+<rect x="548" y="22" width="55" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="575.5" y="52.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">加</text>
+<path d="M605 45 L618 45" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="622" y="22" width="82" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="663.0" y="51.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">…</text>
+<path d="M764 45 L777 45" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="781" y="22" width="82" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="822.0" y="51.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">查 8</text>
+<rect x="866" y="22" width="55" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="893.5" y="52.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">加</text>
+<text x="25" y="138" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">复用</text>
+<rect x="145" y="108" width="82" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="186.0" y="137.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">查 1</text>
+<rect x="230" y="108" width="55" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="257.5" y="138.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">加</text>
+<path d="M287 131 L300 131" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="304" y="108" width="82" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="345.0" y="137.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">复用</text>
+<rect x="389" y="108" width="55" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="416.5" y="138.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">加</text>
+<path d="M446 131 L459 131" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="463" y="108" width="82" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="504.0" y="137.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">复用</text>
+<rect x="548" y="108" width="55" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="575.5" y="138.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">加</text>
+<path d="M605 131 L618 131" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="622" y="108" width="82" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="663.0" y="137.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">…</text>
+<path d="M764 131 L777 131" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="781" y="108" width="82" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="822.0" y="137.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">复用</text>
+<rect x="866" y="108" width="55" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="893.5" y="138.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">加</text>
+<text x="25" y="224" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">已排</text>
+<rect x="145" y="194" width="82" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="186.0" y="223.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">已有</text>
+<rect x="230" y="194" width="55" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="257.5" y="224.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">加</text>
+<path d="M287 217 L300 217" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="304" y="194" width="82" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="345.0" y="223.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">已有</text>
+<rect x="389" y="194" width="55" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="416.5" y="224.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">加</text>
+<path d="M446 217 L459 217" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="463" y="194" width="82" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="504.0" y="223.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">已有</text>
+<rect x="548" y="194" width="55" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="575.5" y="224.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">加</text>
+<path d="M605 217 L618 217" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="622" y="194" width="82" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="663.0" y="223.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">…</text>
+<path d="M764 217 L777 217" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="781" y="194" width="82" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="822.0" y="223.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">已有</text>
+<rect x="866" y="194" width="55" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="893.5" y="224.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">加</text>
+<path d="M28 269 L932 269" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="301" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">固定关系的例子。已排从行号已经就绪的位置出发，少付了全部查找成本。</text></svg>

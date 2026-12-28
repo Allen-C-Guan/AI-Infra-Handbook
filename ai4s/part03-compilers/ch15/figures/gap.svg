@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="386" viewBox="0 0 960 386" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="386" fill="#ffffff"/><title>哪些准备区间多花了时间</title><desc>哪些准备区间多花了时间</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M66 241.0 L445 241.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="57" y="247.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M66 192.75 L445 192.75" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="57" y="198.75" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">3</text>
+<path d="M66 144.5 L445 144.5" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="57" y="150.5" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">6</text>
+<path d="M66 96.25 L445 96.25" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="57" y="102.25" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">9</text>
+<path d="M66 48.0 L445 48.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="57" y="54.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">12</text>
+<path d="M89.6875 241 L89.6875 247" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="89.6875" y="267" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">1</text>
+<path d="M137.0625 241 L137.0625 247" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="137.0625" y="267" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">2</text>
+<path d="M184.4375 241 L184.4375 247" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="184.4375" y="267" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">3</text>
+<path d="M231.8125 241 L231.8125 247" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="231.8125" y="267" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">4</text>
+<path d="M279.1875 241 L279.1875 247" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="279.1875" y="267" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">5</text>
+<path d="M326.5625 241 L326.5625 247" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="326.5625" y="267" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">6</text>
+<path d="M373.9375 241 L373.9375 247" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="373.9375" y="267" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">7</text>
+<path d="M421.3125 241 L421.3125 247" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="421.3125" y="267" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">8</text>
+<path d="M66 48 L66 241 L445 241" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="74.6875" y="135.5296470875" width="14" height="105.4703529125" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="90.6875" y="239.36882833333334" width="14" height="1.6311716666666598" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="122.0625" y="238.33506741916668" width="14" height="2.664932580833323" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="138.0625" y="239.89357925" width="14" height="1.1064207500000123" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="169.4375" y="238.4333504175" width="14" height="2.5666495824999913" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="185.4375" y="239.81668483333334" width="14" height="1.1833151666666595" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="216.8125" y="238.498475855" width="14" height="2.5015241449999905" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="232.8125" y="239.84598866666667" width="14" height="1.1540113333333295" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="264.1875" y="238.4324732325" width="14" height="2.5675267674999986" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="280.1875" y="239.84735575" width="14" height="1.1526442500000087" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="311.5625" y="238.49714495916666" width="14" height="2.5028550408333388" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="327.5625" y="239.94429" width="14" height="1.0557100000000048" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="358.9375" y="68.91752737083334" width="14" height="172.08247262916666" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="374.9375" y="70.33767524999999" width="14" height="170.66232475" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="373.9375" y="58.91752737083334" fill="#B04A21" text-anchor="middle" font-size="15" font-weight="600">10.61</text>
+<rect x="406.3125" y="145.0233334925" width="14" height="95.9766665075" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="422.3125" y="146.57939808333333" width="14" height="94.42060191666667" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="421.3125" y="135.0233334925" fill="#B04A21" text-anchor="middle" font-size="15" font-weight="600">5.87</text>
+<text x="258" y="25" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">进程组 1</text>
+<path d="M530 241.0 L909 241.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="521" y="247.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M530 192.75 L909 192.75" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="521" y="198.75" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">3</text>
+<path d="M530 144.5 L909 144.5" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="521" y="150.5" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">6</text>
+<path d="M530 96.25 L909 96.25" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="521" y="102.25" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">9</text>
+<path d="M530 48.0 L909 48.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="521" y="54.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">12</text>
+<path d="M553.6875 241 L553.6875 247" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="553.6875" y="267" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">1</text>
+<path d="M601.0625 241 L601.0625 247" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="601.0625" y="267" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">2</text>
+<path d="M648.4375 241 L648.4375 247" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="648.4375" y="267" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">3</text>
+<path d="M695.8125 241 L695.8125 247" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="695.8125" y="267" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">4</text>
+<path d="M743.1875 241 L743.1875 247" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="743.1875" y="267" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">5</text>
+<path d="M790.5625 241 L790.5625 247" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="790.5625" y="267" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">6</text>
+<path d="M837.9375 241 L837.9375 247" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="837.9375" y="267" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">7</text>
+<path d="M885.3125 241 L885.3125 247" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="885.3125" y="267" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">8</text>
+<path d="M530 48 L530 241 L909 241" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="538.6875" y="135.78104856583332" width="14" height="105.21895143416668" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="554.6875" y="239.3092235" width="14" height="1.6907764999999984" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="586.0625" y="238.24166137" width="14" height="2.7583386299999972" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="602.0625" y="239.871722" width="14" height="1.1282779999999946" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="633.4375" y="238.45983017833333" width="14" height="2.540169821666666" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="649.4375" y="239.86454883333334" width="14" height="1.1354511666666554" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="680.8125" y="238.43814678916667" width="14" height="2.561853210833334" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="696.8125" y="239.86459708333334" width="14" height="1.1354029166666635" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="728.1875" y="238.43152930166667" width="14" height="2.5684706983333285" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="744.1875" y="239.86065666666667" width="14" height="1.1393433333333292" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="775.5625" y="238.49905694583333" width="14" height="2.500943054166669" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="791.5625" y="239.87468133333334" width="14" height="1.125318666666658" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<rect x="822.9375" y="238.50006987416666" width="14" height="2.4999301258333446" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="838.9375" y="239.89089333333334" width="14" height="1.109106666666662" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="837.9375" y="228.50006987416666" fill="#B04A21" text-anchor="middle" font-size="15" font-weight="600">0.07</text>
+<rect x="870.3125" y="238.42920075666666" width="14" height="2.57079924333334" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="886.3125" y="239.87738333333334" width="14" height="1.1226166666666586" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="885.3125" y="228.42920075666666" fill="#B04A21" text-anchor="middle" font-size="15" font-weight="600">0.07</text>
+<text x="722" y="25" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">进程组 2</text>
+<rect x="127" y="295" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="155" y="310" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">整次请求</text>
+<rect x="355" y="295" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="383" y="310" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">GE PreRun 时长与标注值</text>
+<path d="M28 332 L932 332" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="364" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">横轴为首次构建的次序，纵轴为秒。两项时长有重叠，不能相加。</text></svg>

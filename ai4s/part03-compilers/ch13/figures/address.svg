@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="303" viewBox="0 0 960 303" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="303" fill="#ffffff"/><title>不能让坏编号先决定地址</title><desc>不能让坏编号先决定地址</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="20" y="96" width="123" height="60" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="81.5" y="133.7" fill="#B04A21" text-anchor="middle" font-size="22" font-weight="600">i = 4</text>
+<path d="M145 126 L169 126 L169 54 L198 54" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="201" y="24" width="173" height="60" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="287.5" y="60.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">原值 4</text>
+<rect x="426" y="24" width="240" height="60" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="546.0" y="60.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">4 &lt; 4 为假</text>
+<rect x="717" y="24" width="209" height="60" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="821.5" y="60.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">拒收</text>
+<path d="M377 54 L424 54" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M669 54 L714 54" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M145 126 L169 126 L169 200 L198 200" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="201" y="170" width="173" height="60" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="287.5" y="206.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">地址 3</text>
+<rect x="426" y="170" width="240" height="60" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="546.0" y="206.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">p[3] 与 p[4]</text>
+<rect x="717" y="170" width="209" height="60" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="821.5" y="206.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">安全读表</text>
+<path d="M377 200 L424 200" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M669 200 L714 200" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="564" y="133" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">即使两条路径都运行，也不会读 p[5]</text>
+<path d="M28 249 L932 249" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="281" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">将原值用作真假判据，将限幅副本用作地址。不要把两条路径接反。</text></svg>

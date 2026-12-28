@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="320" fill="#ffffff"/><title>哪些轮次会再次过界</title><desc>哪些轮次会再次过界</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="26" y="55" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">逐次索取</text>
+<rect x="187" y="23" width="88" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="231.0" y="52.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">取 64</text>
+<rect x="280" y="23" width="88" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="324.0" y="52.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">取 64</text>
+<rect x="373" y="23" width="88" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="417.0" y="52.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">取 64</text>
+<rect x="466" y="23" width="88" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="510.0" y="52.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">取 64</text>
+<rect x="559" y="23" width="88" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="603.0" y="52.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">取 64</text>
+<rect x="652" y="23" width="88" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="696.0" y="52.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">取 64</text>
+<rect x="745" y="23" width="88" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="789.0" y="52.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">取 64</text>
+<rect x="838" y="23" width="88" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="882.0" y="52.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">取 64</text>
+<text x="26" y="132" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">复制整表</text>
+<rect x="187" y="100" width="88" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="231.0" y="129.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">取 2048</text>
+<rect x="280" y="100" width="88" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="324.0" y="129.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">查表</text>
+<rect x="373" y="100" width="88" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="417.0" y="129.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">查表</text>
+<rect x="466" y="100" width="88" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="510.0" y="129.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">查表</text>
+<rect x="559" y="100" width="88" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="603.0" y="129.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">查表</text>
+<rect x="652" y="100" width="88" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="696.0" y="129.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">查表</text>
+<rect x="745" y="100" width="88" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="789.0" y="129.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">查表</text>
+<rect x="838" y="100" width="88" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="882.0" y="129.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">查表</text>
+<text x="26" y="209" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">复制并集</text>
+<rect x="187" y="177" width="88" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="231.0" y="206.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">取 512</text>
+<rect x="280" y="177" width="88" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="324.0" y="206.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">查表</text>
+<rect x="373" y="177" width="88" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="417.0" y="206.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">查表</text>
+<rect x="466" y="177" width="88" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="510.0" y="206.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">查表</text>
+<rect x="559" y="177" width="88" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="603.0" y="206.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">查表</text>
+<rect x="652" y="177" width="88" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="696.0" y="206.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">查表</text>
+<rect x="745" y="177" width="88" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="789.0" y="206.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">查表</text>
+<rect x="838" y="177" width="88" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="882.0" y="206.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">查表</text>
+<path d="M28 266 L932 266" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="298" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">同一版本，八份结果都要留下。并集和逐次合计取回同样多行，轮次不同。</text></svg>

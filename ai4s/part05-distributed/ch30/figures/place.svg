@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="405" viewBox="0 0 960 405" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="405" fill="#ffffff"/><title>换的是物理位置，逻辑坐标不动</title><desc>换的是物理位置，逻辑坐标不动</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="235" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">原绑定</text>
+<rect x="24" y="68" width="167" height="58" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="107.5" y="102.95" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">卡 0　进程 0</text>
+<rect x="276" y="68" width="167" height="58" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="359.5" y="102.95" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">卡 1　进程 1</text>
+<rect x="24" y="210" width="167" height="58" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="107.5" y="244.95" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">卡 2　进程 2</text>
+<rect x="276" y="210" width="167" height="58" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="359.5" y="244.95" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">卡 3　进程 3</text>
+<path d="M199 97 L268 97" fill="none" stroke="#096764" stroke-width="4" stroke-linejoin="round"/>
+<path d="M107 133 L107 203" fill="none" stroke="#315C83" stroke-width="4" stroke-linejoin="round"/>
+<path d="M199 239 L268 239" fill="none" stroke="#096764" stroke-width="4" stroke-linejoin="round"/>
+<path d="M359 133 L359 203" fill="none" stroke="#315C83" stroke-width="4" stroke-linejoin="round"/>
+<text x="709" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">对调 1 和 2</text>
+<rect x="498" y="68" width="167" height="58" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="581.5" y="102.95" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">卡 0　进程 0</text>
+<rect x="750" y="68" width="167" height="58" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="833.5" y="102.95" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">卡 1　进程 2</text>
+<rect x="498" y="210" width="167" height="58" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="581.5" y="244.95" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">卡 2　进程 1</text>
+<rect x="750" y="210" width="167" height="58" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="833.5" y="244.95" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">卡 3　进程 3</text>
+<path d="M673 97 L742 97" fill="none" stroke="#315C83" stroke-width="4" stroke-linejoin="round"/>
+<path d="M581 133 L581 203" fill="none" stroke="#096764" stroke-width="4" stroke-linejoin="round"/>
+<path d="M673 239 L742 239" fill="none" stroke="#315C83" stroke-width="4" stroke-linejoin="round"/>
+<path d="M833 133 L833 203" fill="none" stroke="#096764" stroke-width="4" stroke-linejoin="round"/>
+<rect x="158" y="306" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="186" y="321" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">第一轮同行交换</text>
+<rect x="514" y="306" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="542" y="321" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">第二轮同列交换</text>
+<path d="M28 351 L932 351" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="383" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">假设水平方向有更快的连接。改绑定时，哪组数据会得到这条连接？</text></svg>

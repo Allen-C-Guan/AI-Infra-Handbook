@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="340" fill="#ffffff"/><title>两种深度下各保留三条路线</title><desc>两种深度下各保留三条路线</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="340" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">逐步借</text>
+<text x="745" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">一次借两行</text>
+<text x="22" y="87" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">点对点复制</text>
+<rect x="177" y="66" width="277.6605" height="24" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="463.6605" y="85" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">427.17</text>
+<rect x="576" y="66" width="209.651" height="24" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="794.6510000000001" y="85" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">322.54</text>
+<text x="22" y="161" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">点对点视图</text>
+<rect x="177" y="140" width="253.00600000000003" height="24" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="439.00600000000003" y="159" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">389.24</text>
+<rect x="576" y="140" width="196.13750000000002" height="24" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="781.1375" y="159" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">301.75</text>
+<text x="22" y="235" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">全交换复制</text>
+<rect x="177" y="214" width="224.4515" height="24" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="410.4515" y="233" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">345.31</text>
+<rect x="576" y="214" width="172.60750000000002" height="24" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="757.6075000000001" y="233" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">265.55</text>
+<path d="M549 48 L549 262" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M28 286 L932 286" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="318" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">首套每端 32 × 131072，横条共用微秒尺度。先横读，再找每列最早完成的路径。</text></svg>

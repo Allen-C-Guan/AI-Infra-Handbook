@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="492" viewBox="0 0 960 492" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="492" fill="#ffffff"/><title>每个进程独立为同一个频率算贡献</title><desc>每个进程独立为同一个频率算贡献</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="30" y="33" width="205" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="132.5" y="63.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0 号原位置</text>
+<path d="M132 87 L132 127" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="30" y="133" width="205" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="132.5" y="163.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">贡献 0</text>
+<path d="M132 187 L484 243" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="261" y="33" width="205" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="363.5" y="63.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1 号原位置</text>
+<path d="M363 87 L363 127" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="261" y="133" width="205" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="363.5" y="163.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">贡献 1</text>
+<path d="M363 187 L484 243" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="492" y="33" width="205" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="594.5" y="63.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2 号原位置</text>
+<path d="M594 87 L594 127" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="492" y="133" width="205" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="594.5" y="163.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">贡献 2</text>
+<path d="M594 187 L484 243" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="723" y="33" width="205" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="825.5" y="63.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">3 号原位置</text>
+<path d="M825 87 L825 127" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="723" y="133" width="205" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="825.5" y="163.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">贡献 3</text>
+<path d="M825 187 L484 243" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="246" y="249" width="475" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="483.5" y="279.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">四端求和，同一批完整频率</text>
+<path d="M482 303 L132 356" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="30" y="361" width="205" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="132.5" y="391.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">只算回 0 号</text>
+<path d="M482 303 L363 356" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="261" y="361" width="205" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="363.5" y="391.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">只算回 1 号</text>
+<path d="M482 303 L594 356" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="492" y="361" width="205" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="594.5" y="391.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">只算回 2 号</text>
+<path d="M482 303 L825 356" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="723" y="361" width="205" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="825.5" y="391.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">只算回 3 号</text>
+<path d="M28 438 L932 438" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="470" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">求和后每端都有完整的已选系数。回程靠本端坐标生成答案，不能用错分片起点。</text></svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="307" viewBox="0 0 960 307" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="307" fill="#ffffff"/><title>四节点的连接</title><desc>四节点的连接</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="242" y="31" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">每个节点发一份</text>
+<path d="M186.0 82.0 L297.0 82.0" fill="none" stroke="#647C86" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M322.0 106.0 L322.0 182.0" fill="none" stroke="#647C86" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M298.0 207.0 L187.0 207.0" fill="none" stroke="#647C86" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M162.0 183.0 L162.0 107.0" fill="none" stroke="#B04A21" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<circle cx="162" cy="82" r="22" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="162" y="89" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<circle cx="322" cy="82" r="22" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="322" y="89" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<circle cx="322" cy="207" r="22" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="322" y="214" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<circle cx="162" cy="207" r="22" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="162" y="214" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<text x="715" y="31" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">每个节点发三份</text>
+<path d="M659.0 89.0 L770.0 89.0" fill="none" stroke="#647C86" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M649.6030766755833 102.2916276234075 L770.9898823630797 197.12506956676407" fill="none" stroke="#647C86" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M628.0 106.0 L628.0 182.0" fill="none" stroke="#647C86" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M788.0 106.0 L788.0 182.0" fill="none" stroke="#647C86" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M771.7779067368043 91.25928639126361 L650.391101049308 186.09272833462018" fill="none" stroke="#647C86" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M771.0 75.0 L660.0 75.0" fill="none" stroke="#B04A21" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M771.0 200.0 L660.0 200.0" fill="none" stroke="#647C86" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M780.3969233244167 186.70837237659248 L659.0101176369203 91.87493043323593" fill="none" stroke="#B04A21" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M802.0 183.0 L802.0 107.0" fill="none" stroke="#647C86" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M642.0 183.0 L642.0 107.0" fill="none" stroke="#B04A21" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M658.2220932631957 197.74071360873637 L779.608898950692 102.90727166537982" fill="none" stroke="#647C86" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M659.0 214.0 L770.0 214.0" fill="none" stroke="#647C86" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<circle cx="635" cy="82" r="22" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="635" y="89" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<circle cx="795" cy="82" r="22" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="795" y="89" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<circle cx="795" cy="207" r="22" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="795" y="214" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<circle cx="635" cy="207" r="22" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="635" y="214" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<path d="M28 253 L932 253" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="285" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">橙色箭头都到节点 0。右图同一对点之间的来回方向分别算一条边。</text></svg>

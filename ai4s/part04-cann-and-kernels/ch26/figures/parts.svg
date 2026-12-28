@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="330" fill="#ffffff"/><title>先比较第一段任务</title><desc>先比较第一段任务</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="20" y="13" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="48" y="28" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">第一阶段</text>
+<rect x="223" y="13" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="251" y="28" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">第二阶段</text>
+<text x="29" y="90" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">保持整行</text>
+<rect x="196" y="59" width="471.23856" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="431.61928" y="89.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">100.69 μs</text>
+<text x="29" y="162" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">岗位轮换</text>
+<rect x="196" y="131" width="320.84207999999995" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="356.42103999999995" y="161.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">68.56 μs</text>
+<text x="29" y="234" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">最长行切四段</text>
+<rect x="196" y="203" width="536.1595199999999" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="464.07975999999996" y="233.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">114.56 μs</text>
+<rect x="739.1595199999999" y="203" width="73.71233999999998" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="776.01569" y="232.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">15.75</text>
+<path d="M28 276 L932 276" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="308" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第一份独立 msprof 采集。即使把最后的合并遮住，split 的第一阶段仍然较慢。</text></svg>

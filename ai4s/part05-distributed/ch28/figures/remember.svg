@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="326" viewBox="0 0 960 326" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="326" fill="#ffffff"/><title>同一个值的读者和反馈</title><desc>同一个值的读者和反馈</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="22" y="60" width="169" height="62" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="106.5" y="97.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">点 2　值 4</text>
+<rect x="331" y="60" width="161" height="62" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="411.5" y="97.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">一份副本</text>
+<path d="M199 91 L323 91" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="259" y="72" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">发送</text>
+<path d="M501 91 L594 43" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="603" y="17" width="112" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="659.0" y="49.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">点 3</text>
+<path d="M722 43 L787 43" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="796" y="17" width="130" height="51" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="861.0" y="49.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">反馈 7</text>
+<path d="M501 91 L594 139" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="603" y="113" width="112" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="659.0" y="145.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">点 4</text>
+<path d="M722 139 L787 139" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="796" y="113" width="130" height="51" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="861.0" y="145.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">反馈 11</text>
+<path d="M929 42 L944 42 L944 226 L859 226" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round"/>
+<path d="M859 170 L859 226 L108 226 L108 126" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="334" y="201" width="234" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="451.0" y="231.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">远端合计 18</text>
+<path d="M28 272 L932 272" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="304" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">这条线只画远端。回到原主人以后，仍要加上本地的 5.5。</text></svg>

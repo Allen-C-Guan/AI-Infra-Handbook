@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="335" viewBox="0 0 960 335" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="335" fill="#ffffff"/><title>直接路径减 two</title><desc>直接路径减 two</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="26" y="52" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">普通环</text>
+<rect x="347.536746" y="25" width="69.463254" height="36" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="340.536746" y="50" fill="#142F40" text-anchor="end" font-size="18" font-weight="600">−260.162</text>
+<text x="26" y="113" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">多六层</text>
+<rect x="417" y="86" width="381.2402220000001" height="36" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="807.2402220000001" y="111" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">+1427.866</text>
+<text x="26" y="174" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">仅加一</text>
+<rect x="296.918886" y="147" width="120.08111400000003" height="36" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="289.918886" y="172" fill="#142F40" text-anchor="end" font-size="18" font-weight="600">−449.742</text>
+<text x="26" y="235" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">三项轮换</text>
+<rect x="213.20050199999997" y="208" width="203.79949800000003" height="36" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="206.20050199999997" y="233" fill="#142F40" text-anchor="end" font-size="18" font-weight="600">−763.294</text>
+<path d="M417 13 L417 267" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round"/>
+<path d="M28 281 L932 281" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="313" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">配对中位差，单位微秒。向右表示逐步借还的 two 更早交付。</text></svg>

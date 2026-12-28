@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="209" viewBox="0 0 960 209" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="209" fill="#ffffff"/><title>一次分段观察</title><desc>一次分段观察</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="30" y="40" width="447.66133" height="60" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="253.830665" y="76.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">组装 159.951</text>
+<text x="477.66133" y="129" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">同步</text>
+<rect x="482.66133" y="40" width="218.99450000000002" height="60" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="592.15858" y="76.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">计算 79.150</text>
+<text x="701.65583" y="129" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">同步</text>
+<rect x="706.65583" y="40" width="199.7505" height="60" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="806.53108" y="76.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">写回 72.350</text>
+<text x="906.40633" y="129" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">同步</text>
+<path d="M28 155 L932 155" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="187" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">各段单位微秒。停下来分段观察会改变执行条件。</text></svg>

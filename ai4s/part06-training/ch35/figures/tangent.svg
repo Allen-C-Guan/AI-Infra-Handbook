@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="358" viewBox="0 0 960 358" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="358" fill="#ffffff"/><title>一条边的切向量</title><desc>一条边的切向量</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="27" y="30" width="202" height="65" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="128.0" y="69.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">x[i] − x[j]</text>
+<path d="M236 63 L304 63" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="312" y="30" width="316" height="65" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="470.0" y="69.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">能量对差值的导数 g</text>
+<path d="M637 63 L724 24" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="730" y="2" width="193" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="826.5" y="31.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">加到位置 i</text>
+<path d="M637 63 L724 102" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="730" y="80" width="193" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="826.5" y="109.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">减到位置 j</text>
+<rect x="27" y="183" width="202" height="65" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="128.0" y="222.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">u[i] − u[j]</text>
+<path d="M236 216 L304 216" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="312" y="183" width="316" height="65" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="470.0" y="222.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">导数的方向变化 dg</text>
+<path d="M637 216 L724 177" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="730" y="155" width="193" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="826.5" y="184.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">加到位置 i</text>
+<path d="M637 216 L724 255" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="730" y="233" width="193" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="826.5" y="262.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">减到位置 j</text>
+<path d="M28 304 L932 304" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="336" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">同一端点收到多条边时要累加。两种计算的索引和符号必须相同。</text></svg>

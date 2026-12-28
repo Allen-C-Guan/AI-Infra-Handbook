@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="317" viewBox="0 0 960 317" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="317" fill="#ffffff"/><title>先求并集再找相交</title><desc>先求并集再找相交</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="175.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M175.0 40 L175.0 254" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="357.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">20</text>
+<path d="M357.0 40 L357.0 254" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="539.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">40</text>
+<path d="M539.0 40 L539.0 254" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="721.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">60</text>
+<path d="M721.0 40 L721.0 254" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="903.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">80</text>
+<path d="M903.0 40 L903.0 254" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="30" y="29" fill="#445E6B" text-anchor="start" font-size="16" font-weight="600">μs</text>
+<text x="26" y="73" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">通信父区间</text>
+<rect x="266.0" y="50" width="273.0" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="402.5" y="73" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">30</text>
+<rect x="630.0" y="50" width="273.0" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="766.5" y="73" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">30</text>
+<text x="26" y="125" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">内部任务</text>
+<rect x="402.5" y="102" width="36.39999999999998" height="34" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="26" y="177" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">独立工作</text>
+<rect x="357.0" y="154" width="91.0" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="402.5" y="177" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">10</text>
+<rect x="493.5" y="154" width="273.0" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="630.0" y="177" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">30</text>
+<text x="26" y="229" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">交集</text>
+<rect x="357.0" y="206" width="91.0" height="34" rx="3" fill="#142F40" stroke="none" stroke-width="1.5"/>
+<text x="402.5" y="229" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">10</text>
+<rect x="493.5" y="206" width="45.5" height="34" rx="3" fill="#142F40" stroke="none" stroke-width="1.5"/>
+<text x="516.25" y="229" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">5</text>
+<rect x="630.0" y="206" width="136.5" height="34" rx="3" fill="#142F40" stroke="none" stroke-width="1.5"/>
+<text x="698.25" y="229" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">15</text>
+<path d="M28 263 L932 263" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="295" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">内部任务已经包含在上排区间。合计重叠 30，占通信的一半，独立工作的四分之三。</text></svg>

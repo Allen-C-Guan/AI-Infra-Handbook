@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="429" viewBox="0 0 960 429" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="429" fill="#ffffff"/><title>第十步回到原版 A。最后一行也跟着重新给出正确值。</title><desc>第十步回到原版 A。最后一行也跟着重新给出正确值。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="56" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">网格</text>
+<rect x="132.0" y="24" width="61.16666666666667" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="162.58333333333334" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">A</text>
+<rect x="198.16666666666669" y="24" width="61.16666666666667" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="228.75000000000003" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">A</text>
+<rect x="264.33333333333337" y="24" width="61.16666666666667" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="294.9166666666667" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">A</text>
+<rect x="330.5" y="24" width="61.16666666666667" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="361.0833333333333" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">A</text>
+<rect x="396.6666666666667" y="24" width="61.16666666666667" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="427.25" y="54.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">B</text>
+<rect x="462.83333333333337" y="24" width="61.16666666666667" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="493.4166666666667" y="54.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">B</text>
+<rect x="529.0" y="24" width="61.16666666666667" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="559.5833333333334" y="54.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">B</text>
+<rect x="595.1666666666667" y="24" width="61.16666666666667" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="625.7500000000001" y="54.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">B</text>
+<rect x="661.3333333333334" y="24" width="61.16666666666667" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="691.9166666666667" y="54.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">B</text>
+<rect x="727.5" y="24" width="61.16666666666667" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="758.0833333333334" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">A</text>
+<rect x="793.6666666666667" y="24" width="61.16666666666667" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="824.2500000000001" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">A</text>
+<rect x="859.8333333333334" y="24" width="61.16666666666667" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="890.4166666666667" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">A</text>
+<text x="28" y="122" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">逐次</text>
+<rect x="132.0" y="90" width="61.16666666666667" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="162.58333333333334" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="198.16666666666669" y="90" width="61.16666666666667" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="228.75000000000003" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="264.33333333333337" y="90" width="61.16666666666667" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="294.9166666666667" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="330.5" y="90" width="61.16666666666667" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="361.0833333333333" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="396.6666666666667" y="90" width="61.16666666666667" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="427.25" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="462.83333333333337" y="90" width="61.16666666666667" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="493.4166666666667" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="529.0" y="90" width="61.16666666666667" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="559.5833333333334" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="595.1666666666667" y="90" width="61.16666666666667" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="625.7500000000001" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="661.3333333333334" y="90" width="61.16666666666667" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="691.9166666666667" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="727.5" y="90" width="61.16666666666667" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="758.0833333333334" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="793.6666666666667" y="90" width="61.16666666666667" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="824.2500000000001" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="859.8333333333334" y="90" width="61.16666666666667" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="890.4166666666667" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<text x="28" y="188" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">一项</text>
+<rect x="132.0" y="156" width="61.16666666666667" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="162.58333333333334" y="186.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="198.16666666666669" y="156" width="61.16666666666667" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="228.75000000000003" y="186.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<rect x="264.33333333333337" y="156" width="61.16666666666667" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="294.9166666666667" y="186.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<rect x="330.5" y="156" width="61.16666666666667" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="361.0833333333333" y="186.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<rect x="396.6666666666667" y="156" width="61.16666666666667" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="427.25" y="186.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="462.83333333333337" y="156" width="61.16666666666667" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="493.4166666666667" y="186.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<rect x="529.0" y="156" width="61.16666666666667" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="559.5833333333334" y="186.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<rect x="595.1666666666667" y="156" width="61.16666666666667" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="625.7500000000001" y="186.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<rect x="661.3333333333334" y="156" width="61.16666666666667" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="691.9166666666667" y="186.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<rect x="727.5" y="156" width="61.16666666666667" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="758.0833333333334" y="186.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="793.6666666666667" y="156" width="61.16666666666667" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="824.2500000000001" y="186.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<rect x="859.8333333333334" y="156" width="61.16666666666667" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="890.4166666666667" y="186.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<text x="28" y="254" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">两项</text>
+<rect x="132.0" y="222" width="61.16666666666667" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="162.58333333333334" y="252.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="198.16666666666669" y="222" width="61.16666666666667" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="228.75000000000003" y="252.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<rect x="264.33333333333337" y="222" width="61.16666666666667" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="294.9166666666667" y="252.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<rect x="330.5" y="222" width="61.16666666666667" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="361.0833333333333" y="252.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<rect x="396.6666666666667" y="222" width="61.16666666666667" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="427.25" y="252.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="462.83333333333337" y="222" width="61.16666666666667" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="493.4166666666667" y="252.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<rect x="529.0" y="222" width="61.16666666666667" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="559.5833333333334" y="252.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<rect x="595.1666666666667" y="222" width="61.16666666666667" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="625.7500000000001" y="252.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<rect x="661.3333333333334" y="222" width="61.16666666666667" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="691.9166666666667" y="252.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<rect x="727.5" y="222" width="61.16666666666667" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="758.0833333333334" y="252.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<rect x="793.6666666666667" y="222" width="61.16666666666667" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="824.2500000000001" y="252.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<rect x="859.8333333333334" y="222" width="61.16666666666667" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="890.4166666666667" y="252.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<text x="28" y="320" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">只看形状</text>
+<rect x="132.0" y="288" width="61.16666666666667" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="162.58333333333334" y="318.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">建</text>
+<rect x="198.16666666666669" y="288" width="61.16666666666667" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="228.75000000000003" y="318.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<rect x="264.33333333333337" y="288" width="61.16666666666667" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="294.9166666666667" y="318.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<rect x="330.5" y="288" width="61.16666666666667" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="361.0833333333333" y="318.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<rect x="396.6666666666667" y="288" width="61.16666666666667" height="48" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="427.25" y="318.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">错</text>
+<rect x="462.83333333333337" y="288" width="61.16666666666667" height="48" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="493.4166666666667" y="318.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">错</text>
+<rect x="529.0" y="288" width="61.16666666666667" height="48" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="559.5833333333334" y="318.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">错</text>
+<rect x="595.1666666666667" y="288" width="61.16666666666667" height="48" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="625.7500000000001" y="318.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">错</text>
+<rect x="661.3333333333334" y="288" width="61.16666666666667" height="48" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="691.9166666666667" y="318.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">错</text>
+<rect x="727.5" y="288" width="61.16666666666667" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="758.0833333333334" y="318.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<rect x="793.6666666666667" y="288" width="61.16666666666667" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="824.2500000000001" y="318.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<rect x="859.8333333333334" y="288" width="61.16666666666667" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="890.4166666666667" y="318.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">取</text>
+<path d="M28 375 L932 375" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="407" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第十步回到原版 A。最后一行也跟着重新给出正确值。</text></svg>

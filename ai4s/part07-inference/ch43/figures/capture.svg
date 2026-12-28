@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="257" viewBox="0 0 960 257" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="257" fill="#ffffff"/><title>捕获的界线</title><desc>捕获的界线</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="267" y="23" width="420" height="155" rx="14" fill="#D6ECE6" stroke="#096764" stroke-width="1.5"/>
+<text x="477" y="61" fill="#096764" text-anchor="middle" font-size="21" font-weight="600">设备图内的稳定数值片段</text>
+<rect x="24" y="88" width="182" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="115.0" y="118.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">选行与刷新</text>
+<rect x="290" y="88" width="178" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="379.0" y="118.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">更新 v 和 x</text>
+<rect x="506" y="88" width="158" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="585.0" y="118.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">打包输出</text>
+<rect x="750" y="88" width="185" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="842.5" y="118.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">判定与确认</text>
+<path d="M212 112 L282 112" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M472 112 L500 112" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M670 112 L744 112" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M28 203 L932 203" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="235" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">圈外工作每次仍然要做。图只重复已捕获的设备操作。</text></svg>

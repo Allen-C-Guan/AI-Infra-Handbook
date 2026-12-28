@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="345" viewBox="0 0 960 345" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="345" fill="#ffffff"/><title>退回起点再试</title><desc>退回起点再试</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="91" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">尝试 1</text>
+<path d="M190 85 L870.0 85" fill="none" stroke="#B04A21" stroke-width="4" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="530.0" y="66" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">误差 0.4375，拒绝</text>
+<path d="M870.0 93 L870.0 114 L190 114 L190 155" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="6 5"/>
+<text x="24" y="175" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">重试</text>
+<path d="M190 169 L530.0 169" fill="none" stroke="#096764" stroke-width="4" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="360.0" y="150" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">误差 0.109375，接受</text>
+<text x="24" y="259" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">下一帧</text>
+<path d="M530 253 L870.0 253" fill="none" stroke="#315C83" stroke-width="4" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="700.0" y="234" fill="#315C83" text-anchor="middle" font-size="19" font-weight="500">再走 0.5</text>
+<text x="190" y="25" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">0</text>
+<text x="530" y="25" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">0.5</text>
+<text x="870" y="25" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">1.0</text>
+<path d="M28 291 L932 291" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="323" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">虚线表示撤销本次提议。重试读取的数值起点仍为 1。</text></svg>

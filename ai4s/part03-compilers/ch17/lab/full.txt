@@ -1,0 +1,10 @@
+-r requirements.txt
+torchvision==0.25.0
+nvidia-physicsnemo==2.2.2
+tensordict==0.14.1
+zarr==3.1.2
+torch-geometric==2.7.0
+h5py==3.16.0
+timm==1.0.32
+warp-lang==1.20.1
+pandas==2.3.3

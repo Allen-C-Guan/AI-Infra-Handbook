@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="315" viewBox="0 0 960 315" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="315" fill="#ffffff"/><title>完整 y 线进本地库</title><desc>完整 y 线进本地库</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="23" y="55" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">原表</text>
+<rect x="116.0" y="22" width="253.33333333333334" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="242.66666666666669" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">场　x　y　kz　2</text>
+<rect x="395.33333333333337" y="22" width="253.33333333333334" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="522.0" y="54.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">把 y 挪到倒数第二</text>
+<path d="M373.33333333333337 48.0 L390.33333333333337 48.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="674.6666666666667" y="22" width="253.33333333333334" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="801.3333333333334" y="54.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">场　x　kz　y　2</text>
+<path d="M652.6666666666667 48.0 L669.6666666666667 48.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="23" y="135" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">进库</text>
+<rect x="116.0" y="102" width="253.33333333333334" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="242.66666666666669" y="134.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">解释成复数</text>
+<rect x="395.33333333333337" y="102" width="253.33333333333334" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="522.0" y="134.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">沿最后一维变换</text>
+<path d="M373.33333333333337 128.0 L390.33333333333337 128.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="674.6666666666667" y="102" width="253.33333333333334" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="801.3333333333334" y="134.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">场　x　kz　ky</text>
+<path d="M652.6666666666667 128.0 L669.6666666666667 128.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="23" y="215" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">出库</text>
+<rect x="116.0" y="182" width="253.33333333333334" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="242.66666666666669" y="214.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">再展成两项</text>
+<rect x="395.33333333333337" y="182" width="253.33333333333334" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="522.0" y="214.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">恢复轴序</text>
+<path d="M373.33333333333337 208.0 L390.33333333333337 208.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="674.6666666666667" y="182" width="253.33333333333334" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="801.3333333333334" y="214.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">场　x　ky　kz　2</text>
+<path d="M652.6666666666667 208.0 L669.6666666666667 208.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 261 L932 261" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="293" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">最后的 2 指实部与虚部。完整性由前一步交换保证，移动轴只是准备本地读取。</text></svg>

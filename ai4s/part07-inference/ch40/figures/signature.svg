@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="231" viewBox="0 0 960 231" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="231" fill="#ffffff"/><title>本执行体将上方条件绑定一次，下方各项随行移动。</title><desc>本执行体将上方条件绑定一次，下方各项随行移动。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="56" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">批级</text>
+<rect x="150.0" y="24" width="189.0" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="244.5" y="54.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">模型与版本</text>
+<rect x="344.0" y="24" width="189.0" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="438.5" y="54.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">设备与精度</text>
+<rect x="538.0" y="24" width="189.0" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="632.5" y="54.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">布局与导数</text>
+<rect x="732.0" y="24" width="189.0" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="826.5" y="54.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">接口与次数</text>
+<text x="28" y="122" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">按行</text>
+<rect x="150.0" y="90" width="189.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="244.5" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">身份与帧</text>
+<rect x="344.0" y="90" width="189.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="438.5" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">有效宽度</text>
+<rect x="538.0" y="90" width="189.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="632.5" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">驱动</text>
+<rect x="732.0" y="90" width="189.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="826.5" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">缩放系数</text>
+<path d="M28 177 L932 177" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="209" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">本执行体将上方条件绑定一次，下方各项随行移动。</text></svg>

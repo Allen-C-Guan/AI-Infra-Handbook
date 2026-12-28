@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="361" viewBox="0 0 960 361" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="361" fill="#ffffff"/><title>同形状的两份时间表</title><desc>同形状的两份时间表</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="227" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">完整预报</text>
+<rect x="51" y="52" width="350" height="41" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="226.0" y="79.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">(3, 1, 0, 0)</text>
+<rect x="51" y="102" width="350" height="41" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="226.0" y="129.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">(2.25, 1.5, 0.25, 0)</text>
+<rect x="51" y="152" width="350" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="226.0" y="179.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">…</text>
+<rect x="51" y="202" width="350" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="226.0" y="229.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">第 16 行</text>
+<path d="M419 59 L419 242" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="226" y="283" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">交付给使用者</text>
+<text x="703" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">只读末帧位置 2 的训练</text>
+<rect x="527" y="52" width="350" height="41" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="702.0" y="79.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">(−4, 4, 0, 0)</text>
+<rect x="527" y="102" width="350" height="41" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="702.0" y="129.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">(−3, 2, 1, 0)</text>
+<rect x="527" y="152" width="350" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="702.0" y="179.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">…</text>
+<rect x="527" y="202" width="350" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="702.0" y="229.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">第 16 行</text>
+<path d="M895 242 L895 59" fill="none" stroke="#315C83" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="702" y="283" fill="#315C83" text-anchor="middle" font-size="19" font-weight="500">交给逆序求导</text>
+<path d="M28 307 L932 307" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="339" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两边表的形状均为 16 × 4。预测帧和用于参数梯度的差值不同，每张表的逻辑大小都是 512 B。</text></svg>

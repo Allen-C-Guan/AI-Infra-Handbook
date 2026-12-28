@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="307" viewBox="0 0 960 307" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="307" fill="#ffffff"/><title>同样多的项分给谁</title><desc>同样多的项分给谁</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="239" y="27" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">列片 · 左右首尾相接</text>
+<rect x="33" y="67" width="72" height="56" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="69.0" y="101.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">0 号</text>
+<rect x="145" y="67" width="72" height="56" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="181.0" y="101.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1 号</text>
+<path d="M109 82 L142 82" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M142 108 L109 108" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="257" y="67" width="72" height="56" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="293.0" y="101.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">2 号</text>
+<path d="M221 82 L254 82" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M254 108 L221 108" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="369" y="67" width="72" height="56" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="405.0" y="101.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">3 号</text>
+<path d="M333 82 L366 82" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M366 108 L333 108" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M60 127 L60 162 L397 162 L397 127" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M413 127 L413 178 L46 178 L46 127" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="33" y="197" width="72" height="38" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="69.0" y="223.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">54</text>
+<rect x="145" y="197" width="72" height="38" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="181.0" y="223.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">54</text>
+<rect x="257" y="197" width="72" height="38" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="293.0" y="223.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">54</text>
+<rect x="369" y="197" width="72" height="38" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="405.0" y="223.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">54</text>
+<text x="696" y="27" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">行片 · 上下边界自读</text>
+<rect x="490" y="67" width="72" height="56" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="526.0" y="101.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">0 号</text>
+<rect x="602" y="67" width="72" height="56" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="638.0" y="101.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1 号</text>
+<path d="M566 82 L599 82" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M599 108 L566 108" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="714" y="67" width="72" height="56" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="750.0" y="101.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">2 号</text>
+<path d="M678 82 L711 82" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M711 108 L678 108" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="826" y="67" width="72" height="56" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="862.0" y="101.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">3 号</text>
+<path d="M790 82 L823 82" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M823 108 L790 108" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="694" y="172" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">两端各少一位远端邻居</text>
+<rect x="490" y="197" width="72" height="38" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="526.0" y="223.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">36</text>
+<rect x="602" y="197" width="72" height="38" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="638.0" y="223.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">72</text>
+<rect x="714" y="197" width="72" height="38" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="750.0" y="223.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">72</text>
+<rect x="826" y="197" width="72" height="38" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="862.0" y="223.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">36</text>
+<path d="M28 255 L932 255" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="285" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每端发给别人的项数。两组都合为 216，最大发方从 54 项变为 72 项。</text></svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="398" viewBox="0 0 960 398" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="398" fill="#ffffff"/><title>等频请求的直线估算</title><desc>等频请求的直线估算</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M85 273.0 L869 273.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="76" y="279.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M85 234.83333333333334 L869 234.83333333333334" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="76" y="240.83333333333334" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">5</text>
+<path d="M85 196.66666666666669 L869 196.66666666666669" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="76" y="202.66666666666669" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">10</text>
+<path d="M85 158.5 L869 158.5" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="76" y="164.5" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">15</text>
+<path d="M85 120.33333333333334 L869 120.33333333333334" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="76" y="126.33333333333334" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">20</text>
+<path d="M85 82.16666666666666 L869 82.16666666666666" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="76" y="88.16666666666666" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">25</text>
+<path d="M85 44.0 L869 44.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="76" y="50.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">30</text>
+<path d="M85.0 273 L85.0 279" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="85.0" y="299" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M215.66666666666666 273 L215.66666666666666 279" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="215.66666666666666" y="299" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">30</text>
+<path d="M346.3333333333333 273 L346.3333333333333 279" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="346.3333333333333" y="299" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">60</text>
+<path d="M477.0 273 L477.0 279" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="477.0" y="299" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">90</text>
+<path d="M607.6666666666666 273 L607.6666666666666 279" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="607.6666666666666" y="299" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">120</text>
+<path d="M738.3333333333334 273 L738.3333333333334 279" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="738.3333333333334" y="299" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">150</text>
+<path d="M869.0 273 L869.0 279" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="869.0" y="299" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">180</text>
+<path d="M85 44 L85 273 L869 273" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M85.0 201.71919992266663 L869.0 79.81791992266668" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<path d="M85.0 228.85317397633332 L869.0 67.13926254776192" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round"/>
+<path d="M619.3288020597438 118.63837733089443 L619.3288020597438 273.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<circle cx="619.3288020597438" cy="118.63837733089443" r="6" fill="#142F40" stroke="none" stroke-width="2"/>
+<text x="562.3288020597438" y="100.63837733089443" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">约 12.27 万</text>
+<text x="25" y="23" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">累计秒数</text>
+<rect x="223" y="15" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="251" y="30" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">固定尺寸</text>
+<rect x="419" y="15" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="447" y="30" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">全动态</text>
+<text x="817" y="329" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">额外请求数 · 千</text>
+<path d="M28 344 L932 344" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="376" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">从同一批七份请求之后算起，单次成本用各份中位数的平均值。直线是估计，不是逐次计时。</text></svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="269" viewBox="0 0 960 269" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="269" fill="#ffffff"/><title>先取视图，后读结果</title><desc>先取视图，后读结果</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="26" y="89" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">保留旧表</text>
+<rect x="174.0" y="58" width="231.66666666666666" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="289.8333333333333" y="87.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">切片指向 10</text>
+<rect x="433.66666666666663" y="58" width="231.66666666666666" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="549.5" y="87.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">另写 16</text>
+<path d="M408.66666666666663 81 L430.66666666666663 81" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="693.3333333333333" y="58" width="231.66666666666666" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="809.1666666666666" y="87.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">差为 6</text>
+<path d="M668.3333333333333 81 L690.3333333333333 81" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="26" y="172" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">直接改写</text>
+<rect x="174.0" y="141" width="231.66666666666666" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="289.8333333333333" y="170.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">切片指向 10</text>
+<rect x="433.66666666666663" y="141" width="231.66666666666666" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="549.5" y="170.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">同处变成 16</text>
+<path d="M408.66666666666663 164 L430.66666666666663 164" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="693.3333333333333" y="141" width="231.66666666666666" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="809.1666666666666" y="170.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">差为 0</text>
+<path d="M668.3333333333333 164 L690.3333333333333 164" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="286" y="31" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">拿到视图</text>
+<text x="546" y="31" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">更新</text>
+<text x="806" y="31" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">比较时再读</text>
+<path d="M28 215 L932 215" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="247" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">保留一个视图不会冻结里面的内容。把比较时刻移到写入之后，才能暴露问题。</text></svg>

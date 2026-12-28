@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="307" viewBox="0 0 960 307" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="307" fill="#ffffff"/><title>同一个请求，三次独立定位</title><desc>同一个请求，三次独立定位</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="52" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">分派模式</text>
+<rect x="188.0" y="21" width="230.0" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="303.0" y="51.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">aten::relu</text>
+<rect x="443.0" y="21" width="230.0" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="558.0" y="51.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">结果为 R</text>
+<path d="M422.0 45.5 L438.0 45.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="698.0" y="21" width="230.0" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="813.0" y="51.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">未看到通信</text>
+<path d="M677.0 45.5 L693.0 45.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="24" y="131" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">通信调试器</text>
+<rect x="188.0" y="100" width="230.0" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="303.0" y="130.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">读入 P(sum)</text>
+<rect x="443.0" y="100" width="230.0" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="558.0" y="130.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">一次 all_reduce</text>
+<path d="M422.0 124.5 L438.0 124.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="698.0" y="100" width="230.0" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="813.0" y="130.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">交出 R</text>
+<path d="M677.0 124.5 L693.0 124.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="24" y="210" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">主机记录</text>
+<rect x="188.0" y="179" width="230.0" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="303.0" y="209.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">HcclAllreduce</text>
+<rect x="443.0" y="179" width="230.0" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="558.0" y="209.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">wait_tensor</text>
+<path d="M422.0 203.5 L438.0 203.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="698.0" y="179" width="230.0" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="813.0" y="209.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">aclnnRelu</text>
+<path d="M677.0 203.5 L693.0 203.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 253 L932 253" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="285" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">这里的三排是三次观测。最后一排只选调用路径上的三个位置。</text></svg>

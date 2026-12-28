@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="118" viewBox="0 0 960 118" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="118" fill="#ffffff"/><title>图的计数与用户的交付</title><desc>图的计数与用户的交付</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="165" y="33" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">16 步 · 顶层计算</text>
+<rect x="22" y="51" width="113" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="78.5" y="81.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">64 项</text>
+<path d="M143 75 L184 75" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="193" y="51" width="113" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="249.5" y="81.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">4 项</text>
+<text x="476" y="33" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">2 步 · 末读数</text>
+<rect x="333" y="51" width="113" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="389.5" y="81.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0.25</text>
+<path d="M454 75 L495 75" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="504" y="51" width="113" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="560.5" y="81.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0.25</text>
+<text x="787" y="33" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">共享参数梯度</text>
+<rect x="644" y="51" width="113" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="700.5" y="81.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<path d="M765 75 L806 75" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="815" y="51" width="113" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="871.5" y="81.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">1</text></svg>

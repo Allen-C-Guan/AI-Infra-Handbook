@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="333" viewBox="0 0 960 333" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="333" fill="#ffffff"/><title>选择器自身的时钟</title><desc>选择器自身的时钟</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="23" y="71" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">静态绑定</text>
+<rect x="184" y="32" width="554" height="29" rx="3" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="184" y="32" width="52.7685" height="29" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="750" y="54" fill="#096764" text-anchor="start" font-size="18" font-weight="600">CPU  7.62</text>
+<rect x="184" y="67" width="554" height="29" rx="3" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="184" y="67" width="247.91499999999996" height="29" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="750" y="89" fill="#315C83" text-anchor="start" font-size="18" font-weight="600">NPU  35.80</text>
+<text x="23" y="153" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">缓存查找</text>
+<rect x="184" y="114" width="554" height="29" rx="3" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="184" y="114" width="141.61625" height="29" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="750" y="136" fill="#096764" text-anchor="start" font-size="18" font-weight="600">CPU  20.45</text>
+<rect x="184" y="149" width="554" height="29" rx="3" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="184" y="149" width="358.85350000000005" height="29" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="750" y="171" fill="#315C83" text-anchor="start" font-size="18" font-weight="600">NPU  51.82</text>
+<text x="23" y="235" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">完整报价</text>
+<rect x="184" y="196" width="554" height="29" rx="3" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="184" y="196" width="271.18299999999994" height="29" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="750" y="218" fill="#096764" text-anchor="start" font-size="18" font-weight="600">CPU  39.16</text>
+<rect x="184" y="231" width="554" height="29" rx="3" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="184" y="231" width="524.01475" height="29" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="750" y="253" fill="#315C83" text-anchor="start" font-size="18" font-weight="600">NPU  75.67</text>
+<path d="M28 279 L932 279" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="311" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">同一标尺，单位 μs。两条均从输入就绪开始。请在同一种设备内比较三种做法。</text></svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="273" viewBox="0 0 960 273" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="273" fill="#ffffff"/><title>接收表</title><desc>接收表</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="106" y="39" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">第 1 次</text>
+<rect x="28" y="57" width="72" height="43" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="64.0" y="85.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">收</text>
+<rect x="106" y="57" width="72" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="142.0" y="85.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">·</text>
+<rect x="28" y="110" width="72" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="64.0" y="138.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">·</text>
+<rect x="106" y="110" width="72" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="142.0" y="138.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">·</text>
+<text x="102" y="194" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">新增 1 格</text>
+<text x="290" y="39" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">第 2 次</text>
+<rect x="212" y="57" width="72" height="43" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="248.0" y="85.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">收</text>
+<rect x="290" y="57" width="72" height="43" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="326.0" y="85.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">收</text>
+<rect x="212" y="110" width="72" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="248.0" y="138.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">·</text>
+<rect x="290" y="110" width="72" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="326.0" y="138.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">·</text>
+<text x="286" y="194" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">新增 1 格</text>
+<text x="474" y="39" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">第 3 次</text>
+<rect x="396" y="57" width="72" height="43" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="432.0" y="85.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">收</text>
+<rect x="474" y="57" width="72" height="43" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="510.0" y="85.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">收</text>
+<rect x="396" y="110" width="72" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="432.0" y="138.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">·</text>
+<rect x="474" y="110" width="72" height="43" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="510.0" y="138.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">收</text>
+<text x="470" y="194" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">新增 1 格</text>
+<text x="658" y="39" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">第 4 次</text>
+<rect x="580" y="57" width="72" height="43" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="616.0" y="85.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">收</text>
+<rect x="658" y="57" width="72" height="43" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="694.0" y="85.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">收</text>
+<rect x="580" y="110" width="72" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="616.0" y="138.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">·</text>
+<rect x="658" y="110" width="72" height="43" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="694.0" y="138.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">收</text>
+<text x="654" y="194" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="500">新增 0 格</text>
+<text x="842" y="39" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">第 5 次</text>
+<rect x="764" y="57" width="72" height="43" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="800.0" y="85.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">收</text>
+<rect x="842" y="57" width="72" height="43" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="878.0" y="85.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">收</text>
+<rect x="764" y="110" width="72" height="43" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="800.0" y="138.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">收</text>
+<rect x="842" y="110" width="72" height="43" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="878.0" y="138.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">收</text>
+<text x="838" y="194" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">新增 1 格</text>
+<path d="M28 219 L932 219" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="251" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">行是成员，列是时效。第四次重到的仍是右下角，第五次才补上左下。</text></svg>

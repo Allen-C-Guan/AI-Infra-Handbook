@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="320" fill="#ffffff"/><title>一处非零导数就能发现方向错误</title><desc>一处非零导数就能发现方向错误</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="179" y="33" width="115" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="236.5" y="63.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">62</text>
+<rect x="179" y="187" width="115" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="236.5" y="217.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">62</text>
+<path d="M235 84 L380 181" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="324" y="33" width="115" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="381.5" y="63.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">63</text>
+<rect x="324" y="187" width="115" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="381.5" y="217.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">63</text>
+<path d="M380 84 L525 181" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="469" y="33" width="115" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="526.5" y="63.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="469" y="187" width="115" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="526.5" y="217.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<path d="M525 84 L670 181" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="614" y="33" width="115" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="671.5" y="63.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="614" y="187" width="115" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="671.5" y="217.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<path d="M670 84 L815 181" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="759" y="33" width="115" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="816.5" y="63.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="759" y="187" width="115" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="816.5" y="217.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<path d="M512 184 L372 87" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="25" y="64" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">原位置</text>
+<text x="25" y="217" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">输出位置</text>
+<text x="331" y="108" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">正向</text>
+<text x="548" y="165" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">导数返回</text>
+<path d="M28 266 L932 266" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="298" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">0 号输出拿到原第 63 列。上游只给 0 号位置一个 1，原第 63 列就必须收到它。</text></svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="269" viewBox="0 0 960 269" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="269" fill="#ffffff"/><title>跨库反向</title><desc>跨库反向</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="44" y="22" width="295" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="191.5" y="51.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">PyTorch 位置</text>
+<rect x="344" y="22" width="295" height="46" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="491.5" y="51.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">JAX 前向与 vjp</text>
+<rect x="644" y="22" width="295" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="791.5" y="51.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">PyTorch 能量</text>
+<rect x="323" y="32" width="31" height="27" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<path d="M327 45 L350 45" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="623" y="32" width="31" height="27" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<path d="M627 45 L650 45" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="44" y="134" width="295" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="191.5" y="163.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">PyTorch 输入反馈</text>
+<rect x="344" y="134" width="295" height="46" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="491.5" y="163.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">JAX 反向规则</text>
+<rect x="644" y="134" width="295" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="791.5" y="163.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">PyTorch 上游权重</text>
+<rect x="323" y="144" width="31" height="27" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<path d="M350 157 L327 157" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="623" y="144" width="31" height="27" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<path d="M650 157 L627 157" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M486 72 L486 127" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M28 215 L932 215" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="247" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">上行向右做前向，下行向左交反馈。中间保存的是本次调用产生的反向函数。</text></svg>

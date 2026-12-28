@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="347" viewBox="0 0 960 347" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="347" fill="#ffffff"/><title>4096 点带力训练的分配峰值增量</title><desc>4096 点带力训练的分配峰值增量</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="30" y="79" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">e3nn</text>
+<rect x="172" y="55" width="321.1412890625" height="33" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="929" y="79" fill="#142F40" text-anchor="end" font-size="18" font-weight="400">57.143 MiB</text>
+<text x="30" y="136" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">索引展开</text>
+<rect x="172" y="112" width="629.892783203125" height="33" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="929" y="136" fill="#142F40" text-anchor="end" font-size="18" font-weight="400">112.081 MiB</text>
+<text x="30" y="193" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">递归生成</text>
+<rect x="172" y="169" width="194.8669140625" height="33" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="929" y="193" fill="#142F40" text-anchor="end" font-size="18" font-weight="400">34.674 MiB</text>
+<text x="30" y="250" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">联合生成</text>
+<rect x="172" y="226" width="194.8669140625" height="33" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="929" y="250" fill="#142F40" text-anchor="end" font-size="18" font-weight="400">34.674 MiB</text>
+<path d="M396.8 37 L396.8 275" fill="none" stroke="#142F40" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="396.8" y="27" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">40 MiB</text>
+<path d="M531.6800000000001 37 L531.6800000000001 275" fill="none" stroke="#142F40" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="531.6800000000001" y="27" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">64 MiB</text>
+<path d="M28 293 L932 293" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="325" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">从保留输入的起点算增量。把预算从 64 收到 40 MiB，e3nn 也要退出本轮比较。</text></svg>

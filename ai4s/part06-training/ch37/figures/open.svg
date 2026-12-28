@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="213" viewBox="0 0 960 213" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="213" fill="#ffffff"/><title>开场的两次交付</title><desc>开场的两次交付</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="175.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M175.0 40 L175.0 150" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="279.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">20</text>
+<path d="M279.0 40 L279.0 150" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="383.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">40</text>
+<path d="M383.0 40 L383.0 150" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="487.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">60</text>
+<path d="M487.0 40 L487.0 150" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="591.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">80</text>
+<path d="M591.0 40 L591.0 150" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="695.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">100</text>
+<path d="M695.0 40 L695.0 150" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="799.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">120</text>
+<path d="M799.0 40 L799.0 150" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="903.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">140</text>
+<path d="M903.0 40 L903.0 150" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="30" y="29" fill="#445E6B" text-anchor="start" font-size="16" font-weight="600">秒</text>
+<text x="26" y="73" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">训练</text>
+<rect x="266.4056" y="50" width="206.7312" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="369.7712" y="73" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">10240</text>
+<rect x="748.0868" y="50" width="138.0236" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="817.0986" y="73" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">20480</text>
+<text x="26" y="125" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">评估</text>
+<rect x="229.2932" y="102" width="514.722" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="486.65419999999995" y="125" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">0</text>
+<rect x="749.3191999999999" y="102" width="132.0852000000001" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="815.3617999999999" y="125" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">10240</text>
+<path d="M28 159 L932 159" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="191" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">横向重合并不意味着版本相同。要把 10240 与下一次评估相连。</text></svg>

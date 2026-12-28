@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="338" viewBox="0 0 960 338" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="338" fill="#ffffff"/><title>两类点都从 0 编号</title><desc>两类点都从 0 编号</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<circle cx="182" cy="55" r="27" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="182" y="61" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">G0</text>
+<text x="27" y="62" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">读 2 次</text>
+<circle cx="182" cy="145" r="27" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="182" y="151" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">G1</text>
+<text x="27" y="152" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">读 1 次</text>
+<circle cx="182" cy="235" r="27" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="182" y="241" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">G2</text>
+<text x="27" y="242" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">读 1 次</text>
+<circle cx="687" cy="99" r="28" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="687" y="105" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">M0</text>
+<text x="773" y="108" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">收 2 条</text>
+<circle cx="687" cy="189" r="28" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="687" y="195" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">M1</text>
+<text x="773" y="198" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">收 2 条</text>
+<path d="M213.87922460680508 57.77759580732559 L655.1207753931949 96.2224041926744" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M212.92966002055664 63.20707810446453 L656.0703399794434 180.79292189553547" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M213.87922460680508 147.77759580732558 L655.1207753931949 186.22240419267442" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M212.89911342986466 226.67865460106614 L656.1008865701353 107.32134539893384" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 284 L932 284" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="316" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">G0 与 M0 有相同的整数部分。统一存储时，三个 G 在前，M0 的新地址为 3。</text></svg>

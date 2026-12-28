@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="445" viewBox="0 0 960 445" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="445" fill="#ffffff"/><title>一行在两种表示中占多少字节</title><desc>一行在两种表示中占多少字节</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="229" y="14" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="257" y="29" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">变换前 FP32</text>
+<rect x="535" y="14" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="563" y="29" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">单边复谱 complex64</text>
+<text x="32" y="110" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">Z = 7</text>
+<rect x="184" y="76" width="57" height="27" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="244" y="76" width="57" height="27" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="304" y="76" width="57" height="27" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="364" y="76" width="57" height="27" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="424" y="76" width="57" height="27" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="484" y="76" width="57" height="27" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="544" y="76" width="57" height="27" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="615" y="97" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">28 B</text>
+<rect x="184" y="112" width="117" height="27" rx="4" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="304" y="112" width="117" height="27" rx="4" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="424" y="112" width="117" height="27" rx="4" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="544" y="112" width="117" height="27" rx="4" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="675" y="133" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">32 B</text>
+<text x="32" y="213" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">Z = 8</text>
+<rect x="184" y="179" width="57" height="27" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="244" y="179" width="57" height="27" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="304" y="179" width="57" height="27" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="364" y="179" width="57" height="27" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="424" y="179" width="57" height="27" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="484" y="179" width="57" height="27" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="544" y="179" width="57" height="27" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="604" y="179" width="57" height="27" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="675" y="200" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">32 B</text>
+<rect x="184" y="215" width="117" height="27" rx="4" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="304" y="215" width="117" height="27" rx="4" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="424" y="215" width="117" height="27" rx="4" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="544" y="215" width="117" height="27" rx="4" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="664" y="215" width="117" height="27" rx="4" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="795" y="236" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">40 B</text>
+<text x="32" y="316" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">Z = 9</text>
+<rect x="184" y="282" width="57" height="27" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="244" y="282" width="57" height="27" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="304" y="282" width="57" height="27" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="364" y="282" width="57" height="27" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="424" y="282" width="57" height="27" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="484" y="282" width="57" height="27" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="544" y="282" width="57" height="27" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="604" y="282" width="57" height="27" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="664" y="282" width="57" height="27" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="735" y="303" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">36 B</text>
+<rect x="184" y="318" width="117" height="27" rx="4" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="304" y="318" width="117" height="27" rx="4" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="424" y="318" width="117" height="27" rx="4" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="544" y="318" width="117" height="27" rx="4" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="664" y="318" width="117" height="27" rx="4" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="795" y="339" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">40 B</text>
+<path d="M28 391 L932 391" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="423" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每个长格代表两个实数分量。8 和 9 输出都是五个长格。</text></svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="305" viewBox="0 0 960 305" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="305" fill="#ffffff"/><title>空点的四份敏感度</title><desc>空点的四份敏感度</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="47" y="17" width="170" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="132.0" y="44.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">槽 0 送 9</text>
+<path d="M222 38 L375 122" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="47" y="73" width="170" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="132.0" y="100.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">槽 1 送 9</text>
+<path d="M222 94 L375 122" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="47" y="129" width="170" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="132.0" y="156.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">槽 2 送 9</text>
+<path d="M222 150 L375 122" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="47" y="185" width="170" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="132.0" y="212.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">槽 3 送 9</text>
+<path d="M222 206 L375 122" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="380" y="80" width="190" height="84" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="475.0" y="128.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">补位反馈 36</text>
+<path d="M576 122 L665 122" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="670" y="80" width="252" height="84" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="796.0" y="128.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">常量，到此结束</text>
+<path d="M28 251 L932 251" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="283" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">若偷用一条恰好为零的真实消息，那一行会多得 36。</text></svg>

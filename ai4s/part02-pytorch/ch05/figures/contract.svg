@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="331" viewBox="0 0 960 331" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="331" fill="#ffffff"/><title>一份可还原的批</title><desc>一份可还原的批</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="28" y="39" width="151" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="103.5" y="73.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">Sample</text>
+<path d="M185 67 L270 67" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="277" y="39" width="156" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="355.0" y="73.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">Packed</text>
+<path d="M437 67 L534 67" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="542" y="39" width="156" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="620.0" y="73.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">张量计算</text>
+<path d="M705 67 L792 67" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="798" y="39" width="136" height="56" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="866.0" y="73.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">交付</text>
+<path d="M355 104 L355 221 L867 221 L867 103" fill="none" stroke="#B04A21" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="423" y="193" width="333" height="53" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="589.5" y="226.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">编号、边界、发布代号</text>
+<text x="621" y="134" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">四个张量进入，两个返回</text>
+<text x="23" y="156" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">主机校验</text>
+<text x="23" y="205" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">只在交付后归还</text>
+<path d="M28 277 L932 277" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="309" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">发布代号由输出池管理。批对象持有编号与切片信息，两者在交付点再次相遇。</text></svg>

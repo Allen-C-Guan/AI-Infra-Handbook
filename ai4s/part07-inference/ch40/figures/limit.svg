@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="363" viewBox="0 0 960 363" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="363" fill="#ffffff"/><title>下方两行需要十六格，超过十二格。它们不能实际一起运行。</title><desc>下方两行需要十六格，超过十二格。它们不能实际一起运行。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="56" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">精确 · M1</text>
+<rect x="179.0" y="24" width="88.375" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="223.1875" y="54.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">有效</text>
+<rect x="272.375" y="24" width="88.375" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="316.5625" y="54.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">有效</text>
+<rect x="365.75" y="24" width="88.375" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="409.9375" y="54.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">有效</text>
+<rect x="459.125" y="24" width="88.375" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="503.3125" y="54.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">有效</text>
+<rect x="552.5" y="24" width="88.375" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="596.6875" y="54.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">有效</text>
+<rect x="645.875" y="24" width="88.375" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="690.0625" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">·</text>
+<rect x="739.25" y="24" width="88.375" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="783.4375" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">·</text>
+<rect x="832.625" y="24" width="88.375" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="876.8125" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">·</text>
+<text x="28" y="122" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">精确 · G0</text>
+<rect x="179.0" y="90" width="88.375" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="223.1875" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">有效</text>
+<rect x="272.375" y="90" width="88.375" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="316.5625" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">填充</text>
+<rect x="365.75" y="90" width="88.375" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="409.9375" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">填充</text>
+<rect x="459.125" y="90" width="88.375" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="503.3125" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">填充</text>
+<rect x="552.5" y="90" width="88.375" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="596.6875" y="120.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">填充</text>
+<rect x="645.875" y="90" width="88.375" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="690.0625" y="120.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">·</text>
+<rect x="739.25" y="90" width="88.375" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="783.4375" y="120.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">·</text>
+<rect x="832.625" y="90" width="88.375" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="876.8125" y="120.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">·</text>
+<text x="28" y="188" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">分桶 · M1</text>
+<rect x="179.0" y="156" width="88.375" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="223.1875" y="186.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">有效</text>
+<rect x="272.375" y="156" width="88.375" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="316.5625" y="186.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">有效</text>
+<rect x="365.75" y="156" width="88.375" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="409.9375" y="186.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">有效</text>
+<rect x="459.125" y="156" width="88.375" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="503.3125" y="186.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">有效</text>
+<rect x="552.5" y="156" width="88.375" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="596.6875" y="186.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">有效</text>
+<rect x="645.875" y="156" width="88.375" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="690.0625" y="186.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">补</text>
+<rect x="739.25" y="156" width="88.375" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="783.4375" y="186.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">补</text>
+<rect x="832.625" y="156" width="88.375" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="876.8125" y="186.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">补</text>
+<text x="28" y="254" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">分桶 · G0</text>
+<rect x="179.0" y="222" width="88.375" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="223.1875" y="252.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">有效</text>
+<rect x="272.375" y="222" width="88.375" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="316.5625" y="252.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">填充</text>
+<rect x="365.75" y="222" width="88.375" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="409.9375" y="252.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">填充</text>
+<rect x="459.125" y="222" width="88.375" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="503.3125" y="252.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">填充</text>
+<rect x="552.5" y="222" width="88.375" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="596.6875" y="252.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">填充</text>
+<rect x="645.875" y="222" width="88.375" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="690.0625" y="252.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">补</text>
+<rect x="739.25" y="222" width="88.375" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="783.4375" y="252.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">补</text>
+<rect x="832.625" y="222" width="88.375" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="876.8125" y="252.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">补</text>
+<path d="M28 309 L932 309" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="341" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">下方两行需要十六格，超过十二格。它们不能实际一起运行。</text></svg>

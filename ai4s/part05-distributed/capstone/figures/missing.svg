@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="279" viewBox="0 0 960 279" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="279" fill="#ffffff"/><title>为什么整段通信从提取器里消失</title><desc>为什么整段通信从提取器里消失</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="695" y="34" fill="#B04A21" text-anchor="start" font-size="18" font-weight="600">主机右界</text>
+<path d="M853.9091999999999 39 L853.9091999999999 194" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="28" y="78" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">主机标记</text>
+<rect x="183.0" y="49" width="670.9091999999999" height="43" rx="4" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="518.4546" y="78" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">385.580 μs</text>
+<text x="28" y="156" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">设备事件</text>
+<rect x="716.1621" y="127" width="186.97691999999995" height="43" rx="4" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="809.65056" y="156" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">107.458 μs</text>
+<text x="632.1621" y="156" fill="#315C83" text-anchor="middle" font-size="18" font-weight="500">起点 306.415</text>
+<text x="807" y="207" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">越界 28.293 μs</text>
+<path d="M28 227 L932 227" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="257" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">相对同一主机窗口重画两条记录。必须复查时间基准与事件归属。</text></svg>

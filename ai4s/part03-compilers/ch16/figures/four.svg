@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="366" viewBox="0 0 960 366" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="366" fill="#ffffff"/><title>四项并不平分工作</title><desc>四项并不平分工作</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="24" y="22" width="216" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="132.0" y="52.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">add_select_fusion</text>
+<text x="132" y="104" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">准备索引</text>
+<rect x="256" y="22" width="216" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="364.0" y="52.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">copy.8</text>
+<text x="364" y="104" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">底表 · 1184 B</text>
+<rect x="488" y="22" width="216" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="596.0" y="52.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">copy.9</text>
+<text x="596" y="104" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">标量 · 4 B</text>
+<rect x="720" y="22" width="216" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="828.0" y="52.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">call</text>
+<text x="828" y="104" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">进入子程序</text>
+<path d="M826 115 L826 142 L485 142 L485 163" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="78" y="170" width="191" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="173.5" y="201.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">计数器</text>
+<rect x="282" y="170" width="191" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="377.5" y="201.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">当前底表</text>
+<rect x="486" y="170" width="191" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="581.5" y="201.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">索引</text>
+<rect x="690" y="170" width="191" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="785.5" y="201.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">消息</text>
+<path d="M879 226 L879 252 L76 252 L76 224" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="485" y="285" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">沿 while 的已知轮数更新　140 次</text>
+<path d="M28 312 L932 312" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="344" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">顶层四个具名事件不等于四个等长的工作片段。循环体里仍有间接读取和更新。</text></svg>

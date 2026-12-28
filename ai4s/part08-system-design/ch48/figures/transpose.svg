@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="377" viewBox="0 0 960 377" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="377" fill="#ffffff"/><title>回读一行，写入一列</title><desc>回读一行，写入一列</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="208" y="41" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<circle cx="240" cy="61" r="9" fill="#C9D6D9" stroke="none" stroke-width="2"/>
+<rect x="277" y="41" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="346" y="41" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<circle cx="378" cy="61" r="9" fill="#C9D6D9" stroke="none" stroke-width="2"/>
+<rect x="415" y="41" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<circle cx="447" cy="61" r="9" fill="#C9D6D9" stroke="none" stroke-width="2"/>
+<rect x="484" y="41" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<circle cx="516" cy="61" r="9" fill="#315C83" stroke="none" stroke-width="2"/>
+<rect x="553" y="41" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="622" y="41" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="691" y="41" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="760" y="41" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="208" y="84" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="277" y="84" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<circle cx="309" cy="104" r="9" fill="#096764" stroke="none" stroke-width="2"/>
+<rect x="346" y="84" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="415" y="84" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<circle cx="447" cy="104" r="9" fill="#096764" stroke="none" stroke-width="2"/>
+<rect x="484" y="84" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<circle cx="516" cy="104" r="9" fill="#B04A21" stroke="none" stroke-width="2"/>
+<rect x="553" y="84" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="622" y="84" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="691" y="84" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="760" y="84" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="208" y="127" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="277" y="127" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="346" y="127" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<circle cx="378" cy="147" r="9" fill="#C9D6D9" stroke="none" stroke-width="2"/>
+<rect x="415" y="127" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="484" y="127" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<circle cx="516" cy="147" r="9" fill="#315C83" stroke="none" stroke-width="2"/>
+<rect x="553" y="127" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<circle cx="585" cy="147" r="9" fill="#C9D6D9" stroke="none" stroke-width="2"/>
+<rect x="622" y="127" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="691" y="127" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="760" y="127" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="208" y="170" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="277" y="170" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="346" y="170" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="415" y="170" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<circle cx="447" cy="190" r="9" fill="#C9D6D9" stroke="none" stroke-width="2"/>
+<rect x="484" y="170" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<circle cx="516" cy="190" r="9" fill="#315C83" stroke="none" stroke-width="2"/>
+<rect x="553" y="170" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<circle cx="585" cy="190" r="9" fill="#C9D6D9" stroke="none" stroke-width="2"/>
+<rect x="622" y="170" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<circle cx="654" cy="190" r="9" fill="#C9D6D9" stroke="none" stroke-width="2"/>
+<rect x="691" y="170" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="760" y="170" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="208" y="213" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="277" y="213" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="346" y="213" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="415" y="213" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="484" y="213" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<circle cx="516" cy="233" r="9" fill="#315C83" stroke="none" stroke-width="2"/>
+<rect x="553" y="213" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="622" y="213" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<circle cx="654" cy="233" r="9" fill="#C9D6D9" stroke="none" stroke-width="2"/>
+<rect x="691" y="213" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<circle cx="723" cy="233" r="9" fill="#C9D6D9" stroke="none" stroke-width="2"/>
+<rect x="760" y="213" width="66" height="40" rx="2" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="516" y="26" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">格点列</text>
+<text x="21" y="110" fill="#096764" text-anchor="start" font-size="19" font-weight="600">粒子行</text>
+<path d="M100 105 L197 105" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M516 268 L516 305" fill="none" stroke="#315C83" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="548" y="292" fill="#315C83" text-anchor="start" font-size="19" font-weight="600">同一格收到的贡献</text>
+<path d="M28 323 L932 323" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="355" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">简化稀疏图。沿行读格点值，沿列把相应粒子的贡献收齐。</text></svg>

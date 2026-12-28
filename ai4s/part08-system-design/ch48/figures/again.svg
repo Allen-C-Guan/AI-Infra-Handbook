@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="378" viewBox="0 0 960 378" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="378" fill="#ffffff"/><title>形状相同。能否合批还要看输入展开后交给谁。</title><desc>形状相同。能否合批还要看输入展开后交给谁。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="174.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">一张 1 MiB 表</text>
+<text x="476.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">第一个展开处</text>
+<text x="778.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">必须跟着改变</text>
+<rect x="26" y="72" width="296.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="174.0" y="102.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">A 海域</text>
+<rect x="328.0" y="72" width="296.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">窗口与频率位置</text>
+<rect x="630.0" y="72" width="296.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="778.0" y="102.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">分片和坐标</text>
+<rect x="26" y="132" width="296.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="174.0" y="162.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">B 机翼</text>
+<rect x="328.0" y="132" width="296.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">24066 条有向边</text>
+<rect x="630.0" y="132" width="296.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="778.0" y="162.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">端点与接收位置</text>
+<rect x="26" y="192" width="296.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="174.0" y="222.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">C 移动原子</text>
+<rect x="328.0" y="192" width="296.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">16126 条边仍可换邻居</text>
+<rect x="630.0" y="192" width="296.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="778.0" y="222.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">版本和有效期</text>
+<rect x="26" y="252" width="296.0" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="174.0" y="282.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">D 成对</text>
+<rect x="328.0" y="252" width="296.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="282.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">两轴全展 4 GiB</text>
+<rect x="630.0" y="252" width="296.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="778.0" y="282.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">两份身份轴和反馈</text>
+<path d="M28 324 L932 324" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="356" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">形状相同。能否合批还要看输入展开后交给谁。</text></svg>

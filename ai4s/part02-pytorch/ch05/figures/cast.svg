@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="287" viewBox="0 0 960 287" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="287" fill="#ffffff"/><title>验证转换是否发生</title><desc>验证转换是否发生</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="25" y="86" width="126" height="53" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="88.0" y="119.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">输入 ND</text>
+<path d="M158 111 L225 111" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="232" y="86" width="140" height="53" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="302.0" y="119.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">请求 NZ</text>
+<path d="M377 112 L466 46" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="470" y="24" width="155" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="547.5" y="53.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">返回 ND</text>
+<path d="M631 46 L696 46" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="702" y="24" width="230" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="817.0" y="53.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">检查策略与路径</text>
+<path d="M377 112 L466 113" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="470" y="91" width="155" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="547.5" y="120.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">返回 NZ</text>
+<path d="M631 113 L696 113" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="702" y="91" width="230" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="817.0" y="120.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">核对内容与回转</text>
+<path d="M377 112 L466 180" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="470" y="158" width="155" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="547.5" y="187.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">路径失败</text>
+<path d="M631 180 L696 180" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="702" y="158" width="230" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="817.0" y="187.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">记录限制与版本</text>
+<path d="M28 233 L932 233" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="265" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">仅第二行能继续研究目标格式的复用收益。别忘了与直接沿用 ND 的相同工作对照。</text></svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="361" viewBox="0 0 960 361" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="361" fill="#ffffff"/><title>按凭据回看 5 号存储</title><desc>按凭据回看 5 号存储</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="70" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">凭据 5</text>
+<path d="M181.3 65 L893.4399999999999 65" fill="none" stroke="#315C83" stroke-width="2.3" stroke-linejoin="round"/>
+<rect x="175.3" y="59" width="12" height="12" rx="0" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<circle cx="247.07999999999998" cy="65" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="247.07999999999998" y="55" fill="#142F40" text-anchor="middle" font-size="15" font-weight="400">28</text>
+<circle cx="453.0" cy="65" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="453.0" y="55" fill="#142F40" text-anchor="middle" font-size="15" font-weight="400">100</text>
+<circle cx="893.4399999999999" cy="65" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="893.4399999999999" y="55" fill="#142F40" text-anchor="middle" font-size="15" font-weight="400">254</text>
+<text x="24" y="122" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">凭据 6</text>
+<path d="M184.16 117 L882.0 117" fill="none" stroke="#315C83" stroke-width="2.3" stroke-linejoin="round"/>
+<rect x="178.16" y="111" width="12" height="12" rx="0" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<circle cx="235.64" cy="117" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="235.64" y="107" fill="#142F40" text-anchor="middle" font-size="15" font-weight="400">24</text>
+<circle cx="441.56" cy="117" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="441.56" y="107" fill="#142F40" text-anchor="middle" font-size="15" font-weight="400">96</text>
+<circle cx="882.0" cy="117" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="882.0" y="107" fill="#142F40" text-anchor="middle" font-size="15" font-weight="400">250</text>
+<text x="24" y="174" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">凭据 22</text>
+<path d="M252.8 169 L810.5 169" fill="none" stroke="#315C83" stroke-width="2.3" stroke-linejoin="round"/>
+<rect x="246.8" y="163" width="12" height="12" rx="0" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<circle cx="350.03999999999996" cy="169" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="350.03999999999996" y="159" fill="#142F40" text-anchor="middle" font-size="15" font-weight="400">64</text>
+<circle cx="810.5" cy="169" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="810.5" y="159" fill="#142F40" text-anchor="middle" font-size="15" font-weight="400">225</text>
+<text x="24" y="226" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">凭据 44</text>
+<path d="M355.76 221 L684.66 221" fill="none" stroke="#315C83" stroke-width="2.3" stroke-linejoin="round"/>
+<rect x="349.76" y="215" width="12" height="12" rx="0" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<circle cx="684.66" cy="221" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="684.66" y="211" fill="#142F40" text-anchor="middle" font-size="15" font-weight="400">181</text>
+<text x="24" y="278" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">凭据 66</text>
+<path d="M458.71999999999997 273 L558.8199999999999 273" fill="none" stroke="#315C83" stroke-width="2.3" stroke-linejoin="round"/>
+<rect x="452.71999999999997" y="267" width="12" height="12" rx="0" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<circle cx="558.8199999999999" cy="273" r="6" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="558.8199999999999" y="263" fill="#142F40" text-anchor="middle" font-size="15" font-weight="400">137</text>
+<text x="174" y="26" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">方块为保存，圆点为读取，数字为对应事件序号</text>
+<path d="M28 307 L932 307" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="339" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">线段只画到本凭据的最后一次读取。释放可能更晚，不能直接把最晚圆点当成释放事件。</text></svg>

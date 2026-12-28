@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="406" viewBox="0 0 960 406" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="406" fill="#ffffff"/><title>只有点 0 的初始值是 1</title><desc>只有点 0 的初始值是 1</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="246" y="32" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">点 0</text>
+<text x="355" y="32" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">点 1</text>
+<text x="464" y="32" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">点 2</text>
+<text x="573" y="32" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">点 3</text>
+<text x="682" y="32" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">点 4</text>
+<text x="791" y="32" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">点 5</text>
+<text x="32" y="87" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">时刻 0</text>
+<rect x="194" y="58" width="104" height="44" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="246.0" y="86.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="303" y="58" width="104" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="355.0" y="86.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="412" y="58" width="104" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="464.0" y="86.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="521" y="58" width="104" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="573.0" y="86.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="630" y="58" width="104" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="682.0" y="86.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="739" y="58" width="104" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="791.0" y="86.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<text x="32" y="143" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">时刻 1</text>
+<rect x="194" y="114" width="104" height="44" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="246.0" y="142.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">0.5</text>
+<rect x="303" y="114" width="104" height="44" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="355.0" y="142.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="412" y="114" width="104" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="464.0" y="142.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="521" y="114" width="104" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="573.0" y="142.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="630" y="114" width="104" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="682.0" y="142.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="739" y="114" width="104" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="791.0" y="142.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<text x="32" y="199" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">时刻 2</text>
+<rect x="194" y="170" width="104" height="44" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="246.0" y="198.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">0.25</text>
+<rect x="303" y="170" width="104" height="44" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="355.0" y="198.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="412" y="170" width="104" height="44" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="464.0" y="198.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="521" y="170" width="104" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="573.0" y="198.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="630" y="170" width="104" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="682.0" y="198.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="739" y="170" width="104" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="791.0" y="198.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<text x="32" y="255" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">时刻 3</text>
+<rect x="194" y="226" width="104" height="44" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="246.0" y="254.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">0.125</text>
+<rect x="303" y="226" width="104" height="44" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="355.0" y="254.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1.75</text>
+<rect x="412" y="226" width="104" height="44" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="464.0" y="254.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1.5</text>
+<rect x="521" y="226" width="104" height="44" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="573.0" y="254.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="630" y="226" width="104" height="44" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="682.0" y="254.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="739" y="226" width="104" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="791.0" y="254.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<text x="32" y="311" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">时刻 4</text>
+<rect x="194" y="282" width="104" height="44" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="246.0" y="310.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">0.0625</text>
+<rect x="303" y="282" width="104" height="44" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="355.0" y="310.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">2.5</text>
+<rect x="412" y="282" width="104" height="44" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="464.0" y="310.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">2.5</text>
+<rect x="521" y="282" width="104" height="44" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="573.0" y="310.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="630" y="282" width="104" height="44" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="682.0" y="310.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="739" y="282" width="104" height="44" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="791.0" y="310.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<path d="M518 40 L518 336" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M28 352 L932 352" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="384" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">右边在第三次更新后才受到影响。点 4 比沿环逐个传递更早得到 1。</text></svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="358" viewBox="0 0 960 358" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="358" fill="#ffffff"/><title>先按时间切断</title><desc>先按时间切断</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="22" y="86" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">训练末窗</text>
+<rect x="192" y="57" width="86" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="235.0" y="85.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="284" y="57" width="86" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="327.0" y="85.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="376" y="57" width="86" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="419.0" y="85.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="468" y="57" width="86" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="511.0" y="85.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">63</text>
+<rect x="560" y="57" width="86" height="43" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="603.0" y="85.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">64</text>
+<rect x="652" y="57" width="86" height="43" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="695.0" y="85.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">65</text>
+<rect x="744" y="57" width="86" height="43" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="787.0" y="85.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">66</text>
+<rect x="836" y="57" width="86" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="879.0" y="85.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<text x="22" y="144" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">验证首窗</text>
+<rect x="192" y="115" width="86" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="235.0" y="143.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="284" y="115" width="86" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="327.0" y="143.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="376" y="115" width="86" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="419.0" y="143.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="468" y="115" width="86" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="511.0" y="143.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="560" y="115" width="86" height="43" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="603.0" y="143.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">64</text>
+<rect x="652" y="115" width="86" height="43" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="695.0" y="143.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">65</text>
+<rect x="744" y="115" width="86" height="43" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="787.0" y="143.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">66</text>
+<rect x="836" y="115" width="86" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="879.0" y="143.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">67</text>
+<text x="22" y="202" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">严格训练末窗</text>
+<rect x="192" y="173" width="86" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="235.0" y="201.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">60</text>
+<rect x="284" y="173" width="86" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="327.0" y="201.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">61</text>
+<rect x="376" y="173" width="86" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="419.0" y="201.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">62</text>
+<rect x="468" y="173" width="86" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="511.0" y="201.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">63</text>
+<rect x="560" y="173" width="86" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="603.0" y="201.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="652" y="173" width="86" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="695.0" y="201.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="744" y="173" width="86" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="787.0" y="201.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="836" y="173" width="86" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="879.0" y="201.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<text x="22" y="260" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">严格验证首窗</text>
+<rect x="192" y="231" width="86" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="235.0" y="259.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="284" y="231" width="86" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="327.0" y="259.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="376" y="231" width="86" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="419.0" y="259.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="468" y="231" width="86" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="511.0" y="259.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600"></text>
+<rect x="560" y="231" width="86" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="603.0" y="259.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">64</text>
+<rect x="652" y="231" width="86" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="695.0" y="259.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">65</text>
+<rect x="744" y="231" width="86" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="787.0" y="259.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">66</text>
+<rect x="836" y="231" width="86" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="879.0" y="259.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">67</text>
+<path d="M557 31 L557 280" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="573" y="32" fill="#B04A21" text-anchor="start" font-size="17" font-weight="600">64 属于后段</text>
+<path d="M28 304 L932 304" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="336" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">只切起点，仍共用三帧。先限定物理范围，再让完整窗口落在里面。</text></svg>

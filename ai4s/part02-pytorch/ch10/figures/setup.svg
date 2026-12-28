@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="327" viewBox="0 0 960 327" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="327" fill="#ffffff"/><title>沿生成的反向节点追索保存的对象</title><desc>沿生成的反向节点追索保存的对象</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="24.0" y="36" width="202.0" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="125.0" y="68.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">Dispatcher</text>
+<rect x="258.0" y="36" width="202.0" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="359.0" y="68.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">Autograd 包装</text>
+<path d="M230.0 62.0 L253.0 62.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="492.0" y="36" width="202.0" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="593.0" y="68.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">实际 CPU 归约</text>
+<path d="M464.0 62.0 L487.0 62.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="726.0" y="36" width="202.0" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="827.0" y="68.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">setup_context</text>
+<path d="M698.0 62.0 L721.0 62.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="346" y="119" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">登记求导节点</text>
+<text x="586" y="119" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">返回四行结果</text>
+<text x="826" y="119" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">保存边界与项数</text>
+<path d="M831 133 L831 169 L524 169 L524 196" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="644" y="158" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="500">等待上游</text>
+<rect x="53" y="201" width="208" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="157.0" y="233.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">下游送回 G</text>
+<path d="M269 226 L379 226" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="388" y="201" width="267" height="51" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="521.5" y="233.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">backward　取回保存项</text>
+<path d="M662 226 L738 226" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="747" y="201" width="179" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="836.5" y="233.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">dx 与 None</text>
+<path d="M28 273 L932 273" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="305" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">只有 p 通过 save_for_backward 保存。消息数来自 X 的形状，边界本身不请求梯度。</text></svg>

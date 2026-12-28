@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="369" viewBox="0 0 960 369" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="369" fill="#ffffff"/><title>第一次允许覆盖缓冲的时刻</title><desc>第一次允许覆盖缓冲的时刻</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="175.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M175.0 40 L175.0 306" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="357.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">6</text>
+<path d="M357.0 40 L357.0 306" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="417.66666666666663" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">8</text>
+<path d="M417.66666666666663 40 L417.66666666666663 306" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="508.6666666666667" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">11</text>
+<path d="M508.6666666666667 40 L508.6666666666667 306" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="630.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">15</text>
+<path d="M630.0 40 L630.0 306" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="751.3333333333334" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">19</text>
+<path d="M751.3333333333334 40 L751.3333333333334 306" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="903.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">24</text>
+<path d="M903.0 40 L903.0 306" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="30" y="29" fill="#445E6B" text-anchor="start" font-size="16" font-weight="600">μs</text>
+<text x="26" y="73" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">旧复制</text>
+<rect x="175.0" y="50" width="242.66666666666663" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="296.3333333333333" y="73" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">读 H0</text>
+<text x="26" y="125" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">旧计算</text>
+<rect x="417.66666666666663" y="102" width="212.33333333333337" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="523.8333333333333" y="125" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">读 D0</text>
+<text x="26" y="177" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">主机填入</text>
+<rect x="357.0" y="154" width="60.66666666666663" height="34" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="387.3333333333333" y="177" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">等</text>
+<rect x="417.66666666666663" y="154" width="91.00000000000006" height="34" rx="3" fill="#142F40" stroke="none" stroke-width="1.5"/>
+<text x="463.16666666666663" y="177" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">填入</text>
+<text x="26" y="229" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">新复制</text>
+<rect x="508.6666666666667" y="206" width="121.33333333333331" height="34" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="569.3333333333334" y="229" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">等旧读者</text>
+<rect x="630.0" y="206" width="121.33333333333337" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="690.6666666666667" y="229" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">写 D0</text>
+<text x="26" y="281" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">新消费</text>
+<rect x="751.3333333333334" y="258" width="151.66666666666663" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="827.1666666666667" y="281" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">读 D0</text>
+<path d="M28 315 L932 315" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="347" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">主机可以在 8 μs 开始准备，复制还要等到 15 μs，新计算最早 19 μs。</text></svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="422" viewBox="0 0 960 422" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="422" fill="#ffffff"/><title>四点五界面</title><desc>四点五界面</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M458 295 L100 295" fill="none" stroke="#647C86" stroke-width="3" stroke-linejoin="round"/>
+<rect x="250.0" y="278.0" width="58" height="34" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="279.0" y="300.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">51</text>
+<path d="M100 65 L458 65" fill="none" stroke="#647C86" stroke-width="3" stroke-linejoin="round"/>
+<rect x="250.0" y="48.0" width="58" height="34" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="279.0" y="70.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">53</text>
+<path d="M458 65 L100 295" fill="none" stroke="#647C86" stroke-width="3" stroke-linejoin="round"/>
+<rect x="250.0" y="163.0" width="58" height="34" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="279.0" y="185.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">59</text>
+<path d="M100 65 L100 295" fill="none" stroke="#647C86" stroke-width="3" stroke-linejoin="round"/>
+<rect x="71.0" y="163.0" width="58" height="34" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="100.0" y="185.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">61</text>
+<path d="M458 65 L458 295" fill="none" stroke="#647C86" stroke-width="3" stroke-linejoin="round"/>
+<rect x="429.0" y="163.0" width="58" height="34" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="458.0" y="185.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">67</text>
+<circle cx="100" cy="65" r="26" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="100" y="71" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<circle cx="458" cy="65" r="26" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="458" y="71" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<circle cx="458" cy="295" r="26" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="458" y="301" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<circle cx="100" cy="295" r="26" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="100" y="301" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<path d="M333 20 L333 352" fill="none" stroke="#B04A21" stroke-width="2.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="554" y="52" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">节点行与当前状态</text>
+<rect x="556" y="81" width="143" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="627.5" y="109.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">行 0</text>
+<rect x="711" y="81" width="163" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="792.5" y="109.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="556" y="140" width="143" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="627.5" y="168.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">行 1</text>
+<rect x="711" y="140" width="163" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="792.5" y="168.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<rect x="556" y="199" width="143" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="627.5" y="227.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">行 2</text>
+<rect x="711" y="199" width="163" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="792.5" y="227.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">7</text>
+<rect x="556" y="258" width="143" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="627.5" y="286.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">行 3</text>
+<rect x="711" y="258" width="163" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="792.5" y="286.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">4</text>
+<path d="M28 368 L932 368" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="400" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">橙线切断了 53、59、51 三条连接。右半边只剩下 1、2 两个点，无法独立完成更新。</text></svg>

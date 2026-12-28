@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="323" viewBox="0 0 960 323" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="323" fill="#ffffff"/><title>追踪时刻和运行时刻</title><desc>追踪时刻和运行时刻</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="20" y="25" width="421" height="217" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="477" y="25" width="459" height="217" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="231" y="57" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">追踪时</text>
+<text x="703" y="57" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">运行时</text>
+<rect x="40" y="82" width="365" height="52" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="222.5" y="114.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">把 u0 + 1 当作待定行数</text>
+<path d="M407 108 L504 108" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="507" y="82" width="406" height="52" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="710.0" y="114.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">算最大值，分配相应大小</text>
+<rect x="40" y="161" width="365" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="222.5" y="193.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">Python 要选下一条指令</text>
+<path d="M415 169 L415 204" fill="none" stroke="#B04A21" stroke-width="5" stroke-linejoin="round"/>
+<text x="697" y="191" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">缺少可以证明该条件的约束</text>
+<path d="M28 269 L932 269" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="301" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">上排由后续实现负责兑现大小。下排在追踪时已经要决定走哪条路。</text></svg>

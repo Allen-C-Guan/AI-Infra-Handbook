@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="263" viewBox="0 0 960 263" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="263" fill="#ffffff"/><title>沿两次使用位置的路径收回导数</title><desc>沿两次使用位置的路径收回导数</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="20" y="76" width="158" height="60" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="99.0" y="113.0" fill="#FFFFFF" text-anchor="middle" font-size="20" font-weight="600">甲的位置</text>
+<path d="M183 106 L201 106 L201 44 L220 44" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="225.0" y="18" width="162.66666666666666" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="306.3333333333333" y="51.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">写入 U</text>
+<rect x="411.66666666666663" y="18" width="162.66666666666666" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="492.99999999999994" y="51.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">取 dU 的差</text>
+<path d="M391.66666666666663 44.0 L406.66666666666663 44.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="598.3333333333333" y="18" width="162.66666666666666" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="679.6666666666666" y="51.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">4 × (−4.25)</text>
+<path d="M578.3333333333333 44.0 L593.3333333333333 44.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M766 44 L789 44 L789 106 L814 106" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M183 106 L201 106 L201 165 L220 165" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="225.0" y="139" width="162.66666666666666" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="306.3333333333333" y="172.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">读回 Z</text>
+<rect x="411.66666666666663" y="139" width="162.66666666666666" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="492.99999999999994" y="172.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">取 Z 的差</text>
+<path d="M391.66666666666663 165.0 L406.66666666666663 165.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="598.3333333333333" y="139" width="162.66666666666666" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="679.6666666666666" y="172.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">1 × 6</text>
+<path d="M578.3333333333333 165.0 L593.3333333333333 165.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M766 165 L789 165 L789 106 L814 106" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="818" y="76" width="123" height="60" rx="7" fill="#142F40" stroke="none" stroke-width="1.5"/>
+<text x="879.5" y="114.75" fill="#FFFFFF" text-anchor="middle" font-size="25" font-weight="600">−11</text>
+<path d="M28 212 L932 212" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="480" y="244" fill="#445E6B" text-anchor="middle" font-size="20" font-weight="500">沿两条路径各算一次。只把数值而没有把求导关系带到下一层，会漏掉 −17。</text></svg>

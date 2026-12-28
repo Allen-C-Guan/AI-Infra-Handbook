@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="403" viewBox="0 0 960 403" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="403" fill="#ffffff"/><title>正在用第 0 层的时刻</title><desc>正在用第 0 层的时刻</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="218" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">组 0</text>
+<text x="394" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">组 1</text>
+<text x="570" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">组 2</text>
+<text x="746" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">组 3</text>
+<text x="24" y="83" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">root</text>
+<rect x="132" y="52" width="696" height="44" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="480.0" y="80.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">已用 16</text>
+<text x="24" y="139" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">split</text>
+<rect x="132" y="108" width="168" height="44" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="216.0" y="136.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">已用 4</text>
+<rect x="308" y="108" width="168" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="392.0" y="136.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">—</text>
+<rect x="484" y="108" width="168" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="568.0" y="136.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">—</text>
+<rect x="660" y="108" width="168" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="744.0" y="136.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">—</text>
+<text x="24" y="195" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">keep</text>
+<rect x="132" y="164" width="168" height="44" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="216.0" y="192.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">已用 4</text>
+<rect x="308" y="164" width="168" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="392.0" y="192.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">—</text>
+<rect x="484" y="164" width="168" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="568.0" y="192.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">—</text>
+<rect x="660" y="164" width="168" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="744.0" y="192.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">—</text>
+<text x="24" y="251" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">next</text>
+<rect x="132" y="220" width="168" height="44" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="216.0" y="248.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">已用 4</text>
+<rect x="308" y="220" width="168" height="44" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="392.0" y="248.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">待用 4</text>
+<rect x="484" y="220" width="168" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="568.0" y="248.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">—</text>
+<rect x="660" y="220" width="168" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="744.0" y="248.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">—</text>
+<text x="24" y="307" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">ahead</text>
+<rect x="132" y="276" width="168" height="44" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="216.0" y="304.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">已用 4</text>
+<rect x="308" y="276" width="168" height="44" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="392.0" y="304.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">待用 4</text>
+<rect x="484" y="276" width="168" height="44" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="568.0" y="304.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">待用 4</text>
+<rect x="660" y="276" width="168" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="744.0" y="304.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">—</text>
+<path d="M28 349 L932 349" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="381" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">单位 MiB。统计各组完整参数存储和仍挂在组上的收齐结果，未合入其他分配。</text></svg>

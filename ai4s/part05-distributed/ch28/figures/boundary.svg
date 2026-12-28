@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="380" fill="#ffffff"/><title>只改变坐标精度时的七对差异</title><desc>只改变坐标精度时的七对差异</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="243" y="36" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">保留在 FP32 分支</text>
+<text x="721" y="36" fill="#315C83" text-anchor="middle" font-size="19" font-weight="500">只在 FP64 分支出现</text>
+<rect x="30" y="56" width="410" height="44" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="235.0" y="84.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">G410765 → M22573</text>
+<rect x="30" y="106" width="410" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="235.0" y="134.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">G411475 → M33373</text>
+<rect x="513" y="56" width="410" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="718.0" y="84.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">G176515 → M33739</text>
+<rect x="513" y="106" width="410" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="718.0" y="134.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">G664521 → M6579</text>
+<rect x="513" y="156" width="410" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="718.0" y="184.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">G833866 → M11456</text>
+<rect x="513" y="206" width="410" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="718.0" y="234.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">G834614 → M26909</text>
+<rect x="513" y="256" width="410" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="718.0" y="284.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">G835094 → M18803</text>
+<path d="M480 24 L480 313" fill="none" stroke="#C9D6D9" stroke-width="2" stroke-linejoin="round"/>
+<text x="238" y="205" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">第一对的距离减半径</text>
+<text x="238" y="247" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">FP32　−1.41 × 10^−8</text>
+<text x="238" y="286" fill="#315C83" text-anchor="middle" font-size="19" font-weight="500">FP64　+1.89 × 10^−8</text>
+<path d="M28 326 L932 326" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="358" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两条离开、五条进入，净增三条。这个比较没有解释论文与本机为何相差 75 条。</text></svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="336" viewBox="0 0 960 336" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="336" fill="#ffffff"/><title>一阶实现的工作边界</title><desc>一阶实现的工作边界</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="284" y="23" width="399" height="229" rx="11" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="482" y="55" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">自定义一阶范围</text>
+<rect x="29" y="81" width="171" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="114.5" y="111.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">外部边权</text>
+<path d="M207 105 L306 105" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="313" y="81" width="159" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="392.5" y="111.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">规范槽值</text>
+<path d="M479 105 L521 105" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="528" y="81" width="127" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="591.5" y="111.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">按行乘加</text>
+<rect x="743" y="81" width="181" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="833.5" y="111.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">节点结果</text>
+<path d="M661 105 L737 105" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="744" y="176" width="181" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="834.5" y="206.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">上游矩阵</text>
+<path d="M739 200 L666 200" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="310" y="176" width="349" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="484.5" y="206.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">按连接采样与反向归并</text>
+<path d="M302 200 L229 200" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="23" y="176" width="199" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="122.5" y="206.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">值梯度复位</text>
+<path d="M28 282 L932 282" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="314" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">结构、排序和分组规则在外部。自定义部分还要给出沿反向连接计算的源梯度。</text></svg>

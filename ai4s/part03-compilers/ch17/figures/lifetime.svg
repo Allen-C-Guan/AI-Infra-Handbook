@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="351" viewBox="0 0 960 351" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="351" fill="#ffffff"/><title>先展开与直接写到指定列</title><desc>先展开与直接写到指定列</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="22" y="48" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">先取两端</text>
+<rect x="201" y="19" width="370" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="386.0" y="46.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">两份各 307.2 MB</text>
+<text x="22" y="101" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">再拼接</text>
+<rect x="392" y="72" width="421" height="43" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="602.5" y="99.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">921.6 MB</text>
+<text x="22" y="154" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">再出结果</text>
+<rect x="596" y="125" width="315" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="753.5" y="152.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">307.2 MB</text>
+<text x="22" y="207" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">直接填三段</text>
+<rect x="201" y="178" width="474" height="43" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="438.0" y="205.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">只需完整目标 921.6 MB</text>
+<text x="22" y="260" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">矩阵乘结果</text>
+<rect x="478" y="231" width="433" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="694.5" y="258.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">307.2 MB</text>
+<path d="M28 297 L932 297" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="329" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">横向只表示生存先后。前三行一组，后两行一组。两种排法都还需要整张拼接表。</text></svg>

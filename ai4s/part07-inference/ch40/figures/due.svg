@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="336" viewBox="0 0 960 336" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="336" fill="#ffffff"/><title>谁赶上了期限</title><desc>谁赶上了期限</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="221" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">A</text>
+<text x="327" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">B</text>
+<text x="433" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">M</text>
+<text x="539" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">D</text>
+<text x="645" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">F</text>
+<text x="751" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">G</text>
+<text x="857" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">X</text>
+<text x="28" y="88" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">fixed</text>
+<rect x="170" y="58" width="101" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="220.5" y="87.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">4</text>
+<rect x="276" y="58" width="101" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="326.5" y="87.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<rect x="382" y="58" width="101" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="432.5" y="87.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">8</text>
+<rect x="488" y="58" width="101" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="538.5" y="87.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">10</text>
+<rect x="594" y="58" width="101" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="644.5" y="87.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">12</text>
+<rect x="700" y="58" width="101" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="750.5" y="87.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">6</text>
+<rect x="806" y="58" width="101" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="856.5" y="87.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">拒绝</text>
+<text x="28" y="157" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">fill</text>
+<rect x="170" y="127" width="101" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="220.5" y="156.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">4</text>
+<rect x="276" y="127" width="101" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="326.5" y="156.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<rect x="382" y="127" width="101" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="432.5" y="156.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">8</text>
+<rect x="488" y="127" width="101" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="538.5" y="156.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">10</text>
+<rect x="594" y="127" width="101" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="644.5" y="156.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">12</text>
+<rect x="700" y="127" width="101" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="750.5" y="156.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">6</text>
+<rect x="806" y="127" width="101" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="856.5" y="156.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">拒绝</text>
+<text x="28" y="226" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">age</text>
+<rect x="170" y="196" width="101" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="220.5" y="225.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">11</text>
+<rect x="276" y="196" width="101" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="326.5" y="225.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="382" y="196" width="101" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="432.5" y="225.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">11</text>
+<rect x="488" y="196" width="101" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="538.5" y="225.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">6</text>
+<rect x="594" y="196" width="101" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="644.5" y="225.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">10</text>
+<rect x="700" y="196" width="101" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="750.5" y="225.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<rect x="806" y="196" width="101" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="856.5" y="225.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">拒绝</text>
+<path d="M28 282 L932 282" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="314" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">格内是整体交齐时刻，绿色为按时。每行都只数七份申请。</text></svg>

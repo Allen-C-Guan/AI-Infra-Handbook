@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="404" viewBox="0 0 960 404" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="404" fill="#ffffff"/><title>增加容量的两次机会</title><desc>增加容量的两次机会</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="23" y="87" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">推理，容量 3</text>
+<rect x="224" y="66" width="582" height="26" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="224" y="66" width="270.11674875000006" height="26" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="818" y="87" fill="#B04A21" text-anchor="start" font-size="18" font-weight="600">14.85</text>
+<text x="23" y="127" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">推理，容量 6</text>
+<rect x="224" y="106" width="582" height="26" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="224" y="106" width="112.11902625" height="26" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="818" y="127" fill="#315C83" text-anchor="start" font-size="18" font-weight="600">6.16</text>
+<text x="23" y="167" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">推理，容量 9</text>
+<rect x="224" y="146" width="582" height="26" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="224" y="146" width="112.11793500000002" height="26" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="818" y="167" fill="#096764" text-anchor="start" font-size="18" font-weight="600">6.16</text>
+<text x="23" y="233" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">训练，容量 3</text>
+<rect x="224" y="212" width="582" height="26" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="224" y="212" width="552.447495" height="26" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="818" y="233" fill="#B04A21" text-anchor="start" font-size="18" font-weight="600">30.38</text>
+<text x="23" y="273" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">训练，容量 6</text>
+<rect x="224" y="252" width="582" height="26" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="224" y="252" width="553.5371081249999" height="26" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="818" y="273" fill="#315C83" text-anchor="start" font-size="18" font-weight="600">30.44</text>
+<text x="23" y="313" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">训练，容量 9</text>
+<rect x="224" y="292" width="582" height="26" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="224" y="292" width="286.790503125" height="26" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="818" y="313" fill="#096764" text-anchor="start" font-size="18" font-weight="600">15.77</text>
+<text x="453" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">三种长度轮转十二步，第一份，ms</text>
+<path d="M28 350 L932 350" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="382" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">容量 6 在这批推理中足以容纳所有计划。同样的输入在训练中还需要三份 C。</text></svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="400" fill="#ffffff"/><title>反向 Euler 积分的乘积</title><desc>反向 Euler 积分的乘积</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="96" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">反向步</text>
+<text x="292" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">状态 y</text>
+<text x="526" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">返回权重</text>
+<text x="791" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">两者乘积</text>
+<text x="96" y="82" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">0</text>
+<rect x="191" y="53" width="204" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="293.0" y="81.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0.1525879</text>
+<rect x="426" y="53" width="204" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="528.0" y="81.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1.0000000</text>
+<rect x="688" y="53" width="204" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="790.0" y="81.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">0.1525879</text>
+<text x="96" y="137" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">1</text>
+<rect x="191" y="108" width="204" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="293.0" y="136.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0.2098083</text>
+<rect x="426" y="108" width="204" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="528.0" y="136.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0.6250000</text>
+<rect x="688" y="108" width="204" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="790.0" y="136.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">0.1311302</text>
+<text x="96" y="192" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">2</text>
+<rect x="191" y="163" width="204" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="293.0" y="191.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0.2884865</text>
+<rect x="426" y="163" width="204" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="528.0" y="191.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0.3906250</text>
+<rect x="688" y="163" width="204" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="790.0" y="191.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">0.1126900</text>
+<text x="96" y="247" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">3</text>
+<rect x="191" y="218" width="204" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="293.0" y="246.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0.3966689</text>
+<rect x="426" y="218" width="204" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="528.0" y="246.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0.2441406</text>
+<rect x="688" y="218" width="204" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="790.0" y="246.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">0.0968430</text>
+<text x="96" y="302" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">4</text>
+<rect x="191" y="273" width="204" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="293.0" y="301.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0.5454198</text>
+<rect x="426" y="273" width="204" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="528.0" y="301.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0.1525879</text>
+<rect x="688" y="273" width="204" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="790.0" y="301.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">0.0832244</text>
+<path d="M28 346 L932 346" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="378" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每步乘积只余上一步的 0.859375。前四行的乘积乘步长后相加。</text></svg>

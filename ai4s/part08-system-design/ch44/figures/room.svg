@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="306" viewBox="0 0 960 306" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="306" fill="#ffffff"/><title>新增容量的不同起点</title><desc>新增容量的不同起点</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="20" y="103" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">原图</text>
+<rect x="154" y="72" width="593.1953980952381" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="450.5976990476191" y="102.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">已留 1245.710</text>
+<rect x="747.1953980952381" y="72" width="146.28571428571428" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="820.3382552380953" y="102.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">307.2</text>
+<text x="20" y="194" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">提前投影</text>
+<rect x="154" y="163" width="446.848" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="377.424" y="193.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">已留 938.381</text>
+<rect x="600.848" y="163" width="146.28571428571428" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="673.9908571428571" y="193.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">307.2</text>
+<path d="M534.952380952381 39 L534.952380952381 70" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M534.952380952381 123 L534.952380952381 162" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M534.952380952381 213 L534.952380952381 238" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="534.952380952381" y="27" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">800</text>
+<path d="M820.6666666666666 39 L820.6666666666666 70" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M820.6666666666666 123 L820.6666666666666 162" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M820.6666666666666 213 L820.6666666666666 238" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="820.6666666666666" y="27" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">1400</text>
+<path d="M915.9047619047619 39 L915.9047619047619 70" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M915.9047619047619 123 L915.9047619047619 162" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M915.9047619047619 213 L915.9047619047619 238" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="915.9047619047619" y="27" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">1600</text>
+<path d="M28 252 L932 252" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="284" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">单位 MB，首调从两段合计读，第二次新增只看右段。</text></svg>

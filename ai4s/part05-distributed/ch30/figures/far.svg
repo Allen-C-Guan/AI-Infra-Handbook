@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="336" viewBox="0 0 960 336" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="336" fill="#ffffff"/><title>窗口相同，频率 4 却不同</title><desc>窗口相同，频率 4 却不同</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="150" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<text x="219" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<text x="288" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<text x="357" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<text x="426" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">4</text>
+<text x="495" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<text x="564" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">6</text>
+<text x="633" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">7</text>
+<text x="702" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">8</text>
+<text x="771" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">9</text>
+<text x="27" y="97" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">输入 1</text>
+<rect x="118" y="67" width="64" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="150.0" y="96.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="187" y="67" width="64" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="219.0" y="96.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="256" y="67" width="64" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="288.0" y="96.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="325" y="67" width="64" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="357.0" y="96.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="394" y="67" width="64" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="426.0" y="96.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="463" y="67" width="64" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="495.0" y="96.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="532" y="67" width="64" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="564.0" y="96.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="601" y="67" width="64" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="633.0" y="96.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="670" y="67" width="64" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="702.0" y="96.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="739" y="67" width="64" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="771.0" y="96.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<path d="M816 89 L846 89" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="853" y="67" width="80" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="893.0" y="97.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<text x="27" y="193" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">输入 2</text>
+<rect x="118" y="163" width="64" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="150.0" y="192.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="187" y="163" width="64" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="219.0" y="192.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="256" y="163" width="64" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="288.0" y="192.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="325" y="163" width="64" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="357.0" y="192.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="394" y="163" width="64" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="426.0" y="192.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="463" y="163" width="64" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="495.0" y="192.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="532" y="163" width="64" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="564.0" y="192.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="601" y="163" width="64" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="633.0" y="192.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="670" y="163" width="64" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="702.0" y="192.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="739" y="163" width="64" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="771.0" y="192.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<path d="M816 185 L846 185" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="853" y="163" width="80" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="893.0" y="193.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<text x="890" y="35" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">模</text>
+<path d="M253 53 L253 226" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M598 53 L598 226" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="425" y="259" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">两端之间只看位置 2 到 6</text>
+<path d="M28 282 L932 282" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="314" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第 9 格没在窗口里，却能使第 4 号频率的模从 0 变成 1。</text></svg>

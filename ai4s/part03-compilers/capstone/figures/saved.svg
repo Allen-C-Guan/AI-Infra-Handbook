@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="280" fill="#ffffff"/><title>前向为反向另存的底层存储</title><desc>前向为反向另存的底层存储</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="25" y="51" fill="#142F40" text-anchor="start" font-size="22" font-weight="600">逐对</text>
+<rect x="132.0" y="16" width="87.112" height="52" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="175.55599999999998" y="48.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">展开输入</text>
+<rect x="222.112" y="16" width="521.288" height="52" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="482.756" y="48.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">两支的输出</text>
+<text x="873" y="50" fill="#142F40" text-anchor="middle" font-size="21" font-weight="600">76800 B</text>
+<text x="25" y="119" fill="#142F40" text-anchor="start" font-size="22" font-weight="600">按行</text>
+<rect x="132.0" y="84" width="136.264" height="52" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="200.132" y="116.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">编码</text>
+<rect x="271.264" y="84" width="521.288" height="52" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="531.908" y="116.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">取出的特征</text>
+<text x="873" y="118" fill="#142F40" text-anchor="middle" font-size="21" font-weight="600">82944 B</text>
+<text x="25" y="187" fill="#142F40" text-anchor="start" font-size="22" font-weight="600">整表</text>
+<rect x="132.0" y="152" width="136.264" height="52" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="200.132" y="184.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">编码</text>
+<rect x="271.264" y="152" width="13.384" height="52" rx="4" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="873" y="186" fill="#142F40" text-anchor="middle" font-size="21" font-weight="600">19456 B</text>
+<path d="M28 223 L932 223" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="480" y="259" fill="#445E6B" text-anchor="middle" font-size="21" font-weight="500">橙色段是 256 个平坦编号。未把原有输入再次收费。</text></svg>

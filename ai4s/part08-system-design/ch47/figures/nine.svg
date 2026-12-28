@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="457" viewBox="0 0 960 457" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="457" fill="#ffffff"/><title>槽位与历史</title><desc>槽位与历史</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="103" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">批次</text>
+<text x="322" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">槽 0</text>
+<text x="705" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">槽 1</text>
+<path d="M322 97 L705 123" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M705 167 L705 193" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M705 237 L705 263" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M705 97 L322 193" fill="none" stroke="#315C83" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M322 237 L322 263" fill="none" stroke="#315C83" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M322 307 L322 333" fill="none" stroke="#315C83" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="104" y="83" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">0</text>
+<text x="104" y="153" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">1</text>
+<text x="104" y="223" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">2</text>
+<text x="104" y="293" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">3</text>
+<text x="104" y="363" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">4</text>
+<rect x="242" y="56" width="160" height="40" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="322.0" y="82.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">A0 / 1</text>
+<rect x="625" y="56" width="160" height="40" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="705.0" y="82.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">A1 / 1</text>
+<rect x="242" y="126" width="160" height="40" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="322.0" y="152.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">B0 / 1</text>
+<rect x="625" y="126" width="160" height="40" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="705.0" y="152.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">A0 / 2</text>
+<rect x="242" y="196" width="160" height="40" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="322.0" y="222.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">A1 / 2</text>
+<rect x="625" y="196" width="160" height="40" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="705.0" y="222.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">A0 / 3</text>
+<rect x="242" y="266" width="160" height="40" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="322.0" y="292.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">A1 / 3</text>
+<rect x="625" y="266" width="160" height="40" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="705.0" y="292.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">A0 / 4</text>
+<rect x="242" y="336" width="160" height="40" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="322.0" y="362.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">A1 / 4</text>
+<rect x="625" y="336" width="160" height="40" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="705.0" y="362.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">空</text>
+<path d="M28 403 L932 403" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="435" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">同色表示同一位成员。A1 从第一批的右侧回到第三批的左侧。</text></svg>

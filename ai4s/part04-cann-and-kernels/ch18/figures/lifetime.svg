@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="338" viewBox="0 0 960 338" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="338" fill="#ffffff"/><title>队列与数据的寿命</title><desc>队列与数据的寿命</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="220" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">搬入</text>
+<text x="370" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">计算领走</text>
+<text x="532" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">计算结束</text>
+<text x="690" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">写回领走</text>
+<text x="853" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">写回结束</text>
+<path d="M220 48 L220 267" fill="none" stroke="#647C86" stroke-width="1" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M370 48 L370 267" fill="none" stroke="#647C86" stroke-width="1" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M532 48 L532 267" fill="none" stroke="#647C86" stroke-width="1" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M690 48 L690 267" fill="none" stroke="#647C86" stroke-width="1" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M853 48 L853 267" fill="none" stroke="#647C86" stroke-width="1" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="21" y="82" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">输入待领</text>
+<rect x="220" y="55" width="150" height="38" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="295.0" y="80.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">队列中</text>
+<text x="21" y="136" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">输入占用</text>
+<rect x="165" y="109" width="367" height="38" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="348.5" y="134.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">拿到句柄后还要读</text>
+<text x="21" y="190" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">输出待领</text>
+<rect x="532" y="163" width="158" height="38" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="611.0" y="188.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">队列中</text>
+<text x="21" y="244" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">输出占用</text>
+<rect x="370" y="217" width="483" height="38" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="611.5" y="242.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">写回结束才可覆盖</text>
+<path d="M28 284 L932 284" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="316" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">按先后顺序示意。队列里待领的份数和仍在使用的缓冲份数要分开计。</text></svg>

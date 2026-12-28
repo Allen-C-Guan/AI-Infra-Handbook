@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="558" viewBox="0 0 960 558" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="558" fill="#ffffff"/><title>每次只来一个请求时</title><desc>每次只来一个请求时</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="141" y="13" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="169" y="28" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">已建表</text>
+<rect x="360" y="13" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="388" y="28" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">含重建</text>
+<rect x="584" y="13" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="612" y="28" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">等长 FFT</text>
+<text x="30" y="126" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">d = 1</text>
+<rect x="156" y="74" width="259.0456697654475" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="425.0456697654475" y="93" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">463.21</text>
+<rect x="156" y="110" width="496.80665614480034" height="24" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="662.8066561448004" y="129" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">888.36</text>
+<rect x="156" y="146" width="613.0" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="779.0" y="165" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">1096.13</text>
+<text x="30" y="270" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">d = 4</text>
+<rect x="156" y="218" width="96.10203392309327" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="262.10203392309324" y="237" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">450.22</text>
+<rect x="156" y="254" width="613.0" height="24" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="779.0" y="273" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">2871.79</text>
+<rect x="156" y="290" width="233.23879531581352" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="399.2387953158135" y="309" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">1092.68</text>
+<text x="30" y="414" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">d = 16</text>
+<rect x="156" y="362" width="7.179612588652888" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="173.1796125886529" y="381" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">512.70</text>
+<rect x="156" y="398" width="613.0" height="24" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="779.0" y="417" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">43774.66</text>
+<rect x="156" y="434" width="18.02395038590819" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="184.0239503859082" y="453" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">1287.10</text>
+<path d="M28 504 L932 504" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="536" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第一套，单位微秒。同行三条共用一把尺，组间独立缩放。只画做过重建试验的三组。</text></svg>

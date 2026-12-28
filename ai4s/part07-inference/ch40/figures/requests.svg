@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="416" viewBox="0 0 960 416" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="416" fill="#ffffff"/><title>到达与截止</title><desc>到达与截止</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="34" y="59" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">A</text>
+<path d="M134 53 L506 53" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="134" cy="53" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<rect x="501" y="43" width="10" height="20" rx="0" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="34" y="97" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">B</text>
+<path d="M196 91 L258 91" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="196" cy="91" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<rect x="253" y="81" width="10" height="20" rx="0" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="34" y="135" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">M</text>
+<path d="M196 129 L506 129" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="196" cy="129" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<rect x="501" y="119" width="10" height="20" rx="0" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="34" y="173" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">D</text>
+<path d="M258 167 L568 167" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="258" cy="167" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<rect x="563" y="157" width="10" height="20" rx="0" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="34" y="211" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">F</text>
+<path d="M320 205 L692 205" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="320" cy="205" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<rect x="687" y="195" width="10" height="20" rx="0" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="34" y="249" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">G</text>
+<path d="M382 243 L444 243" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="382" cy="243" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<rect x="439" y="233" width="10" height="20" rx="0" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="34" y="287" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">X</text>
+<path d="M258 281 L878 281" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="258" cy="281" r="7" fill="#B04A21" stroke="none" stroke-width="2"/>
+<rect x="873" y="271" width="10" height="20" rx="0" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="134" y="24" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">0</text>
+<text x="196" y="24" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">1</text>
+<text x="258" y="24" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">2</text>
+<text x="320" y="24" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">3</text>
+<text x="382" y="24" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">4</text>
+<text x="444" y="24" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">5</text>
+<text x="506" y="24" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">6</text>
+<text x="568" y="24" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">7</text>
+<text x="630" y="24" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">8</text>
+<text x="692" y="24" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">9</text>
+<text x="754" y="24" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">10</text>
+<text x="816" y="24" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">11</text>
+<text x="878" y="24" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">12</text>
+<rect x="202" y="324" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="230" y="339" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">圆点到达，竖条截止</text>
+<rect x="571" y="324" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="599" y="339" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">超过单行上限</text>
+<path d="M28 362 L932 362" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="394" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">七份请求的横坐标均为绝对时刻。竖看时刻 2，X 的到达仍需登记。</text></svg>

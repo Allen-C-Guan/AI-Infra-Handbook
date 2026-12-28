@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="274" viewBox="0 0 960 274" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="274" fill="#ffffff"/><title>按谁播种</title><desc>按谁播种</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="35" y="84" width="172" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="121.0" y="114.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">成员 (0, 1)</text>
+<path d="M212 107 L250 107 L250 48 L295 48" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="300" y="23" width="178" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="389.0" y="53.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">初态扰动</text>
+<path d="M484 48 L545 48" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="553" y="23" width="327" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="716.5" y="53.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">分别取 0 和 1 的种子</text>
+<path d="M212 107 L250 107 L250 172 L295 172" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="300" y="147" width="178" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="389.0" y="177.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">随机模型</text>
+<path d="M484 172 L545 172" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="553" y="147" width="327" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="716.5" y="177.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">取组首 0 的种子</text>
+<path d="M28 220 L932 220" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="252" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">同一个成员种子函数，传入的成员编号来自两处不同的循环。</text></svg>

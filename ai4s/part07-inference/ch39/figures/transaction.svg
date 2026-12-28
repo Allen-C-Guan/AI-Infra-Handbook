@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="247" viewBox="0 0 960 247" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="247" fill="#ffffff"/><title>本地事务</title><desc>本地事务</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="28" y="14" width="634" height="160" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="341" y="49" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">同一份本地提交</text>
+<rect x="47.0" y="78" width="179.66666666666666" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="136.83333333333331" y="112.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">核当前授权</text>
+<rect x="254.66666666666666" y="78" width="179.66666666666666" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="344.5" y="112.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">保存第二帧</text>
+<path d="M230.66666666666666 106.0 L249.66666666666666 106.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="462.3333333333333" y="78" width="179.66666666666666" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="552.1666666666666" y="112.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">登记待发</text>
+<path d="M438.3333333333333 106.0 L457.3333333333333 106.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M667 104 L733 104" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="741" y="80" width="183" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="832.5" y="110.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">稍后发送</text>
+<path d="M28 193 L932 193" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="225" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">接收端在右边。只有左边三个动作属于这笔事务。</text></svg>

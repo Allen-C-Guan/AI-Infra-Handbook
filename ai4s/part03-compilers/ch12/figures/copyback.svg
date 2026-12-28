@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="314" viewBox="0 0 960 314" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="314" fill="#ffffff"/><title>写回不是重绑</title><desc>写回不是重绑</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="36" y="21" width="185" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="128.5" y="51.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">原输入 x</text>
+<path d="M228 44 L355 44" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="362" y="21" width="236" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="480.0" y="51.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">计算出新表</text>
+<path d="M606 44 L724 44" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="732" y="21" width="196" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="830.0" y="51.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">新表的视图</text>
+<path d="M474 75 L474 125 L128 125 L128 78" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="299" y="113" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">copy_ 把值写回</text>
+<path d="M126 141 L126 180" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="21" y="186" width="213" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="127.5" y="217.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">调用者再加 100</text>
+<path d="M239 210 L336 210" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="343" y="186" width="233" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="459.5" y="217.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">x 变为 87</text>
+<path d="M829 76 L829 179" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="707" y="186" width="226" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="820.0" y="217.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">仍是 −13</text>
+<path d="M631 157 L631 240" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M28 260 L932 260" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="292" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">新值到达了原输入。视图仍在观察新表的存储，所以后来的写入没有到达它。</text></svg>

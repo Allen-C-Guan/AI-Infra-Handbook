@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="314" viewBox="0 0 960 314" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="314" fill="#ffffff"/><title>最小割的两条必经路径</title><desc>最小割的两条必经路径</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<circle cx="53" cy="135" r="24" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="53" y="141" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">源</text>
+<circle cx="906" cy="135" r="24" fill="#315C83" stroke="none" stroke-width="2"/>
+<text x="906" y="141" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">汇</text>
+<rect x="379" y="37" width="94" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="426.0" y="65.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">Y 入</text>
+<rect x="523" y="37" width="94" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="570.0" y="65.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">Y 出</text>
+<path d="M474 60 L521 60" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="498" y="45" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="700">35</text>
+<rect x="156" y="181" width="94" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="203.0" y="209.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">n 入</text>
+<rect x="300" y="181" width="94" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="347.0" y="209.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">n 出</text>
+<path d="M251 204 L298 204" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="275" y="189" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="700">35</text>
+<rect x="562" y="181" width="94" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="609.0" y="209.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">idx 入</text>
+<rect x="706" y="181" width="94" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="753.0" y="209.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">idx 出</text>
+<path d="M657 204 L704 204" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="681" y="189" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="700">26</text>
+<path d="M76 124 L102 124 L102 60 L375 60" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M619 60 L860 60 L860 124 L882 124" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M76 145 L102 145 L102 204 L152 204" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M396 204 L558 204" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M802 204 L860 204 L860 145 L882 145" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="474" y="135" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">整数路径上的两处候选只需选一处</text>
+<path d="M28 260 L932 260" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="292" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">压缩后的主例。灰线概括不可直接跨越的依赖，橙线标出付费交付的位置。</text></svg>

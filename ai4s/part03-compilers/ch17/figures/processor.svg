@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="357" viewBox="0 0 960 357" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="357" fill="#ffffff"/><title>处理器的一轮</title><desc>处理器的一轮</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="29" y="26" width="186" height="51" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="122.0" y="58.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">旧边 E</text>
+<rect x="29" y="217" width="186" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="122.0" y="249.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">旧节点 X</text>
+<rect x="303" y="26" width="217" height="51" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="411.5" y="58.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">边块与残差</text>
+<rect x="695" y="26" width="222" height="51" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="806.0" y="58.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">新边 E′</text>
+<rect x="303" y="217" width="217" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="411.5" y="249.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">节点块与残差</text>
+<rect x="695" y="217" width="222" height="51" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="806.0" y="249.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">新节点 X′</text>
+<path d="M221 51 L297 51" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M526 51 L688 51" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M221 242 L297 242" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M526 242 L688 242" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M126 211 L126 136 L352 136 L352 82" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M809 82 L809 164 L457 164 L457 211" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="227" y="115" fill="#315C83" text-anchor="middle" font-size="17" font-weight="500">沿两端取值</text>
+<text x="640" y="145" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="500">按接收点汇总</text>
+<path d="M28 303 L932 303" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="335" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">新边既参与本轮节点更新，也保留到下一轮。解码器最后读取节点状态。</text></svg>

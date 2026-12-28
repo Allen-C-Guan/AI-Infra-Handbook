@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="318" viewBox="0 0 960 318" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="318" fill="#ffffff"/><title>FP32 返回值的最大绝对差</title><desc>FP32 返回值的最大绝对差</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="120.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">设置</text>
+<text x="321.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">第一套</text>
+<text x="530.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">第二套</text>
+<text x="777.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">第一套输出摘要前缀</text>
+<rect x="26" y="72" width="188" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="120.0" y="102.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">第一次关</text>
+<rect x="220" y="72" width="202" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="321.0" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0.00000113</text>
+<rect x="428" y="72" width="205" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="530.5" y="102.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0.00000084</text>
+<rect x="639" y="72" width="277" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="777.5" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">44906ddfbf17</text>
+<rect x="26" y="132" width="188" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="120.0" y="162.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">开</text>
+<rect x="220" y="132" width="202" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="321.0" y="162.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">0.00042715</text>
+<rect x="428" y="132" width="205" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="530.5" y="162.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">0.00046399</text>
+<rect x="639" y="132" width="277" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="777.5" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">7c98a38db3b0</text>
+<rect x="26" y="192" width="188" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="120.0" y="222.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">再次关</text>
+<rect x="220" y="192" width="202" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="321.0" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">0.00000113</text>
+<rect x="428" y="192" width="205" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="530.5" y="222.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0.00000084</text>
+<rect x="639" y="192" width="277" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="777.5" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">44906ddfbf17</text>
+<path d="M28 264 L932 264" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="296" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">输入形状、值与输出类型相同。显式透传为 None。</text></svg>

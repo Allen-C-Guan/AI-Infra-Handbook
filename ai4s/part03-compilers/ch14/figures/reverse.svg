@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="339" viewBox="0 0 960 339" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="339" fill="#ffffff"/><title>两条消息读取一行梯度</title><desc>两条消息读取一行梯度</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="132" y="30" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">消息值</text>
+<text x="465" y="30" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">节点梯度</text>
+<text x="816" y="30" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">消息梯度</text>
+<rect x="356" y="48" width="212" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="462.0" y="76.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0     (4, −2)</text>
+<rect x="356" y="103" width="212" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="462.0" y="131.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">1     (0, 0)</text>
+<rect x="356" y="158" width="212" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="462.0" y="186.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2     (4, 12)</text>
+<rect x="356" y="213" width="212" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="462.0" y="241.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">3     (0, 0)</text>
+<rect x="26" y="57" width="208" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="130.0" y="87.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">(2, −1)</text>
+<path d="M237 80 L352 70" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M570 70 L702 80" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="705" y="57" width="223" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="816.5" y="87.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">(4, −2)</text>
+<rect x="26" y="129" width="208" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="130.0" y="159.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">(3, 4)</text>
+<path d="M237 152 L352 172.5" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M570 172.5 L702 152" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="705" y="129" width="223" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="816.5" y="159.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">(4, 12)</text>
+<rect x="26" y="201" width="208" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="130.0" y="231.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">(−1, 2)</text>
+<path d="M237 224 L352 187.5" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M570 187.5 L702 224" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="705" y="201" width="223" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="816.5" y="231.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">(4, 12)</text>
+<path d="M28 285 L932 285" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="317" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">最后一个分量增加 h，节点和从 6 到 6 + h。它和上一条消息共同得到梯度 12。</text></svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="250" fill="#ffffff"/><title>两个第一次</title><desc>两个第一次</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="30" y="56" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">甲</text>
+<rect x="113" y="24" width="186" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="206.0" y="54.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">查无 A</text>
+<path d="M305 47 L344 47" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="353" y="24" width="186" height="48" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="446.0" y="54.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">另做一份 A</text>
+<path d="M545 47 L584 47" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="593" y="24" width="186" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="686.0" y="54.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">各自写回</text>
+<text x="30" y="151" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">乙</text>
+<rect x="192" y="119" width="186" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="285.0" y="149.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">查无 A</text>
+<path d="M384 142 L423 142" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="432" y="119" width="186" height="48" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="525.0" y="149.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">另做一份 A</text>
+<path d="M624 142 L663 142" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="672" y="119" width="186" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="765.0" y="149.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">各自写回</text>
+<path d="M28 196 L932 196" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="228" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">最后表里可能只有一个 A，构造期间却存在两份昂贵工作。</text></svg>

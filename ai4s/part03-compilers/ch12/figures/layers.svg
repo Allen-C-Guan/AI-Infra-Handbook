@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="358" viewBox="0 0 960 358" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="358" fill="#ffffff"/><title>各层留下来的信息</title><desc>各层留下来的信息</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="122.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">观察对象</text>
+<rect x="23" y="57" width="199" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="122.5" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">程序依赖</text>
+<rect x="23" y="116" width="199" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="122.5" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">操作图</text>
+<rect x="23" y="175" width="199" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="122.5" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">后端计划</text>
+<rect x="23" y="234" width="199" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="122.5" y="263.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">实际执行</text>
+<text x="390.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">能直接指出</text>
+<rect x="229" y="57" width="323" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="390.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">旧值和读者</text>
+<rect x="229" y="116" width="323" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="390.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">调用、输入和返回</text>
+<rect x="229" y="175" width="323" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="390.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">缓冲、调用点与代码</text>
+<rect x="229" y="234" width="323" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="390.5" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">事件与完成时间</text>
+<text x="746.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">从下一份记录查</text>
+<rect x="559" y="57" width="376" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="747.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">前端抓到了哪一段</text>
+<rect x="559" y="116" width="376" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="747.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">是否另建中间表</text>
+<rect x="559" y="175" width="376" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="747.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">本次走了哪条路</text>
+<rect x="559" y="234" width="376" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="747.0" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">哪些等待属于用户请求</text>
+<path d="M28 304 L932 304" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="336" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">一份代码可能多次执行。一次框架调用也可能交给多个任务。先给数字标单位。</text></svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="373" viewBox="0 0 960 373" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="373" fill="#ffffff"/><title>先画测量基线</title><desc>先画测量基线</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="26" y="70" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">初始</text>
+<rect x="181" y="39" width="221.84" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="291.92" y="68.45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">73</text>
+<text x="26" y="135" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">一套图桶</text>
+<rect x="181" y="104" width="221.84" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="291.92" y="133.45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">73</text>
+<rect x="405.84000000000003" y="104" width="218.76" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="515.22" y="133.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">72</text>
+<text x="26" y="200" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">两套图桶</text>
+<rect x="181" y="169" width="221.84" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="291.92" y="198.45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">73</text>
+<rect x="405.84000000000003" y="169" width="218.76" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="515.22" y="198.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">72</text>
+<rect x="627.6" y="169" width="218.76" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="736.98" y="198.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">72</text>
+<text x="26" y="265" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">重复执行</text>
+<rect x="181" y="234" width="221.84" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="291.92" y="263.45" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">73</text>
+<rect x="405.84000000000003" y="234" width="218.76" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="515.22" y="263.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">72</text>
+<rect x="627.6" y="234" width="218.76" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="736.98" y="263.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">72</text>
+<rect x="849.36" y="234" width="46.28" height="47" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="872.5" y="263.45" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">16</text>
+<path d="M849.36 20 L849.36 297" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M28 319 L932 319" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="351" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">单位 KiB。虚线是本轮基线 217 KiB，右侧只是图路径新增峰值。</text></svg>

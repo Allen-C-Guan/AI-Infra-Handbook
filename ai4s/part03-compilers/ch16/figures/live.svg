@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="366" viewBox="0 0 960 366" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="366" fill="#ffffff"/><title>张量分配窗中的存活量</title><desc>张量分配窗中的存活量</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M125 242.72533333333334 L890 242.72533333333334" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="116" y="248.72533333333334" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">1184</text>
+<path d="M125 165.83333333333331 L890 165.83333333333331" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="116" y="171.83333333333331" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">11000</text>
+<path d="M125 79.25933333333333 L890 79.25933333333333" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="116" y="85.25933333333333" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">22052</text>
+<path d="M125 64 L125 252 L890 252" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<circle cx="316.25" cy="88.53399999999999" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="507.5" cy="79.25933333333333" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="698.75" cy="242.72533333333334" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<path d="M125.0 252.0 L316.25 252.0 L316.25 88.53399999999999 L507.5 88.53399999999999 L507.5 79.25933333333333 L698.75 79.25933333333333 L698.75 242.72533333333334 L890.0 242.72533333333334" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="316.25" cy="242.72533333333334" r="4" fill="#B04A21" stroke="none" stroke-width="2"/>
+<path d="M125.0 252.0 L316.25 252.0 L316.25 242.72533333333334 L890.0 242.72533333333334" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round"/>
+<rect x="125" y="17" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="153" y="32" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">四槽</text>
+<rect x="316" y="17" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="344" y="32" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">直接</text>
+<text x="766" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">调用内存活量 / B</text>
+<text x="125.0" y="285" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">起点</text>
+<text x="316.25" y="285" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">分配一</text>
+<text x="507.5" y="285" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">分配二</text>
+<text x="698.75" y="285" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">释放</text>
+<text x="890.0" y="285" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">返回</text>
+<path d="M28 312 L932 312" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="344" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">橙线只经历一次分配，末段与绿线重合。两种实现交出去的结果大小相同。</text></svg>

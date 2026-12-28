@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="354" viewBox="0 0 960 354" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="354" fill="#ffffff"/><title>每条消息由哪个点接收</title><desc>每条消息由哪个点接收</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="103" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">消息 X</text>
+<text x="371" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">接收点 Y</text>
+<text x="593" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">反馈 G</text>
+<text x="853" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">消息反馈 dX</text>
+<rect x="281" y="51" width="181" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="371.5" y="80.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">点 0　[2, −1]</text>
+<rect x="503" y="51" width="181" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="593.5" y="80.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">5, −2</text>
+<rect x="281" y="111" width="181" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="371.5" y="140.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">点 1　[0, 0]</text>
+<rect x="503" y="111" width="181" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="593.5" y="140.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">7, 3</text>
+<rect x="281" y="171" width="181" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="371.5" y="200.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">点 2　[2, 6]</text>
+<rect x="503" y="171" width="181" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="593.5" y="200.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">−3, 4</text>
+<rect x="281" y="231" width="181" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="371.5" y="260.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">点 3　[0, 0]</text>
+<rect x="503" y="231" width="181" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="593.5" y="260.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">9, −1</text>
+<rect x="21" y="51" width="165" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="103.5" y="80.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2, −1</text>
+<path d="M191 73 L275 73" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="772" y="51" width="163" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="853.5" y="80.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">5, −2</text>
+<path d="M690 73 L765 73" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="21" y="136" width="165" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="103.5" y="165.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">3, 4</text>
+<path d="M191 158 L275 193" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="772" y="136" width="163" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="853.5" y="165.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">−3, 4</text>
+<path d="M690 193 L765 158" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="21" y="221" width="165" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="103.5" y="250.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">−1, 2</text>
+<path d="M191 243 L275 193" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="772" y="221" width="163" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="853.5" y="250.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">−3, 4</text>
+<path d="M690 193 L765 243" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M481 49 L481 284" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M28 300 L932 300" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="332" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">前向将两份数加到点 2。反向要让两条消息各自取回一份完整的反馈。</text></svg>

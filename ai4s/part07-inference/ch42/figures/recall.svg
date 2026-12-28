@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="318" viewBox="0 0 960 318" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="318" fill="#ffffff"/><title>从右向左找导数</title><desc>从右向左找导数</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="52" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">求值</text>
+<rect x="202" y="20" width="191" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="297.5" y="50.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">当前输入</text>
+<rect x="704" y="20" width="191" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="799.5" y="50.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">能量</text>
+<path d="M401 34 L695 34" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="24" y="134" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">局部力</text>
+<rect x="202" y="102" width="191" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="297.5" y="132.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">本次位置</text>
+<rect x="704" y="102" width="191" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="799.5" y="132.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">当前能量</text>
+<path d="M401 116 L695 116" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M695 139 L401 139" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="24" y="216" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">初态反馈</text>
+<rect x="202" y="184" width="191" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="297.5" y="214.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">最早输入</text>
+<rect x="704" y="184" width="191" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="799.5" y="214.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">末态能量</text>
+<path d="M401 198 L695 198" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M695 221 L401 221" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M28 264 L932 264" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="296" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">上方箭头是产生数值的路径。下方箭头要回到这位用户指定的那个起点。</text></svg>

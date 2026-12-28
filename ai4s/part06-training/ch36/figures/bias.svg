@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="282" viewBox="0 0 960 282" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="282" fill="#ffffff"/><title>局部贡献先落到低精度</title><desc>局部贡献先落到低精度</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="27" y="27" width="202" height="58" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="128.0" y="62.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">2048 + 0</text>
+<path d="M238 56 L315 56" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="325" y="27" width="198" height="58" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="424.0" y="62.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2048</text>
+<path d="M531 56 L689 112" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="27" y="139" width="202" height="58" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="128.0" y="174.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">−2048 − 1</text>
+<path d="M238 168 L315 168" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="325" y="139" width="198" height="58" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="424.0" y="174.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">−2048</text>
+<path d="M531 168 L689 112" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="699" y="83" width="222" height="58" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="810.0" y="118.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">合并为 0</text>
+<path d="M28 228 L932 228" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="260" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第二块应给 −2049。如果先交出 FP16 标量，最后一处再提升已太晚。</text></svg>

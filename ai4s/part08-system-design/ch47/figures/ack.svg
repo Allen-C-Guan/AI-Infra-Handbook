@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="365" viewBox="0 0 960 365" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="365" fill="#ffffff"/><title>横向为日志项次序。第 12 号归还 B0 的行，第 15 号才记回执。</title><desc>横向为日志项次序。第 12 号归还 B0 的行，第 15 号才记回执。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="201.1875" y="23" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">9</text>
+<path d="M201.1875 31 L201.1875 303" fill="none" stroke="#C9D6D9" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="295.5625" y="23" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">10</text>
+<path d="M295.5625 31 L295.5625 303" fill="none" stroke="#C9D6D9" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="389.9375" y="23" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">11</text>
+<path d="M389.9375 31 L389.9375 303" fill="none" stroke="#C9D6D9" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="484.3125" y="23" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">12</text>
+<path d="M484.3125 31 L484.3125 303" fill="none" stroke="#C9D6D9" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="578.6875" y="23" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">13</text>
+<path d="M578.6875 31 L578.6875 303" fill="none" stroke="#C9D6D9" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="673.0625" y="23" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">14</text>
+<path d="M673.0625 31 L673.0625 303" fill="none" stroke="#C9D6D9" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="767.4375" y="23" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">15</text>
+<path d="M767.4375 31 L767.4375 303" fill="none" stroke="#C9D6D9" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="861.8125" y="23" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">16</text>
+<path d="M861.8125 31 L861.8125 303" fill="none" stroke="#C9D6D9" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="24" y="69" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">B0 槽 0</text>
+<path d="M154 62 L909 62" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="154" y="40" width="366.95" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="337.475" y="67.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">从借出到归还</text>
+<text x="24" y="134" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">A0 槽 1</text>
+<path d="M154 127 L909 127" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="248.375" y="105" width="465.1" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="480.925" y="132.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">从借出到归还</text>
+<text x="24" y="199" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">B0 待确认</text>
+<path d="M154 192 L909 192" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="342.75" y="170" width="465.1" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="575.3" y="197.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">已提交 → 收到回执</text>
+<text x="24" y="264" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">A0 待确认</text>
+<path d="M154 257 L909 257" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="531.5" y="235" width="374.5" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="718.75" y="262.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">已提交 → 收到回执</text>
+<path d="M28 311 L932 311" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="343" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">横向为日志项次序。第 12 号归还 B0 的行，第 15 号才记回执。</text></svg>

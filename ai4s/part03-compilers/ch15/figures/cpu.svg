@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="396" viewBox="0 0 960 396" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="396" fill="#ffffff"/><title>先看两张量纲不同的表</title><desc>先看两张量纲不同的表</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="300" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">起步 · 秒</text>
+<text x="705" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">单次热态中位数 · 微秒</text>
+<text x="20" y="73" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">立即</text>
+<rect x="148" y="51" width="1" height="29" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="158" y="73" fill="#315C83" text-anchor="start" font-size="17" font-weight="600">0.0022</text>
+<rect x="558" y="51" width="286.6146" height="29" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="853.6146" y="73" fill="#096764" text-anchor="start" font-size="17" font-weight="600">234.93</text>
+<text x="20" y="119" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">静态</text>
+<rect x="148" y="97" width="280.1428824" height="29" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="437.1428824" y="119" fill="#315C83" text-anchor="start" font-size="17" font-weight="600">9.3381</text>
+<rect x="558" y="97" width="108.4336" height="29" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="675.4336" y="119" fill="#096764" text-anchor="start" font-size="17" font-weight="600">88.88</text>
+<text x="20" y="165" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">自动</text>
+<rect x="148" y="143" width="196.6933014" height="29" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="353.6933014" y="165" fill="#315C83" text-anchor="start" font-size="17" font-weight="600">6.5564</text>
+<rect x="558" y="143" width="102.297" height="29" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="669.297" y="165" fill="#096764" text-anchor="start" font-size="17" font-weight="600">83.85</text>
+<text x="20" y="211" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">全动态</text>
+<rect x="148" y="189" width="173.5028097" height="29" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="330.5028097" y="211" fill="#315C83" text-anchor="start" font-size="17" font-weight="600">5.7834</text>
+<rect x="558" y="189" width="144.4846" height="29" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="711.4846" y="211" fill="#096764" text-anchor="start" font-size="17" font-weight="600">118.43</text>
+<text x="20" y="257" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">标变化轴</text>
+<rect x="148" y="235" width="175.75694760000002" height="29" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="332.7569476" y="257" fill="#315C83" text-anchor="start" font-size="17" font-weight="600">5.8586</text>
+<rect x="558" y="235" width="104.737" height="29" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="671.737" y="257" fill="#096764" text-anchor="start" font-size="17" font-weight="600">85.85</text>
+<text x="20" y="303" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">含打包</text>
+<rect x="148" y="281" width="193.7357151" height="29" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="350.7357151" y="303" fill="#315C83" text-anchor="start" font-size="17" font-weight="600">6.4579</text>
+<rect x="558" y="281" width="203.3862" height="29" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="770.3862" y="303" fill="#096764" text-anchor="start" font-size="17" font-weight="600">166.71</text>
+<path d="M28 342 L932 342" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="374" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第一组 CPU 原件。左边包括构造和首先到达的七次，右边不计这段准备时间。</text></svg>

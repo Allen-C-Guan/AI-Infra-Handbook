@@ -1,0 +1,8 @@
+# Python 3.12, install the CPU build of torch.
+torch==2.10.0
+torch-geometric==2.7.0
+numpy==1.26.4
+pandas==2.2.3
+xarray==2025.1.2
+# Optional Aurora batch source probe
+scipy==1.17.1

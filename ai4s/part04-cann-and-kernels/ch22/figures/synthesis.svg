@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="367" viewBox="0 0 960 367" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="367" fill="#ffffff"/><title>两项与三项的区别</title><desc>两项与三项的区别</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="22" y="50" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">第 0 项贡献</text>
+<rect x="218.0" y="21" width="175.0" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="305.5" y="50.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">0.25</text>
+<rect x="397.0" y="21" width="175.0" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="484.5" y="50.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">0.25</text>
+<rect x="576.0" y="21" width="175.0" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="663.5" y="50.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">0.25</text>
+<rect x="755.0" y="21" width="175.0" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="842.5" y="50.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">0.25</text>
+<text x="22" y="107" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">第 1 项与伙伴</text>
+<rect x="218.0" y="78" width="175.0" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="305.5" y="107.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">0</text>
+<rect x="397.0" y="78" width="175.0" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="484.5" y="107.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">0.5</text>
+<rect x="576.0" y="78" width="175.0" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="663.5" y="107.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">0</text>
+<rect x="755.0" y="78" width="175.0" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="842.5" y="107.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">−0.5</text>
+<text x="22" y="164" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">只保留两项</text>
+<rect x="218.0" y="135" width="175.0" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="305.5" y="164.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">0.25</text>
+<rect x="397.0" y="135" width="175.0" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="484.5" y="164.5" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">0.75</text>
+<rect x="576.0" y="135" width="175.0" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="663.5" y="164.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">0.25</text>
+<rect x="755.0" y="135" width="175.0" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="842.5" y="164.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">−0.25</text>
+<text x="22" y="221" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">加回第 2 项</text>
+<rect x="218.0" y="192" width="175.0" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="305.5" y="221.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">−0.25</text>
+<rect x="397.0" y="192" width="175.0" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="484.5" y="221.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">0.25</text>
+<rect x="576.0" y="192" width="175.0" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="663.5" y="221.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">−0.25</text>
+<rect x="755.0" y="192" width="175.0" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="842.5" y="221.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">0.25</text>
+<text x="22" y="278" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">三项的总和</text>
+<rect x="218.0" y="249" width="175.0" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="305.5" y="278.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">0</text>
+<rect x="397.0" y="249" width="175.0" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="484.5" y="278.5" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">1</text>
+<rect x="576.0" y="249" width="175.0" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="663.5" y="278.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">0</text>
+<rect x="755.0" y="249" width="175.0" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="842.5" y="278.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">0</text>
+<path d="M28 313 L932 313" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="345" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">上面两项的和已经是正确的截频结果。若参照保留了更多频率，就会把算法差别误算成实现误差。</text></svg>

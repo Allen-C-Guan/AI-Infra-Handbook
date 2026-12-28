@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="348" viewBox="0 0 960 348" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="348" fill="#ffffff"/><title>移除名字与释放存储</title><desc>移除名字与释放存储</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="195" y="14" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="223" y="29" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">有效载荷 / B</text>
+<rect x="433" y="14" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="461" y="29" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">去重存储 / B</text>
+<text x="24" y="89" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">六个名字</text>
+<rect x="190" y="56" width="620.0" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="820.0" y="75" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">552</text>
+<rect x="190" y="86" width="242.6086956521739" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="442.6086956521739" y="105" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">216</text>
+<text x="24" y="169" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">两个名字</text>
+<rect x="190" y="136" width="53.91304347826087" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="253.91304347826087" y="155" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">48</text>
+<rect x="190" y="166" width="242.6086956521739" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="442.6086956521739" y="185" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">216</text>
+<text x="24" y="249" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">仅剩副本</text>
+<rect x="190" y="216" width="26.956521739130434" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="226.95652173913044" y="235" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">24</text>
+<rect x="190" y="246" width="26.956521739130434" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="226.95652173913044" y="265" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">24</text>
+<path d="M28 294 L932 294" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="326" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">从六个名字删至两个，甲和乙仍被引用。</text></svg>

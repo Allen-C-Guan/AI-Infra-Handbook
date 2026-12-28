@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="389" viewBox="0 0 960 389" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="389" fill="#ffffff"/><title>八份独立损失的一轮训练</title><desc>八份独立损失的一轮训练</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="35" y="26" width="102" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="86.0" y="54.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">损失 1</text>
+<path d="M85 74 L395 150" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="147" y="26" width="102" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="198.0" y="54.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">损失 2</text>
+<path d="M197 74 L418 150" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="259" y="26" width="102" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="310.0" y="54.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">损失 3</text>
+<path d="M309 74 L441 150" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="371" y="26" width="102" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="422.0" y="54.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">损失 4</text>
+<path d="M421 74 L464 150" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="483" y="26" width="102" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="534.0" y="54.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">损失 5</text>
+<path d="M533 74 L487 150" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="595" y="26" width="102" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="646.0" y="54.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">损失 6</text>
+<path d="M645 74 L510 150" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="707" y="26" width="102" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="758.0" y="54.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">损失 7</text>
+<path d="M757 74 L533 150" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="819" y="26" width="102" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="870.0" y="54.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">损失 8</text>
+<path d="M869 74 L556 150" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="330" y="154" width="282" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="471.0" y="184.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">先在 P 汇总</text>
+<path d="M459 207 L288 255" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="193" y="260" width="191" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="288.5" y="289.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">A 梯度</text>
+<path d="M481 207 L660 255" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="565" y="260" width="191" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="660.5" y="289.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">W 梯度</text>
+<path d="M28 335 L932 335" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="367" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">这一次参数版本内只构造一个 P。调用反向后，下一轮要重建和参数之间的求导关系。</text></svg>

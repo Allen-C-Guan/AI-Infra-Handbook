@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="345" viewBox="0 0 960 345" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="345" fill="#ffffff"/><title>同一进程内改图减原图</title><desc>同一进程内改图减原图</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="241" y="37" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">CPU · 公开网格</text>
+<path d="M250 62 L250 237" fill="none" stroke="#647C86" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="194.12869999999975" y="77" width="55.87130000000024" height="38" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="340" y="103" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">四步　−540.7</text>
+<rect x="102.90603333333317" y="166" width="147.09396666666683" height="38" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="340" y="192" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">求导　−1423.5</text>
+<text x="250" y="266" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">0　　单位 μs</text>
+<text x="713" y="37" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">昇腾 · 512 点</text>
+<path d="M722 62 L722 237" fill="none" stroke="#647C86" stroke-width="1.6" stroke-linejoin="round"/>
+<rect x="722" y="77" width="72.6794999999998" height="38" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="634" y="103" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">四步　+46.9</text>
+<rect x="722" y="166" width="141.96450000000024" height="38" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="634" y="192" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">求导　+91.6</text>
+<text x="722" y="266" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">0　　单位 μs</text>
+<path d="M28 291 L932 291" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="323" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两图横轴刻度独立。负值表示提前投影更快，正值表示更慢。只比较各自进程内的配对。</text></svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="405" viewBox="0 0 960 405" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="405" fill="#ffffff"/><title>0 号第一轮，count 落在哪儿</title><desc>0 号第一轮，count 落在哪儿</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="22" y="98" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">变长</text>
+<rect x="123" y="66" width="355" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="300.5" y="96.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">给自己 5184</text>
+<rect x="482" y="66" width="315.55555555555554" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="639.7777777777778" y="96.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">给对端 4608</text>
+<path d="M123 121 L123 136 L797.5555555555555 136 L797.5555555555555 121" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round"/>
+<text x="460.27777777777777" y="165" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">事件 count　9792</text>
+<text x="22" y="245" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">定长</text>
+<rect x="123" y="213" width="355" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="300.5" y="243.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">给自己 5184</text>
+<rect x="482" y="213" width="355.0" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="659.5" y="243.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">给对端 5184</text>
+<path d="M482 268 L482 283 L837 283 L837 268" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round"/>
+<text x="659.5" y="312" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">事件 count　5184</text>
+<path d="M28 351 L932 351" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="383" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">画线的位置按本次实际记录标注。只数绿色或蓝色，补齐后 0 号实际向外多送 576 项。</text></svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="331" viewBox="0 0 960 331" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="331" fill="#ffffff"/><title>四层的同一个解析梯度</title><desc>四层的同一个解析梯度</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="26" y="51" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">求第 0 层</text>
+<rect x="180" y="18" width="183" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="271.5" y="47.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">权重梯度</text>
+<rect x="368" y="18" width="183" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="459.5" y="47.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">返回 × 0.75</text>
+<rect x="556" y="18" width="183" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="647.5" y="47.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">返回 × 0.75</text>
+<rect x="744" y="18" width="183" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="835.5" y="47.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">返回 × 0.75</text>
+<text x="26" y="112" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">求第 1 层</text>
+<rect x="180" y="79" width="183" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="271.5" y="108.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">输入 × 0.75</text>
+<rect x="368" y="79" width="183" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="459.5" y="108.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">权重梯度</text>
+<rect x="556" y="79" width="183" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="647.5" y="108.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">返回 × 0.75</text>
+<rect x="744" y="79" width="183" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="835.5" y="108.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">返回 × 0.75</text>
+<text x="26" y="173" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">求第 2 层</text>
+<rect x="180" y="140" width="183" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="271.5" y="169.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">输入 × 0.75</text>
+<rect x="368" y="140" width="183" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="459.5" y="169.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">输入 × 0.75</text>
+<rect x="556" y="140" width="183" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="647.5" y="169.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">权重梯度</text>
+<rect x="744" y="140" width="183" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="835.5" y="169.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">返回 × 0.75</text>
+<text x="26" y="234" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">求第 3 层</text>
+<rect x="180" y="201" width="183" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="271.5" y="230.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">输入 × 0.75</text>
+<rect x="368" y="201" width="183" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="459.5" y="230.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">输入 × 0.75</text>
+<rect x="556" y="201" width="183" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="647.5" y="230.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">输入 × 0.75</text>
+<rect x="744" y="201" width="183" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="835.5" y="230.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">权重梯度</text>
+<path d="M28 277 L932 277" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="309" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">对任一权重求导都穿过三层。选哪一层只改变两边各走几次。</text></svg>

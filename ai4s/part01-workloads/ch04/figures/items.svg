@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="361" viewBox="0 0 960 361" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="361" fill="#ffffff"/><title>两次起报的成员怎样打包</title><desc>两次起报的成员怎样打包</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="26" y="100" fill="#142F40" text-anchor="start" font-size="20" font-weight="400">组宽 1</text>
+<rect x="148" y="66" width="93" height="53" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="194.5" y="98.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="248" y="66" width="93" height="53" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="294.5" y="98.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">7</text>
+<rect x="348" y="66" width="93" height="53" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="394.5" y="98.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">9</text>
+<rect x="468" y="66" width="93" height="53" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="514.5" y="98.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="568" y="66" width="93" height="53" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="614.5" y="98.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">7</text>
+<rect x="668" y="66" width="93" height="53" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="714.5" y="98.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">9</text>
+<text x="787" y="100" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">6 项工作</text>
+<text x="26" y="181" fill="#142F40" text-anchor="start" font-size="20" font-weight="400">组宽 2</text>
+<rect x="148" y="147" width="193" height="53" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="244.5" y="179.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">3、7</text>
+<rect x="348" y="147" width="93" height="53" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="394.5" y="179.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">9</text>
+<rect x="468" y="147" width="193" height="53" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="564.5" y="179.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">3、7</text>
+<rect x="668" y="147" width="93" height="53" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="714.5" y="179.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">9</text>
+<text x="787" y="181" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">4 项工作</text>
+<text x="26" y="262" fill="#142F40" text-anchor="start" font-size="20" font-weight="400">组宽 3</text>
+<rect x="148" y="228" width="293" height="53" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="294.5" y="260.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">3、7、9</text>
+<rect x="468" y="228" width="293" height="53" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="614.5" y="260.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">3、7、9</text>
+<text x="787" y="262" fill="#142F40" text-anchor="start" font-size="19" font-weight="400">2 项工作</text>
+<text x="297" y="41" fill="#142F40" text-anchor="middle" font-size="21" font-weight="600">零时起报</text>
+<text x="617" y="41" fill="#142F40" text-anchor="middle" font-size="21" font-weight="600">中午起报</text>
+<path d="M28 307 L932 307" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="339" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">同色框表示同一时刻，一个框是一份不可再拆的工作。组宽 2 的每个时刻都会留下一个单成员组。</text></svg>

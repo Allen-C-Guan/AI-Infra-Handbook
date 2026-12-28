@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="221" viewBox="0 0 960 221" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="221" fill="#ffffff"/><title>一路认出同一份样本</title><desc>一路认出同一份样本</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="25" y="21" width="198" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="124.0" y="51.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">物理身份</text>
+<rect x="25" y="91" width="198" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="124.0" y="121.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">谁要哪一帧</text>
+<rect x="260" y="21" width="198" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="359.0" y="51.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">额外工作</text>
+<rect x="260" y="91" width="198" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="359.0" y="121.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">实际解几块</text>
+<path d="M227 112 L255 112" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="495" y="21" width="198" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="594.0" y="51.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">交付时刻</text>
+<rect x="495" y="91" width="198" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="594.0" y="121.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">谁还在等待</text>
+<path d="M462 112 L490 112" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="730" y="21" width="198" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="829.0" y="51.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">参数状态</text>
+<rect x="730" y="91" width="198" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="829.0" y="121.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">是否已提交</text>
+<path d="M697 112 L725 112" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 167 L932 167" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="199" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">一份收据保留到真正的参数更新。已发出的 176 份中，只有 80 份已经被消费。</text></svg>

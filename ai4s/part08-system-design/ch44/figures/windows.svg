@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="300" fill="#ffffff"/><title>共同起点为 68，A 在 94 结束。余下 6 毫秒仍要交付。</title><desc>共同起点为 68，A 在 94 结束。余下 6 毫秒仍要交付。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="154" y="23" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">0</text>
+<path d="M154 31 L154 238" fill="none" stroke="#C9D6D9" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="637.2" y="23" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">64</text>
+<path d="M637.2 31 L637.2 238" fill="none" stroke="#C9D6D9" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="863.6999999999999" y="23" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">94</text>
+<path d="M863.6999999999999 31 L863.6999999999999 238" fill="none" stroke="#C9D6D9" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="909" y="23" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">100</text>
+<path d="M909 31 L909 238" fill="none" stroke="#C9D6D9" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="24" y="69" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">完整委托</text>
+<path d="M154 62 L909 62" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="154" y="40" width="480.2" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="394.1" y="67.95" fill="#142F40" text-anchor="middle" font-size="17" font-weight="600">上游 64</text>
+<rect x="637.2" y="40" width="268.8" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="771.6" y="67.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">原窗口 36</text>
+<text x="24" y="134" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">支路 A</text>
+<path d="M154 127 L909 127" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="667.4000000000001" y="105" width="193.3" height="44" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="764.0500000000001" y="132.95" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">26</text>
+<text x="24" y="199" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">支路 B</text>
+<path d="M154 192 L909 192" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="667.4000000000001" y="170" width="178.2" height="44" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="756.5000000000001" y="197.95" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">24</text>
+<path d="M28 246 L932 246" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="278" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">共同起点为 68，A 在 94 结束。余下 6 毫秒仍要交付。</text></svg>

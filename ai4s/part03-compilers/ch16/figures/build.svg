@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="359" viewBox="0 0 960 359" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="359" fill="#ffffff"/><title>不要拼接跨进程时间戳</title><desc>不要拼接跨进程时间戳</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="52" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">转换采集</text>
+<rect x="188.0" y="21" width="230.0" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="303.0" y="51.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">接收 FX</text>
+<rect x="443.0" y="21" width="230.0" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="558.0" y="51.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">解释节点</text>
+<path d="M422.0 45.5 L438.0 45.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="698.0" y="21" width="230.0" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="813.0" y="51.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">记录提交</text>
+<path d="M677.0 45.5 L693.0 45.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="24" y="122" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">构建采集</text>
+<rect x="188.0" y="91" width="230.0" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="303.0" y="121.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">再次记录提交</text>
+<rect x="443.0" y="91" width="230.0" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="558.0" y="121.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">PreRunBegin</text>
+<path d="M422.0 115.5 L438.0 115.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="698.0" y="91" width="230.0" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="813.0" y="121.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">Build</text>
+<path d="M677.0 115.5 L693.0 115.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="24" y="192" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">预热后执行</text>
+<rect x="188.0" y="161" width="230.0" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="303.0" y="191.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">圈定工作</text>
+<rect x="443.0" y="161" width="230.0" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="558.0" y="191.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">设备同步</text>
+<path d="M422.0 185.5 L438.0 185.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="698.0" y="161" width="230.0" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="813.0" y="191.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">匹配任务</text>
+<path d="M677.0 185.5 L693.0 185.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="24" y="262" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">独立计时</text>
+<rect x="188.0" y="231" width="230.0" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="303.0" y="261.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">打乱次序</text>
+<rect x="443.0" y="231" width="230.0" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="558.0" y="261.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">主机返回</text>
+<path d="M422.0 255.5 L438.0 255.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="698.0" y="231" width="230.0" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="813.0" y="261.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">到完成为止</text>
+<path d="M677.0 255.5 L693.0 255.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 305 L932 305" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="337" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">上面两行按节点与输入边核对。下面两行按相同的数值和交付条件核对。</text></svg>

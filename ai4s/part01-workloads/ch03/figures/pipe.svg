@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="518" viewBox="0 0 960 518" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="518" fill="#ffffff"/><title>把每帧写出计入两个版本</title><desc>把每帧写出计入两个版本</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M185.0 41 L185.0 439" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="185.0" y="31" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M287.57142857142856 41 L287.57142857142856 439" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="287.57142857142856" y="31" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">10</text>
+<path d="M390.1428571428571 41 L390.1428571428571 439" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="390.1428571428571" y="31" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">20</text>
+<path d="M492.7142857142857 41 L492.7142857142857 439" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="492.7142857142857" y="31" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">30</text>
+<path d="M595.2857142857142 41 L595.2857142857142 439" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="595.2857142857142" y="31" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">40</text>
+<path d="M697.8571428571429 41 L697.8571428571429 439" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="697.8571428571429" y="31" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">50</text>
+<path d="M800.4285714285714 41 L800.4285714285714 439" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="800.4285714285714" y="31" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">60</text>
+<path d="M903.0 41 L903.0 439" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="903.0" y="31" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">70</text>
+<text x="20" y="89" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">单槽　准备</text>
+<rect x="185.0" y="62" width="60.542857142857144" height="39" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="215.27142857142857" y="87.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">0</text>
+<rect x="349.11428571428576" y="62" width="60.54285714285709" height="39" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="379.3857142857143" y="87.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">1</text>
+<rect x="513.2285714285715" y="62" width="60.542857142856974" height="39" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="543.5" y="87.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">2</text>
+<rect x="677.3428571428572" y="62" width="60.54285714285709" height="39" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="707.6142857142856" y="87.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">3</text>
+<text x="20" y="138" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">单槽　计算</text>
+<rect x="246.54285714285714" y="111" width="101.57142857142861" height="39" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="297.3285714285714" y="136.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">0</text>
+<rect x="410.65714285714284" y="111" width="101.57142857142867" height="39" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="461.4428571428572" y="136.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">1</text>
+<rect x="574.7714285714285" y="111" width="101.57142857142867" height="39" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="625.5571428571428" y="136.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">2</text>
+<rect x="738.8857142857142" y="111" width="101.57142857142867" height="39" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="789.6714285714286" y="136.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">3</text>
+<text x="20" y="187" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">单槽　写出</text>
+<rect x="349.11428571428576" y="160" width="29.771428571428487" height="39" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="364.0" y="185.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">0</text>
+<rect x="513.2285714285715" y="160" width="29.771428571428487" height="39" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="528.1142857142858" y="185.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">1</text>
+<rect x="677.3428571428572" y="160" width="29.7714285714286" height="39" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="692.2285714285715" y="185.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">2</text>
+<rect x="841.4571428571429" y="160" width="29.771428571428487" height="39" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="856.3428571428572" y="185.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">3</text>
+<path d="M872.2285714285714 58 L872.2285714285714 203" fill="none" stroke="#B04A21" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="872.2285714285714" y="226" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="500">67</text>
+<path d="M28 250 L932 250" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="20" y="298" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">双槽　准备</text>
+<rect x="185.0" y="271" width="60.542857142857144" height="39" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="215.27142857142857" y="296.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">0</text>
+<rect x="246.54285714285714" y="271" width="60.542857142857144" height="39" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="276.8142857142857" y="296.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">1</text>
+<rect x="349.11428571428576" y="271" width="60.54285714285709" height="39" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="379.3857142857143" y="296.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">2</text>
+<rect x="451.6857142857143" y="271" width="60.5428571428572" height="39" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="481.9571428571429" y="296.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">3</text>
+<text x="20" y="347" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">双槽　计算</text>
+<rect x="246.54285714285714" y="320" width="101.57142857142861" height="39" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="297.3285714285714" y="345.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">0</text>
+<rect x="349.11428571428576" y="320" width="101.57142857142856" height="39" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="399.90000000000003" y="345.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">1</text>
+<rect x="451.6857142857143" y="320" width="101.57142857142856" height="39" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="502.4714285714286" y="345.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">2</text>
+<rect x="554.2571428571429" y="320" width="101.57142857142856" height="39" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="605.0428571428572" y="345.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">3</text>
+<text x="20" y="396" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">双槽　写出</text>
+<rect x="349.11428571428576" y="369" width="29.771428571428487" height="39" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="364.0" y="394.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">0</text>
+<rect x="451.6857142857143" y="369" width="29.771428571428544" height="39" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="466.57142857142856" y="394.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">1</text>
+<rect x="554.2571428571429" y="369" width="29.7714285714286" height="39" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="569.1428571428571" y="394.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">2</text>
+<rect x="656.8285714285714" y="369" width="29.7714285714286" height="39" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="671.7142857142858" y="394.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">3</text>
+<path d="M687.6 267 L687.6 412" fill="none" stroke="#B04A21" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="687.6" y="435" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="500">49</text>
+<path d="M28 463 L932 463" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="496" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">编号 0 至 3 表示四帧。写出取独立输出。每帧写出 3 格，末帧写完才算交付。</text></svg>

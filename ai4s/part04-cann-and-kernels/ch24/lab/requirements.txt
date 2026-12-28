@@ -1,0 +1,8 @@
+torch==2.10.0
+numpy==1.26.4
+e3nn==0.5.8
+cuequivariance==0.14.0
+opt_einsum==3.4.0
+opt_einsum_fx==0.1.4
+sympy==1.14.0
+scipy==1.17.1

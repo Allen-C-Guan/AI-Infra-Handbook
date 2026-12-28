@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="365" viewBox="0 0 960 365" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="365" fill="#ffffff"/><title>从父仓库锁定两个子模块</title><desc>从父仓库锁定两个子模块</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="29" y="107" width="174" height="54" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="116.0" y="140.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">torch_npu</text>
+<path d="M212 134 L300 57" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="307" y="30" width="189" height="54" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="401.5" y="63.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">op-plugin</text>
+<path d="M502 57 L543 57" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="550" y="30" width="155" height="54" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="627.5" y="63.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">79a42714</text>
+<text x="734" y="64" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">Git 树指针</text>
+<text x="553" y="123" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">清单与适配源文件</text>
+<path d="M212 134 L300 210" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="307" y="183" width="189" height="54" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="401.5" y="216.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">TorchAir</text>
+<path d="M502 210 L543 210" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="550" y="183" width="155" height="54" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="627.5" y="216.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">05552ce1</text>
+<text x="734" y="217" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">Git 树指针</text>
+<text x="553" y="276" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">两份安装文件摘要吻合</text>
+<text x="54" y="195" fill="#315C83" text-anchor="start" font-size="20" font-weight="400">3363ea59</text>
+<text x="396" y="134" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">模式 160000</text>
+<path d="M28 311 L932 311" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="343" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">上游地址从 .gitmodules 查，特定提交从 Git 树查。图中各修订只展示前八位。</text></svg>

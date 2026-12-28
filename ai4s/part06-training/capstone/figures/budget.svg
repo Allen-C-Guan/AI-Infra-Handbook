@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="293" viewBox="0 0 960 293" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="293" fill="#ffffff"/><title>在峰值条件下作选择</title><desc>在峰值条件下作选择</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M382.5 45 L382.5 217" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="382.5" y="32" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">21 MiB</text>
+<path d="M797.5 45 L797.5 217" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="797.5" y="32" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">22 MiB</text>
+<text x="29" y="75" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">合并</text>
+<path d="M177 69 L906 69" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<circle cx="436.4013671875" cy="69" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="418.4013671875" y="60" fill="#142F40" text-anchor="end" font-size="17" font-weight="600">22,156,288 B</text>
+<text x="29" y="135" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">紧凑输入</text>
+<path d="M177 129 L906 129" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<circle cx="436.4013671875" cy="129" r="7" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="418.4013671875" y="120" fill="#142F40" text-anchor="end" font-size="17" font-weight="600">22,156,288 B</text>
+<text x="29" y="195" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">手工重放</text>
+<path d="M177 189 L906 189" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<circle cx="851.4013671875" cy="189" r="7" fill="#B04A21" stroke="none" stroke-width="2"/>
+<text x="833.4013671875" y="180" fill="#142F40" text-anchor="end" font-size="17" font-weight="600">23,204,864 B</text>
+<path d="M28 239 L932 239" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="270" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">只列出三条质量合格路径。位置按字节数在线性轴上定位。</text></svg>

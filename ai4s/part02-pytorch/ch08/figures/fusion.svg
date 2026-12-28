@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="299" viewBox="0 0 960 299" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="299" fill="#ffffff"/><title>损失值相同，参数更新不同</title><desc>损失值相同，参数更新不同</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="31" y="40" width="137" height="52" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="99.5" y="72.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">融合项</text>
+<path d="M176 66 L228 66" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="236" y="40" width="158" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="315.0" y="72.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2x = 4</text>
+<path d="M398 66 L468 66" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="477" y="40" width="179" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="566.5" y="72.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">15 × 4 = 60</text>
+<path d="M665 66 L761 123" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="31" y="155" width="137" height="52" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="99.5" y="187.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">旁路</text>
+<path d="M176 181 L228 181" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="236" y="155" width="158" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="315.0" y="187.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<path d="M398 181 L468 181" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="477" y="155" width="179" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="566.5" y="187.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">15 × 1 = 15</text>
+<path d="M665 181 L761 123" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="768" y="99" width="153" height="53" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="844.5" y="132.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">共 75</text>
+<path d="M233 100 L664 29" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="472" y="127" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="500">错误版本漏掉上路</text>
+<path d="M28 245 L932 245" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="277" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两边都算出一次导数 15。重建时若丢失参数依赖，最终只剩旁路的 15。</text></svg>

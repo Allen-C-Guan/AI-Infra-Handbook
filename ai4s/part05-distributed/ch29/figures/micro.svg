@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="402" viewBox="0 0 960 402" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="402" fill="#ffffff"/><title>从三个算术任务中分别裁出相交的部分</title><desc>从三个算术任务中分别裁出相交的部分</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="245.4" y="36" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">1340</text>
+<path d="M245.4 51 L245.4 330" fill="none" stroke="#C9D6D9" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="398.8207999999984" y="36" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">1345.993</text>
+<path d="M398.8207999999984 51 L398.8207999999984 330" fill="none" stroke="#B04A21" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="740.094399999996" y="36" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">1359.324</text>
+<path d="M740.094399999996 51 L740.094399999996 330" fill="none" stroke="#B04A21" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="885.4000000000001" y="36" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">1365</text>
+<path d="M885.4000000000001 51 L885.4000000000001 330" fill="none" stroke="#C9D6D9" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="22" y="88" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">UB 传送</text>
+<rect x="398.8207999999984" y="69" width="341.27359999999754" height="28" rx="1" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="398.8207999999984" y="69" width="341.27359999999754" height="28" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="751.094399999996" y="91" fill="#B04A21" text-anchor="start" font-size="18" font-weight="600">13.331</text>
+<text x="22" y="156" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">Add</text>
+<rect x="194.9168000000005" y="137" width="259.99359999999876" height="28" rx="1" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="398.8207999999984" y="137" width="56.089600000000814" height="28" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="465.91039999999924" y="159" fill="#B04A21" text-anchor="start" font-size="18" font-weight="600">2.191</text>
+<text x="22" y="224" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">Axpy</text>
+<rect x="455.47359999999753" y="205" width="257.2032000000007" height="28" rx="1" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="455.47359999999753" y="205" width="257.2032000000007" height="28" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="755.094399999996" y="227" fill="#B04A21" text-anchor="start" font-size="18" font-weight="600">10.047</text>
+<text x="22" y="292" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">Mul</text>
+<rect x="713.2400000000024" y="273" width="172.59519999999895" height="28" rx="1" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="713.2400000000024" y="273" width="26.854399999993575" height="28" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="701.2400000000024" y="295" fill="#B04A21" text-anchor="end" font-size="18" font-weight="600">1.049</text>
+<path d="M28 348 L932 348" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="380" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">橙色是相交部分。三处共 13.287 微秒，不包括两次 0.022 微秒的空隙。</text></svg>

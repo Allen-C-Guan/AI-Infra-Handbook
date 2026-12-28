@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="305" viewBox="0 0 960 305" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="305" fill="#ffffff"/><title>最后一项步幅相同，第一项不同</title><desc>最后一项步幅相同，第一项不同</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="202" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">底层的一段整数</text>
+<text x="464" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">视图步幅</text>
+<text x="783" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">设备取数任务</text>
+<rect x="40" y="60" width="48" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="64.0" y="88.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="94" y="60" width="48" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="118.0" y="88.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="148" y="60" width="48" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="172.0" y="88.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="394" y="60" width="143" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="465.5" y="88.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1，0</text>
+<path d="M545 82 L631 82" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="639" y="60" width="278" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="778.0" y="88.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">GatherV2</text>
+<text x="64" y="126" fill="#096764" text-anchor="middle" font-size="16" font-weight="500">读</text>
+<text x="118" y="126" fill="#096764" text-anchor="middle" font-size="16" font-weight="500">读</text>
+<text x="172" y="126" fill="#096764" text-anchor="middle" font-size="16" font-weight="500">读</text>
+<rect x="40" y="153" width="48" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="64.0" y="181.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="94" y="153" width="48" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="118.0" y="181.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="148" y="153" width="48" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="172.0" y="181.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="202" y="153" width="48" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="226.0" y="181.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="256" y="153" width="48" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="280.0" y="181.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="310" y="153" width="48" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="334.0" y="181.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="394" y="153" width="143" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="465.5" y="181.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2，0</text>
+<path d="M545 175 L631 175" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="639" y="153" width="278" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="778.0" y="181.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">GatherElements</text>
+<text x="64" y="219" fill="#096764" text-anchor="middle" font-size="16" font-weight="500">读</text>
+<text x="172" y="219" fill="#096764" text-anchor="middle" font-size="16" font-weight="500">读</text>
+<text x="280" y="219" fill="#096764" text-anchor="middle" font-size="16" font-weight="500">读</text>
+<path d="M28 251 L932 251" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="283" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两行读出的编号都是 2、0、2。灰格在读法二中跳过。</text></svg>

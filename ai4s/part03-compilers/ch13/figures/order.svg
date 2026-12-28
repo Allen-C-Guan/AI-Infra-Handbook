@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="321" viewBox="0 0 960 321" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="321" fill="#ffffff"/><title>两份小例第一次进入的顺序</title><desc>两份小例第一次进入的顺序</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="19" y="71" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">进程 1</text>
+<rect x="119" y="44" width="87" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="162.5" y="70.75" fill="#142F40" text-anchor="middle" font-size="15" font-weight="600">eager</text>
+<text x="162" y="115" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="600">0.23</text>
+<rect x="210" y="44" width="87" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="253.5" y="70.75" fill="#142F40" text-anchor="middle" font-size="15" font-weight="600">bucket</text>
+<text x="253" y="115" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="600">4645.13</text>
+<rect x="301" y="44" width="87" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="344.5" y="70.75" fill="#096764" text-anchor="middle" font-size="15" font-weight="600">plan</text>
+<text x="344" y="115" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">621.93</text>
+<rect x="392" y="44" width="87" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="435.5" y="70.75" fill="#142F40" text-anchor="middle" font-size="15" font-weight="600">custom</text>
+<text x="435" y="115" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="600">73.56</text>
+<rect x="483" y="44" width="87" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="526.5" y="70.75" fill="#096764" text-anchor="middle" font-size="15" font-weight="600">vector</text>
+<text x="526" y="115" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">0.31</text>
+<rect x="574" y="44" width="87" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="617.5" y="70.75" fill="#096764" text-anchor="middle" font-size="15" font-weight="600">recheck</text>
+<text x="617" y="115" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">0.10</text>
+<rect x="665" y="44" width="87" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="708.5" y="70.75" fill="#142F40" text-anchor="middle" font-size="15" font-weight="600">cond</text>
+<text x="708" y="115" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="600">1188.52</text>
+<rect x="756" y="44" width="87" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="799.5" y="70.75" fill="#142F40" text-anchor="middle" font-size="15" font-weight="600">redundant</text>
+<text x="799" y="115" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="600">548.49</text>
+<rect x="847" y="44" width="87" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="890.5" y="70.75" fill="#142F40" text-anchor="middle" font-size="15" font-weight="600">where</text>
+<text x="890" y="115" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="600">752.88</text>
+<text x="19" y="186" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">进程 2</text>
+<rect x="119" y="159" width="87" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="162.5" y="185.75" fill="#142F40" text-anchor="middle" font-size="15" font-weight="600">bucket</text>
+<text x="162" y="230" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="600">4570.96</text>
+<rect x="210" y="159" width="87" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="253.5" y="185.75" fill="#142F40" text-anchor="middle" font-size="15" font-weight="600">where</text>
+<text x="253" y="230" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="600">799.33</text>
+<rect x="301" y="159" width="87" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="344.5" y="185.75" fill="#142F40" text-anchor="middle" font-size="15" font-weight="600">redundant</text>
+<text x="344" y="230" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="600">1070.60</text>
+<rect x="392" y="159" width="87" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="435.5" y="185.75" fill="#142F40" text-anchor="middle" font-size="15" font-weight="600">custom</text>
+<text x="435" y="230" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="600">74.33</text>
+<rect x="483" y="159" width="87" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="526.5" y="185.75" fill="#142F40" text-anchor="middle" font-size="15" font-weight="600">eager</text>
+<text x="526" y="230" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="600">0.10</text>
+<rect x="574" y="159" width="87" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="617.5" y="185.75" fill="#096764" text-anchor="middle" font-size="15" font-weight="600">recheck</text>
+<text x="617" y="230" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">89.40</text>
+<rect x="665" y="159" width="87" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="708.5" y="185.75" fill="#096764" text-anchor="middle" font-size="15" font-weight="600">plan</text>
+<text x="708" y="230" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">0.17</text>
+<rect x="756" y="159" width="87" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="799.5" y="185.75" fill="#096764" text-anchor="middle" font-size="15" font-weight="600">vector</text>
+<text x="799" y="230" fill="#096764" text-anchor="middle" font-size="16" font-weight="600">0.27</text>
+<rect x="847" y="159" width="87" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="890.5" y="185.75" fill="#142F40" text-anchor="middle" font-size="15" font-weight="600">cond</text>
+<text x="890" y="230" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="600">1194.79</text>
+<text x="498" y="26" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">第一次进入　毫秒，按实际次序排列</text>
+<path d="M28 267 L932 267" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="299" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">绿色三个名称共用同一份编译包装。不同进程的先后顺序也不同。</text></svg>

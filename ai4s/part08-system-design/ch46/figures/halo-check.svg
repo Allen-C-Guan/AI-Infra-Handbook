@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="318" viewBox="0 0 960 318" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="318" fill="#ffffff"/><title>第一组。第三列仍无法发现最后一种错误。</title><desc>第一组。第三列仍无法发现最后一种错误。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="136.25" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">程序</text>
+<text x="362.75" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">面积总量</text>
+<text x="589.25" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">逐格前向</text>
+<text x="815.75" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">跨侧梯度</text>
+<rect x="26" y="72" width="220.5" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="136.25" y="102.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">双向完备</text>
+<rect x="252.5" y="72" width="220.5" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="362.75" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">过</text>
+<rect x="479.0" y="72" width="220.5" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="589.25" y="102.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">过</text>
+<rect x="705.5" y="72" width="220.5" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="815.75" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">过</text>
+<rect x="26" y="132" width="220.5" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="136.25" y="162.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">整对切断</text>
+<rect x="252.5" y="132" width="220.5" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="362.75" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">过</text>
+<rect x="479.0" y="132" width="220.5" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="589.25" y="162.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">差 0.095804</text>
+<rect x="705.5" y="132" width="220.5" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="815.75" y="162.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">差 0.149844</text>
+<rect x="26" y="192" width="220.5" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="136.25" y="222.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">断开反馈</text>
+<rect x="252.5" y="192" width="220.5" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="362.75" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">过</text>
+<rect x="479.0" y="192" width="220.5" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="589.25" y="222.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">过</text>
+<rect x="705.5" y="192" width="220.5" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="815.75" y="222.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">差 0.149844</text>
+<path d="M28 264 L932 264" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="296" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第一组。第三列仍无法发现最后一种错误。</text></svg>

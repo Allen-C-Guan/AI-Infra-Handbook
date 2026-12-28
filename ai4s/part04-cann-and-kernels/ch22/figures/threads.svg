@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="305" viewBox="0 0 960 305" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="305" fill="#ffffff"/><title>共享计划的三次执行安排</title><desc>共享计划的三次执行安排</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="236" y="39" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">同一物理核</text>
+<text x="30" y="91" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">串行</text>
+<rect x="93" y="70" width="265" height="26" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="93" y="70" width="247.67925806451612" height="26" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="370" y="91" fill="#315C83" text-anchor="start" font-size="18" font-weight="600">2.897</text>
+<text x="30" y="149" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">加锁</text>
+<rect x="93" y="128" width="265" height="26" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="93" y="128" width="247.86732258064515" height="26" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="370" y="149" fill="#B04A21" text-anchor="start" font-size="18" font-weight="600">2.900</text>
+<text x="30" y="207" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">并发</text>
+<rect x="93" y="186" width="265" height="26" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="93" y="186" width="254.30596774193546" height="26" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="370" y="207" fill="#096764" text-anchor="start" font-size="18" font-weight="600">2.975</text>
+<text x="710" y="39" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">两个物理核</text>
+<text x="504" y="91" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">串行</text>
+<rect x="567" y="70" width="265" height="26" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="567" y="70" width="246.9688870967742" height="26" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="844" y="91" fill="#315C83" text-anchor="start" font-size="18" font-weight="600">2.889</text>
+<text x="504" y="149" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">加锁</text>
+<rect x="567" y="128" width="265" height="26" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="567" y="128" width="247.22020967741938" height="26" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="844" y="149" fill="#B04A21" text-anchor="start" font-size="18" font-weight="600">2.892</text>
+<text x="504" y="207" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">并发</text>
+<rect x="567" y="186" width="265" height="26" rx="4" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="567" y="186" width="124.05675806451612" height="26" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="844" y="207" fill="#096764" text-anchor="start" font-size="18" font-weight="600">1.451</text>
+<path d="M28 251 L932 251" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="283" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">单位 ms。两边的任务和地址约束相同。每个执行者要做 32 批，计算两份结果。</text></svg>

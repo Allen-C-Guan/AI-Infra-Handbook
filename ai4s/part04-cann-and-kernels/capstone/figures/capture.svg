@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="294" viewBox="0 0 960 294" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="294" fill="#ffffff"/><title>用取余任务计数核对输入能否复用</title><desc>用取余任务计数核对输入能否复用</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="121" y="30" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">输入</text>
+<text x="344" y="30" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">预期</text>
+<text x="575" y="30" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">撤下的两次</text>
+<text x="815" y="30" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">重跑的两套</text>
+<rect x="24" y="54" width="198" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="123.0" y="84.5" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">整组平移</text>
+<rect x="248" y="54" width="191" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="343.5" y="84.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">1</text>
+<rect x="467" y="54" width="214" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="574.0" y="84.5" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">8 / 8</text>
+<rect x="708" y="54" width="218" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="817.0" y="84.5" fill="#FFFFFF" text-anchor="middle" font-size="20" font-weight="600">1 / 1</text>
+<rect x="24" y="112" width="198" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="123.0" y="142.5" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">校准</text>
+<rect x="248" y="112" width="191" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="343.5" y="142.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">1</text>
+<rect x="467" y="112" width="214" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="574.0" y="142.5" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">8 / 8</text>
+<rect x="708" y="112" width="218" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="817.0" y="142.5" fill="#FFFFFF" text-anchor="middle" font-size="20" font-weight="600">1 / 1</text>
+<rect x="24" y="170" width="198" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="123.0" y="200.5" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">单点变形</text>
+<rect x="248" y="170" width="191" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="343.5" y="200.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">8</text>
+<rect x="467" y="170" width="214" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="574.0" y="200.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">8 / 8</text>
+<rect x="708" y="170" width="218" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="817.0" y="200.5" fill="#FFFFFF" text-anchor="middle" font-size="20" font-weight="600">8 / 8</text>
+<path d="M28 243 L932 243" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="480" y="275" fill="#445E6B" text-anchor="middle" font-size="20" font-weight="500">每份重跑记录都包含两个同名窗口，单个窗口覆盖一段完整八帧请求。</text></svg>

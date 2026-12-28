@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="316" viewBox="0 0 960 316" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="316" fill="#ffffff"/><title>拆回检查掩盖了什么</title><desc>拆回检查掩盖了什么</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="24.0" y="53" width="277.3333333333333" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="162.66666666666666" y="87.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">原测站 41</text>
+<rect x="337.3333333333333" y="53" width="277.3333333333333" height="56" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="87.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">加 3 后为 44</text>
+<path d="M305.3333333333333 81.0 L332.3333333333333 81.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="650.6666666666666" y="53" width="277.3333333333333" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="789.3333333333333" y="87.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">减 3 回到 41</text>
+<path d="M618.6666666666666 81.0 L645.6666666666666 81.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M477 113 L477 174" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="314" y="181" width="330" height="51" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="479.0" y="213.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">按 44 取了错误的校准系数</text>
+<path d="M162 47 L162 21 L792 21 L792 47" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M28 262 L932 262" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="294" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">入口与出口都能读到 41。把探针移到查表前，才知道中间使用了哪个编号。</text></svg>

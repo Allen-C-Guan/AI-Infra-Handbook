@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="394" viewBox="0 0 960 394" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="394" fill="#ffffff"/><title>同一组前向中位数</title><desc>同一组前向中位数</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="37" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">index</text>
+<rect x="210" y="17" width="582.0" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="802.0" y="36" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">340.84</text>
+<text x="24" y="91" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">split</text>
+<rect x="210" y="71" width="284.2722685130853" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="504.2722685130853" y="90" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">166.48</text>
+<text x="24" y="145" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">whole</text>
+<rect x="210" y="125" width="230.0406055627274" height="24" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="450.04060556272736" y="144" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">134.72</text>
+<text x="24" y="199" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">rotate</text>
+<rect x="210" y="179" width="176.04799906114306" height="24" rx="2" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="396.04799906114306" y="198" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">103.1</text>
+<text x="24" y="253" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">matrix</text>
+<rect x="210" y="233" width="130.95170754606266" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="350.95170754606266" y="252" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">76.69</text>
+<text x="24" y="307" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">page</text>
+<rect x="210" y="287" width="118.64030043422134" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="338.64030043422133" y="306" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">69.48</text>
+<path d="M28 340 L932 340" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="372" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第一组前向，单位微秒。只对 index 会高估拆分的地位。</text></svg>

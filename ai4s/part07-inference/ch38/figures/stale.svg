@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="297" viewBox="0 0 960 297" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="297" fill="#ffffff"/><title>保持同一地址，故意只漏一次增量更新。</title><desc>保持同一地址，故意只漏一次增量更新。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="56" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">第一版</text>
+<rect x="152.0" y="24" width="253.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="278.5" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">起点 8</text>
+<rect x="410.0" y="24" width="253.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="536.5" y="54.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">区内 +1</text>
+<rect x="668.0" y="24" width="253.0" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="794.5" y="54.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">读出 5</text>
+<text x="28" y="122" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">第二版漏装</text>
+<rect x="152.0" y="90" width="253.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="278.5" y="120.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">起点 8</text>
+<rect x="410.0" y="90" width="253.0" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="536.5" y="120.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">仍为 +1</text>
+<rect x="668.0" y="90" width="253.0" height="48" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="794.5" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">仍是 5</text>
+<text x="28" y="188" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">第二版正常</text>
+<rect x="152.0" y="156" width="253.0" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="278.5" y="186.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">起点 8</text>
+<rect x="410.0" y="156" width="253.0" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="536.5" y="186.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">刷新 +2</text>
+<rect x="668.0" y="156" width="253.0" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="794.5" y="186.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">读出 6</text>
+<path d="M28 243 L932 243" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="275" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">保持同一地址，故意只漏一次增量更新。</text></svg>

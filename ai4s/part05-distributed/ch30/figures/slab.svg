@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="399" viewBox="0 0 960 399" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="399" fill="#ffffff"/><title>按 x 分给四端，再按 ky 分</title><desc>按 x 分给四端，再按 ky 分</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="213" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">输入的四个完整 yz 面</text>
+<text x="739" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">转置输出按 ky 分给三端</text>
+<rect x="35" y="73" width="351" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="210.5" y="103.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">0 号　x = 0　6 × 8 个实数</text>
+<rect x="570" y="73" width="349" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="744.5" y="103.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">0 号　ky = 0、1</text>
+<path d="M395 97 L562 97" fill="none" stroke="#647C86" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M395 97 L562 161" fill="none" stroke="#647C86" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M395 97 L562 225" fill="none" stroke="#647C86" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="35" y="137" width="351" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="210.5" y="167.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">1 号　x = 1　6 × 8 个实数</text>
+<rect x="570" y="137" width="349" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="744.5" y="167.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1 号　ky = 2、3</text>
+<path d="M395 161 L562 97" fill="none" stroke="#647C86" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M395 161 L562 161" fill="none" stroke="#647C86" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M395 161 L562 225" fill="none" stroke="#647C86" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="35" y="201" width="351" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="210.5" y="231.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">2 号　x = 2　6 × 8 个实数</text>
+<rect x="570" y="201" width="349" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="744.5" y="231.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2 号　ky = 4、5</text>
+<path d="M395 225 L562 97" fill="none" stroke="#647C86" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M395 225 L562 161" fill="none" stroke="#647C86" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M395 225 L562 225" fill="none" stroke="#647C86" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="35" y="265" width="351" height="47" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="210.5" y="295.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">3 号　x = 3　6 × 8 个实数</text>
+<rect x="570" y="265" width="349" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="744.5" y="295.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">3 号　空</text>
+<path d="M395 289 L562 97" fill="none" stroke="#B04A21" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M395 289 L562 161" fill="none" stroke="#B04A21" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M395 289 L562 225" fill="none" stroke="#B04A21" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M28 345 L932 345" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="377" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每端先沿 z 和 y 做本地变换。橙色线从 3 号出发，它没有输出面，输入仍要交出去。</text></svg>

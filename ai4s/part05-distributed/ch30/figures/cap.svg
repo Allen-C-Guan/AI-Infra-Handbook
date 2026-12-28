@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="409" viewBox="0 0 960 409" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="409" fill="#ffffff"/><title>把额外分配放到预算旁边</title><desc>把额外分配放到预算旁边</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="20" y="124" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">64x96x128</text>
+<text x="171" y="89" fill="#445E6B" text-anchor="start" font-size="17" font-weight="600">条带</text>
+<rect x="244" y="72" width="512.7200520833334" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="766.7200520833334" y="91" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">43,062,272</text>
+<text x="171" y="139" fill="#445E6B" text-anchor="start" font-size="17" font-weight="600">铅笔</text>
+<rect x="244" y="122" width="515.7924952651515" height="24" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="769.7924952651515" y="141" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">43,320,320</text>
+<text x="20" y="272" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">32x48x126</text>
+<text x="171" y="237" fill="#445E6B" text-anchor="start" font-size="17" font-weight="600">条带</text>
+<rect x="244" y="220" width="276.47111742424244" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="530.4711174242425" y="239" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">23,220,224</text>
+<text x="171" y="287" fill="#445E6B" text-anchor="start" font-size="17" font-weight="600">铅笔</text>
+<rect x="244" y="270" width="276.47111742424244" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="530.4711174242425" y="289" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">23,220,224</text>
+<text x="759" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">43,253,760 B</text>
+<path d="M759 43 L759 337" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M28 355 L932 355" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="387" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">xy 用户，单位字节。上组铅笔超出 66560 B，不能把这个课堂差额当作生产安全余量。</text></svg>

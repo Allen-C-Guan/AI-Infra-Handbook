@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="391" viewBox="0 0 960 391" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="391" fill="#ffffff"/><title>修改同一块存储后会发生什么</title><desc>修改同一块存储后会发生什么</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="24.0" y="19" width="277.3333333333333" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="162.66666666666666" y="50.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">默认保存</text>
+<rect x="337.3333333333333" y="19" width="277.3333333333333" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="50.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">版本 0 → 1</text>
+<path d="M305.3333333333333 43.5 L332.3333333333333 43.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="650.6666666666666" y="19" width="277.3333333333333" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="789.3333333333333" y="50.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">拒绝回传</text>
+<path d="M618.6666666666666 43.5 L645.6666666666666 43.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="24.0" y="98" width="277.3333333333333" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="162.66666666666666" y="129.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">只保存别名</text>
+<rect x="337.3333333333333" y="98" width="277.3333333333333" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="129.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">读到新值 3</text>
+<path d="M305.3333333333333 122.5 L332.3333333333333 122.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="650.6666666666666" y="98" width="277.3333333333333" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="789.3333333333333" y="129.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">错误结果 6</text>
+<path d="M618.6666666666666 122.5 L645.6666666666666 122.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="24.0" y="177" width="277.3333333333333" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="162.66666666666666" y="208.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">别名与版本检查</text>
+<rect x="337.3333333333333" y="177" width="277.3333333333333" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="208.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">检测到修改</text>
+<path d="M305.3333333333333 201.5 L332.3333333333333 201.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="650.6666666666666" y="177" width="277.3333333333333" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="789.3333333333333" y="208.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">明确报错</text>
+<path d="M618.6666666666666 201.5 L645.6666666666666 201.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="24.0" y="256" width="277.3333333333333" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="162.66666666666666" y="287.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">保存独立副本</text>
+<rect x="337.3333333333333" y="256" width="277.3333333333333" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="287.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">读到旧值 2</text>
+<path d="M305.3333333333333 280.5 L332.3333333333333 280.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="650.6666666666666" y="256" width="277.3333333333333" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="789.3333333333333" y="287.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">正确结果 4</text>
+<path d="M618.6666666666666 280.5 L645.6666666666666 280.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="30" y="369" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">同一前向结果 4。示意只列第一个输入的梯度。副本会引入新的存储。</text></svg>

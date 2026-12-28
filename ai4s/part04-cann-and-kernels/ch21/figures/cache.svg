@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="417" viewBox="0 0 960 417" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="417" fill="#ffffff"/><title>索引变更时两份记录的状态</title><desc>索引变更时两份记录的状态</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="170.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">事件</text>
+<rect x="23" y="57" width="295" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="170.5" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">初用</text>
+<rect x="23" y="116" width="295" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="170.5" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">只换值</text>
+<rect x="23" y="175" width="295" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="170.5" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">克隆索引</text>
+<rect x="23" y="234" width="295" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="170.5" y="263.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">就地改列号</text>
+<rect x="23" y="293" width="295" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="170.5" y="322.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">再次使用</text>
+<text x="421.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">列号版本</text>
+<rect x="325" y="57" width="194" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="422.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="325" y="116" width="194" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="422.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="325" y="175" width="194" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="422.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="325" y="234" width="194" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="422.0" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="325" y="293" width="194" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="422.0" y="322.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<text x="622.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">验证条目</text>
+<rect x="526" y="57" width="194" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="623.0" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="526" y="116" width="194" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="623.0" y="145.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="526" y="175" width="194" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="623.0" y="204.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="526" y="234" width="194" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="623.0" y="263.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="526" y="293" width="194" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="623.0" y="322.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<text x="827.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">反向条目</text>
+<rect x="727" y="57" width="201" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="827.5" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="727" y="116" width="201" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="827.5" y="145.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="727" y="175" width="201" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="827.5" y="204.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<rect x="727" y="234" width="201" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="827.5" y="263.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<rect x="727" y="293" width="201" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="827.5" y="322.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">3</text>
+<path d="M28 363 L932 363" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="395" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">克隆时版本号仍为 0，但对象已更换。只有原对象和内容都可接受才能继续命中。</text></svg>

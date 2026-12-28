@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="464" viewBox="0 0 960 464" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="464" fill="#ffffff"/><title>补采第一套，0 号，第二次更新</title><desc>补采第一套，0 号，第二次更新</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="191.1" y="32" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">950</text>
+<path d="M191.1 47 L191.1 388" fill="none" stroke="#C9D6D9" stroke-width="1" stroke-linejoin="round"/>
+<text x="308.1" y="32" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">1050</text>
+<path d="M308.1 47 L308.1 388" fill="none" stroke="#C9D6D9" stroke-width="1" stroke-linejoin="round"/>
+<text x="425.09999999999997" y="32" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">1150</text>
+<path d="M425.09999999999997 47 L425.09999999999997 388" fill="none" stroke="#C9D6D9" stroke-width="1" stroke-linejoin="round"/>
+<text x="542.0999999999999" y="32" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">1250</text>
+<path d="M542.0999999999999 47 L542.0999999999999 388" fill="none" stroke="#C9D6D9" stroke-width="1" stroke-linejoin="round"/>
+<text x="659.0999999999999" y="32" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">1350</text>
+<path d="M659.0999999999999 47 L659.0999999999999 388" fill="none" stroke="#C9D6D9" stroke-width="1" stroke-linejoin="round"/>
+<text x="776.0999999999999" y="32" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">1450</text>
+<path d="M776.0999999999999 47 L776.0999999999999 388" fill="none" stroke="#C9D6D9" stroke-width="1" stroke-linejoin="round"/>
+<text x="893.0999999999999" y="32" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">1550</text>
+<path d="M893.0999999999999 47 L893.0999999999999 388" fill="none" stroke="#C9D6D9" stroke-width="1" stroke-linejoin="round"/>
+<text x="20" y="87" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">主机</text>
+<path d="M147 81 L928 81" fill="none" stroke="#C9D6D9" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="20" y="145" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">打包复制</text>
+<path d="M147 139 L928 139" fill="none" stroke="#C9D6D9" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="20" y="203" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">HCCL</text>
+<path d="M147 197 L928 197" fill="none" stroke="#C9D6D9" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="20" y="261" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">跨端任务</text>
+<path d="M147 255 L928 255" fill="none" stroke="#C9D6D9" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="20" y="319" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">内部算术</text>
+<path d="M147 313 L928 313" fill="none" stroke="#C9D6D9" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="20" y="377" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">边界拼接</text>
+<path d="M147 371 L928 371" fill="none" stroke="#C9D6D9" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="186.7125" y="63" width="291.4353" height="33" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="332.43015" y="85" fill="#315C83" text-anchor="middle" font-size="16" font-weight="500">post</text>
+<rect x="487.6716" y="63" width="208.0728" height="33" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="591.708" y="85" fill="#315C83" text-anchor="middle" font-size="16" font-weight="500">core</text>
+<rect x="712.5924" y="63" width="34.9128" height="33" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="730.0488" y="85" fill="#315C83" text-anchor="middle" font-size="16" font-weight="500">join</text>
+<rect x="755.1335999999999" y="63" width="156.8151" height="33" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="833.5411499999999" y="85" fill="#315C83" text-anchor="middle" font-size="16" font-weight="500">rest</text>
+<rect x="258.67452" y="125" width="5.17022999999998" height="27" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="273.8447499999999" y="145" fill="#096764" text-anchor="start" font-size="17" font-weight="600">1007.756</text>
+<rect x="560.18703" y="183" width="116.60103000000012" height="27" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="686.7880600000002" y="203" fill="#315C83" text-anchor="start" font-size="17" font-weight="600">1265.459</text>
+<rect x="654.4118099999998" y="241" width="15.597269999999886" height="27" rx="1" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="680.0090799999998" y="261" fill="#B04A21" text-anchor="start" font-size="17" font-weight="600">1345.993</text>
+<rect x="645.09276" y="299" width="11.88251999999994" height="27" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="657.0010199999999" y="299" width="11.75499000000003" height="27" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="668.7817500000001" y="299" width="7.888139999999955" height="27" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="686.66989" y="319" fill="#096764" text-anchor="start" font-size="17" font-weight="600">1338.028</text>
+<rect x="785.06688" y="357" width="4.892940000000019" height="27" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="799.9598199999999" y="377" fill="#096764" text-anchor="start" font-size="17" font-weight="600">1457.664</text>
+<path d="M28 410 L932 410" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="442" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">数字为各行第一项的起点，单位微秒。下面两图放大同一次更新。</text></svg>

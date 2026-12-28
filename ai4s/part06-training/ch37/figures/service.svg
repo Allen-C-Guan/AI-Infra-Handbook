@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="265" viewBox="0 0 960 265" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="265" fill="#ffffff"/><title>先看下一轮开工条件</title><desc>先看下一轮开工条件</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="175.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M175.0 40 L175.0 202" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="262.36" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">6</text>
+<path d="M262.36 40 L262.36 202" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="349.72" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">12</text>
+<path d="M349.72 40 L349.72 202" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="437.08" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">18</text>
+<path d="M437.08 40 L437.08 202" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="524.44" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">24</text>
+<path d="M524.44 40 L524.44 202" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="611.8" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">30</text>
+<path d="M611.8 40 L611.8 202" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="757.4" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">40</text>
+<path d="M757.4 40 L757.4 202" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="903.0" y="29" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">50</text>
+<path d="M903.0 40 L903.0 202" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="30" y="29" fill="#445E6B" text-anchor="start" font-size="16" font-weight="600">秒</text>
+<text x="26" y="73" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">训练交付</text>
+<rect x="175.0" y="50" width="87.36000000000001" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="218.68" y="73" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">1</text>
+<rect x="262.36" y="50" width="87.36000000000001" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="306.04" y="73" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">2</text>
+<rect x="349.72" y="50" width="87.35999999999996" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="393.4" y="73" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">3</text>
+<rect x="437.08" y="50" width="87.36000000000007" height="34" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="480.76" y="73" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">4</text>
+<text x="26" y="125" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">评估端</text>
+<rect x="175.0" y="102" width="145.60000000000002" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="247.8" y="125" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">0</text>
+<rect x="320.6" y="102" width="145.59999999999997" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="393.4" y="125" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">1</text>
+<rect x="466.2" y="102" width="145.59999999999997" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="539.0" y="125" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">2</text>
+<rect x="611.8" y="102" width="145.60000000000002" height="34" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="684.5999999999999" y="125" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">3</text>
+<rect x="757.4" y="102" width="145.60000000000002" height="34" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="830.2" y="125" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">4</text>
+<text x="26" y="177" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">版本 4 排队</text>
+<rect x="524.44" y="154" width="232.95999999999992" height="34" rx="3" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="640.9200000000001" y="177" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">等待 16 秒</text>
+<path d="M28 211 L932 211" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="243" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">假设每份评估需 10 秒。橙色版本决定最终确认。</text></svg>

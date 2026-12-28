@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="417" viewBox="0 0 960 417" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="417" fill="#ffffff"/><title>沿偏移读机器码</title><desc>沿偏移读机器码</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="97.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">偏移</text>
+<rect x="23" y="57" width="149" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="97.5" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0250</text>
+<rect x="23" y="116" width="149" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="97.5" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0270</text>
+<rect x="23" y="175" width="149" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="97.5" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">02c0</text>
+<rect x="23" y="234" width="149" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="97.5" y="263.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">02e0</text>
+<rect x="23" y="293" width="149" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="97.5" y="322.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0350</text>
+<text x="351.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">抓住哪个标记</text>
+<rect x="179" y="57" width="345" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="351.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">P0</text>
+<rect x="179" y="116" width="345" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="351.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">0x25</text>
+<rect x="179" y="175" width="345" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="351.5" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">LDG.E</text>
+<rect x="179" y="234" width="345" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="351.5" y="263.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">@!P0  LDG.E　+0x80</text>
+<rect x="179" y="293" width="345" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="351.5" y="322.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">@!P0  FFMA</text>
+<text x="726.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">对应工作</text>
+<rect x="531" y="57" width="392" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="727.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">组内编号大于 4</text>
+<rect x="531" y="116" width="392" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="727.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">一行 37 个数</text>
+<rect x="531" y="175" width="392" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="727.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">主体都读</text>
+<rect x="531" y="234" width="392" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="727.0" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">尾段只让 0 至 4 读</text>
+<rect x="531" y="293" width="392" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="727.0" y="322.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">尾段乘加沿用谓词</text>
+<path d="M28 363 L932 363" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="395" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">指令偏移属于本次二进制。换一版工具，再按谓词和地址查找。</text></svg>

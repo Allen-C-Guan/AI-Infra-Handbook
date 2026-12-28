@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="371" viewBox="0 0 960 371" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="371" fill="#ffffff"/><title>一样多的消息，不同的目的</title><desc>一样多的消息，不同的目的</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="25" y="75" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">均衡</text>
+<text x="204" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">行 0</text>
+<rect x="160" y="48" width="86" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="203.0" y="76.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">17</text>
+<rect x="160" y="96" width="10.442857142857143" height="10" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="300" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">行 1</text>
+<rect x="256" y="48" width="86" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="299.0" y="76.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">17</text>
+<rect x="256" y="96" width="10.442857142857143" height="10" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="396" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">行 2</text>
+<rect x="352" y="48" width="86" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="395.0" y="76.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">17</text>
+<rect x="352" y="96" width="10.442857142857143" height="10" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="492" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">行 3</text>
+<rect x="448" y="48" width="86" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="491.0" y="76.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">17</text>
+<rect x="448" y="96" width="10.442857142857143" height="10" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="588" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">行 4</text>
+<rect x="544" y="48" width="86" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="587.0" y="76.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">18</text>
+<rect x="544" y="96" width="11.057142857142857" height="10" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="684" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">行 5</text>
+<rect x="640" y="48" width="86" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="683.0" y="76.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">18</text>
+<rect x="640" y="96" width="11.057142857142857" height="10" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="780" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">行 6</text>
+<rect x="736" y="48" width="86" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="779.0" y="76.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">18</text>
+<rect x="736" y="96" width="11.057142857142857" height="10" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="876" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">行 7</text>
+<rect x="832" y="48" width="86" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="875.0" y="76.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">18</text>
+<rect x="832" y="96" width="11.057142857142857" height="10" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="25" y="167" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">偏斜</text>
+<rect x="160" y="140" width="86" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="203.0" y="168.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="256" y="140" width="86" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="299.0" y="168.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="256" y="188" width="2" height="10" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="352" y="140" width="86" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="395.0" y="168.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="352" y="188" width="2" height="10" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="448" y="140" width="86" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="491.0" y="168.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">5</text>
+<rect x="448" y="188" width="3.0714285714285716" height="10" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="544" y="140" width="86" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="587.0" y="168.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">32</text>
+<rect x="544" y="188" width="19.65714285714286" height="10" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="640" y="140" width="86" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="683.0" y="168.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">97</text>
+<rect x="640" y="188" width="59.58571428571429" height="10" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="736" y="140" width="86" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="779.0" y="168.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="736" y="188" width="2" height="10" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="832" y="140" width="86" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="875.0" y="168.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="832" y="188" width="2" height="10" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="25" y="259" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">全投一点</text>
+<rect x="160" y="232" width="86" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="203.0" y="260.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="256" y="232" width="86" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="299.0" y="260.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="352" y="232" width="86" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="395.0" y="260.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="448" y="232" width="86" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="491.0" y="260.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="544" y="232" width="86" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="587.0" y="260.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="640" y="232" width="86" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="683.0" y="260.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">140</text>
+<rect x="640" y="280" width="86.0" height="10" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="736" y="232" width="86" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="779.0" y="260.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="832" y="232" width="86" height="44" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="875.0" y="260.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<path d="M28 317 L932 317" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="349" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">细线按行长画。三张表分别求和，都是 140。目标最集中时，空行也最多。</text></svg>

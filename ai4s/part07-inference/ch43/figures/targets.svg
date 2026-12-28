@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="463" viewBox="0 0 960 463" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="463" fill="#ffffff"/><title>联合达标检查</title><desc>联合达标检查</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M115 294.8125 L877 294.8125" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="106" y="300.8125" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">4000</text>
+<path d="M115 208.875 L877 208.875" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="106" y="214.875" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">5000</text>
+<path d="M115 122.9375 L877 122.9375" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="106" y="128.9375" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">6000</text>
+<path d="M115 37.0 L877 37.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="106" y="43.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">7000</text>
+<path d="M153.1 312 L153.1 318" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="153.1" y="338" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">800</text>
+<path d="M305.5 312 L305.5 318" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="305.5" y="338" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">1000</text>
+<path d="M457.9 312 L457.9 318" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="457.9" y="338" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">1200</text>
+<path d="M610.3 312 L610.3 318" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="610.3" y="338" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">1400</text>
+<path d="M762.7 312 L762.7 318" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="762.7" y="338" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">1600</text>
+<path d="M115 37 L115 312 L877 312" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="115.0" y="122.9375" width="342.9" height="189.0625" rx="0" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<path d="M457.9 37 L457.9 312" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M115 122.9375 L878 122.9375" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<circle cx="339.87686800000006" cy="190.11888281250003" r="5" fill="#096764" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="322.48879" cy="190.82958593749998" r="5" fill="#096764" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="325.89493000000004" cy="189.29981250000003" r="5" fill="#096764" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="702.995014" cy="143.4726953125" r="5" fill="#096764" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="309.70166800000004" cy="201.9593515625" r="5" fill="#096764" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="313.83246999999994" cy="199.0941953125" r="5" fill="#096764" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="315.828148" cy="198.54161718749998" r="5" fill="#096764" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="315.271888" cy="199.33224218750001" r="5" fill="#096764" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="311.24929" cy="200.65653906250003" r="5" fill="#096764" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="313.069708" cy="200.7493515625" r="5" fill="#096764" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="315.34123" cy="198.06560937499998" r="5" fill="#096764" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="308.436748" cy="201.35607031249998" r="5" fill="#096764" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="318.05395" cy="197.16232031250001" r="5" fill="#096764" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="310.23506800000007" cy="198.04403906249996" r="5" fill="#096764" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="317.74915" cy="196.32528906249996" r="5" fill="#096764" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="553.078372" cy="103.67564062500003" r="5" fill="#096764" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="310.684648" cy="200.8352890625" r="5" fill="#096764" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="732.575854" cy="180.93981249999996" r="5" fill="#315C83" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="247.431028" cy="235.06875000000002" r="5" fill="#315C83" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="253.854688" cy="236.8767890625" r="5" fill="#315C83" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="253.70990799999998" cy="235.0291328125" r="5" fill="#315C83" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="232.22912800000006" cy="238.77867187500001" r="5" fill="#315C83" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="246.31927000000002" cy="237.25663281250002" r="5" fill="#315C83" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="238.934728" cy="238.49671093750004" r="5" fill="#315C83" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="608.4071920000001" cy="199.13458593750002" r="5" fill="#315C83" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="248.60450799999998" cy="239.46007031250002" r="5" fill="#315C83" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="720.071434" cy="183.03325000000004" r="5" fill="#315C83" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="260.118328" cy="234.46194531249995" r="5" fill="#315C83" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="269.955748" cy="193.05278906249998" r="5" fill="#315C83" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="244.847848" cy="237.66741406249997" r="5" fill="#315C83" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="253.999468" cy="240.65288281250002" r="5" fill="#315C83" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="258.662908" cy="238.15382031249996" r="5" fill="#315C83" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="521.6915919999999" cy="55.317578124999955" r="5" fill="#315C83" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="239.27000799999996" cy="241.6067890625" r="5" fill="#315C83" stroke="#FFFFFF" stroke-width="2"/>
+<rect x="128" y="363" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="156" y="378" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">普通逐步</text>
+<rect x="338" y="363" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="366" y="378" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">图逐步</text>
+<rect x="514" y="363" width="20" height="15" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="542" y="378" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">同时达标</text>
+<path d="M28 409 L932 409" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="441" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">横轴为 B 等待，纵轴为全体最后确认，单位微秒。第一组各十七份。</text></svg>

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="317" viewBox="0 0 960 317" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="317" fill="#ffffff"/><title>分别排序三列</title><desc>分别排序三列</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="22" y="55" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">重建</text>
+<rect x="113" y="27" width="86" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="156.0" y="53.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">370.322</text>
+<text x="156" y="89" fill="#445E6B" text-anchor="middle" font-size="15" font-weight="500">轮 6</text>
+<rect x="204" y="27" width="86" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="247.0" y="53.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">372.602</text>
+<text x="247" y="89" fill="#445E6B" text-anchor="middle" font-size="15" font-weight="500">轮 7</text>
+<rect x="295" y="27" width="86" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="338.0" y="53.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">376.662</text>
+<text x="338" y="89" fill="#445E6B" text-anchor="middle" font-size="15" font-weight="500">轮 4</text>
+<rect x="386" y="27" width="86" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="429.0" y="53.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">378.152</text>
+<text x="429" y="89" fill="#445E6B" text-anchor="middle" font-size="15" font-weight="500">轮 5</text>
+<rect x="477" y="27" width="86" height="41" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="520.0" y="53.1" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">378.461</text>
+<text x="520" y="89" fill="#445E6B" text-anchor="middle" font-size="15" font-weight="500">轮 3</text>
+<rect x="568" y="27" width="86" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="611.0" y="53.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">379.561</text>
+<text x="611" y="89" fill="#445E6B" text-anchor="middle" font-size="15" font-weight="500">轮 9</text>
+<rect x="659" y="27" width="86" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="702.0" y="53.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">386.542</text>
+<text x="702" y="89" fill="#445E6B" text-anchor="middle" font-size="15" font-weight="500">轮 2</text>
+<rect x="750" y="27" width="86" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="793.0" y="53.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">390.421</text>
+<text x="793" y="89" fill="#445E6B" text-anchor="middle" font-size="15" font-weight="500">轮 8</text>
+<rect x="841" y="27" width="86" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="884.0" y="53.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">422.901</text>
+<text x="884" y="89" fill="#445E6B" text-anchor="middle" font-size="15" font-weight="500">轮 1</text>
+<text x="22" y="131" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">缓存</text>
+<rect x="113" y="103" width="86" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="156.0" y="129.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">244.361</text>
+<text x="156" y="165" fill="#445E6B" text-anchor="middle" font-size="15" font-weight="500">轮 1</text>
+<rect x="204" y="103" width="86" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="247.0" y="129.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">245.801</text>
+<text x="247" y="165" fill="#445E6B" text-anchor="middle" font-size="15" font-weight="500">轮 9</text>
+<rect x="295" y="103" width="86" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="338.0" y="129.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">252.301</text>
+<text x="338" y="165" fill="#445E6B" text-anchor="middle" font-size="15" font-weight="500">轮 3</text>
+<rect x="386" y="103" width="86" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="429.0" y="129.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">252.301</text>
+<text x="429" y="165" fill="#445E6B" text-anchor="middle" font-size="15" font-weight="500">轮 8</text>
+<rect x="477" y="103" width="86" height="41" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="520.0" y="129.1" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">255.761</text>
+<text x="520" y="165" fill="#445E6B" text-anchor="middle" font-size="15" font-weight="500">轮 4</text>
+<rect x="568" y="103" width="86" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="611.0" y="129.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">256.241</text>
+<text x="611" y="165" fill="#445E6B" text-anchor="middle" font-size="15" font-weight="500">轮 6</text>
+<rect x="659" y="103" width="86" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="702.0" y="129.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">262.341</text>
+<text x="702" y="165" fill="#445E6B" text-anchor="middle" font-size="15" font-weight="500">轮 7</text>
+<rect x="750" y="103" width="86" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="793.0" y="129.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">263.422</text>
+<text x="793" y="165" fill="#445E6B" text-anchor="middle" font-size="15" font-weight="500">轮 5</text>
+<rect x="841" y="103" width="86" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="884.0" y="129.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">264.491</text>
+<text x="884" y="165" fill="#445E6B" text-anchor="middle" font-size="15" font-weight="500">轮 2</text>
+<text x="22" y="207" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">同轮差</text>
+<rect x="113" y="179" width="86" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="156.0" y="205.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">110.261</text>
+<text x="156" y="241" fill="#445E6B" text-anchor="middle" font-size="15" font-weight="500">轮 7</text>
+<rect x="204" y="179" width="86" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="247.0" y="205.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">114.081</text>
+<text x="247" y="241" fill="#445E6B" text-anchor="middle" font-size="15" font-weight="500">轮 6</text>
+<rect x="295" y="179" width="86" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="338.0" y="205.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">114.730</text>
+<text x="338" y="241" fill="#445E6B" text-anchor="middle" font-size="15" font-weight="500">轮 5</text>
+<rect x="386" y="179" width="86" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="429.0" y="205.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">120.901</text>
+<text x="429" y="241" fill="#445E6B" text-anchor="middle" font-size="15" font-weight="500">轮 4</text>
+<rect x="477" y="179" width="86" height="41" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="520.0" y="205.1" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">122.051</text>
+<text x="520" y="241" fill="#445E6B" text-anchor="middle" font-size="15" font-weight="500">轮 2</text>
+<rect x="568" y="179" width="86" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="611.0" y="205.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">126.160</text>
+<text x="611" y="241" fill="#445E6B" text-anchor="middle" font-size="15" font-weight="500">轮 3</text>
+<rect x="659" y="179" width="86" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="702.0" y="205.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">133.760</text>
+<text x="702" y="241" fill="#445E6B" text-anchor="middle" font-size="15" font-weight="500">轮 9</text>
+<rect x="750" y="179" width="86" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="793.0" y="205.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">138.120</text>
+<text x="793" y="241" fill="#445E6B" text-anchor="middle" font-size="15" font-weight="500">轮 8</text>
+<rect x="841" y="179" width="86" height="41" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="884.0" y="205.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">178.540</text>
+<text x="884" y="241" fill="#445E6B" text-anchor="middle" font-size="15" font-weight="500">轮 1</text>
+<path d="M28 263 L932 263" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="295" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">微秒。三列的第五名分别在第 3、4、2 轮。</text></svg>

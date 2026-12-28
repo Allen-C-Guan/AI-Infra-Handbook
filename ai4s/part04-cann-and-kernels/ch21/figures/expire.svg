@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="330" fill="#ffffff"/><title>源点加一取模</title><desc>源点加一取模</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="20" y="100.0" width="180" height="56" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="110.0" y="134.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">接收行不变</text>
+<path d="M202 128.0 L223 128.0 L223 49 L247 49" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="250.0" y="25" width="328.5" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="414.25" y="55.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">每行位置数不变</text>
+<rect x="605.5" y="25" width="328.5" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="769.75" y="55.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">ptr 看似正确</text>
+<path d="M582.5 49.5 L600.5 49.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M202 128.0 L223 128.0 L223 128 L247 128" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="250.0" y="104" width="328.5" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="414.25" y="134.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">源点变动</text>
+<rect x="605.5" y="104" width="328.5" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="769.75" y="134.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">列号必须更新</text>
+<path d="M582.5 128.5 L600.5 128.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M202 128.0 L223 128.0 L223 207 L247 207" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="250.0" y="183" width="328.5" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="414.25" y="213.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">组内位置可能重排</text>
+<rect x="605.5" y="183" width="328.5" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="769.75" y="213.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">复查原边映射</text>
+<path d="M582.5 207.5 L600.5 207.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 276 L932 276" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="308" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">1024 点，37 列。沿用旧表，34975 个数错误，最大绝对误差 7.9375。</text></svg>

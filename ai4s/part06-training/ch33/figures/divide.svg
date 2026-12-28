@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="273" viewBox="0 0 960 273" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="273" fill="#ffffff"/><title>默认稠密路径先乘倒数</title><desc>默认稠密路径先乘倒数</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="32" y="66" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">0 号</text>
+<rect x="117" y="37" width="119" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="176.5" y="67.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">-3</text>
+<path d="M241 62 L406 62" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="321" y="52" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">写桶 × 1/2</text>
+<rect x="412" y="37" width="127" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="475.5" y="67.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">-1.5</text>
+<path d="M543 61 L616 61 L669 111" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="32" y="165" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">1 号</text>
+<rect x="117" y="136" width="119" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="176.5" y="166.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">4.5</text>
+<path d="M241 161 L406 161" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="321" y="151" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">写桶 × 1/2</text>
+<rect x="412" y="136" width="127" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="475.5" y="166.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">2.25</text>
+<path d="M543 160 L616 160 L669 111" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="680" y="78" width="242" height="66" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="801.0" y="117.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">SUM 得 0.75</text>
+<path d="M28 219 L932 219" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="251" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">相加发生在通信层，除数可以在写入桶的过程中就已生效。</text></svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="500" fill="#ffffff"/><title>为十二份记录付出的主机时间</title><desc>为十二份记录付出的主机时间</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="20" y="90" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">只读节点形状</text>
+<rect x="199" y="66" width="12.214965" height="17" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="219.214965" y="81" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">8.31</text>
+<rect x="199" y="87" width="12.25833" height="17" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="219.25833" y="102" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">8.34</text>
+<text x="20" y="143" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">形状算字节</text>
+<rect x="199" y="119" width="23.783129999999996" height="17" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="230.78313" y="134" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">16.18</text>
+<rect x="199" y="140" width="24.0051" height="17" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="231.0051" y="155" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">16.33</text>
+<text x="20" y="196" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">基本校验</text>
+<rect x="199" y="172" width="148.15983" height="17" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="355.15983" y="187" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">100.79</text>
+<rect x="199" y="193" width="147.80335499999998" height="17" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="354.803355" y="208" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">100.55</text>
+<text x="20" y="249" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">完整元数据</text>
+<rect x="199" y="225" width="567.485415" height="17" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="774.485415" y="240" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">386.04</text>
+<rect x="199" y="246" width="562.8975449999999" height="17" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="769.8975449999999" y="261" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">382.92</text>
+<text x="20" y="302" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">仅统计入度</text>
+<rect x="199" y="278" width="108.579345" height="17" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="315.579345" y="293" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">73.86</text>
+<rect x="199" y="299" width="109.571595" height="17" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="316.571595" y="314" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">74.54</text>
+<text x="20" y="355" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">现成字段分批</text>
+<rect x="199" y="331" width="8.505419999999999" height="17" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="215.50542" y="346" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">5.79</text>
+<rect x="199" y="352" width="8.616405" height="17" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="215.616405" y="367" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">5.86</text>
+<text x="20" y="408" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">现场调查并分批</text>
+<rect x="199" y="384" width="578.15247" height="17" rx="1" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="785.15247" y="399" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">393.30</text>
+<rect x="199" y="405" width="573.340425" height="17" rx="1" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="780.340425" y="420" fill="#142F40" text-anchor="start" font-size="16" font-weight="400">390.03</text>
+<rect x="200" y="21" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="228" y="36" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">首次进程</text>
+<rect x="414" y="21" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="442" y="36" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">独立重测</text>
+<text x="639" y="36" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">中位数 / 微秒</text>
+<path d="M28 446 L932 446" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="478" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">每行独立测量，不能相加。倒数第二行尚未支付生产与核对元数据的成本。</text></svg>

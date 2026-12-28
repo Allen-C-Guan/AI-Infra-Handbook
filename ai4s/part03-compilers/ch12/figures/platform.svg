@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="358" viewBox="0 0 960 358" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="358" fill="#ffffff"/><title>一次请求还有什么没测到</title><desc>一次请求还有什么没测到</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="124.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">路径</text>
+<rect x="23" y="57" width="203" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="124.5" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">CPU</text>
+<rect x="23" y="116" width="203" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="124.5" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">GE 直接转换</text>
+<rect x="23" y="175" width="203" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="124.5" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">NPU</text>
+<rect x="23" y="234" width="203" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="124.5" y="263.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">CUDA</text>
+<text x="400.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">可取回的记录</text>
+<rect x="233" y="57" width="335" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="400.5" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">实际调用与返回值</text>
+<rect x="233" y="116" width="335" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="400.5" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">新增操作、输入边与错误</text>
+<rect x="233" y="175" width="335" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="400.5" y="204.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">未取得运行记录</text>
+<rect x="233" y="234" width="335" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="400.5" y="263.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">未取得运行记录</text>
+<text x="754.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">仍需确认</text>
+<rect x="575" y="57" width="360" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="755.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">代表性规模与并发</text>
+<rect x="575" y="116" width="360" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="755.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">部署时是否经过同一入口</text>
+<rect x="575" y="175" width="360" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="755.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">队列、流、任务与等待</text>
+<rect x="575" y="234" width="360" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="755.0" y="263.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">调用关联与库活动</text>
+<path d="M28 304 L932 304" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="336" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">空白的设备列不能填零。先给下一次采集留同一份输入、完成条件和请求标识。</text></svg>

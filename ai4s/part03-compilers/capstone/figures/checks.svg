@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="272" viewBox="0 0 960 272" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="272" fill="#ffffff"/><title>抓到图，只说明这一部分可以交给后端。</title><desc>抓到图，只说明这一部分可以交给后端。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="44" fill="#142F40" text-anchor="start" font-size="22" font-weight="600">请求有错</text>
+<rect x="184.0" y="12" width="362.5" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="365.25" y="43.85" fill="#096764" text-anchor="middle" font-size="21" font-weight="600">越界或长度不同</text>
+<rect x="572.5" y="12" width="362.5" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="753.75" y="43.85" fill="#315C83" text-anchor="middle" font-size="21" font-weight="600">拒绝请求</text>
+<path d="M550.5 36.5 L567.5 36.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="24" y="112" fill="#142F40" text-anchor="start" font-size="22" font-weight="600">优化不适用</text>
+<rect x="184.0" y="80" width="362.5" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="365.25" y="111.85" fill="#096764" text-anchor="middle" font-size="21" font-weight="600">读者或预算不符</text>
+<rect x="572.5" y="80" width="362.5" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="753.75" y="111.85" fill="#315C83" text-anchor="middle" font-size="21" font-weight="600">原图继续执行</text>
+<path d="M550.5 104.5 L567.5 104.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="24" y="180" fill="#142F40" text-anchor="start" font-size="22" font-weight="600">可接受</text>
+<rect x="184.0" y="148" width="362.5" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="365.25" y="179.85" fill="#096764" text-anchor="middle" font-size="21" font-weight="600">先留原图</text>
+<rect x="572.5" y="148" width="362.5" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="753.75" y="179.85" fill="#315C83" text-anchor="middle" font-size="21" font-weight="600">改写再核对</text>
+<path d="M550.5 172.5 L567.5 172.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 215 L932 215" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="480" y="251" fill="#445E6B" text-anchor="middle" font-size="21" font-weight="500">抓到图，只说明这一部分可以交给后端。</text></svg>

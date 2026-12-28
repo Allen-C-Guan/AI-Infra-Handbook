@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="402" viewBox="0 0 960 402" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="402" fill="#ffffff"/><title>候选耗时减逐边耗时</title><desc>候选耗时减逐边耗时</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="102.0" y="25" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="130.0" y="40" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">固定权重</text>
+<rect x="368.6666666666667" y="25" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="396.6666666666667" y="40" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">更新权重</text>
+<rect x="635.3333333333334" y="25" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="663.3333333333334" y="40" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">两端求导</text>
+<path d="M95 291.0 L907 291.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="86" y="297.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">-150</text>
+<path d="M95 253.33333333333334 L907 253.33333333333334" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="86" y="259.33333333333337" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">-100</text>
+<path d="M95 215.66666666666669 L907 215.66666666666669" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="86" y="221.66666666666669" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">-50</text>
+<path d="M95 178.0 L907 178.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="86" y="184.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M95 140.33333333333334 L907 140.33333333333334" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="86" y="146.33333333333334" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">50</text>
+<path d="M95 102.66666666666666 L907 102.66666666666666" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="86" y="108.66666666666666" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">100</text>
+<path d="M95 65.0 L907 65.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="86" y="71.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">150</text>
+<path d="M95 65 L95 291 L907 291" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M95 178.0 L907 178.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="95.0" y="322" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">1 步</text>
+<text x="365.6666666666667" y="322" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">2 步</text>
+<text x="636.3333333333334" y="322" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">3 步</text>
+<text x="907.0" y="322" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">4 步</text>
+<path d="M95.0 137.99800000000002 L365.6666666666667 187.03246666666666 L636.3333333333334 228.07406666666665 L907.0 268.7842" fill="none" stroke="#315C83" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="95.0" cy="137.99800000000002" r="5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="365.6666666666667" cy="187.03246666666666" r="5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="636.3333333333334" cy="228.07406666666665" r="5" fill="#315C83" stroke="none" stroke-width="2"/>
+<circle cx="907.0" cy="268.7842" r="5" fill="#315C83" stroke="none" stroke-width="2"/>
+<path d="M95.0 148.00226666666666 L365.6666666666667 175.86806666666666 L636.3333333333334 206.82253333333333 L907.0 236.59426666666664" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="95.0" cy="148.00226666666666" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="365.6666666666667" cy="175.86806666666666" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="636.3333333333334" cy="206.82253333333333" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="907.0" cy="236.59426666666664" r="5" fill="#B04A21" stroke="none" stroke-width="2"/>
+<path d="M95.0 80.99326666666664 L365.6666666666667 128.31766666666664 L636.3333333333334 154.17206666666658 L907.0 217.49726666666655" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="95.0" cy="80.99326666666664" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="365.6666666666667" cy="128.31766666666664" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="636.3333333333334" cy="154.17206666666658" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="907.0" cy="217.49726666666655" r="5" fill="#096764" stroke="none" stroke-width="2"/>
+<path d="M28 348 L932 348" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="380" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">128 点 CPU，配对差中位数，单位 μs。虚线以下候选更快。连线只用来帮助跟读。</text></svg>

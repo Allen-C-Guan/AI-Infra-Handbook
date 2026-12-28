@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="227" viewBox="0 0 960 227" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="227" fill="#ffffff"/><title>已测的预取不能重复扣除</title><desc>已测的预取不能重复扣除</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="48" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">另有外部工作</text>
+<rect x="183.0" y="21" width="505.5" height="42" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="436.75" y="48" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">可给本段 58</text>
+<rect x="690.5" y="21" width="50.5" height="42" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="716.75" y="48" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">6</text>
+<rect x="743.0" y="21" width="68.0" height="42" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="778.0" y="48" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">8</text>
+<rect x="813.0" y="21" width="33.0" height="42" rx="3" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="830.5" y="48" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">4</text>
+<text x="856.0" y="48" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">76</text>
+<text x="28" y="114" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">已包含在段内</text>
+<rect x="183.0" y="87" width="575.5" height="42" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="471.75" y="114" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">可给本段 66</text>
+<rect x="760.5" y="87" width="50.5" height="42" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="786.75" y="114" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">6</text>
+<rect x="813.0" y="87" width="33.0" height="42" rx="3" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="830.5" y="114" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">4</text>
+<text x="856.0" y="114" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">76</text>
+<text x="28" y="159" fill="#445E6B" text-anchor="start" font-size="16" font-weight="600">单位 MiB</text>
+<path d="M28 173 L932 173" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="205" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">蓝色是外部波动，灰色是输入余量。只在橙色工作独立出现时额外扣除。</text></svg>

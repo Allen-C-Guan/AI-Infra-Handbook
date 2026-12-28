@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="349" viewBox="0 0 960 349" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="349" fill="#ffffff"/><title>以相同的四份主机输入走四条路</title><desc>以相同的四份主机输入走四条路</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="45" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">同时准备</text>
+<rect x="142" y="14" width="44" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="164.0" y="43.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">甲</text>
+<rect x="191" y="14" width="44" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="213.0" y="43.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">乙</text>
+<rect x="240" y="14" width="44" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="262.0" y="43.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">丙</text>
+<rect x="289" y="14" width="44" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="311.0" y="43.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">丁</text>
+<path d="M344 37 L384 37" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="398" y="18" width="27" height="38" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="430" y="18" width="27" height="38" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="462" y="18" width="27" height="38" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="494" y="18" width="27" height="38" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="532" y="44" fill="#315C83" text-anchor="start" font-size="17" font-weight="600">4 × 4 MiB</text>
+<path d="M650 37 L698 37" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="710" y="14" width="50" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="735.0" y="43.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">甲</text>
+<rect x="765" y="14" width="50" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="790.0" y="43.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">乙</text>
+<rect x="820" y="14" width="50" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="845.0" y="43.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">丙</text>
+<rect x="875" y="14" width="50" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="900.0" y="43.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">丁</text>
+<text x="24" y="114" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">逐张复用</text>
+<rect x="142" y="83" width="44" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="164.0" y="112.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">甲</text>
+<rect x="191" y="83" width="44" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="213.0" y="112.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">乙</text>
+<rect x="240" y="83" width="44" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="262.0" y="112.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">丙</text>
+<rect x="289" y="83" width="44" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="311.0" y="112.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">丁</text>
+<path d="M344 106 L384 106" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="398" y="87" width="27" height="38" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="532" y="113" fill="#315C83" text-anchor="start" font-size="17" font-weight="600">4 MiB</text>
+<path d="M650 106 L698 106" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="710" y="83" width="50" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="735.0" y="112.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">甲</text>
+<rect x="765" y="83" width="50" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="790.0" y="112.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">乙</text>
+<rect x="820" y="83" width="50" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="845.0" y="112.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">丙</text>
+<rect x="875" y="83" width="50" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="900.0" y="112.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">丁</text>
+<text x="24" y="183" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">逐片复用</text>
+<rect x="142" y="152" width="44" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="164.0" y="181.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">甲</text>
+<rect x="191" y="152" width="44" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="213.0" y="181.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">乙</text>
+<rect x="240" y="152" width="44" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="262.0" y="181.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">丙</text>
+<rect x="289" y="152" width="44" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="311.0" y="181.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">丁</text>
+<path d="M344 175 L384 175" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="398" y="156" width="27" height="5" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="532" y="182" fill="#315C83" text-anchor="start" font-size="17" font-weight="600">0.5 MiB</text>
+<path d="M650 175 L698 175" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="710" y="152" width="50" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="735.0" y="181.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">甲</text>
+<rect x="765" y="152" width="50" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="790.0" y="181.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">乙</text>
+<rect x="820" y="152" width="50" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="845.0" y="181.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">丙</text>
+<rect x="875" y="152" width="50" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="900.0" y="181.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">丁</text>
+<text x="24" y="252" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">直接写入</text>
+<rect x="142" y="221" width="44" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="164.0" y="250.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">甲</text>
+<rect x="191" y="221" width="44" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="213.0" y="250.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">乙</text>
+<rect x="240" y="221" width="44" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="262.0" y="250.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">丙</text>
+<rect x="289" y="221" width="44" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="311.0" y="250.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">丁</text>
+<path d="M344 244 L384 244" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M392 244 L521 244" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="532" y="251" fill="#315C83" text-anchor="start" font-size="17" font-weight="600">不另备份</text>
+<path d="M650 244 L698 244" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="710" y="221" width="50" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="735.0" y="250.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">甲</text>
+<rect x="765" y="221" width="50" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="790.0" y="250.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">乙</text>
+<rect x="820" y="221" width="50" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="845.0" y="250.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">丙</text>
+<rect x="875" y="221" width="50" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="900.0" y="250.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">丁</text>
+<path d="M28 295 L932 295" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="327" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">左边是主机，右边是最终设备目标。第三行每次只周转 128 行。</text></svg>

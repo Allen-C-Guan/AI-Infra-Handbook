@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="300" fill="#ffffff"/><title>沿着一条消息把三个问题画回来</title><desc>沿着一条消息把三个问题画回来</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="24.0" y="28" width="152.0" height="54" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="100.0" y="61.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">编号到手</text>
+<rect x="212.0" y="28" width="152.0" height="54" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="288.0" y="61.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">读源特征</text>
+<path d="M180.0 55.0 L207.0 55.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="400.0" y="28" width="152.0" height="54" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="61.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">向量计算</text>
+<path d="M368.0 55.0 L395.0 55.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="588.0" y="28" width="152.0" height="54" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="664.0" y="61.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">合并写回</text>
+<path d="M556.0 55.0 L583.0 55.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="776.0" y="28" width="152.0" height="54" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="852.0" y="61.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">用户接收</text>
+<path d="M744.0 55.0 L771.0 55.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M104 88 L104 100 L170 100 L170 127" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="40" y="133" width="260" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="170.0" y="163.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">何时知道地址</text>
+<text x="170" y="220" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">改行号和跨度</text>
+<path d="M480 88 L480 100 L480 100 L480 127" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="350" y="133" width="260" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="480.0" y="163.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">何时能覆盖</text>
+<text x="480" y="220" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">改槽数和读者</text>
+<path d="M851 88 L851 100 L790 100 L790 127" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="660" y="133" width="260" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="790.0" y="163.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">最后等谁</text>
+<text x="790" y="220" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">改提交和交付</text>
+<path d="M28 246 L932 246" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="278" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">让会改变选择的那一项条件变化，再核对整份结果。</text></svg>

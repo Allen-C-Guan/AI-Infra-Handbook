@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="434" viewBox="0 0 960 434" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="434" fill="#ffffff"/><title>保存量与训练峰值增量</title><desc>保存量与训练峰值增量</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M153 309.08 L878 309.08" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="144" y="315.08" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">17000000</text>
+<path d="M153 254.28 L878 254.28" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="144" y="260.28" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">17050000</text>
+<path d="M153 199.48 L878 199.48" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="144" y="205.48" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">17100000</text>
+<path d="M153 144.68 L878 144.68" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="144" y="150.68" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">17150000</text>
+<path d="M153 89.88 L878 89.88" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="144" y="95.88" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">17200000</text>
+<path d="M153.0 331 L153.0 337" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="153.0" y="357" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M346.33333333333337 331 L346.33333333333337 337" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="346.33333333333337" y="357" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">20000</text>
+<path d="M539.6666666666667 331 L539.6666666666667 337" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="539.6666666666667" y="357" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">40000</text>
+<path d="M733.0 331 L733.0 337" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="733.0" y="357" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">60000</text>
+<path d="M153 57 L153 331 L878 331" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="154" y="254.28" width="192.33333333333337" height="76.72" rx="0" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<path d="M153 254.28 L878 254.28" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M346.33333333333337 56 L346.33333333333337 331" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M733.0 56 L733.0 331" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<circle cx="796.4133333333333" cy="298.488256" r="8" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="784.4133333333333" y="285.488256" fill="#142F40" text-anchor="end" font-size="17" font-weight="600">flatL</text>
+<circle cx="707.3253333333333" cy="308.588992" r="8" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="695.3253333333333" y="295.588992" fill="#142F40" text-anchor="end" font-size="17" font-weight="600">flatR</text>
+<circle cx="400.4666666666667" cy="213.754304" r="8" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="412.4666666666667" y="201.754304" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">batchL</text>
+<circle cx="311.3786666666667" cy="92.54547199999999" r="8" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="299.3786666666667" y="79.54547199999999" fill="#142F40" text-anchor="end" font-size="17" font-weight="600">batchR</text>
+<text x="23" y="29" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">纵轴为整步峰值增量，B</text>
+<text x="545" y="29" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">横轴为新增保留，B</text>
+<path d="M28 380 L932 380" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="412" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">浅绿区内没有一个点。只把竖线推至 60000，flatR 才能同时满足两个限制。</text></svg>

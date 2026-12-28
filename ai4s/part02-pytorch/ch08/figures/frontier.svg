@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="456" viewBox="0 0 960 456" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="456" fill="#ffffff"/><title>候选峰值与热态 P90</title><desc>候选峰值与热态 P90</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M92 317.0 L905 317.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="83" y="323.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M92 228.66666666666669 L905 228.66666666666669" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="83" y="234.66666666666669" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">10</text>
+<path d="M92 140.33333333333334 L905 140.33333333333334" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="83" y="146.33333333333334" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">20</text>
+<path d="M92 52.0 L905 52.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="83" y="58.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">30</text>
+<path d="M92.0 317 L92.0 323" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="92.0" y="343" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M254.6 317 L254.6 323" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="254.6" y="343" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">200</text>
+<path d="M417.2 317 L417.2 323" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="417.2" y="343" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">400</text>
+<path d="M579.8 317 L579.8 323" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="579.8" y="343" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">600</text>
+<path d="M742.4 317 L742.4 323" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="742.4" y="343" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">800</text>
+<path d="M905.0 317 L905.0 323" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="905.0" y="343" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">1000</text>
+<path d="M92 52 L92 317 L905 317" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<rect x="92.0" y="52.0" width="162.6" height="265.0" rx="0" fill="#e9f6f1" stroke="none" stroke-width="1.5"/>
+<path d="M254.6 317.0 L254.6 52.0" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<circle cx="676.9242320000001" cy="297.4312516666667" r="5.5" fill="#315C83" stroke="#FFFFFF" stroke-width="2"/>
+<path d="M685.9242320000001 297.4312516666667 L748.9242320000001 297.4312516666667" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="775.9242320000001" y="302.4312516666667" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">整批</text>
+<circle cx="586.4405840000001" cy="187.48160333333334" r="5.5" fill="#315C83" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="159.010712" cy="179.02775" r="5.5" fill="#096764" stroke="#FFFFFF" stroke-width="2"/>
+<text x="159.010712" y="164.02775" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">即时 16</text>
+<circle cx="583.721912" cy="247.32355" r="5.5" fill="#315C83" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="235.224584" cy="243.255535" r="5.5" fill="#096764" stroke="#FFFFFF" stroke-width="2"/>
+<text x="202.224584" y="227.255535" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">即时 37</text>
+<circle cx="626.5052239999999" cy="283.5765216666667" r="5.5" fill="#315C83" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="391.28156" cy="283.69003" r="5.5" fill="#315C83" stroke="#FFFFFF" stroke-width="2"/>
+<text x="391.28156" y="267.69003" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">即时 80</text>
+<circle cx="681.03476" cy="258.046245" r="5.5" fill="#315C83" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="866.437784" cy="218.89231833333332" r="5.5" fill="#315C83" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="254.255288" cy="75.21682666666666" r="5.5" fill="#096764" stroke="#FFFFFF" stroke-width="2"/>
+<text x="333.255288" y="82.21682666666666" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">分块检查点</text>
+<circle cx="724.1172559999999" cy="279.7132633333333" r="5.5" fill="#315C83" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="689.9322320000001" cy="282.2702483333333" r="5.5" fill="#315C83" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="670.927544" cy="277.013885" r="5.5" fill="#315C83" stroke="#FFFFFF" stroke-width="2"/>
+<text x="24" y="31" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">毫秒</text>
+<text x="473" y="382" fill="#445E6B" text-anchor="middle" font-size="19" font-weight="500">峰值，千字节</text>
+<path d="M28 402 L932 402" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="434" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">左侧阴影覆盖 20 万 B 以内的三项。图上有接近或重叠的点，精确选择见两轮原值。</text></svg>

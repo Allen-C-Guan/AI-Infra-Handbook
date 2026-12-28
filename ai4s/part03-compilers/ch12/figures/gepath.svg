@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="316" viewBox="0 0 960 316" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="316" fill="#ffffff"/><title>昇腾部署与本机的证据范围</title><desc>昇腾部署与本机的证据范围</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="19" y="36" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">实际服务应当追到的范围</text>
+<rect x="24.0" y="52" width="162.4" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="105.2" y="82.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">模型与配置</text>
+<rect x="209.4" y="52" width="162.4" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="290.6" y="82.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">分解与图变换</text>
+<path d="M190.4 76.5 L204.4 76.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="394.8" y="52" width="162.4" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="82.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">GE 转换</text>
+<path d="M375.8 76.5 L389.8 76.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="580.2" y="52" width="162.4" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="661.4000000000001" y="82.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">设备优化</text>
+<path d="M561.2 76.5 L575.2 76.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="765.6" y="52" width="162.4" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="846.8000000000001" y="82.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">实际队列</text>
+<path d="M746.6 76.5 L760.6 76.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 122 L932 122" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="19" y="159" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">本机受控实验</text>
+<rect x="24.0" y="183" width="170.33333333333334" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="109.16666666666667" y="213.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">CPU 实跑</text>
+<rect x="219.33333333333334" y="183" width="170.33333333333334" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="304.5" y="213.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">make_fx</text>
+<path d="M198.33333333333334 208.0 L214.33333333333334 208.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="414.6666666666667" y="183" width="170.33333333333334" height="50" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="499.83333333333337" y="213.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">直接转换</text>
+<path d="M393.6666666666667 208.0 L409.6666666666667 208.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M603 167 L603 251" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="766" y="212" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">后续设备任务未取得</text>
+<path d="M28 262 L932 262" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="294" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">下方控制进入转换器的实参，能查一个重载带来什么。实际部署还要验证前面的分解与后面的优化。</text></svg>

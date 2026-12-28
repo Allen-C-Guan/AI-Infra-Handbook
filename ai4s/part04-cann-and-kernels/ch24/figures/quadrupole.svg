@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="288" viewBox="0 0 960 288" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="288" fill="#ffffff"/><title>读取指令 5 的角表中 k = 2 的切片</title><desc>读取指令 5 的角表中 k = 2 的切片</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="26" y="51" width="72" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="62.0" y="82.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">−1</text>
+<rect x="104" y="51" width="72" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="140.0" y="82.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="182" y="51" width="72" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="218.0" y="82.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="26" y="106" width="72" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="62.0" y="137.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="104" y="106" width="72" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="140.0" y="137.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="182" y="106" width="72" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="218.0" y="137.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="26" y="161" width="72" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="62.0" y="192.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="104" y="161" width="72" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="140.0" y="192.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="182" y="161" width="72" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="218.0" y="192.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">−1</text>
+<text x="141" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">C × (2√3)</text>
+<rect x="306.0" y="54" width="186.66666666666666" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="399.3333333333333" y="84.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">乘积 1，−4，0</text>
+<rect x="523.6666666666666" y="54" width="186.66666666666666" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="617.0" y="84.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">加权和 −9</text>
+<path d="M496.66666666666663 78.0 L518.6666666666666 78.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="741.3333333333333" y="54" width="186.66666666666666" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="834.6666666666666" y="84.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">W[22] = 1</text>
+<path d="M714.3333333333333 78.0 L736.3333333333333 78.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="306.0" y="146" width="186.66666666666666" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="399.3333333333333" y="176.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">除以 2√3</text>
+<rect x="523.6666666666666" y="146" width="186.66666666666666" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="617.0" y="176.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">14 + 2 = 16</text>
+<path d="M496.66666666666663 170.0 L518.6666666666666 170.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="741.3333333333333" y="146" width="186.66666666666666" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="834.6666666666666" y="176.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">写入 −2.598076</text>
+<path d="M714.3333333333333 170.0 L736.3333333333333 170.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 234 L932 234" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="266" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第二份向量对应 W[23]，此例恰好为零。图中显示第一份向量的全部非零系数位置。</text></svg>

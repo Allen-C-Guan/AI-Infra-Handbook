@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="226" viewBox="0 0 960 226" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="226" fill="#ffffff"/><title>两张不同的审批表</title><desc>两张不同的审批表</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="23" y="69" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">PyG 普通表</text>
+<rect x="253" y="37" width="215" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="360.5" y="67.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">1,114,112 B</text>
+<path d="M477 60 L623 60" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="633" y="37" width="265" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="765.5" y="67.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2,195,456 B</text>
+<text x="23" y="137" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">PyG 直接 CSR</text>
+<rect x="253" y="105" width="215" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="360.5" y="135.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">131,072 B</text>
+<path d="M477 128 L623 128" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="633" y="105" width="265" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="765.5" y="135.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">6,012,945 B</text>
+<text x="361" y="23" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">只看前向</text>
+<text x="767" y="23" fill="#142F40" text-anchor="middle" font-size="17" font-weight="500">包括两类梯度</text>
+<path d="M28 172 L932 172" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="204" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">同一份请求。单次 CPU 张量分配的增量峰值，输入与排列已在场。</text></svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="370" viewBox="0 0 960 370" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="370" fill="#ffffff"/><title>前向调用相同，反向重启不同</title><desc>前向调用相同，反向重启不同</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="18" y="60" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">正向尝试</text>
+<path d="M170.0 18 L886.0 18" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round"/>
+<path d="M170.0 25 L313.20000000000005 25" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round"/>
+<rect x="170.0" y="32" width="42.37390688269867" height="34" rx="3" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="214.37390688269866" y="32" width="45.09009449962075" height="34" rx="3" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="261.4640013823194" y="32" width="45.09009449962075" height="34" rx="3" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="308.55409588194016" y="32" width="45.115440351778815" height="34" rx="3" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="355.669536233719" y="32" width="45.210336407639254" height="34" rx="3" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="402.87987264135825" y="32" width="45.34809077379288" height="34" rx="3" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="450.2279634151511" y="32" width="45.550064927777626" height="34" rx="3" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="497.77802834292874" y="32" width="45.844674287067306" height="34" rx="3" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="545.6227026299961" y="32" width="46.27148612508791" height="34" rx="3" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="593.894188755084" y="32" width="46.88406345345644" height="34" rx="3" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="642.7782522085404" y="32" width="47.75239839359871" height="34" rx="3" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="692.5306506021392" y="32" width="48.963980573707495" height="34" rx="3" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="743.4946311758467" y="32" width="50.622739133107224" height="34" rx="3" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="796.1173703089539" y="32" width="52.84613338863191" height="34" rx="3" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="850.9635036975859" y="32" width="55.762546342425104" height="34" rx="3" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="18" y="131" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">2 个观测</text>
+<path d="M169 123 L887 123" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<circle cx="170.0" cy="123" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="170.0" y="107" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">0</text>
+<circle cx="886.0" cy="123" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="886.0" y="107" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">1</text>
+<path d="M886.0 155 L177.0 155" fill="none" stroke="#315C83" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="509" y="186" fill="#315C83" text-anchor="middle" font-size="18" font-weight="500">反向 1 个区间，新增 115 次调用</text>
+<text x="18" y="242" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">5 个观测</text>
+<path d="M169 234 L887 234" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<circle cx="170.0" cy="234" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="170.0" y="218" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">0</text>
+<circle cx="349.0" cy="234" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="349.0" y="218" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">0.25</text>
+<path d="M349.0 266 L177.0 266" fill="none" stroke="#315C83" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<circle cx="528.0" cy="234" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="528.0" y="218" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">0.5</text>
+<path d="M528.0 266 L356.0 266" fill="none" stroke="#315C83" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<circle cx="707.0" cy="234" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="707.0" y="218" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">0.75</text>
+<path d="M707.0 266 L535.0 266" fill="none" stroke="#315C83" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<circle cx="886.0" cy="234" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="886.0" y="218" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">1</text>
+<path d="M886.0 266 L714.0 266" fill="none" stroke="#315C83" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="509" y="297" fill="#315C83" text-anchor="middle" font-size="18" font-weight="500">反向 4 个区间，新增 166 次调用</text>
+<path d="M28 316 L932 316" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="348" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">顶端短线是两次拒绝。两份请求的正向均为 103 次，反向按相邻观测时刻重新启动。</text></svg>

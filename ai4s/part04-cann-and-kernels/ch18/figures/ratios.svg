@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="322" viewBox="0 0 960 322" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="322" fill="#ffffff"/><title>可重叠的忙时和不可替代的最后完成时间</title><desc>可重叠的忙时和不可替代的最后完成时间</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="20" y="83" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">向量</text>
+<rect x="83" y="60" width="265" height="29" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="83" y="60" width="196.365" height="29" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="391" y="82" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">0.741</text>
+<text x="20" y="132" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">标量</text>
+<rect x="83" y="109" width="265" height="29" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="83" y="109" width="53.265" height="29" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="391" y="131" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">0.201</text>
+<text x="20" y="181" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">搬入</text>
+<rect x="83" y="158" width="265" height="29" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="83" y="158" width="22.525000000000002" height="29" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="391" y="180" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">0.085</text>
+<text x="20" y="230" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">搬出</text>
+<rect x="83" y="207" width="265" height="29" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="83" y="207" width="21.2" height="29" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="391" y="229" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">0.08</text>
+<text x="217" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">同一个分母</text>
+<text x="700" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">一块变慢，63 块仍用 100 周期</text>
+<text x="474" y="90" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">原来各块</text>
+<rect x="577" y="67" width="38.0" height="32" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="645.0" y="89" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">100</text>
+<text x="474" y="159" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">现在平均</text>
+<rect x="577" y="136" width="41.8" height="32" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="648.8" y="158" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">110</text>
+<text x="474" y="228" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">最后完工</text>
+<rect x="577" y="205" width="281.2" height="32" rx="3" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="888.2" y="227" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">740</text>
+<path d="M28 268 L932 268" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="300" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">左图只画忙时占比，不能据此推算真实重叠时刻。右图是一组可手算的周期数。</text></svg>

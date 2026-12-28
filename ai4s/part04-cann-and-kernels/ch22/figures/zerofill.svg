@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="253" viewBox="0 0 960 253" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="253" fill="#ffffff"/><title>完整表第 3 项填什么</title><desc>完整表第 3 项填什么</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="22" y="50" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">收到的三项</text>
+<rect x="218.0" y="21" width="175.0" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="305.5" y="50.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">1+3i</text>
+<rect x="397.0" y="21" width="175.0" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="484.5" y="50.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">2+2i</text>
+<rect x="576.0" y="21" width="175.0" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="663.5" y="50.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">3+i</text>
+<rect x="755.0" y="21" width="175.0" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="842.5" y="50.5" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">未收到</text>
+<text x="22" y="107" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">误按 I 恢复</text>
+<rect x="218.0" y="78" width="175.0" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="305.5" y="107.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">1</text>
+<rect x="397.0" y="78" width="175.0" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="484.5" y="107.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">2+2i</text>
+<rect x="576.0" y="78" width="175.0" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="663.5" y="107.5" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">3</text>
+<rect x="755.0" y="78" width="175.0" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="842.5" y="107.5" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">2−2i</text>
+<text x="22" y="164" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">按切片反向</text>
+<rect x="218.0" y="135" width="175.0" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="305.5" y="164.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">1+3i</text>
+<rect x="397.0" y="135" width="175.0" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="484.5" y="164.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">2+2i</text>
+<rect x="576.0" y="135" width="175.0" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="663.5" y="164.5" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">3+i</text>
+<rect x="755.0" y="135" width="175.0" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="842.5" y="164.5" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">0</text>
+<path d="M28 199 L932 199" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="231" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">只看第 0 个输入的实梯度。中行实部之和除以二得 4，下行得 3。</text></svg>

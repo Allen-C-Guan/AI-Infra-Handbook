@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="387" viewBox="0 0 960 387" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="387" fill="#ffffff"/><title>同一份 Aurora 网格</title><desc>同一份 Aurora 网格</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="179" y="35" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">原网格</text>
+<rect x="120" y="57" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="152" y="57" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="184" y="57" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="216" y="57" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="120" y="89" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="152" y="89" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="184" y="89" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="216" y="89" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="120" y="121" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="152" y="121" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="184" y="121" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="216" y="121" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="120" y="153" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="152" y="153" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="184" y="153" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="216" y="153" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="120" y="185" width="30" height="30" rx="2" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<rect x="152" y="185" width="30" height="30" rx="2" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<rect x="184" y="185" width="30" height="30" rx="2" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<rect x="216" y="185" width="30" height="30" rx="2" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="106" y="80" fill="#445E6B" text-anchor="end" font-size="18" font-weight="400">80</text>
+<text x="106" y="112" fill="#445E6B" text-anchor="end" font-size="18" font-weight="400">40</text>
+<text x="106" y="144" fill="#445E6B" text-anchor="end" font-size="18" font-weight="400">0</text>
+<text x="106" y="176" fill="#445E6B" text-anchor="end" font-size="18" font-weight="400">-40</text>
+<text x="106" y="208" fill="#445E6B" text-anchor="end" font-size="18" font-weight="400">-80</text>
+<text x="182" y="259" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">地表 160 B</text>
+<text x="184" y="303" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">静态表 5 × 4</text>
+<text x="480" y="35" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">裁剪</text>
+<rect x="421" y="57" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="453" y="57" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="485" y="57" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="517" y="57" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="421" y="89" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="453" y="89" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="485" y="89" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="517" y="89" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="421" y="121" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="453" y="121" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="485" y="121" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="517" y="121" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="421" y="153" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="453" y="153" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="485" y="153" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="517" y="153" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="407" y="80" fill="#445E6B" text-anchor="end" font-size="18" font-weight="400">80</text>
+<text x="407" y="112" fill="#445E6B" text-anchor="end" font-size="18" font-weight="400">40</text>
+<text x="407" y="144" fill="#445E6B" text-anchor="end" font-size="18" font-weight="400">0</text>
+<text x="407" y="176" fill="#445E6B" text-anchor="end" font-size="18" font-weight="400">-40</text>
+<text x="483" y="259" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">仍引用 160 B</text>
+<path d="M289 124 L360 124" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="485" y="303" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">静态表 4 × 4</text>
+<text x="781" y="35" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">复制两份地表</text>
+<rect x="743" y="80" width="30" height="30" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="775" y="80" width="30" height="30" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="807" y="80" width="30" height="30" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="839" y="80" width="30" height="30" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="743" y="112" width="30" height="30" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="775" y="112" width="30" height="30" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="807" y="112" width="30" height="30" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="839" y="112" width="30" height="30" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="743" y="144" width="30" height="30" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="775" y="144" width="30" height="30" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="807" y="144" width="30" height="30" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="839" y="144" width="30" height="30" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="743" y="176" width="30" height="30" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="775" y="176" width="30" height="30" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="807" y="176" width="30" height="30" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="839" y="176" width="30" height="30" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="722" y="57" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="754" y="57" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="786" y="57" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="818" y="57" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="722" y="89" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="754" y="89" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="786" y="89" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="818" y="89" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="722" y="121" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="754" y="121" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="786" y="121" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="818" y="121" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="722" y="153" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="754" y="153" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="786" y="153" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<rect x="818" y="153" width="30" height="30" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="708" y="80" fill="#445E6B" text-anchor="end" font-size="18" font-weight="400">80</text>
+<text x="708" y="112" fill="#445E6B" text-anchor="end" font-size="18" font-weight="400">40</text>
+<text x="708" y="144" fill="#445E6B" text-anchor="end" font-size="18" font-weight="400">0</text>
+<text x="708" y="176" fill="#445E6B" text-anchor="end" font-size="18" font-weight="400">-40</text>
+<text x="784" y="259" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">新存储 256 B</text>
+<path d="M590 124 L661 124" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="786" y="303" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">沿用静态表</text>
+<path d="M28 333 L932 333" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="365" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">一行一条纬度带。地表按两帧 FP32 计，标注底层容量。复制时没有复制静态表。</text></svg>

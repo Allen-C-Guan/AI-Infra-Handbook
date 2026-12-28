@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="363" viewBox="0 0 960 363" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="363" fill="#ffffff"/><title>同总量与最大收方</title><desc>同总量与最大收方</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="29" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">远端共 64 项</text>
+<rect x="217" y="13" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="245" y="28" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">halo</text>
+<rect x="328" y="13" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="356" y="28" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">skew</text>
+<text x="28" y="81" fill="#445E6B" text-anchor="start" font-size="17" font-weight="600">0 号</text>
+<rect x="93" y="57" width="105.6" height="19" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="206.6" y="73" fill="#096764" text-anchor="start" font-size="16" font-weight="600">16</text>
+<rect x="93" y="81" width="105.6" height="19" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="206.6" y="97" fill="#B04A21" text-anchor="start" font-size="16" font-weight="600">16</text>
+<text x="28" y="142" fill="#445E6B" text-anchor="start" font-size="17" font-weight="600">1 号</text>
+<rect x="93" y="118" width="105.6" height="19" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="206.6" y="134" fill="#096764" text-anchor="start" font-size="16" font-weight="600">16</text>
+<rect x="93" y="142" width="1" height="19" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="101.0" y="158" fill="#B04A21" text-anchor="start" font-size="16" font-weight="600">0</text>
+<text x="28" y="203" fill="#445E6B" text-anchor="start" font-size="17" font-weight="600">2 号</text>
+<rect x="93" y="179" width="105.6" height="19" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="206.6" y="195" fill="#096764" text-anchor="start" font-size="16" font-weight="600">16</text>
+<rect x="93" y="203" width="316.79999999999995" height="19" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="417.79999999999995" y="219" fill="#B04A21" text-anchor="start" font-size="16" font-weight="600">48</text>
+<text x="28" y="264" fill="#445E6B" text-anchor="start" font-size="17" font-weight="600">3 号</text>
+<rect x="93" y="240" width="105.6" height="19" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="206.6" y="256" fill="#096764" text-anchor="start" font-size="16" font-weight="600">16</text>
+<rect x="93" y="264" width="1" height="19" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="101.0" y="280" fill="#B04A21" text-anchor="start" font-size="16" font-weight="600">0</text>
+<text x="486" y="29" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">远端共 48 项</text>
+<rect x="675" y="13" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="703" y="28" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">block</text>
+<rect x="786" y="13" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="814" y="28" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">quiet</text>
+<text x="486" y="81" fill="#445E6B" text-anchor="start" font-size="17" font-weight="600">0 号</text>
+<rect x="551" y="57" width="79.19999999999999" height="19" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="638.2" y="73" fill="#096764" text-anchor="start" font-size="16" font-weight="600">12</text>
+<rect x="551" y="81" width="105.6" height="19" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="664.6" y="97" fill="#B04A21" text-anchor="start" font-size="16" font-weight="600">16</text>
+<text x="486" y="142" fill="#445E6B" text-anchor="start" font-size="17" font-weight="600">1 号</text>
+<rect x="551" y="118" width="79.19999999999999" height="19" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="638.2" y="134" fill="#096764" text-anchor="start" font-size="16" font-weight="600">12</text>
+<rect x="551" y="142" width="1" height="19" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="559.0" y="158" fill="#B04A21" text-anchor="start" font-size="16" font-weight="600">0</text>
+<text x="486" y="203" fill="#445E6B" text-anchor="start" font-size="17" font-weight="600">2 号</text>
+<rect x="551" y="179" width="79.19999999999999" height="19" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="638.2" y="195" fill="#096764" text-anchor="start" font-size="16" font-weight="600">12</text>
+<rect x="551" y="203" width="211.2" height="19" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="770.2" y="219" fill="#B04A21" text-anchor="start" font-size="16" font-weight="600">32</text>
+<text x="486" y="264" fill="#445E6B" text-anchor="start" font-size="17" font-weight="600">3 号</text>
+<rect x="551" y="240" width="79.19999999999999" height="19" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="638.2" y="256" fill="#096764" text-anchor="start" font-size="16" font-weight="600">12</text>
+<rect x="551" y="264" width="1" height="19" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="559.0" y="280" fill="#B04A21" text-anchor="start" font-size="16" font-weight="600">0</text>
+<path d="M28 309 L932 309" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="341" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">所有横条共用一把尺。两次拉长的都是 2 号一栏，右图还多了一个双向静默的 3 号。</text></svg>

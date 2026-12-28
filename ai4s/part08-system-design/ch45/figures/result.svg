@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="394" viewBox="0 0 960 394" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="394" fill="#ffffff"/><title>混合代表时间</title><desc>混合代表时间</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="37" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">loop</text>
+<rect x="210" y="17" width="582.0" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="802.0" y="36" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">5369.02</text>
+<text x="24" y="91" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">batch</text>
+<rect x="210" y="71" width="47.122230382209636" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="267.12223038220964" y="90" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">434.708</text>
+<text x="24" y="145" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">cache</text>
+<rect x="210" y="125" width="36.0483306348257" height="24" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="256.0483306348257" y="144" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">332.55</text>
+<text x="24" y="199" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">forced</text>
+<rect x="210" y="179" width="48.06281485046518" height="24" rx="2" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="268.0628148504652" y="198" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">443.385</text>
+<text x="24" y="253" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">batch_roll</text>
+<rect x="210" y="233" width="46.58467611482698" height="24" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="266.584676114827" y="252" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">429.749</text>
+<text x="24" y="307" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">cache_roll</text>
+<rect x="210" y="287" width="35.8000952502106" height="24" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="255.8000952502106" y="306" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">330.26</text>
+<path d="M28 340 L932 340" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="372" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">首批，单位微秒。组批与复用要分别比较。</text></svg>

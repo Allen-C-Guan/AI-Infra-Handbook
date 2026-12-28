@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="335" viewBox="0 0 960 335" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="335" fill="#ffffff"/><title>找严格更大的第一个端点</title><desc>找严格更大的第一个端点</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="21" y="101" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">原输入</text>
+<rect x="188" y="69" width="86" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="231.0" y="99.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="285" y="69" width="86" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="328.0" y="99.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="382" y="69" width="86" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="425.0" y="99.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<rect x="479" y="69" width="86" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="522.0" y="99.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<path d="M571 92 L608 92" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="611" y="69" width="117" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="669.5" y="99.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<path d="M731 92 L774 92" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="778" y="69" width="141" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="848.5" y="99.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<text x="21" y="170" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">合法换版</text>
+<rect x="188" y="138" width="86" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="231.0" y="168.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="285" y="138" width="86" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="328.0" y="168.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="382" y="138" width="86" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="425.0" y="168.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="479" y="138" width="86" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="522.0" y="168.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<path d="M571 161 L608 161" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="611" y="138" width="117" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="669.5" y="168.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<path d="M731 161 L774 161" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="778" y="138" width="141" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="848.5" y="168.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<text x="21" y="239" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">总数错误</text>
+<rect x="188" y="207" width="86" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="231.0" y="237.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="285" y="207" width="86" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="328.0" y="237.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="382" y="207" width="86" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="425.0" y="237.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="479" y="207" width="86" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="522.0" y="237.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<path d="M571 230 L608 230" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="611" y="207" width="117" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="669.5" y="237.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">4</text>
+<path d="M731 230 L774 230" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="778" y="207" width="141" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="848.5" y="237.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<text x="381" y="30" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">前缀和，查询位置 2</text>
+<text x="670" y="30" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">插入位置</text>
+<text x="849" y="30" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">限幅后</text>
+<path d="M28 281 L932 281" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="313" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">最后一行没有更大的元素。右端查找产生 4，限幅以后和上一行得到相同的编号。</text></svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="345" viewBox="0 0 960 345" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="345" fill="#ffffff"/><title>慢端轮换</title><desc>慢端轮换</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="108" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">轮次</text>
+<text x="260" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0 号</text>
+<text x="391" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">1 号</text>
+<text x="522" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">2 号</text>
+<text x="653" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">3 号</text>
+<text x="830" y="34" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">本轮最大</text>
+<text x="66" y="85" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">轮 1</text>
+<rect x="197" y="54" width="126" height="46" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="260.0" y="83.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">90</text>
+<rect x="328" y="54" width="126" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="391.0" y="83.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">10</text>
+<rect x="459" y="54" width="126" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="522.0" y="83.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">10</text>
+<rect x="590" y="54" width="126" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="653.0" y="83.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">10</text>
+<path d="M725 76 L758 76" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="765" y="54" width="132" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="831.0" y="83.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">90</text>
+<text x="66" y="138" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">轮 2</text>
+<rect x="197" y="107" width="126" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="260.0" y="136.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">10</text>
+<rect x="328" y="107" width="126" height="46" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="391.0" y="136.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">90</text>
+<rect x="459" y="107" width="126" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="522.0" y="136.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">10</text>
+<rect x="590" y="107" width="126" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="653.0" y="136.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">10</text>
+<path d="M725 129 L758 129" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="765" y="107" width="132" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="831.0" y="136.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">90</text>
+<text x="66" y="191" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">轮 3</text>
+<rect x="197" y="160" width="126" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="260.0" y="189.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">10</text>
+<rect x="328" y="160" width="126" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="391.0" y="189.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">10</text>
+<rect x="459" y="160" width="126" height="46" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="522.0" y="189.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">90</text>
+<rect x="590" y="160" width="126" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="653.0" y="189.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">10</text>
+<path d="M725 182 L758 182" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="765" y="160" width="132" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="831.0" y="189.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">90</text>
+<text x="54" y="254" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">端内中位</text>
+<rect x="197" y="223" width="126" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="260.0" y="252.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">10</text>
+<rect x="328" y="223" width="126" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="391.0" y="252.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">10</text>
+<rect x="459" y="223" width="126" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="522.0" y="252.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">10</text>
+<rect x="590" y="223" width="126" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="653.0" y="252.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">10</text>
+<rect x="765" y="223" width="132" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="831.0" y="252.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">90</text>
+<path d="M28 291 L932 291" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="323" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">同一张表，沿行取最大后跨轮取中位得到 90 μs。先读每端的中位数只剩 10 μs。</text></svg>

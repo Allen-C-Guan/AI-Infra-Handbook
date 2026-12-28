@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="279" viewBox="0 0 960 279" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="279" fill="#ffffff"/><title>保留与迁移，九对同轮差</title><desc>保留与迁移，九对同轮差</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="34" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">每轮 new_move 减 new_keep，微秒</text>
+<text x="78" y="86" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">轮 1</text>
+<rect x="32" y="109" width="94" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="79.0" y="138.25" fill="#B04A21" text-anchor="middle" font-size="15" font-weight="600">+743.77</text>
+<text x="178" y="86" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">轮 2</text>
+<rect x="132" y="109" width="94" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="179.0" y="138.25" fill="#B04A21" text-anchor="middle" font-size="15" font-weight="600">+857.48</text>
+<text x="278" y="86" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">轮 3</text>
+<rect x="232" y="109" width="94" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="279.0" y="138.25" fill="#B04A21" text-anchor="middle" font-size="15" font-weight="600">+514.32</text>
+<text x="378" y="86" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">轮 4</text>
+<rect x="332" y="109" width="94" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="379.0" y="138.25" fill="#B04A21" text-anchor="middle" font-size="15" font-weight="600">+17075.21</text>
+<text x="478" y="86" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">轮 5</text>
+<rect x="432" y="109" width="94" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="479.0" y="138.25" fill="#FFFFFF" text-anchor="middle" font-size="15" font-weight="600">−317.18</text>
+<text x="578" y="86" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">轮 6</text>
+<rect x="532" y="109" width="94" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="579.0" y="138.25" fill="#B04A21" text-anchor="middle" font-size="15" font-weight="600">+729.51</text>
+<text x="678" y="86" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">轮 7</text>
+<rect x="632" y="109" width="94" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="679.0" y="138.25" fill="#B04A21" text-anchor="middle" font-size="15" font-weight="600">+704.71</text>
+<text x="778" y="86" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">轮 8</text>
+<rect x="732" y="109" width="94" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="779.0" y="138.25" fill="#B04A21" text-anchor="middle" font-size="15" font-weight="600">+787.21</text>
+<text x="878" y="86" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">轮 9</text>
+<rect x="832" y="109" width="94" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="879.0" y="138.25" fill="#B04A21" text-anchor="middle" font-size="15" font-weight="600">+842.56</text>
+<text x="480" y="197" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">同轮差中位数 +743.77　·　迁移只赢一轮</text>
+<path d="M28 225 L932 225" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="257" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">64 列，计入建表。先对九份差排序，与先分别取中位数再相减会得到不同结论。</text></svg>

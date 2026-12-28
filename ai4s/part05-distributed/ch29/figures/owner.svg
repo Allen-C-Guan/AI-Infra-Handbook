@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="402" viewBox="0 0 960 402" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="402" fill="#ffffff"/><title>点 5 的输入导数</title><desc>点 5 的输入导数</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="216" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">原主人的三处使用</text>
+<text x="690" y="33" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0 号的两处使用</text>
+<rect x="31.0" y="64" width="123.0" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="92.5" y="93.95" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">自身 6.5</text>
+<rect x="159.0" y="64" width="123.0" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="220.5" y="93.95" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">6 给 2.125</text>
+<rect x="287.0" y="64" width="123.0" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="348.5" y="93.95" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">7 给 2.375</text>
+<path d="M95.0 118 L218 161" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M223.0 118 L218 161" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M351.0 118 L218 161" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="111" y="166" width="218" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="220.0" y="196.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">本地 11</text>
+<path d="M221 221 L477 268" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="540.0" y="64" width="187.0" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="633.5" y="93.95" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">3 给 0.875</text>
+<rect x="732.0" y="64" width="187.0" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="825.5" y="93.95" fill="#FFFFFF" text-anchor="middle" font-size="17" font-weight="600">4 给 1.375</text>
+<path d="M636.0 118 L727 161" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M828.0 118 L727 161" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="620" y="166" width="218" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="729.0" y="196.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">回送 2.25</text>
+<path d="M730 221 L477 268" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="344" y="274" width="266" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="477.0" y="304.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">点 5　13.25</text>
+<path d="M28 348 L932 348" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="380" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">上方右边一组若失去回程，原主人只拿到 11。全部前向输出仍然正确。</text></svg>

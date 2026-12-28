@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="310" viewBox="0 0 960 310" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="310" fill="#ffffff"/><title>进程内存与有效批大小</title><desc>进程内存与有效批大小</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="69" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">0 个 worker</text>
+<rect x="167" y="43" width="541.2539453125" height="33" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="717.2539453125" y="68" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">249.43</text>
+<text x="24" y="138" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">2 个 worker</text>
+<rect x="167" y="112" width="297.95541015624997" height="33" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="464.95541015624997" y="112" width="145.406953125" height="33" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="610.3623632812499" y="112" width="145.30099609375" height="33" rx="2" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="764.6633593749999" y="137" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">271.27</text>
+<text x="24" y="207" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">4 个 worker</text>
+<rect x="167" y="181" width="249.4567578125" height="33" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="416.4567578125" y="181" width="95.22146484375" height="33" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="511.67822265625" y="181" width="95.18755859375" height="33" rx="2" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<rect x="606.86578125" y="181" width="95.117626953125" height="33" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="701.983408203125" y="181" width="95.049814453125" height="33" rx="2" fill="#647C86" stroke="none" stroke-width="1.5"/>
+<text x="806.03322265625" y="206" fill="#142F40" text-anchor="start" font-size="17" font-weight="600">290.34</text>
+<rect x="188" y="10" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="216" y="25" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">主进程</text>
+<rect x="429" y="10" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="457" y="25" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">其余色块为加载进程</text>
+<path d="M28 256 L932 256" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="288" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">按共享页摊分的 PSS 合计，MiB，末轮结束时取样。它包含常驻环境，也没有覆盖所有峰值。</text></svg>

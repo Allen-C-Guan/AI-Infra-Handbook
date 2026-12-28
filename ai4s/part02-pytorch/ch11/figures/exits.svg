@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="356" viewBox="0 0 960 356" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="356" fill="#ffffff"/><title>同一条时间线，不同的交付条件</title><desc>同一条时间线，不同的交付条件</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M97 259.0 L843 259.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="88" y="265.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M97 202.75 L843 202.75" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="88" y="208.75" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0.25</text>
+<path d="M97 146.5 L843 146.5" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="88" y="152.5" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0.5</text>
+<path d="M97 90.25 L843 90.25" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="88" y="96.25" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0.75</text>
+<path d="M97 34.0 L843 34.0" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="88" y="40.0" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">1</text>
+<path d="M97.0 259 L97.0 265" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="97.0" y="285" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">0</text>
+<path d="M283.5 259 L283.5 265" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="283.5" y="285" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">1</text>
+<path d="M470.0 259 L470.0 265" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="470.0" y="285" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">2</text>
+<path d="M656.5 259 L656.5 265" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="656.5" y="285" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">3</text>
+<path d="M843.0 259 L843.0 265" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="843.0" y="285" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">4</text>
+<path d="M97 34 L97 259 L843 259" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M97.0 259.0 L283.5 259.0 L470.0 202.75 L656.5 132.4375 L843.0 69.15625" fill="none" stroke="#142F40" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="97.0" cy="259.0" r="5" fill="#142F40" stroke="none" stroke-width="2"/>
+<circle cx="283.5" cy="259.0" r="5" fill="#142F40" stroke="none" stroke-width="2"/>
+<circle cx="470.0" cy="202.75" r="5" fill="#142F40" stroke="none" stroke-width="2"/>
+<circle cx="656.5" cy="132.4375" r="5" fill="#142F40" stroke="none" stroke-width="2"/>
+<circle cx="843.0" cy="69.15625" r="5" fill="#142F40" stroke="none" stroke-width="2"/>
+<path d="M97 214.0 L850 214.0" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="864" y="220.0" fill="#096764" text-anchor="start" font-size="18" font-weight="400">0.2</text>
+<circle cx="470.0" cy="202.75" r="10" fill="none" stroke="#096764" stroke-width="2"/>
+<path d="M97 169.0 L850 169.0" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="864" y="175.0" fill="#315C83" text-anchor="start" font-size="18" font-weight="400">0.4</text>
+<circle cx="656.5" cy="132.4375" r="10" fill="none" stroke="#315C83" stroke-width="2"/>
+<path d="M97 45.25 L850 45.25" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="864" y="51.25" fill="#B04A21" text-anchor="start" font-size="18" font-weight="400">0.95</text>
+<text x="738" y="76" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">预算耗尽</text>
+<text x="868" y="275" fill="#445E6B" text-anchor="start" font-size="17" font-weight="400">步号</text>
+<path d="M28 302 L932 302" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="334" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">阈值 0.2 与 0.4 分别在第 2、3 步首次达到。0.95 在预算内没有被触及。</text></svg>

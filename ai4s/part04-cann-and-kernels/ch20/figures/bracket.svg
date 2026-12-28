@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="343" viewBox="0 0 960 343" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="343" fill="#ffffff"/><title>相同消息，不同括号</title><desc>相同消息，不同括号</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="25" y="97" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">切 32</text>
+<rect x="140" y="66" width="576" height="44" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="716" y="66" width="144" height="44" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<path d="M716 53 L716 127" fill="none" stroke="#B04A21" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="716" y="149" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">下一段从 72 开始</text>
+<circle cx="149" cy="88" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="167" cy="88" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="725" cy="88" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="25" y="210" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">切 35</text>
+<rect x="140" y="179" width="630" height="44" rx="2" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<rect x="770" y="179" width="90" height="44" rx="2" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<path d="M770 166 L770 240" fill="none" stroke="#B04A21" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="770" y="262" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="500">下一段从 75 开始</text>
+<circle cx="149" cy="201" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="167" cy="201" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="725" cy="201" r="6" fill="#096764" stroke="none" stroke-width="2"/>
+<text x="153" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">40　大数</text>
+<text x="291" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">41　加一</text>
+<text x="726" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">72　负大数</text>
+<path d="M162 38 L149 61" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M280 38 L167 61" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M726 38 L725 61" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M28 289 L932 289" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="321" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">只画第 40 至 79 条的区间。第一种切法交出第一份局部和时，已经丢掉了 1。</text></svg>

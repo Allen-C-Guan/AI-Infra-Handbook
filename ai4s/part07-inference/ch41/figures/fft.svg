@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="297" viewBox="0 0 960 297" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="297" fill="#ffffff"/><title>数量无法直接给出哪一条命中。结果正确性另查独立频谱。</title><desc>数量无法直接给出哪一条命中。结果正确性另查独立频谱。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="28" y="56" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">变换</text>
+<rect x="165.0" y="24" width="147.2" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="238.6" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">原输入</text>
+<rect x="317.2" y="24" width="147.2" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="390.79999999999995" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">反号</text>
+<rect x="469.4" y="24" width="147.2" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="543.0" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">一行</text>
+<rect x="621.5999999999999" y="24" width="147.2" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="695.1999999999999" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">归一化</text>
+<rect x="773.8" y="24" width="147.2" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="847.4" y="54.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">511 点</text>
+<text x="28" y="122" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">条目数</text>
+<rect x="165.0" y="90" width="147.2" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="238.6" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="317.2" y="90" width="147.2" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="390.79999999999995" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="469.4" y="90" width="147.2" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="543.0" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="621.5999999999999" y="90" width="147.2" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="695.1999999999999" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1</text>
+<rect x="773.8" y="90" width="147.2" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="847.4" y="120.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">2</text>
+<text x="28" y="188" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">零频实部</text>
+<rect x="165.0" y="156" width="147.2" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="238.6" y="186.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">111</text>
+<rect x="317.2" y="156" width="147.2" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="390.79999999999995" y="186.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">-111</text>
+<rect x="469.4" y="156" width="147.2" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="543.0" y="186.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">111</text>
+<rect x="621.5999999999999" y="156" width="147.2" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="695.1999999999999" y="186.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">4.90555</text>
+<rect x="773.8" y="156" width="147.2" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="847.4" y="186.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">111</text>
+<path d="M28 243 L932 243" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="275" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">数量无法直接给出哪一条命中。结果正确性另查独立频谱。</text></svg>

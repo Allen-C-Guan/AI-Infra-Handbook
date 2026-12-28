@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="419" viewBox="0 0 960 419" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="419" fill="#ffffff"/><title>一张图上的两个方向</title><desc>一张图上的两个方向</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="47" y="66" width="148" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="121.0" y="98.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">x = 2</text>
+<rect x="252" y="66" width="148" height="51" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="326.0" y="98.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">h = 4</text>
+<rect x="505" y="29" width="148" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="579.0" y="61.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">a = 12</text>
+<rect x="505" y="104" width="148" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="579.0" y="136.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">b = 16</text>
+<rect x="763" y="66" width="148" height="51" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="837.0" y="98.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">L = 28</text>
+<path d="M199 91 L247 91" fill="none" stroke="#096764" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M405 91 L500 54" fill="none" stroke="#096764" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M405 91 L500 130" fill="none" stroke="#096764" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M658 54 L758 91" fill="none" stroke="#096764" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M658 130 L758 91" fill="none" stroke="#096764" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="47" y="251" width="148" height="51" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="121.0" y="283.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">44</text>
+<rect x="252" y="251" width="148" height="51" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="326.0" y="283.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">11</text>
+<rect x="505" y="214" width="148" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="579.0" y="246.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<rect x="505" y="289" width="148" height="51" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="579.0" y="321.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">8</text>
+<rect x="763" y="251" width="148" height="51" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="837.0" y="283.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<path d="M247 276 L199 276" fill="none" stroke="#B04A21" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M500 239 L405 276" fill="none" stroke="#B04A21" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M500 315 L405 276" fill="none" stroke="#B04A21" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M758 276 L658 239" fill="none" stroke="#B04A21" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M758 276 L658 315" fill="none" stroke="#B04A21" stroke-width="2.3" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M28 191 L932 191" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="124" y="37" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">前向值</text>
+<text x="123" y="225" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">反向梯度</text>
+<text x="30" y="395" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">上方从左向右，下方从右向左。蓝色格在下排记录每支送回 h 的贡献。</text></svg>

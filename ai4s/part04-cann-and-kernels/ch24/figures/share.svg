@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="244" viewBox="0 0 960 244" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="244" fill="#ffffff"/><title>从局部贡献到共享参数</title><desc>从局部贡献到共享参数</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="24" y="20" width="103" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="75.5" y="51.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">边 0</text>
+<rect x="166" y="20" width="170" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="251.0" y="51.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1 − 4 + 0</text>
+<path d="M132 45 L161 45" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M344 45 L464 45" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="401" y="31" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">÷ (2√3)</text>
+<rect x="470" y="20" width="160" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="550.0" y="51.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">-0.866025</text>
+<path d="M634 45 L715 92" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="24" y="114" width="103" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="75.5" y="145.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">边 1</text>
+<rect x="166" y="114" width="170" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="251.0" y="145.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2 − 8 + 0</text>
+<path d="M132 139 L161 139" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M344 139 L464 139" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="401" y="125" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">÷ (2√3)</text>
+<rect x="470" y="114" width="160" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="550.0" y="145.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">-1.732051</text>
+<path d="M634 139 L715 92" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="719" y="66" width="214" height="52" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="826.0" y="98.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">合计 −2.598076</text>
+<path d="M28 190 L932 190" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="222" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两次都使用同一个参数时才这样相加。若权重由上游生成，还要通过各自的生成关系。</text></svg>

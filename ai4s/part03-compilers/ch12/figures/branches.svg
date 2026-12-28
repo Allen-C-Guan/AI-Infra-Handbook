@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="361" viewBox="0 0 960 361" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="361" fill="#ffffff"/><title>三份图与六次执行</title><desc>三份图与六次执行</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="33" y="68" width="240" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="153.0" y="99.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">图 0　更新与判断</text>
+<path d="M281 93 L335 93 L335 36 L402 36" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="409" y="11" width="255" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="536.5" y="42.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">图 1　继续更新</text>
+<path d="M671 36 L720 36" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="728" y="11" width="198" height="50" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="827.0" y="42.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">交第 2 帧</text>
+<path d="M281 93 L335 93 L335 144 L402 144" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="409" y="119" width="255" height="50" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="536.5" y="150.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">图 2　当前值加 0</text>
+<path d="M671 144 L720 144" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="728" y="119" width="198" height="50" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="827.0" y="150.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">交第 1 帧</text>
+<path d="M28 188 L932 188" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="171" y="224" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">阈值 0.5</text>
+<rect x="32" y="241" width="112" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="88.0" y="269.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<path d="M150 263 L186 263" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="193" y="241" width="111" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="248.5" y="269.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<text x="480" y="224" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">阈值 1.5</text>
+<rect x="341" y="241" width="112" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="397.0" y="269.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<path d="M459 263 L495 263" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="502" y="241" width="111" height="43" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="557.5" y="269.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<text x="789" y="224" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">阈值 0.5</text>
+<rect x="650" y="241" width="112" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="706.0" y="269.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<path d="M768 263 L804 263" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="811" y="241" width="111" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="866.5" y="269.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<path d="M28 307 L932 307" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="339" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">前缀交出一个条件和一张状态表。每次只进入下方两条路径之一。</text></svg>

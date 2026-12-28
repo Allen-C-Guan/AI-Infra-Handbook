@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="297" viewBox="0 0 960 297" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="297" fill="#ffffff"/><title>配对中位差，原图减改图，单位微秒。两组都不支持默认改图。</title><desc>配对中位差，原图减改图，单位微秒。两组都不支持默认改图。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="19" y="42" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">1  四步推理</text>
+<rect x="434.1306911234851" y="20" width="122.8693088765149" height="27" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="425.1306911234851" y="42" fill="#142F40" text-anchor="end" font-size="18" font-weight="600">-46.89</text>
+<text x="19" y="97" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">1  训练</text>
+<rect x="317.0" y="75" width="240.00000000000003" height="27" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="308.0" y="97" fill="#142F40" text-anchor="end" font-size="18" font-weight="600">-91.59</text>
+<text x="19" y="152" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">2  四步推理</text>
+<rect x="467.72387815263676" y="130" width="89.27612184736324" height="27" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="458.72387815263676" y="152" fill="#142F40" text-anchor="end" font-size="18" font-weight="600">-34.07</text>
+<text x="19" y="207" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">2  训练</text>
+<rect x="388.35276776940714" y="185" width="168.64723223059286" height="27" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="379.35276776940714" y="207" fill="#142F40" text-anchor="end" font-size="18" font-weight="600">-64.36</text>
+<path d="M557 10 L557 224" fill="none" stroke="#142F40" stroke-width="1.7" stroke-linejoin="round"/>
+<path d="M28 243 L932 243" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="275" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">配对中位差，原图减改图，单位微秒。两组都不支持默认改图。</text></svg>

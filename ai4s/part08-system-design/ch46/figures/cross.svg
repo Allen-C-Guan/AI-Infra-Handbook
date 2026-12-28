@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="378" viewBox="0 0 960 378" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="378" fill="#ffffff"/><title>第一轮八帧，微秒。最后一行只比较两条编译路径，四槽反而稍慢。</title><desc>第一轮八帧，微秒。最后一行只比较两条编译路径，四槽反而稍慢。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="113.6" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">缓存与组批</text>
+<text x="294.79999999999995" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">索引</text>
+<text x="476.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">编译索引</text>
+<text x="657.1999999999999" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">四槽</text>
+<text x="838.4" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">编译四槽</text>
+<rect x="26" y="72" width="175.2" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="113.6" y="102.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0  /  0</text>
+<rect x="207.2" y="72" width="175.2" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="294.79999999999995" y="102.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">1626.257</text>
+<rect x="388.4" y="72" width="175.2" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="102.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1000.595</text>
+<rect x="569.5999999999999" y="72" width="175.2" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="657.1999999999999" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1979.279</text>
+<rect x="750.8" y="72" width="175.2" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="838.4" y="102.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1033.065</text>
+<rect x="26" y="132" width="175.2" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="113.6" y="162.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0  /  1</text>
+<rect x="207.2" y="132" width="175.2" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="294.79999999999995" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">474.182</text>
+<rect x="388.4" y="132" width="175.2" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="162.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">344.042</text>
+<rect x="569.5999999999999" y="132" width="175.2" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="657.1999999999999" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">564.202</text>
+<rect x="750.8" y="132" width="175.2" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="838.4" y="162.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">334.622</text>
+<rect x="26" y="192" width="175.2" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="113.6" y="222.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">1  /  0</text>
+<rect x="207.2" y="192" width="175.2" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="294.79999999999995" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1439.597</text>
+<rect x="388.4" y="192" width="175.2" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="222.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">974.094</text>
+<rect x="569.5999999999999" y="192" width="175.2" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="657.1999999999999" y="222.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">1788.178</text>
+<rect x="750.8" y="192" width="175.2" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="838.4" y="222.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">1026.035</text>
+<rect x="26" y="252" width="175.2" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="113.6" y="282.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">1  /  1</text>
+<rect x="207.2" y="252" width="175.2" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="294.79999999999995" y="282.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">435.672</text>
+<rect x="388.4" y="252" width="175.2" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="476.0" y="282.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">337.011</text>
+<rect x="569.5999999999999" y="252" width="175.2" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="657.1999999999999" y="282.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">546.912</text>
+<rect x="750.8" y="252" width="175.2" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="838.4" y="282.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">344.122</text>
+<path d="M28 324 L932 324" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="356" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第一轮八帧，微秒。最后一行只比较两条编译路径，四槽反而稍慢。</text></svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="356" viewBox="0 0 960 356" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="356" fill="#ffffff"/><title>进入前的分配也要画上</title><desc>进入前的分配也要画上</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="121" y="30" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">隔离试题</text>
+<text x="424" y="30" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">起点与新增峰值</text>
+<text x="798" y="30" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">增量字节</text>
+<text x="21" y="90" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">只读行</text>
+<rect x="172" y="61" width="505.3908723809524" height="40" rx="0" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="677.3908723809524" y="61" width="0.01542095238095238" height="40" rx="0" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="894" y="90" fill="#142F40" text-anchor="end" font-size="20" font-weight="600">512</text>
+<text x="21" y="151" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">只展开</text>
+<rect x="172" y="122" width="0.0771047619047619" height="40" rx="0" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="172.07710476190476" y="122" width="505.57592380952383" height="40" rx="0" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="894" y="151" fill="#142F40" text-anchor="end" font-size="20" font-weight="600">16,785,920</text>
+<text x="21" y="212" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">展开再读行</text>
+<rect x="172" y="183" width="0.10794666666666666" height="40" rx="0" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="172.10794666666666" y="183" width="505.57592380952383" height="40" rx="0" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="894" y="212" fill="#142F40" text-anchor="end" font-size="20" font-weight="600">16,785,920</text>
+<rect x="180" y="256" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="208" y="271" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">进入前的占用</text>
+<rect x="444" y="256" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="472" y="271" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">本次增加的峰值</text>
+<path d="M28 302 L932 302" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="334" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">三条按相同比例画，极短部分在此比例下不可见。单独展开也会出现大额临时分配。</text></svg>

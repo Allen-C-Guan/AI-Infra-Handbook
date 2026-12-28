@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="243" viewBox="0 0 960 243" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="243" fill="#ffffff"/><title>第一段最后才来。即使候选已经取走，仍可能缺更早的证据。</title><desc>第一段最后才来。即使候选已经取走，仍可能缺更早的证据。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="18" y="45" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">收到区间</text>
+<rect x="140.0" y="17" width="192.5" height="42" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="236.25" y="44.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">5–6</text>
+<rect x="337.5" y="17" width="192.5" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="433.75" y="44.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">3–4</text>
+<rect x="535.0" y="17" width="192.5" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="631.25" y="44.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">7–8</text>
+<rect x="732.5" y="17" width="192.5" height="42" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="828.75" y="44.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1–2</text>
+<text x="18" y="101" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">覆盖至</text>
+<rect x="140.0" y="73" width="192.5" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="236.25" y="100.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="337.5" y="73" width="192.5" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="433.75" y="100.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="535.0" y="73" width="192.5" height="42" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="631.25" y="100.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0</text>
+<rect x="732.5" y="73" width="192.5" height="42" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="828.75" y="100.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">8</text>
+<text x="18" y="157" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">甲能否确认</text>
+<rect x="140.0" y="129" width="192.5" height="42" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="236.25" y="156.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">候选 6</text>
+<rect x="337.5" y="129" width="192.5" height="42" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="433.75" y="156.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">缺第 1 段</text>
+<rect x="535.0" y="129" width="192.5" height="42" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="631.25" y="156.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">仍有缺口</text>
+<rect x="732.5" y="129" width="192.5" height="42" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="828.75" y="156.3" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">可答 2</text>
+<path d="M28 189 L932 189" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="220" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第一段最后才来。即使候选已经取走，仍可能缺更早的证据。</text></svg>

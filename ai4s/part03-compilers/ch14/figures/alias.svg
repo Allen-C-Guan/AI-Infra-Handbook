@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="349" viewBox="0 0 960 349" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="349" fill="#ffffff"/><title>不同职责共用同一份存储</title><desc>不同职责共用同一份存储</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="140" y="30" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">返回槽位</text>
+<text x="485" y="30" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">存储编号</text>
+<text x="808" y="30" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">交付对象</text>
+<rect x="24" y="49" width="223" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="135.5" y="78.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0    损失</text>
+<rect x="692" y="49" width="229" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="806.5" y="78.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">训练循环</text>
+<path d="M250 71 L393 72" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M568 72 L689 71" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="24" y="108" width="223" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="135.5" y="137.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1    节点表</text>
+<rect x="692" y="108" width="229" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="806.5" y="137.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">用户报告</text>
+<path d="M250 130 L393 148" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M568 148 L689 130" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="24" y="167" width="223" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="135.5" y="196.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2    节点表</text>
+<rect x="692" y="167" width="229" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="806.5" y="196.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">平方的导数</text>
+<path d="M250 189 L393 172" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M568 172 L689 189" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="24" y="226" width="223" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="135.5" y="255.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">3    展开编号</text>
+<rect x="692" y="226" width="229" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="806.5" y="255.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">按编号读行</text>
+<path d="M250 248 L393 249" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M568 249 L689 248" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="395" y="50" width="171" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="480.5" y="79.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">3  ·  4 B</text>
+<rect x="395" y="137" width="171" height="45" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="480.5" y="166.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">4  ·  32 B</text>
+<rect x="395" y="227" width="171" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="480.5" y="256.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">5  ·  24 B</text>
+<path d="M28 295 L932 295" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="327" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">从左数四项，从中间数三块。绿色那一块同时交给用户和求导程序。</text></svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="310" viewBox="0 0 960 310" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="310" fill="#ffffff"/><title>对称与无迹各减少多少自由度</title><desc>对称与无迹各减少多少自由度</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="145" y="33" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">任意三阶方阵</text>
+<rect x="35" y="48" width="69" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="69.5" y="78.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">a</text>
+<rect x="109" y="48" width="69" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="143.5" y="78.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">b</text>
+<rect x="183" y="48" width="69" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="217.5" y="78.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">c</text>
+<rect x="35" y="100" width="69" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="69.5" y="130.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">d</text>
+<rect x="109" y="100" width="69" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="143.5" y="130.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">e</text>
+<rect x="183" y="100" width="69" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="217.5" y="130.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">f</text>
+<rect x="35" y="152" width="69" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="69.5" y="182.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">g</text>
+<rect x="109" y="152" width="69" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="143.5" y="182.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">h</text>
+<rect x="183" y="152" width="69" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="217.5" y="182.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">i</text>
+<text x="145" y="237" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">9 个位置</text>
+<path d="M266 123 L342 123" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="475" y="33" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">对称</text>
+<rect x="365" y="48" width="69" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="399.5" y="78.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">a</text>
+<rect x="439" y="48" width="69" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="473.5" y="78.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">b</text>
+<rect x="513" y="48" width="69" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="547.5" y="78.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">c</text>
+<rect x="365" y="100" width="69" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="399.5" y="130.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">b</text>
+<rect x="439" y="100" width="69" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="473.5" y="130.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">e</text>
+<rect x="513" y="100" width="69" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="547.5" y="130.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">f</text>
+<rect x="365" y="152" width="69" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="399.5" y="182.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">c</text>
+<rect x="439" y="152" width="69" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="473.5" y="182.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">f</text>
+<rect x="513" y="152" width="69" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="547.5" y="182.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">i</text>
+<text x="475" y="237" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">6 份独立值</text>
+<path d="M596 123 L672 123" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="800" y="33" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">对称且迹为零</text>
+<rect x="690" y="48" width="69" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="724.5" y="78.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">a</text>
+<rect x="764" y="48" width="69" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="798.5" y="78.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">b</text>
+<rect x="838" y="48" width="69" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="872.5" y="78.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">c</text>
+<rect x="690" y="100" width="69" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="724.5" y="130.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">b</text>
+<rect x="764" y="100" width="69" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="798.5" y="130.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">e</text>
+<rect x="838" y="100" width="69" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="872.5" y="130.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">f</text>
+<rect x="690" y="152" width="69" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="724.5" y="182.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">c</text>
+<rect x="764" y="152" width="69" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="798.5" y="182.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">f</text>
+<rect x="838" y="152" width="69" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="872.5" y="182.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">−a−e</text>
+<text x="800" y="237" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">5 份独立值</text>
+<path d="M28 256 L932 256" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="288" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">先用一个值覆盖每对相互转置的位置，再用前两项的和确定最后一个对角元。</text></svg>

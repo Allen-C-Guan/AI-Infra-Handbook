@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="330" fill="#ffffff"/><title>总开销取决于新旧表能否错开</title><desc>总开销取决于新旧表能否错开</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="22" y="84" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">原程序</text>
+<rect x="157" y="55" width="322" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="318.0" y="85.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">公共 13</text>
+<rect x="482" y="55" width="297" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="630.5" y="85.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">三维 12</text>
+<text x="788" y="84" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">25</text>
+<text x="22" y="156" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">直接线性</text>
+<rect x="157" y="127" width="322" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="318.0" y="157.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">公共 13</text>
+<rect x="482" y="127" width="97" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="530.5" y="157.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">线性 4</text>
+<text x="588" y="156" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">17</text>
+<text x="22" y="228" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">同时保留</text>
+<rect x="157" y="199" width="322" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="318.0" y="229.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">公共 13</text>
+<rect x="482" y="199" width="297" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="630.5" y="229.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">三维 12</text>
+<rect x="782" y="199" width="97" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="830.5" y="229.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">线性 4</text>
+<text x="888" y="228" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">29</text>
+<text x="757" y="31" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">24 GiB</text>
+<path d="M757 42 L757 259" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M28 276 L932 276" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="308" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">三份程序按完全相同的公共 13 GiB 计。</text></svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="357" viewBox="0 0 960 357" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="357" fill="#ffffff"/><title>输入和输出之间发生过什么</title><desc>输入和输出之间发生过什么</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="25" y="58" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">子项内产生临时量</text>
+<rect x="448" y="28" width="256.0" height="43" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="759" y="57" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">+81,920 B</text>
+<text x="25" y="125" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">子项内产生输出</text>
+<rect x="448" y="95" width="12.8" height="43" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="759" y="124" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">+4,096 B</text>
+<text x="25" y="192" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">外层结束持有</text>
+<rect x="192.0" y="162" width="256.0" height="43" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="759" y="191" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">-81,920 B</text>
+<text x="25" y="259" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">区间内净变化</text>
+<rect x="448" y="229" width="12.8" height="43" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="759" y="258" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">+4,096 B</text>
+<path d="M448 16 L448 280" fill="none" stroke="#142F40" stroke-width="2" stroke-linejoin="round"/>
+<path d="M28 302 L932 302" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="335" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">四张临时表共 81,920 B，归还后只留下输出 4,096 B。净额不足以恢复中途的峰值。</text></svg>

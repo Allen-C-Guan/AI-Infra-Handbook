@@ -1,0 +1,59 @@
+{
+ "title": "八帧整组推理的预登记，第一版",
+ "unit": "一次请求为同一初态清单中 16 个成员、各 8 帧，所有位置都要求独立主机副本",
+ "status": "在任何候选运行前冻结。教学练习、主机与设备分别报告。",
+ "b": 16,
+ "steps": 8,
+ "training": false,
+ "dtype": "float32",
+ "primary_device": "Ascend950DT single NPU, one stream",
+ "confirm_device": "same model and software, fresh processes and inputs",
+ "host": "one CPU thread, separate analysis",
+ "geometry": "每行一维周期网格，几何编码 p−左邻，x_new=0.5*x+g。初态、位置用小整数除以8。稳定组固定几何，动态组每帧拿新版本。按逐元素独立双精度参考核对全部八帧。",
+ "groups": [
+  "stable",
+  "dynamic"
+ ],
+ "mix": [
+  0.7,
+  0.3
+ ],
+ "arms": [
+  "loop",
+  "batch",
+  "cache",
+  "forced",
+  "batch_roll",
+  "cache_roll"
+ ],
+ "primary": [
+  "batch",
+  "cache"
+ ],
+ "rebuild": "forced 走相同的缓存接口但每帧无条件重建，结果内容不变",
+ "train_process_seeds": [
+  451,
+  452,
+  453,
+  454
+ ],
+ "second_process_seeds": [
+  461,
+  462,
+  463
+ ],
+ "widths": [
+  256,
+  512
+ ],
+ "warmup": 3,
+ "rounds": 9,
+ "window": "全部输入常驻、版本由调用方提供，从函数入口到八帧连续主机副本返回并完成必要同步。逐元素核对在计时外。单独的首次初始化、首次调用和新形状不进入主要样本。",
+ "pairing": "每种子一个新进程，两组与六臂在每轮共同洗牌，逐轮保序。每进程每组每臂取9次完成微秒的中位数，在进程间等权平均，再按目标比例混合。",
+ "decision": "主要指标为 batch 相对 cache 的时间缩短比例，先合并时间再计算 1−候选/基准。两批单卡各自至少5%，且每批动态组的候选平均时间相对基准增加不得超过10%，无数值与完整性失败，才进入扩大验证。任一不满足则撤回无条件建议。逐进程与最差分组保留。",
+ "alternatives": "额外的调优比较仅用第一批选择 batch 与 batch_roll 较短者、cache 与 cache_roll 较短者，分别冻结一种通用实现，同一设备内按混合时间选，平手用原实现，第二批检验。另列 loop，不参与主判。",
+ "uncertainty": "对每批内的进程整体成对有放回重采。穷举 n^n 个有序样本，2.5% 与 97.5% 线性插值端点。仅作敏感度说明。禁止将轮、帧或成员视为独立进程。",
+ "failure": "样本超过20000微秒记超时并保留全部时间。任何崩溃、取消、缺值、错值均记录，无法完成预定配对即不签通过。保留所有正式轮，不按数值删除离群值。",
+ "timeout_us": 20000,
+ "extra": "独立检查外部写入和多流边界，Profiler 仅作诊断，计时从主表分离。十四倍矛盾使用给定的教学台账，不预言机器测量。"
+}

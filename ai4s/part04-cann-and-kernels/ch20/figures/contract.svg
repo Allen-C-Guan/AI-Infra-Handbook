@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="317" viewBox="0 0 960 317" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="317" fill="#ffffff"/><title>97 条消息，37 列反馈</title><desc>97 条消息，37 列反馈</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="33" y="22" width="153" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="109.5" y="49.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">消息 40</text>
+<path d="M190 43 L343 126" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="717" y="22" width="211" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="822.5" y="49.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">返回第 40 条</text>
+<path d="M603 126 L710 43" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="33" y="79" width="153" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="109.5" y="106.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">消息 41</text>
+<path d="M190 100 L343 126" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="717" y="79" width="211" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="822.5" y="106.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">返回第 41 条</text>
+<path d="M603 126 L710 100" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="33" y="136" width="153" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="109.5" y="163.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">消息 …</text>
+<path d="M190 157 L343 126" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="717" y="136" width="211" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="822.5" y="163.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">返回第 … 条</text>
+<path d="M603 126 L710 157" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="33" y="193" width="153" height="42" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="109.5" y="220.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">消息 136</text>
+<path d="M190 214 L343 126" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="717" y="193" width="211" height="42" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="822.5" y="220.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">返回第 136 条</text>
+<path d="M603 126 L710 214" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<rect x="348" y="93" width="249" height="66" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="472.5" y="132.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">接收点 5 的一行</text>
+<path d="M28 263 L932 263" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="295" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">左边汇入时相加。右边分发上游反馈，每条都取完整的一行，无须除以 97。</text></svg>

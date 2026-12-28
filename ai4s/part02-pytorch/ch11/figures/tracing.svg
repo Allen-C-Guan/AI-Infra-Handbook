@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="307" viewBox="0 0 960 307" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="307" fill="#ffffff"/><title>两次追踪，三份交付</title><desc>两次追踪，三份交付</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="298" y="32" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">请求 1　长度 4</text>
+<rect x="187" y="56" width="223" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="298.5" y="87.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">新追踪</text>
+<path d="M298 111 L298 143" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="187" y="150" width="223" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="298.5" y="181.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">步号 1</text>
+<text x="297" y="230" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">(3, 1, 0, 0)</text>
+<text x="546" y="32" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">请求 2　长度 4</text>
+<rect x="435" y="56" width="223" height="49" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="546.5" y="87.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">复用</text>
+<path d="M546 111 L546 143" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="435" y="150" width="223" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="546.5" y="181.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">步号 2</text>
+<text x="545" y="230" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">(0, 3, 1, 0)</text>
+<text x="794" y="32" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">请求 3　长度 5</text>
+<rect x="683" y="56" width="223" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="794.5" y="87.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">新追踪</text>
+<path d="M794 111 L794 143" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="683" y="150" width="223" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="794.5" y="181.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">步号 3</text>
+<text x="793" y="230" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">(3, 1, 0, 0, 0)</text>
+<text x="23" y="86" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">Python 列表</text>
+<text x="23" y="180" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">实际返回</text>
+<path d="M28 253 L932 253" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="285" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第二次只改变输入值，第三次改变输入形状。本例的普通列表只记录了两次进入。</text></svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="297" viewBox="0 0 960 297" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="297" fill="#ffffff"/><title>在同一条箭头旁标明缺什么</title><desc>在同一条箭头旁标明缺什么</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="25" y="53" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">缺一个位置</text>
+<rect x="208.0" y="20" width="218.0" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="317.0" y="53.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">右端的 8</text>
+<rect x="459.0" y="20" width="218.0" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="568.0" y="53.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">借给左端</text>
+<path d="M430.0 46.0 L454.0 46.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="710.0" y="20" width="218.0" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="819.0" y="53.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">下轮改借 5.25</text>
+<path d="M681.0 46.0 L705.0 46.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="25" y="141" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">缺一笔贡献</text>
+<rect x="208.0" y="108" width="218.0" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="317.0" y="141.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">0 号的 2</text>
+<rect x="459.0" y="108" width="218.0" height="52" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="568.0" y="141.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">加上 1 号的 −4</text>
+<path d="M430.0 134.0 L454.0 134.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="710.0" y="108" width="218.0" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="819.0" y="141.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">ReLU 得 0</text>
+<path d="M681.0 134.0 L705.0 134.0" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="485" y="215" fill="#096764" text-anchor="middle" font-size="23" font-weight="600">何时、在哪里、谁拥有、谁还会读</text>
+<path d="M28 243 L932 243" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="275" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">副本要看版本，贡献要算全。最后一位读者决定什么时候可以交还地址。</text></svg>

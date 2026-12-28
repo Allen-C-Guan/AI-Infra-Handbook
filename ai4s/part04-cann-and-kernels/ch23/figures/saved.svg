@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="392" viewBox="0 0 960 392" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="392" fill="#ffffff"/><title>从第一步写出一直保留到求导</title><desc>从第一步写出一直保留到求导</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="23" y="88" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">flatL</text>
+<rect x="165" y="60" width="241.50943396226415" height="36" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="406.50943396226415" y="60" width="386.41509433962267" height="36" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="930" y="85" fill="#142F40" text-anchor="end" font-size="19" font-weight="600">66560 B</text>
+<text x="23" y="142" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">flatR</text>
+<rect x="165" y="114" width="154.56603773584905" height="36" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="319.566037735849" y="114" width="386.41509433962267" height="36" rx="3" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="930" y="139" fill="#142F40" text-anchor="end" font-size="19" font-weight="600">57344 B</text>
+<text x="23" y="196" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">batchL</text>
+<rect x="165" y="168" width="241.50943396226415" height="36" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="930" y="193" fill="#142F40" text-anchor="end" font-size="19" font-weight="600">25600 B</text>
+<text x="23" y="250" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">batchR</text>
+<rect x="165" y="222" width="154.56603773584905" height="36" rx="3" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="930" y="247" fill="#142F40" text-anchor="end" font-size="19" font-weight="600">16384 B</text>
+<path d="M353.6792452830189 48 L353.6792452830189 290" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="353.6792452830189" y="313" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">20000 B</text>
+<rect x="210" y="16" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="238" y="31" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">收缩中间表</text>
+<rect x="543" y="16" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="571" y="31" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">输入另排</text>
+<path d="M28 338 L932 338" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="370" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">只统计收缩反向新增的保留量。batchR 是这一轮唯一落在线内的候选。</text></svg>

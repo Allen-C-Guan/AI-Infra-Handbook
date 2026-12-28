@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="313" viewBox="0 0 960 313" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="313" fill="#ffffff"/><title>第一套按点分的第一次诊断</title><desc>第一套按点分的第一次诊断</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="33" y="12" width="20" height="15" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="61" y="27" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">打包</text>
+<rect x="246" y="12" width="20" height="15" rx="2" fill="#142F40" stroke="none" stroke-width="1.5"/>
+<text x="274" y="27" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">交换</text>
+<rect x="459" y="12" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="487" y="27" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">本地更新</text>
+<rect x="672" y="12" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="700" y="27" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">共同屏障</text>
+<text x="19" y="115" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">0 号</text>
+<rect x="115.0" y="83" width="38.3184" height="48" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="153.3184" y="83" width="164.30040000000002" height="48" rx="2" fill="#142F40" stroke="none" stroke-width="1.5"/>
+<rect x="317.6188" y="83" width="379.69559999999996" height="48" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="697.3144" y="83" width="202.7808000000001" height="48" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="317.6188" y="73" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">187.61</text>
+<text x="697.3144" y="73" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">539.18</text>
+<text x="900.0952000000001" y="73" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">726.94</text>
+<path d="M697.3144 131 L697.3144 245" fill="none" stroke="#647C86" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="19" y="215" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">1 号</text>
+<rect x="117.0088" y="183" width="39.096000000000004" height="48" rx="2" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<rect x="156.1048" y="183" width="161.2656" height="48" rx="2" fill="#142F40" stroke="none" stroke-width="1.5"/>
+<rect x="317.3704" y="183" width="306.97920000000005" height="48" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<rect x="624.3496" y="183" width="277.2792" height="48" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="317.3704" y="173" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">187.38</text>
+<text x="624.3496" y="173" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">471.62</text>
+<text x="901.6288000000001" y="173" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">728.36</text>
+<path d="M28 259 L932 259" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="291" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">相对同机时刻，微秒。屏障还要执行自己的工作，橙色整段不等于可省下的等待。</text></svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="348" viewBox="0 0 960 348" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="348" fill="#ffffff"/><title>前缀身份从哪里改变</title><desc>前缀身份从哪里改变</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="32" y="57" fill="#142F40" text-anchor="start" font-size="20" font-weight="400">原前缀</text>
+<rect x="175" y="25" width="159" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="254.5" y="57.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">AB</text>
+<rect x="400" y="25" width="159" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="479.5" y="57.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">CD</text>
+<path d="M340 51 L394 51" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="625" y="25" width="159" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="704.5" y="57.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">EF</text>
+<path d="M565 51 L619 51" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="32" y="148" fill="#142F40" text-anchor="start" font-size="20" font-weight="400">追加 G</text>
+<rect x="175" y="116" width="159" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="254.5" y="148.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">AB</text>
+<rect x="400" y="116" width="159" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="479.5" y="148.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">CD</text>
+<path d="M340 142 L394 142" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="625" y="116" width="159" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="704.5" y="148.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">EF</text>
+<path d="M565 142 L619 142" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="820" y="116" width="86" height="52" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="863.0" y="148.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">G</text>
+<text x="32" y="239" fill="#142F40" text-anchor="start" font-size="20" font-weight="400">替换 C</text>
+<rect x="175" y="207" width="159" height="52" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="254.5" y="239.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">AB</text>
+<rect x="400" y="207" width="159" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="479.5" y="239.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">XD</text>
+<path d="M340 233 L394 233" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<rect x="625" y="207" width="159" height="52" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="704.5" y="239.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">EF</text>
+<path d="M565 233 L619 233" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<path d="M28 294 L932 294" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="326" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">最后一行的 EF 虽未改动，前文却有变化。橙色表示原来的计算身份已经不能直接沿用。</text></svg>

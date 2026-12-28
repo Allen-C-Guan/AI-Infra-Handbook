@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="328" viewBox="0 0 960 328" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="328" fill="#ffffff"/><title>交错实验中的同轮差</title><desc>交错实验中的同轮差</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="24" y="99" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">第 6 轮</text>
+<rect x="162" y="69" width="231" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="277.5" y="98.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">866.90</text>
+<rect x="420" y="69" width="231" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="535.5" y="98.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">890.10</text>
+<rect x="678" y="69" width="231" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="793.5" y="98.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">-23.20</text>
+<text x="24" y="162" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">第 7 轮</text>
+<rect x="162" y="132" width="231" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="277.5" y="161.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">903.72</text>
+<rect x="420" y="132" width="231" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="535.5" y="161.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">872.39</text>
+<rect x="678" y="132" width="231" height="46" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="793.5" y="161.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">+31.33</text>
+<text x="24" y="225" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">第 8 轮</text>
+<rect x="162" y="195" width="231" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="277.5" y="224.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">932.94</text>
+<rect x="420" y="195" width="231" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="535.5" y="224.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">864.92</text>
+<rect x="678" y="195" width="231" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="793.5" y="224.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">+68.02</text>
+<text x="278" y="40" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">16 项训练</text>
+<text x="537" y="40" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">128 项训练</text>
+<text x="797" y="40" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">左列减中列</text>
+<path d="M28 274 L932 274" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="306" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">展示第一份中连续三轮的完成时间，单位 μs。先算同轮差，再对全部 31 轮取中位数。</text></svg>

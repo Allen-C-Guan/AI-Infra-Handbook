@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="319" viewBox="0 0 960 319" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="319" fill="#ffffff"/><title>先等 B 的读者</title><desc>先等 B 的读者</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M761 35 L761 247" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="25" y="71" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">申请前</text>
+<rect x="172" y="39" width="216.79999999999998" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="280.4" y="69.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">A · 48</text>
+<rect x="392.79999999999995" y="39" width="216.79999999999998" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="501.19999999999993" y="69.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">B · 48</text>
+<rect x="613.5999999999999" y="39" width="143.2" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="685.1999999999999" y="69.65" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">余 32</text>
+<text x="25" y="142" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">强行再借</text>
+<rect x="172" y="110" width="216.79999999999998" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="280.4" y="140.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">A · 48</text>
+<rect x="392.79999999999995" y="110" width="216.79999999999998" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="501.19999999999993" y="140.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">B · 48</text>
+<rect x="613.5999999999999" y="110" width="290.4" height="48" rx="7" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="758.8" y="140.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">C 在建 · 64</text>
+<text x="25" y="213" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">逐出 B 后</text>
+<rect x="172" y="181" width="216.79999999999998" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="280.4" y="211.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">A · 48</text>
+<rect x="392.79999999999995" y="181" width="290.4" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="538.0" y="211.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">C 在建 · 64</text>
+<text x="761" y="25" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">128 B</text>
+<path d="M28 265 L932 265" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="297" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第二行只试算，不允许实际分配。B 的最后一次读取结束后再执行第三行。</text></svg>

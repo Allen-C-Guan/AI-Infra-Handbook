@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="413" viewBox="0 0 960 413" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="413" fill="#ffffff"/><title>在归并处清点存储</title><desc>在归并处清点存储</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="30" y="94" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">输入 x</text>
+<rect x="190" y="74" width="686" height="29" rx="4" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="887" y="94" fill="#445E6B" text-anchor="start" font-size="17" font-weight="400">N</text>
+<text x="30" y="139" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">端点 ij</text>
+<rect x="190" y="119" width="686" height="29" rx="4" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="887" y="139" fill="#445E6B" text-anchor="start" font-size="17" font-weight="400">2E</text>
+<text x="30" y="184" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">输出 out</text>
+<rect x="294" y="164" width="582" height="29" rx="4" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="887" y="184" fill="#445E6B" text-anchor="start" font-size="17" font-weight="400">N</text>
+<text x="30" y="229" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">发送端 left</text>
+<rect x="393" y="209" width="483" height="29" rx="4" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="887" y="229" fill="#445E6B" text-anchor="start" font-size="17" font-weight="400">E</text>
+<text x="30" y="274" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">接收端 right</text>
+<rect x="511" y="254" width="365" height="29" rx="4" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="887" y="274" fill="#445E6B" text-anchor="start" font-size="17" font-weight="400">E</text>
+<text x="30" y="319" fill="#142F40" text-anchor="start" font-size="18" font-weight="400">差值 msg</text>
+<rect x="618" y="299" width="258" height="29" rx="4" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="887" y="319" fill="#445E6B" text-anchor="start" font-size="17" font-weight="400">E</text>
+<text x="216" y="36" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">到达</text>
+<text x="326" y="36" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">置零</text>
+<text x="431" y="36" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">取源</text>
+<text x="553" y="36" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">取目的</text>
+<text x="677" y="36" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">作差</text>
+<text x="803" y="36" fill="#142F40" text-anchor="middle" font-size="18" font-weight="500">归并</text>
+<path d="M803 48 L803 348" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M28 359 L932 359" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="391" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">右端记行数，端点表单列整数个数。归并后立即读元数据，此时各份存储仍由程序持有。</text></svg>

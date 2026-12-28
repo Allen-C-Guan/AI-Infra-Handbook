@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="323" viewBox="0 0 960 323" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="323" fill="#ffffff"/><title>从 GE 的最后一个操作往回查</title><desc>从 GE 的最后一个操作往回查</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="20" y="60" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">求最大值</text>
+<rect x="153.0" y="27" width="185.5" height="53" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="245.75" y="59.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">Data</text>
+<rect x="345.5" y="27" width="185.5" height="53" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="438.25" y="59.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">Const</text>
+<rect x="538.0" y="27" width="185.5" height="53" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="630.75" y="59.1" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">ReduceMax</text>
+<rect x="730.5" y="27" width="185.5" height="53" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="823.25" y="59.1" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">NetOutput</text>
+<text x="20" y="140" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">再取标量</text>
+<rect x="153.0" y="107" width="185.5" height="53" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="245.75" y="139.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">Data</text>
+<rect x="345.5" y="107" width="185.5" height="53" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="438.25" y="139.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">Const</text>
+<rect x="538.0" y="107" width="185.5" height="53" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="630.75" y="139.1" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">ReduceMax</text>
+<rect x="730.5" y="107" width="185.5" height="53" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="823.25" y="139.1" fill="#B04A21" text-anchor="middle" font-size="16" font-weight="600">标量取值失败</text>
+<text x="20" y="220" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">改为比较</text>
+<rect x="153.0" y="187" width="103.0" height="53" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="204.5" y="219.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">Data</text>
+<rect x="263.0" y="187" width="103.0" height="53" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="314.5" y="219.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">Data</text>
+<rect x="373.0" y="187" width="103.0" height="53" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="424.5" y="219.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">Const</text>
+<rect x="483.0" y="187" width="103.0" height="53" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="534.5" y="219.1" fill="#315C83" text-anchor="middle" font-size="16" font-weight="600">ReduceMax</text>
+<rect x="593.0" y="187" width="103.0" height="53" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="644.5" y="219.1" fill="#142F40" text-anchor="middle" font-size="16" font-weight="600">Const</text>
+<rect x="703.0" y="187" width="103.0" height="53" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="754.5" y="218.4" fill="#142F40" text-anchor="middle" font-size="14" font-weight="600">GreaterEqual</text>
+<rect x="813.0" y="187" width="103.0" height="53" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="864.5" y="219.1" fill="#FFFFFF" text-anchor="middle" font-size="16" font-weight="600">NetOutput</text>
+<path d="M28 269 L932 269" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="301" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">直接转换的三份原件都含 ReduceMax。绿色表示连接了输出，橙色表示失败处，不计入 GE 项数。</text></svg>

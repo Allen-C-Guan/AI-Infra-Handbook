@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="357" viewBox="0 0 960 357" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="357" fill="#ffffff"/><title>固定行首的相位</title><desc>固定行首的相位</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="29" y="85" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">相邻</text>
+<rect x="168" y="59" width="156" height="37" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="246.0" y="83.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">e = 0</text>
+<text x="246" y="120" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">0 B</text>
+<rect x="355" y="59" width="156" height="37" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="433.0" y="83.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">e = 1</text>
+<text x="433" y="120" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">20 B</text>
+<rect x="542" y="59" width="156" height="37" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="620.0" y="83.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">e = 2</text>
+<text x="620" y="120" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">8 B</text>
+<rect x="729" y="59" width="156" height="37" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="807.0" y="83.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">e = 3</text>
+<text x="807" y="120" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">28 B</text>
+<text x="29" y="161" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">隔 17 行</text>
+<rect x="168" y="135" width="156" height="37" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="246.0" y="159.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">M + 0</text>
+<text x="246" y="196" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">0 B</text>
+<rect x="355" y="135" width="156" height="37" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="433.0" y="159.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">M + 17</text>
+<text x="433" y="196" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">20 B</text>
+<rect x="542" y="135" width="156" height="37" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="620.0" y="159.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">M + 34</text>
+<text x="620" y="196" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">8 B</text>
+<rect x="729" y="135" width="156" height="37" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="807.0" y="159.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">M + 51</text>
+<text x="807" y="196" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">28 B</text>
+<text x="29" y="237" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">再打乱</text>
+<rect x="168" y="211" width="156" height="37" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="246.0" y="235.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">18M + 136</text>
+<text x="246" y="272" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">0 B</text>
+<rect x="355" y="211" width="156" height="37" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="433.0" y="235.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">18M + 17</text>
+<text x="433" y="272" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">20 B</text>
+<rect x="542" y="211" width="156" height="37" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="620.0" y="235.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">18M + 170</text>
+<text x="620" y="272" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">8 B</text>
+<rect x="729" y="211" width="156" height="37" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="807.0" y="235.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">18M + 51</text>
+<text x="807" y="272" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">28 B</text>
+<path d="M28 303 L932 303" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="335" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">示意一种合法的置换。首地址模 32 保持逐项一致，跨越的地址范围已经变了。</text></svg>

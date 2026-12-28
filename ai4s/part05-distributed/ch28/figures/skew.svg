@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="392" viewBox="0 0 960 392" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="392" fill="#ffffff"/><title>均分节点以后还有多少入边</title><desc>均分节点以后还有多少入边</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="29" y="111" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">节点</text>
+<rect x="178" y="57" width="650.0" height="45" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="503.0" y="85.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">0 号　4,096</text>
+<rect x="178" y="111" width="650.0" height="45" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="503.0" y="139.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1 号　4,096</text>
+<path d="M828.0 45 L828.0 163" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="828.0" y="35" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">均值 4,096</text>
+<text x="29" y="264" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">入边</text>
+<rect x="178" y="210" width="650.0" height="45" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="503.0" y="238.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">0 号　147,456</text>
+<rect x="178" y="264" width="144.44444444444446" height="45" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="250.22222222222223" y="292.8" fill="#FFFFFF" text-anchor="middle" font-size="18" font-weight="600">1 号　32,768</text>
+<path d="M575.2222222222222 198 L575.2222222222222 316" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="575.2222222222222" y="188" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">均值 90,112</text>
+<path d="M28 338 L932 338" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="370" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">第一端超出入边均值 57,344 条，第一排的均分没有保证第二排相同。</text></svg>

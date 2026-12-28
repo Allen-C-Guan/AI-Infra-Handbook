@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="299" viewBox="0 0 960 299" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="299" fill="#ffffff"/><title>读三份不同的形状记录</title><desc>读三份不同的形状记录</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="126.0" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">程序</text>
+<rect x="23" y="57" width="207" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="126.5" y="86.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">全动态</text>
+<rect x="23" y="116" width="207" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="126.5" y="145.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">标变化轴</text>
+<rect x="23" y="175" width="207" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="126.5" y="204.8" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">自动第二份</text>
+<text x="350.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">前端坐标尺寸</text>
+<rect x="237" y="57" width="228" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="351.0" y="86.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">[N, F]</text>
+<rect x="237" y="116" width="228" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="351.0" y="145.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">[N, 2]</text>
+<rect x="237" y="175" width="228" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="351.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">[N, 2]</text>
+<text x="585.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">GE 坐标形状</text>
+<rect x="472" y="57" width="228" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="586.0" y="86.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">[−1, −1]</text>
+<rect x="472" y="116" width="228" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="586.0" y="145.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">[−1, 2]</text>
+<rect x="472" y="175" width="228" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="586.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">[−1, 2]</text>
+<text x="815.5" y="37" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">首次提示</text>
+<rect x="707" y="57" width="218" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="816.0" y="86.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">[1896, 2]</text>
+<rect x="707" y="116" width="218" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="816.0" y="145.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">[1896, 2]</text>
+<rect x="707" y="175" width="218" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="816.0" y="204.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">[1980, 2]</text>
+<path d="M28 245 L932 245" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="277" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">提示样本不同，允许变化的维度可以相同。仅凭提示读不到全部守卫。</text></svg>

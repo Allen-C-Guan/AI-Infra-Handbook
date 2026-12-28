@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="284" viewBox="0 0 960 284" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="284" fill="#ffffff"/><title>写读写的两次跨流排序</title><desc>写读写的两次跨流排序</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="29" y="73" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">写流 W</text>
+<path d="M134 66 L920 66" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="29" y="189" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">读流 R</text>
+<path d="M134 182 L920 182" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="163" y="42" width="174" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="250.0" y="72.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">写第 i 批</text>
+<rect x="406" y="158" width="178" height="48" rx="7" fill="#315C83" stroke="none" stroke-width="1.5"/>
+<text x="495.0" y="188.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">复制第 i 批</text>
+<rect x="720" y="42" width="172" height="48" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="806.0" y="72.65" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">写第 i+1 批</text>
+<path d="M342 68 L367 68 L367 181 L401 181" fill="none" stroke="#096764" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M589 181 L674 181 L674 68 L715 68" fill="none" stroke="#B04A21" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#arrow2)"/>
+<text x="270" y="137" fill="#096764" text-anchor="middle" font-size="19" font-weight="500">写完才能读</text>
+<text x="800" y="137" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="500">读完才能覆盖</text>
+<path d="M28 230 L932 230" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="262" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">两个写操作本来有序。缺少橙色边时，读取和覆盖没有确定先后。</text></svg>

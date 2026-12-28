@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="235" viewBox="0 0 960 235" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="235" fill="#ffffff"/><title>只记录旧指针仍无法支持进程重启。</title><desc>只记录旧指针仍无法支持进程重启。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="418.25" y="23" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">38 归还候选</text>
+<path d="M418.25 31 L418.25 173" fill="none" stroke="#C9D6D9" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="758.0" y="23" fill="#445E6B" text-anchor="middle" font-size="17" font-weight="500">最后读取</text>
+<path d="M758.0 31 L758.0 173" fill="none" stroke="#C9D6D9" stroke-width="1.3" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<text x="24" y="69" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">独立值</text>
+<path d="M154 62 L909 62" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="154" y="40" width="261.25" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="284.625" y="67.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">写入本地表</text>
+<rect x="418.25" y="40" width="487.75" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="662.125" y="67.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">旧行可以归还</text>
+<text x="24" y="134" fill="#142F40" text-anchor="start" font-size="18" font-weight="600">借用地址</text>
+<path d="M154 127 L909 127" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="154" y="105" width="261.25" height="44" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="284.625" y="132.95" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">登记地址</text>
+<rect x="418.25" y="105" width="336.75" height="44" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="586.625" y="132.95" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">仍在使用旧行</text>
+<rect x="758.0" y="105" width="148.0" height="44" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="832.0" y="132.95" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">可归还</text>
+<path d="M28 181 L932 181" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="213" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">只记录旧指针仍无法支持进程重启。</text></svg>

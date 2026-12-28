@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="317" viewBox="0 0 960 317" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="317" fill="#ffffff"/><title>间隔取目的列</title><desc>间隔取目的列</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="22" y="71" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">交错存储</text>
+<rect x="177" y="39" width="90" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="222.0" y="71.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">2</text>
+<rect x="271" y="39" width="90" height="50" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="316.0" y="71.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">−1</text>
+<rect x="365" y="39" width="90" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="410.0" y="71.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">2</text>
+<rect x="459" y="39" width="90" height="50" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="504.0" y="71.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">−1</text>
+<rect x="553" y="39" width="90" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="598.0" y="71.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">3</text>
+<rect x="647" y="39" width="90" height="50" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="692.0" y="71.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">−1</text>
+<rect x="741" y="39" width="90" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="786.0" y="71.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">3</text>
+<rect x="835" y="39" width="90" height="50" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="880.0" y="71.0" fill="#B04A21" text-anchor="middle" font-size="20" font-weight="600">−1</text>
+<path d="M221 94 L301 181" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M409 94 L454 181" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M597 94 L607 181" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M785 94 L760 181" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<text x="23" y="216" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">整理后</text>
+<rect x="228" y="186" width="149" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="302.5" y="218.35" fill="#096764" text-anchor="middle" font-size="21" font-weight="600">2</text>
+<rect x="381" y="186" width="149" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="455.5" y="218.35" fill="#096764" text-anchor="middle" font-size="21" font-weight="600">2</text>
+<rect x="534" y="186" width="149" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="608.5" y="218.35" fill="#096764" text-anchor="middle" font-size="21" font-weight="600">3</text>
+<rect x="687" y="186" width="149" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="761.5" y="218.35" fill="#096764" text-anchor="middle" font-size="21" font-weight="600">3</text>
+<path d="M28 263 L932 263" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="295" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">上面步幅为 2 的视图只读蓝格。紧排四个 int64，临时存储为 32 B。</text></svg>

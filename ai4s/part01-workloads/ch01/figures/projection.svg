@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="378" viewBox="0 0 960 378" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="378" fill="#ffffff"/><title>投影放在节点上还是边上</title><desc>投影放在节点上还是边上</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="24.0" y="19" width="208.75" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="128.375" y="50.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">边上取两端</text>
+<rect x="255.75" y="19" width="208.75" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="360.125" y="50.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">拼成 E × 136</text>
+<path d="M236.75 43.5 L250.75 43.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="487.5" y="19" width="208.75" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="591.875" y="50.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">一次线性层</text>
+<path d="M468.5 43.5 L482.5 43.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="719.25" y="19" width="208.75" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="823.625" y="50.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">E × 16</text>
+<path d="M700.25 43.5 L714.25 43.5" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M28 88 L932 88" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<rect x="31" y="108" width="200" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="131.0" y="138.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">E × 8 的边</text>
+<path d="M236 132 L283 132" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="290" y="108" width="231" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="405.5" y="138.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">边投影</text>
+<path d="M527 132 L636 199" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="31" y="175" width="200" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="131.0" y="205.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">N × 64 发送节点</text>
+<path d="M236 199 L283 199" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="290" y="175" width="231" height="49" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="405.5" y="205.8" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">投影后按边取</text>
+<path d="M527 199 L636 199" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="31" y="242" width="200" height="49" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="131.0" y="272.8" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">N × 64 接收节点</text>
+<path d="M236 266 L283 266" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="290" y="242" width="231" height="49" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="405.5" y="272.8" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">投影并加偏置，再取</text>
+<path d="M527 266 L636 199" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="642" y="174" width="107" height="50" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="695.5" y="206.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">相加</text>
+<path d="M753 199 L786 199" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="791" y="174" width="143" height="50" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="862.5" y="206.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">E × 16</text>
+<path d="M28 322 L932 322" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="357" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">N 为节点数，E 为边数。下路偏置只加一次。先对每支分别做非线性再相加会改变结果。</text></svg>

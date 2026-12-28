@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="373" viewBox="0 0 960 373" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="373" fill="#ffffff"/><title>从默认原位向下追一层</title><desc>从默认原位向下追一层</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="25.0" y="21" width="283.0" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="166.5" y="50.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">index_add_</text>
+<rect x="336.0" y="21" width="283.0" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="477.5" y="50.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">组合默认实现</text>
+<path d="M311.0 44 L333.0 44" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="647.0" y="21" width="283.0" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="788.5" y="50.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">要求 out</text>
+<path d="M622.0 44 L644.0 44" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<path d="M788 71 L788 101 L161 101 L161 134" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="25.0" y="139" width="283.0" height="46" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="166.5" y="168.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">index_add.out</text>
+<rect x="336.0" y="139" width="283.0" height="46" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="477.5" y="168.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">NPU 直接登记</text>
+<path d="M311.0 162 L333.0 162" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="647.0" y="139" width="283.0" height="46" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="788.5" y="168.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">查适配分支</text>
+<path d="M622.0 162 L644.0 162" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="38" y="244" width="254" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="165.0" y="273.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">实际运行时条件</text>
+<rect x="353" y="244" width="254" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="480.0" y="273.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">工作空间与队列</text>
+<path d="M297 267 L349 267" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="6 5"/>
+<rect x="668" y="244" width="254" height="46" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="795.0" y="273.65" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">设备活动</text>
+<path d="M612 267 L664 267" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="6 5"/>
+<path d="M789 189 L789 215 L165 215 L165 239" fill="none" stroke="#B04A21" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow2)" stroke-dasharray="6 5"/>
+<path d="M28 319 L932 319" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="351" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">上两行来自生成器、CPU 默认包装与本机登记。虚线部分还缺真实 NPU 请求关联。</text></svg>

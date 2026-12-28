@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="332" viewBox="0 0 960 332" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="332" fill="#ffffff"/><title>左路 GE 反向的两个缺口</title><desc>左路 GE 反向的两个缺口</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="142" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">节点名</text>
+<text x="417" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">局部结果</text>
+<text x="642" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">缺失的动作</text>
+<text x="847" y="32" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">应交给</text>
+<rect x="22" y="59" width="236" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="140.0" y="89.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">BatchMatMul_2</text>
+<path d="M264 82 L296 82" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="301" y="59" width="223" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="412.5" y="89.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">[8,128,16]</text>
+<path d="M530 82 L563 82" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="568" y="59" width="153" height="47" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="644.5" y="89.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">不需要</text>
+<path d="M726 82 L775 82" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="781" y="59" width="140" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="851.0" y="89.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">X</text>
+<rect x="22" y="131" width="236" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="140.0" y="161.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">BatchMatMul_3</text>
+<path d="M264 154 L296 154" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="301" y="131" width="223" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="412.5" y="161.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">[8,16,64]</text>
+<path d="M530 154 L563 154" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="568" y="131" width="153" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="644.5" y="161.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">沿 b 求和</text>
+<path d="M726 154 L775 154" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="781" y="131" width="140" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="851.0" y="161.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">A</text>
+<rect x="22" y="203" width="236" height="47" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="140.0" y="233.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">BatchMatMul_1</text>
+<path d="M264 226 L296 226" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="301" y="203" width="223" height="47" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="412.5" y="233.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">[8,64,16]</text>
+<path d="M530 226 L563 226" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="568" y="203" width="153" height="47" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="644.5" y="233.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">沿 b 求和</text>
+<path d="M726 226 L775 226" fill="none" stroke="#647C86" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow4)"/>
+<rect x="781" y="203" width="140" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="851.0" y="233.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">W</text>
+<path d="M28 278 L932 278" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="310" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">橙色是复查时应补的步骤。原图让三份局部结果直接进入 NetOutput。</text></svg>

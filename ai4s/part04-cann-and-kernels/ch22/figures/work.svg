@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="258" viewBox="0 0 960 258" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="258" fill="#ffffff"/><title>同一工作区可以分时使用吗</title><desc>同一工作区可以分时使用吗</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="21" y="54" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">一条流</text>
+<rect x="200" y="26" width="726" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="200.0" y="26" width="288.4" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="344.2" y="53.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">正向使用 W</text>
+<rect x="504.92" y="26" width="361.0" height="43" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="685.4200000000001" y="53.45" fill="#315C83" text-anchor="middle" font-size="17" font-weight="600">逆向使用 W</text>
+<text x="21" y="110" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">请求甲</text>
+<rect x="200" y="82" width="726" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="200.0" y="82" width="433.59999999999997" height="43" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="416.79999999999995" y="109.45" fill="#096764" text-anchor="middle" font-size="17" font-weight="600">正向使用 W1</text>
+<text x="21" y="166" fill="#142F40" text-anchor="start" font-size="19" font-weight="600">请求乙</text>
+<rect x="200" y="138" width="726" height="43" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<rect x="417.79999999999995" y="138" width="433.59999999999997" height="43" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="634.5999999999999" y="165.45" fill="#B04A21" text-anchor="middle" font-size="17" font-weight="600">同时执行要用 W2</text>
+<path d="M28 204 L932 204" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="236" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">先确保旧使用者已经完成，再沿用相同空间。重叠部分要独立安排工作区。</text></svg>

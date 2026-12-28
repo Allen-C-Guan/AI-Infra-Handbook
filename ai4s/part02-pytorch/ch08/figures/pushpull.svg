@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="306" viewBox="0 0 960 306" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="306" fill="#ffffff"/><title>一份输入两种方向</title><desc>一份输入两种方向</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<rect x="35" y="26" width="244" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="157.0" y="61.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">方向 (2, −1)</text>
+<rect x="356" y="26" width="244" height="56" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="478.0" y="61.0" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">局部系数 (16, 3)</text>
+<rect x="677" y="26" width="244" height="56" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="799.0" y="61.0" fill="#096764" text-anchor="middle" font-size="20" font-weight="600">变化率 29</text>
+<path d="M288 54 L347 54" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<path d="M609 54 L668 54" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<text x="478" y="117" fill="#096764" text-anchor="middle" font-size="18" font-weight="500">JVP　输入方向传向输出</text>
+<rect x="35" y="140" width="244" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="157.0" y="175.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">返回 (0, 0)</text>
+<rect x="356" y="140" width="244" height="56" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="478.0" y="175.0" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">局部系数 (16, 3)</text>
+<rect x="677" y="140" width="244" height="56" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="799.0" y="175.0" fill="#315C83" text-anchor="middle" font-size="20" font-weight="600">输出权重 0</text>
+<path d="M347 168 L288 168" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<path d="M668 168 L609 168" fill="none" stroke="#315C83" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow1)"/>
+<text x="478" y="231" fill="#315C83" text-anchor="middle" font-size="18" font-weight="500">VJP　输出权重传回输入</text>
+<path d="M28 252 L932 252" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="284" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">取第 3 个点。输入动得很明显，输出权重仍可以是 0。</text></svg>

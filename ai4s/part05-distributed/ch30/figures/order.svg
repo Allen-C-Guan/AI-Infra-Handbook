@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="258" viewBox="0 0 960 258" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="258" fill="#ffffff"/><title>同一批频率换一种排法</title><desc>同一批频率换一种排法</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="76.0" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">开关</text>
+<text x="225.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">物理轴序</text>
+<text x="422.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">全局长度</text>
+<text x="622.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">网格分片</text>
+<text x="827.5" y="42" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">0 号所见</text>
+<rect x="26" y="72" width="100" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="76.0" y="102.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">关</text>
+<rect x="132" y="72" width="187" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="225.5" y="102.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">kx, ky, kz</text>
+<rect x="325" y="72" width="195" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="422.5" y="102.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">4 × 6 × 8</text>
+<rect x="526" y="72" width="193" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="622.5" y="102.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">空, x, y</text>
+<rect x="725" y="72" width="205" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="827.5" y="102.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">4 × 3 × 4</text>
+<rect x="26" y="132" width="100" height="48" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="76.0" y="162.3" fill="#142F40" text-anchor="middle" font-size="18" font-weight="600">开</text>
+<rect x="132" y="132" width="187" height="48" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="225.5" y="162.3" fill="#096764" text-anchor="middle" font-size="18" font-weight="600">ky, kz, kx</text>
+<rect x="325" y="132" width="195" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="422.5" y="162.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">6 × 8 × 4</text>
+<rect x="526" y="132" width="193" height="48" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="622.5" y="162.3" fill="#B04A21" text-anchor="middle" font-size="18" font-weight="600">x, y, 空</text>
+<rect x="725" y="132" width="205" height="48" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="827.5" y="162.3" fill="#315C83" text-anchor="middle" font-size="18" font-weight="600">3 × 4 × 4</text>
+<path d="M28 204 L932 204" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="236" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">空表示这一根轴完整。两份输出都是完整复谱，轴名 x、y 表示设备网格方向。</text></svg>

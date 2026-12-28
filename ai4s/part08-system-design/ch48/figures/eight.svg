@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="323" viewBox="0 0 960 323" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="323" fill="#ffffff"/><title>八项分配</title><desc>八项分配</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="245" y="35" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">第一坐标 3</text>
+<rect x="72" y="58" width="170" height="66" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="157.0" y="97.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">54    ×    3/32</text>
+<rect x="249" y="58" width="170" height="66" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="334.0" y="97.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">55    ×    9/32</text>
+<rect x="72" y="131" width="170" height="66" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="157.0" y="170.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">58    ×    3/32</text>
+<rect x="249" y="131" width="170" height="66" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="334.0" y="170.65" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">59    ×    9/32</text>
+<text x="706" y="35" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">第一坐标 0</text>
+<rect x="533" y="58" width="170" height="66" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="618.0" y="97.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">6    ×    1/32</text>
+<rect x="710" y="58" width="170" height="66" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="795.0" y="97.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">7    ×    3/32</text>
+<rect x="533" y="131" width="170" height="66" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="618.0" y="170.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">10    ×    1/32</text>
+<rect x="710" y="131" width="170" height="66" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="795.0" y="170.65" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">11    ×    3/32</text>
+<text x="480" y="240" fill="#142F40" text-anchor="middle" font-size="19" font-weight="500">左面取得 24/32，右面取得 8/32。</text>
+<path d="M28 269 L932 269" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="301" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">厚度方向另画一面。八项合成的回读结果为 1432 / 32。</text></svg>

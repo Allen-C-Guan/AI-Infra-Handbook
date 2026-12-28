@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="361" viewBox="0 0 960 361" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="361" fill="#ffffff"/><title>已备好计划，比较整段迁移与保留</title><desc>已备好计划，比较整段迁移与保留</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="260" y="29" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">64 列</text>
+<path d="M72 158 L460 158" fill="none" stroke="#647C86" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="63" y="165" fill="#142F40" text-anchor="end" font-size="16" font-weight="400">0</text>
+<text x="120" y="285" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">1</text>
+<rect x="90" y="48.91535080579577" width="60" height="109.08464919420423" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="120" y="42.91535080579577" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">+181.1</text>
+<text x="216" y="285" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">4</text>
+<rect x="186" y="52.35454989418896" width="60" height="105.64545010581104" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="216" y="46.35454989418896" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">+175.4</text>
+<text x="312" y="285" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">16</text>
+<rect x="282" y="72.40550219762338" width="60" height="85.59449780237662" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="312" y="66.40550219762338" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">+142.1</text>
+<text x="408" y="285" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">64</text>
+<rect x="378" y="47.000000000000014" width="60" height="110.99999999999999" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="408" y="41.000000000000014" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">+184.3</text>
+<text x="714" y="29" fill="#142F40" text-anchor="middle" font-size="20" font-weight="600">256 列</text>
+<path d="M526 109 L914 109" fill="none" stroke="#647C86" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="517" y="116" fill="#142F40" text-anchor="end" font-size="16" font-weight="400">0</text>
+<text x="574" y="285" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">1</text>
+<rect x="544" y="108.75898350576954" width="60" height="0.24101649423046123" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="574" y="102.75898350576954" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">+18.9</text>
+<text x="670" y="285" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">4</text>
+<rect x="640" y="109.0" width="60" height="4.949559542107315" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="670" y="136.9495595421073" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">−388.8</text>
+<text x="766" y="285" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">16</text>
+<rect x="736" y="109.0" width="60" height="26.143732651235343" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="766" y="158.14373265123535" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">−2053.4</text>
+<text x="862" y="285" fill="#445E6B" text-anchor="middle" font-size="18" font-weight="500">64</text>
+<rect x="832" y="109.0" width="60" height="111.0" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="862" y="243.0" fill="#142F40" text-anchor="middle" font-size="16" font-weight="500">−8718.2</text>
+<path d="M28 307 L932 307" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="339" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">首套，横轴为连续步数。分别显示两组中位数之差，单位微秒，负值表示迁移领先。</text></svg>

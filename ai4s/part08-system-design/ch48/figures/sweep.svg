@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="444" viewBox="0 0 960 444" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="444" fill="#ffffff"/><title>横轴是边长，纵轴是第一组相对三维逐向的缩短百分比。向下越过零表示多等。</title><desc>横轴是边长，纵轴是第一组相对三维逐向的缩短百分比。向下越过零表示多等。</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<path d="M91 270.0833333333333 L901 270.0833333333333" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="276.0833333333333" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">-30</text>
+<path d="M91 228.25 L901 228.25" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="234.25" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">-20</text>
+<path d="M91 186.41666666666669 L901 186.41666666666669" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="192.41666666666669" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">-10</text>
+<path d="M91 144.58333333333334 L901 144.58333333333334" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="150.58333333333334" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">0</text>
+<path d="M91 102.75 L901 102.75" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="108.75" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">10</text>
+<path d="M91 60.91666666666666 L901 60.91666666666666" fill="none" stroke="#C9D6D9" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="82" y="66.91666666666666" fill="#445E6B" text-anchor="end" font-size="16" font-weight="400">20</text>
+<path d="M91.0 291 L91.0 297" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="91.0" y="317" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">4</text>
+<path d="M253.0 291 L253.0 297" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="253.0" y="317" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">8</text>
+<path d="M577.0 291 L577.0 297" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="577.0" y="317" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">16</text>
+<path d="M901.0 291 L901.0 297" fill="none" stroke="#647C86" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="901.0" y="317" fill="#445E6B" text-anchor="middle" font-size="16" font-weight="500">24</text>
+<path d="M91 40 L91 291 L901 291" fill="none" stroke="#647C86" stroke-width="1.4" stroke-linejoin="round"/>
+<path d="M91.0 86.59312883794522 L253.0 70.50592735362935 L577.0 122.84270425772431 L901.0 149.54020102561196" fill="none" stroke="#096764" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="91.0" cy="86.59312883794522" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="253.0" cy="70.50592735362935" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="577.0" cy="122.84270425772431" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<circle cx="901.0" cy="149.54020102561196" r="4" fill="#096764" stroke="none" stroke-width="2"/>
+<rect x="103" y="352" width="20" height="15" rx="2" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="131" y="367" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">三维合批</text>
+<path d="M91.0 213.86765671026725 L253.0 267.18480013191373 L577.0 232.7089999602307 L901.0 75.101174233423" fill="none" stroke="#B04A21" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="91.0" cy="213.86765671026725" r="4" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="253.0" cy="267.18480013191373" r="4" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="577.0" cy="232.7089999602307" r="4" fill="#B04A21" stroke="none" stroke-width="2"/>
+<circle cx="901.0" cy="75.101174233423" r="4" fill="#B04A21" stroke="none" stroke-width="2"/>
+<rect x="387" y="352" width="20" height="15" rx="2" fill="#B04A21" stroke="none" stroke-width="1.5"/>
+<text x="415" y="367" fill="#445E6B" text-anchor="start" font-size="18" font-weight="400">线性合批再重算</text>
+<path d="M28 390 L932 390" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="422" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">横轴是边长，纵轴是第一组相对三维逐向的缩短百分比。向下越过零表示多等。</text></svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="351" viewBox="0 0 960 351" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><rect width="960" height="351" fill="#ffffff"/><title>相消之后仍需保留身份</title><desc>相消之后仍需保留身份</desc>
+<defs>
+<marker id="arrow0" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#096764"/></marker>
+<marker id="arrow1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#315C83"/></marker>
+<marker id="arrow2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#B04A21"/></marker>
+<marker id="arrow3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#142F40"/></marker>
+<marker id="arrow4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0L8,4L0,8Z" fill="#647C86"/></marker>
+</defs>
+<text x="70" y="31" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">原编号</text>
+<text x="239" y="31" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">消息数</text>
+<text x="421" y="31" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">汇聚值</text>
+<text x="710" y="31" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">紧凑位置与原编号</text>
+<rect x="22" y="49" width="102" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="73.0" y="78.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="164" y="49" width="143" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="235.5" y="78.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="335" y="49" width="174" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="422.0" y="78.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">(2, −1)</text>
+<path d="M513 72 L627 88" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="630" y="65" width="282" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="771.0" y="95.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">位置 0   →   节点 0</text>
+<rect x="22" y="107" width="102" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="73.0" y="136.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">1</text>
+<rect x="164" y="107" width="143" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="235.5" y="136.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="335" y="107" width="174" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="422.0" y="136.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">(0, 0)</text>
+<rect x="22" y="165" width="102" height="45" rx="7" fill="#E4EDF7" stroke="none" stroke-width="1.5"/>
+<text x="73.0" y="194.15" fill="#315C83" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="164" y="165" width="143" height="45" rx="7" fill="#D6ECE6" stroke="none" stroke-width="1.5"/>
+<text x="235.5" y="194.15" fill="#096764" text-anchor="middle" font-size="19" font-weight="600">2</text>
+<rect x="335" y="165" width="174" height="45" rx="7" fill="#FBE6D4" stroke="none" stroke-width="1.5"/>
+<text x="422.0" y="194.15" fill="#B04A21" text-anchor="middle" font-size="19" font-weight="600">(0, 0)</text>
+<path d="M513 188 L627 180" fill="none" stroke="#096764" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrow0)"/>
+<rect x="630" y="157" width="282" height="47" rx="7" fill="#096764" stroke="none" stroke-width="1.5"/>
+<text x="771.0" y="187.15" fill="#FFFFFF" text-anchor="middle" font-size="19" font-weight="600">位置 1   →   节点 2</text>
+<rect x="22" y="223" width="102" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="73.0" y="252.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">3</text>
+<rect x="164" y="223" width="143" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="235.5" y="252.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">0</text>
+<rect x="335" y="223" width="174" height="45" rx="7" fill="#F0F3F5" stroke="none" stroke-width="1.5"/>
+<text x="422.0" y="252.15" fill="#142F40" text-anchor="middle" font-size="19" font-weight="600">(0, 0)</text>
+<path d="M28 297 L932 297" fill="none" stroke="#C9D6D9" stroke-width="1.7" stroke-linejoin="round"/>
+<text x="30" y="329" fill="#445E6B" text-anchor="start" font-size="19" font-weight="400">按结果非零来选只会留下位置 0。节点 2 获得的两条消息相消，区间仍然非空。</text></svg>
